@@ -466,5 +466,14 @@ Object.assign(window.UNIPATH.match.annualCost, {
     "year": "2027–2028",
     "source": "https://www.unibocconi.it/sites/default/files/Tuition%20and%20fees%20undergraduate_1.pdf",
     "verified": "2026-11-22"
+  },
+  "luiss-university": {
+    "min": 15000,
+    "max": 15000,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students",
+    "verified": "2026-12-02"
   }
 });
