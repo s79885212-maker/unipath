@@ -846,6 +846,9 @@ require('./us100-batch1.js')({U:U,M:M,DB:DB,ok:ok});
 require('./us100-batch2.js')({U:U,M:M,DB:DB,ok:ok});
 require('./us100-later.js')({U:U,M:M,DB:DB,ok:ok});
 require('./us-deadlines-2027.js')({ U: U, DB: DB, ok: ok });
+ok(/Farrukh Akhmedov/.test(require('fs').readFileSync(require('path').join(__dirname, '../assets/js/views.js'), 'utf8')) &&
+   /Salmon Ashurmamadov/.test(require('fs').readFileSync(require('path').join(__dirname, '../assets/js/views.js'), 'utf8')),
+   'About page names the founders: CEO and CTO');
 (function () {
   var berry = U.uniById('berry-college'), out = [];
   ['all', undefined].forEach(function (k) { out.push(U.deadlineCardText(berry, k)); });
