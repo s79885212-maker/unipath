@@ -2406,5 +2406,1583 @@ window.UNIPATH.universities.push(
       ]
     }
   ]
+},
+{
+  "id": "university-of-pavia",
+  "name": "University of Pavia",
+  "shortName": "UniPv",
+  "country": "it",
+  "city": "Pavia",
+  "region": "Lombardy",
+  "founded": null,
+  "type": "Public university",
+  "institutionKind": "public",
+  "degrees": [
+    "bachelor"
+  ],
+  "brand": {
+    "c1": "#1f4d3a",
+    "c2": "#0f2a1f",
+    "initials": "P"
+  },
+  "description": "Social Sciences for Global Challenges — a three-year bachelor’s degree (180 ECTS) taught entirely in English in Pavia; open access with a B2 English requirement and a limited number of positions for non-EU applicants.",
+  "englishTaught": true,
+  "languageOfInstruction": "English",
+  "programs": [
+    "social-sciences"
+  ],
+  "englishTaughtPrograms": [
+    "social-sciences"
+  ],
+  "programNote": "Social Sciences for Global Challenges — a three-year bachelor’s degree (180 ECTS) taught entirely in English in Pavia; open access with a B2 English requirement and a limited number of positions for non-EU applicants.",
+  "links": {
+    "website": "https://en.unipv.it/",
+    "admissions": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728",
+    "internationalAdmissions": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728",
+    "applicationPortal": "https://apply.unipv.eu/",
+    "scholarships": null,
+    "financialAid": null,
+    "programs": "https://apply.unipv.eu/en_GB/courses/course/203-bachelors-degree-social-sciences-global-challenges",
+    "cost": "https://en.unipv.it/en/education/bachelors-and-masters-degree-programs/fees-and-funding/fees"
+  },
+  "admissions": {
+    "platforms": [
+      "apply.unipv.eu (DreamApply)",
+      "Universitaly"
+    ],
+    "deadlines": [
+      {
+        "name": "1st call",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2026-11-18",
+        "date": "18 November 2026",
+        "time": "23:59",
+        "timezone": "CET",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Opened 12 November 2026; results 18 December 2026. Recommended for non-EU applicants needing a visa.",
+        "source": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728",
+          "verified": "2026-12-02",
+          "quote": "Application Calendar 2027/28 … 1st CALL Opening Date: 12 November 2026 Deadline: 18 November 2026 at 23:59 (CET)"
+        }
+      },
+      {
+        "name": "2nd call",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-01-20",
+        "date": "20 January 2027",
+        "time": "23:59",
+        "timezone": "CET",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Opens 12 January 2027; results 25 February 2027. Admission depends on seats left after the first call. The €35 fee must be paid before the deadline.",
+        "source": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728",
+          "verified": "2026-12-02",
+          "quote": "Application Calendar 2027/28 … 2nd CALL Opening Date: 12 January 2027 Deadline: 20 January 2027 at 23:59 (CET)"
+        }
+      }
+    ],
+    "applicationFee": {
+      "amount": 35,
+      "currency": "EUR",
+      "waiverAvailableToInternational": null,
+      "waiver": null,
+      "note": "Application fee per programme, mandatory and non-refundable, paid before the call deadline.",
+      "source": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728",
+      "verified": "2026-12-02"
+    },
+    "documents": [
+      "Passport scan.",
+      "English certificate (optional with English-medium schooling).",
+      "High-school diploma and/or transcript, in English or translated into Italian."
+    ],
+    "recommendations": null,
+    "essay": null,
+    "interview": null,
+    "notes": []
+  },
+  "english": {
+    "ielts": {
+      "min": null,
+      "recommended": null,
+      "note": "B2 in English, certified by one of the university’s listed certificates or by a secondary-school programme completed in English."
+    },
+    "toefl": {
+      "min": null,
+      "recommended": null,
+      "note": "B2 in English, certified by one of the university’s listed certificates or by a secondary-school programme completed in English."
+    },
+    "duolingo": null,
+    "waiver": null,
+    "note": "B2 in English, certified by one of the university’s listed certificates or by a secondary-school programme completed in English."
+  },
+  "academics": {
+    "gpa": null,
+    "sat": {
+      "policy": null,
+      "note": "Open-access programme: no entry test is named on the programme page."
+    },
+    "act": {
+      "policy": null,
+      "note": "Open-access programme: no entry test is named on the programme page."
+    },
+    "otherTests": null,
+    "internationalQualifications": "High-school diploma after at least 12 years of documented education; country-specific document rules apply. Documents in English, French, Italian or Spanish, sent as scans."
+  },
+  "costs": {
+    "currency": "EUR",
+    "academicYear": null,
+    "status": "confirmed",
+    "breakdown": null,
+    "headline": "The programme page shows a tuition fee of €390 per year and says students may be eligible for a flat rate or for income-based fees.",
+    "items": [],
+    "billedSubtotal": null,
+    "totalText": null,
+    "note": "The year and student category of the €390 figure are not stated; the full fee rules for non-EU students were not read. Living costs are separate.",
+    "source": "https://apply.unipv.eu/en_GB/courses/course/203-bachelors-degree-social-sciences-global-challenges",
+    "verified": "2026-12-02"
+  },
+  "scholarships": {
+    "fullRide": {
+      "available": null,
+      "internationalEligible": null,
+      "basis": null,
+      "covers": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "insurance": null,
+        "books": null
+      },
+      "renewable": null,
+      "competitiveness": null,
+      "howToApply": null,
+      "note": null
+    },
+    "merit": [],
+    "needBased": {
+      "availableToInternational": null,
+      "meetsFullNeed": null,
+      "needBlindInternational": null,
+      "forms": [],
+      "deadlines": null,
+      "note": null
+    }
+  },
+  "photos": {
+    "main": null,
+    "gallery": [],
+    "city": null
+  },
+  "sources": [
+    {
+      "label": "Social Sciences for Global Challenges",
+      "url": "https://apply.unipv.eu/en_GB/courses/course/203-bachelors-degree-social-sciences-global-challenges",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "Application calendar 2027/28",
+      "url": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728",
+      "verified": "2026-12-02"
+    }
+  ],
+  "verification": {
+    "level": "partial",
+    "checked": [
+      "Named programme, campus, teaching language and international entry route."
+    ],
+    "unconfirmed": [
+      "Non-EU tuition for 2027/28 (a full fee announcement is expected later); positions left for non-EU applicants in 2027/28."
+    ]
+  },
+  "lastVerified": "2026-12-02",
+  "programsStatus": "partial",
+  "programsBasis": {
+    "status": "partial",
+    "note": "Only the named bachelor programme was reviewed; other subject areas are not ruled out."
+  },
+  "admissionRequirements": [
+    {
+      "id": "university-of-pavia-programme",
+      "label": "Social Sciences for Global Challenges — a three-year bachelor’s degree (180 ECTS) taught entirely in English in Pavia; open access with a B2 English requirement and a limited number of positions for non-EU applicants.",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "social-sciences"
+      ],
+      "applicability": {
+        "label": "Current programme rules; intake year not stated unless explicitly identified below",
+        "entryYears": [],
+        "status": "year-not-stated"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "B2 in English, certified by one of the university’s listed certificates or by a secondary-school programme completed in English.",
+        "waiver": null,
+        "ielts": {
+          "accepted": null,
+          "variant": "IELTS; variant not stated in this source",
+          "min": null,
+          "sections": {},
+          "role": "admission"
+        }
+      },
+      "academic": {
+        "satPolicy": null,
+        "entryRequirements": "High-school diploma after at least 12 years of documented education; country-specific document rules apply. Documents in English, French, Italian or Spanish, sent as scans.",
+        "note": "Open-access programme: no entry test is named on the programme page."
+      },
+      "localLanguage": [],
+      "documents": [
+        "Passport scan.",
+        "English certificate (optional with English-medium schooling).",
+        "High-school diploma and/or transcript, in English or translated into Italian."
+      ],
+      "sources": [
+        {
+          "label": "Social Sciences for Global Challenges",
+          "url": "https://apply.unipv.eu/en_GB/courses/course/203-bachelors-degree-social-sciences-global-challenges",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "Application calendar 2027/28",
+          "url": "https://apply.unipv.eu/en_GB/news/new/93-application-calendar-202728",
+          "verified": "2026-12-02"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "university-of-turin",
+  "name": "University of Turin",
+  "shortName": "UniTo",
+  "country": "it",
+  "city": "Turin",
+  "region": "Piedmont",
+  "founded": null,
+  "type": "Public university",
+  "institutionKind": "public",
+  "degrees": [
+    "bachelor"
+  ],
+  "brand": {
+    "c1": "#1f4d3a",
+    "c2": "#0f2a1f",
+    "initials": "T"
+  },
+  "description": "Business & Management — a three-year undergraduate degree (180 ECTS) taught in English in Turin, with a fixed quota of places and the SAT as the admission test.",
+  "englishTaught": true,
+  "languageOfInstruction": "English",
+  "programs": [
+    "business",
+    "economics"
+  ],
+  "englishTaughtPrograms": [
+    "business",
+    "economics"
+  ],
+  "programNote": "Business & Management — a three-year undergraduate degree (180 ECTS) taught in English in Turin, with a fixed quota of places and the SAT as the admission test.",
+  "links": {
+    "website": "https://en.unito.it/",
+    "admissions": "https://apply.unito.it/en_GB/news/new/26-can-i-apply",
+    "internationalAdmissions": "https://apply.unito.it/en_GB/news/new/26-can-i-apply",
+    "applicationPortal": "https://apply.unito.it/",
+    "scholarships": null,
+    "financialAid": null,
+    "programs": "https://apply.unito.it/en_GB/courses/course/564-business-management",
+    "cost": "https://apply.unito.it/en_GB/courses/course/564-business-management"
+  },
+  "admissions": {
+    "platforms": [
+      "Apply@UniTo (DreamApply)",
+      "Universitaly"
+    ],
+    "deadlines": [],
+    "applicationFee": {
+      "amount": 70,
+      "currency": "EUR",
+      "waiverAvailableToInternational": null,
+      "waiver": null,
+      "note": "One application fee for one or two programmes, paid within the call deadline; not refundable.",
+      "source": "https://apply.unito.it/en_GB/courses/course/564-business-management",
+      "verified": "2026-12-02"
+    },
+    "documents": [
+      "High-school diploma (12 years of schooling) and, where applicable, the national university entrance exam.",
+      "SAT score."
+    ],
+    "recommendations": null,
+    "essay": null,
+    "interview": null,
+    "notes": [
+      "2027/28 schedule: the second call (19 February – 15 April 2027) is for programmes with free admission; for programmes with restricted places such as this one, a dedicated call opens only after the rankings are published. Each programme reserves a capped number of places for visa applicants."
+    ]
+  },
+  "english": {
+    "ielts": {
+      "min": null,
+      "recommended": null,
+      "note": "The programme page lists English as the language requirement and links to the programme’s own requirements page, which was not read here."
+    },
+    "toefl": {
+      "min": null,
+      "recommended": null,
+      "note": "The programme page lists English as the language requirement and links to the programme’s own requirements page, which was not read here."
+    },
+    "duolingo": null,
+    "waiver": null,
+    "note": "The programme page lists English as the language requirement and links to the programme’s own requirements page, which was not read here."
+  },
+  "academics": {
+    "gpa": null,
+    "sat": {
+      "policy": "required",
+      "note": "All candidates must sit the SAT (College Board) admission test; places are allocated by ranking."
+    },
+    "act": {
+      "policy": "required",
+      "note": "All candidates must sit the SAT (College Board) admission test; places are allocated by ranking."
+    },
+    "otherTests": null,
+    "internationalQualifications": "A high-school diploma that gives access to university in the home country, after at least 12 years of schooling; where a national university entrance exam exists, it is required too. Documents in English, French, Italian or Spanish, otherwise with a certified translation."
+  },
+  "costs": {
+    "currency": "EUR",
+    "academicYear": "2026–2027",
+    "status": "previous-cycle",
+    "breakdown": null,
+    "headline": "2026/27: tuition from €156 to €2,800 a year by financial situation, plus a programme contribution of €400 to €5,100 a year.",
+    "items": [],
+    "billedSubtotal": null,
+    "totalText": null,
+    "note": "2027/28 fees are on the university portal and were not read. Living costs are separate.",
+    "source": "https://apply.unito.it/en_GB/courses/course/564-business-management",
+    "verified": "2026-12-02"
+  },
+  "scholarships": {
+    "fullRide": {
+      "available": null,
+      "internationalEligible": null,
+      "basis": null,
+      "covers": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "insurance": null,
+        "books": null
+      },
+      "renewable": null,
+      "competitiveness": null,
+      "howToApply": null,
+      "note": null
+    },
+    "merit": [],
+    "needBased": {
+      "availableToInternational": null,
+      "meetsFullNeed": null,
+      "needBlindInternational": null,
+      "forms": [],
+      "deadlines": null,
+      "note": null
+    }
+  },
+  "photos": {
+    "main": null,
+    "gallery": [],
+    "city": null
+  },
+  "sources": [
+    {
+      "label": "Business & Management — programme and fees",
+      "url": "https://apply.unito.it/en_GB/courses/course/564-business-management",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "When can I apply? 2027/28 schedule",
+      "url": "https://apply.unito.it/en_GB/news/new/26-can-i-apply",
+      "verified": "2026-12-02"
+    }
+  ],
+  "verification": {
+    "level": "partial",
+    "checked": [
+      "Named programme, campus, teaching language and international entry route."
+    ],
+    "unconfirmed": [
+      "SAT minimum, ranking dates and the application window for this restricted programme in 2027/28; English certificate and minimum; 2027/28 fees."
+    ]
+  },
+  "lastVerified": "2026-12-02",
+  "programsStatus": "partial",
+  "programsBasis": {
+    "status": "partial",
+    "note": "Only the named bachelor programme was reviewed; other subject areas are not ruled out."
+  },
+  "admissionRequirements": [
+    {
+      "id": "university-of-turin-programme",
+      "label": "Business & Management — a three-year undergraduate degree (180 ECTS) taught in English in Turin, with a fixed quota of places and the SAT as the admission test.",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "business",
+        "economics"
+      ],
+      "applicability": {
+        "label": "Current programme rules; intake year not stated unless explicitly identified below",
+        "entryYears": [],
+        "status": "year-not-stated"
+      },
+      "english": {
+        "requirement": "unknown",
+        "note": "The programme page lists English as the language requirement and links to the programme’s own requirements page, which was not read here.",
+        "waiver": null,
+        "ielts": {
+          "accepted": null,
+          "variant": "IELTS; variant not stated in this source",
+          "min": null,
+          "sections": {},
+          "role": "admission"
+        }
+      },
+      "academic": {
+        "satPolicy": "required",
+        "entryRequirements": "A high-school diploma that gives access to university in the home country, after at least 12 years of schooling; where a national university entrance exam exists, it is required too. Documents in English, French, Italian or Spanish, otherwise with a certified translation.",
+        "note": "All candidates must sit the SAT (College Board) admission test; places are allocated by ranking."
+      },
+      "localLanguage": [],
+      "documents": [
+        "High-school diploma (12 years of schooling) and, where applicable, the national university entrance exam.",
+        "SAT score."
+      ],
+      "sources": [
+        {
+          "label": "Business & Management — programme and fees",
+          "url": "https://apply.unito.it/en_GB/courses/course/564-business-management",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "When can I apply? 2027/28 schedule",
+          "url": "https://apply.unito.it/en_GB/news/new/26-can-i-apply",
+          "verified": "2026-12-02"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "sapienza-university-of-rome",
+  "name": "Sapienza University of Rome",
+  "shortName": "Sapienza",
+  "country": "it",
+  "city": "Rome",
+  "region": "Lazio",
+  "founded": null,
+  "type": "Public university",
+  "institutionKind": "public",
+  "degrees": [
+    "bachelor"
+  ],
+  "brand": {
+    "c1": "#1f4d3a",
+    "c2": "#0f2a1f",
+    "initials": "SR"
+  },
+  "description": "Economics and Finance — a three-year bachelor’s degree (class L-33) in Rome with an Italian track and an English track.",
+  "englishTaught": true,
+  "languageOfInstruction": "English and Italian",
+  "programs": [
+    "economics"
+  ],
+  "englishTaughtPrograms": [
+    "economics"
+  ],
+  "programNote": "Economics and Finance — a three-year bachelor’s degree (class L-33) in Rome with an Italian track and an English track.",
+  "links": {
+    "website": "https://www.uniroma1.it/en",
+    "admissions": null,
+    "internationalAdmissions": null,
+    "applicationPortal": null,
+    "scholarships": null,
+    "financialAid": null,
+    "programs": "https://corsidilaurea.uniroma1.it/en/course/34177",
+    "cost": null
+  },
+  "admissions": {
+    "platforms": [
+      "Universitaly"
+    ],
+    "deadlines": [],
+    "applicationFee": {
+      "amount": null,
+      "currency": "EUR",
+      "waiverAvailableToInternational": null,
+      "waiver": null
+    },
+    "documents": [],
+    "recommendations": null,
+    "essay": null,
+    "interview": null,
+    "notes": []
+  },
+  "english": {
+    "ielts": {
+      "min": null,
+      "recommended": null,
+      "note": "Not read: the university’s international admission pages returned server errors (HTTP 500) when checked on 2 December 2026."
+    },
+    "toefl": {
+      "min": null,
+      "recommended": null,
+      "note": "Not read: the university’s international admission pages returned server errors (HTTP 500) when checked on 2 December 2026."
+    },
+    "duolingo": null,
+    "waiver": null,
+    "note": "Not read: the university’s international admission pages returned server errors (HTTP 500) when checked on 2 December 2026."
+  },
+  "academics": {
+    "gpa": null,
+    "sat": {
+      "policy": null,
+      "note": "Not read for the same reason; the admission route for non-EU applicants (online pre-selection and Universitaly) is not recorded."
+    },
+    "act": {
+      "policy": null,
+      "note": "Not read for the same reason; the admission route for non-EU applicants (online pre-selection and Universitaly) is not recorded."
+    },
+    "otherTests": null,
+    "internationalQualifications": "Not read."
+  },
+  "costs": {
+    "currency": "EUR",
+    "academicYear": null,
+    "status": "not-checked",
+    "breakdown": null,
+    "headline": null,
+    "items": [],
+    "billedSubtotal": null,
+    "totalText": null,
+    "note": "Tuition was not read: the university’s international pages returned server errors.",
+    "source": null,
+    "verified": "2026-12-02"
+  },
+  "scholarships": {
+    "fullRide": {
+      "available": null,
+      "internationalEligible": null,
+      "basis": null,
+      "covers": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "insurance": null,
+        "books": null
+      },
+      "renewable": null,
+      "competitiveness": null,
+      "howToApply": null,
+      "note": null
+    },
+    "merit": [],
+    "needBased": {
+      "availableToInternational": null,
+      "meetsFullNeed": null,
+      "needBlindInternational": null,
+      "forms": [],
+      "deadlines": null,
+      "note": null
+    }
+  },
+  "photos": {
+    "main": null,
+    "gallery": [],
+    "city": null
+  },
+  "sources": [
+    {
+      "label": "Economics and Finance — programme page",
+      "url": "https://corsidilaurea.uniroma1.it/en/course/34177",
+      "verified": "2026-12-02"
+    }
+  ],
+  "verification": {
+    "level": "partial",
+    "checked": [
+      "Named programme, campus, teaching language and international entry route."
+    ],
+    "unconfirmed": [
+      "Everything about admission for 2027/28: pre-selection, English requirement, entry test, deadlines and tuition. Only the programme page could be read."
+    ]
+  },
+  "lastVerified": "2026-12-02",
+  "programsStatus": "partial",
+  "programsBasis": {
+    "status": "partial",
+    "note": "Only the named bachelor programme was reviewed; other subject areas are not ruled out."
+  },
+  "admissionRequirements": [
+    {
+      "id": "sapienza-university-of-rome-programme",
+      "label": "Economics and Finance — a three-year bachelor’s degree (class L-33) in Rome with an Italian track and an English track.",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "economics"
+      ],
+      "applicability": {
+        "label": "Current programme rules; intake year not stated unless explicitly identified below",
+        "entryYears": [],
+        "status": "year-not-stated"
+      },
+      "english": {
+        "requirement": "unknown",
+        "note": "Not read: the university’s international admission pages returned server errors (HTTP 500) when checked on 2 December 2026.",
+        "waiver": null,
+        "ielts": {
+          "accepted": null,
+          "variant": "IELTS; variant not stated in this source",
+          "min": null,
+          "sections": {},
+          "role": "admission"
+        }
+      },
+      "academic": {
+        "satPolicy": null,
+        "entryRequirements": "Not read.",
+        "note": "Not read for the same reason; the admission route for non-EU applicants (online pre-selection and Universitaly) is not recorded."
+      },
+      "localLanguage": [],
+      "documents": [],
+      "sources": [
+        {
+          "label": "Economics and Finance — programme page",
+          "url": "https://corsidilaurea.uniroma1.it/en/course/34177",
+          "verified": "2026-12-02"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "university-of-rome-tor-vergata",
+  "name": "University of Rome Tor Vergata",
+  "shortName": "Tor Vergata",
+  "country": "it",
+  "city": "Rome",
+  "region": "Lazio",
+  "founded": null,
+  "type": "Public university",
+  "institutionKind": "public",
+  "degrees": [
+    "bachelor"
+  ],
+  "brand": {
+    "c1": "#7a3b12",
+    "c2": "#3d1d09",
+    "initials": "RTV"
+  },
+  "description": "Global Governance — a three-year bachelor’s degree (class L-16) taught in English by the Department of Economics and Finance; in 2027/28, 204 first-year places, 75 of them for non-EU citizens living abroad who need a visa.",
+  "englishTaught": true,
+  "languageOfInstruction": "English",
+  "programs": [
+    "social-sciences",
+    "economics"
+  ],
+  "englishTaughtPrograms": [
+    "social-sciences",
+    "economics"
+  ],
+  "programNote": "Global Governance — a three-year bachelor’s degree (class L-16) taught in English by the Department of Economics and Finance; in 2027/28, 204 first-year places, 75 of them for non-EU citizens living abroad who need a visa.",
+  "links": {
+    "website": "https://web.uniroma2.it/en",
+    "admissions": "https://economia.uniroma2.it/ba/globalgovernance/how-to-apply/",
+    "internationalAdmissions": "https://economia.uniroma2.it/ba/globalgovernance/how-to-apply/",
+    "applicationPortal": "https://economia.uniroma2.it/ba/globalgovernance/apply-now/",
+    "scholarships": null,
+    "financialAid": null,
+    "programs": "https://economia.uniroma2.it/ba/globalgovernance/",
+    "cost": "https://economia.uniroma2.it/ba/globalgovernance/tuition-fees/"
+  },
+  "admissions": {
+    "platforms": [
+      "Tor Vergata Delphi services",
+      "Universitaly"
+    ],
+    "deadlines": [
+      {
+        "name": "First call",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2026-12-09",
+        "date": "9 December 2026",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "Non-EU citizens living abroad who need a visa",
+        "conditions": "Ranking published 14 January 2027.",
+        "source": "https://economia.uniroma2.it/ba/globalgovernance/how-to-apply/",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "page-context",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://economia.uniroma2.it/ba/globalgovernance/how-to-apply/",
+          "verified": "2026-12-02",
+          "quote": "For the 2027/2028 academic year … 75 places for non-EU citizens residing abroad who require a visa … between November 13th 2026 and December 9th 2026 (FIRST CALL)"
+        }
+      },
+      {
+        "name": "Second call",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-01-21",
+        "date": "21 January 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "Non-EU citizens living abroad who need a visa",
+        "conditions": "Opens 11 December 2026; ranking published 4 March 2027.",
+        "source": "https://economia.uniroma2.it/ba/globalgovernance/how-to-apply/",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "page-context",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://economia.uniroma2.it/ba/globalgovernance/how-to-apply/",
+          "verified": "2026-12-02",
+          "quote": "For the 2027/2028 academic year … 75 places for non-EU citizens residing abroad who require a visa … between December 11th 2026 and January 21st 2027 (SECOND CALL)"
+        }
+      },
+      {
+        "name": "Third call — last round for visa applicants",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-04-06",
+        "date": "6 April 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "Non-EU citizens living abroad who need a visa",
+        "conditions": "Opens 26 January 2027; ranking published 14 May 2027; a possible additional ranking for visa applicants on 1 June 2027. The fourth round is only for EU citizens and non-EU citizens living in Italy.",
+        "source": "https://economia.uniroma2.it/ba/globalgovernance/how-to-apply/",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "page-context",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://economia.uniroma2.it/ba/globalgovernance/how-to-apply/",
+          "verified": "2026-12-02",
+          "quote": "For the 2027/2028 academic year … 75 places for non-EU citizens residing abroad who require a visa … between January 26th 2027 and April 6th 2027 (THIRD CALL)"
+        }
+      }
+    ],
+    "applicationFee": {
+      "amount": 100,
+      "currency": "EUR",
+      "waiverAvailableToInternational": null,
+      "waiver": null,
+      "note": "Selection fee, non-refundable.",
+      "source": "https://economia.uniroma2.it/ba/globalgovernance/how-to-apply/",
+      "verified": "2026-12-02"
+    },
+    "documents": [
+      "Application form and payment of the €100 selection fee (PagoPA).",
+      "Curriculum vitae in English (PDF) and the documents listed in the call."
+    ],
+    "recommendations": null,
+    "essay": null,
+    "interview": null,
+    "notes": []
+  },
+  "english": {
+    "ielts": {
+      "min": null,
+      "recommended": null,
+      "note": "Entry requirement: English at B2 (CEFR). The interview in English also assesses language skills, but for non-EU visa applicants it does not replace the B2 requirement of the ministerial procedures."
+    },
+    "toefl": {
+      "min": null,
+      "recommended": null,
+      "note": "Entry requirement: English at B2 (CEFR). The interview in English also assesses language skills, but for non-EU visa applicants it does not replace the B2 requirement of the ministerial procedures."
+    },
+    "duolingo": null,
+    "waiver": null,
+    "note": "Entry requirement: English at B2 (CEFR). The interview in English also assesses language skills, but for non-EU visa applicants it does not replace the B2 requirement of the ministerial procedures."
+  },
+  "academics": {
+    "gpa": null,
+    "sat": {
+      "policy": null,
+      "note": "Selection on documents (at least 24 of 40 points to be invited) and an interview in English, taken once in the 2027/28 procedure; the selection fee is €100."
+    },
+    "act": {
+      "policy": null,
+      "note": "Selection on documents (at least 24 of 40 points to be invited) and an interview in English, taken once in the 2027/28 procedure; the selection fee is €100."
+    },
+    "otherTests": null,
+    "internationalQualifications": "A school qualification valid for university admission in Italy; final-year students may apply if they will have it by the enrolment deadline of their round."
+  },
+  "costs": {
+    "currency": "EUR",
+    "academicYear": null,
+    "status": "confirmed",
+    "breakdown": {
+      "tuition": 4500,
+      "period": "year"
+    },
+    "headline": "Students with income abroad, for whom the Italian ISEE cannot be used, may pay a yearly flat contribution of €4,500. Income-based classes run from €0 up to €10,100.",
+    "items": [
+      {
+        "label": "Flat contribution, income abroad",
+        "amount": 4500,
+        "group": "tuition"
+      }
+    ],
+    "billedSubtotal": null,
+    "totalText": null,
+    "note": "The fee page does not state the academic year of these amounts. Living costs are separate.",
+    "source": "https://economia.uniroma2.it/ba/globalgovernance/tuition-fees/",
+    "verified": "2026-12-02"
+  },
+  "scholarships": {
+    "fullRide": {
+      "available": null,
+      "internationalEligible": null,
+      "basis": null,
+      "covers": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "insurance": null,
+        "books": null
+      },
+      "renewable": null,
+      "competitiveness": null,
+      "howToApply": null,
+      "note": null
+    },
+    "merit": [],
+    "needBased": {
+      "availableToInternational": null,
+      "meetsFullNeed": null,
+      "needBlindInternational": null,
+      "forms": [],
+      "deadlines": null,
+      "note": null
+    }
+  },
+  "photos": {
+    "main": null,
+    "gallery": [],
+    "city": null
+  },
+  "sources": [
+    {
+      "label": "Call for applications 2027/28",
+      "url": "https://economia.uniroma2.it/ba/globalgovernance/apply-now/",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "How to apply and selection rounds",
+      "url": "https://economia.uniroma2.it/ba/globalgovernance/how-to-apply/",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "Tuition fees",
+      "url": "https://economia.uniroma2.it/ba/globalgovernance/tuition-fees/",
+      "verified": "2026-12-02"
+    }
+  ],
+  "verification": {
+    "level": "partial",
+    "checked": [
+      "Named programme, campus, teaching language and international entry route."
+    ],
+    "unconfirmed": [
+      "Accepted English certificates; the year of the fee amounts; Universitaly pre-enrolment dates for 2027."
+    ]
+  },
+  "lastVerified": "2026-12-02",
+  "programsStatus": "partial",
+  "programsBasis": {
+    "status": "partial",
+    "note": "Only the named bachelor programme was reviewed; other subject areas are not ruled out."
+  },
+  "admissionRequirements": [
+    {
+      "id": "university-of-rome-tor-vergata-programme",
+      "label": "Global Governance — a three-year bachelor’s degree (class L-16) taught in English by the Department of Economics and Finance; in 2027/28, 204 first-year places, 75 of them for non-EU citizens living abroad who need a visa.",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "social-sciences",
+        "economics"
+      ],
+      "applicability": {
+        "label": "Current programme rules; intake year not stated unless explicitly identified below",
+        "entryYears": [],
+        "status": "year-not-stated"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "Entry requirement: English at B2 (CEFR). The interview in English also assesses language skills, but for non-EU visa applicants it does not replace the B2 requirement of the ministerial procedures.",
+        "waiver": null,
+        "ielts": {
+          "accepted": null,
+          "variant": "IELTS; variant not stated in this source",
+          "min": null,
+          "sections": {},
+          "role": "admission"
+        }
+      },
+      "academic": {
+        "satPolicy": null,
+        "entryRequirements": "A school qualification valid for university admission in Italy; final-year students may apply if they will have it by the enrolment deadline of their round.",
+        "note": "Selection on documents (at least 24 of 40 points to be invited) and an interview in English, taken once in the 2027/28 procedure; the selection fee is €100."
+      },
+      "localLanguage": [],
+      "documents": [
+        "Application form and payment of the €100 selection fee (PagoPA).",
+        "Curriculum vitae in English (PDF) and the documents listed in the call."
+      ],
+      "sources": [
+        {
+          "label": "Call for applications 2027/28",
+          "url": "https://economia.uniroma2.it/ba/globalgovernance/apply-now/",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "How to apply and selection rounds",
+          "url": "https://economia.uniroma2.it/ba/globalgovernance/how-to-apply/",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "Tuition fees",
+          "url": "https://economia.uniroma2.it/ba/globalgovernance/tuition-fees/",
+          "verified": "2026-12-02"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "free-university-of-bozen-bolzano",
+  "name": "Free University of Bozen-Bolzano",
+  "shortName": "unibz",
+  "country": "it",
+  "city": "Bolzano",
+  "region": "Trentino-South Tyrol",
+  "founded": null,
+  "type": "Public university",
+  "institutionKind": "public",
+  "degrees": [
+    "bachelor"
+  ],
+  "brand": {
+    "c1": "#1f4d3a",
+    "c2": "#0f2a1f",
+    "initials": "FBB"
+  },
+  "description": "Economics and Management — a three-year bachelor’s degree (180 ECTS) taught in German, Italian and English; 170 EU + 5 non-EU places.",
+  "englishTaught": true,
+  "languageOfInstruction": "German, Italian and English",
+  "programs": [
+    "economics",
+    "business"
+  ],
+  "englishTaughtPrograms": [
+    "economics",
+    "business"
+  ],
+  "programNote": "Economics and Management — a three-year bachelor’s degree (180 ECTS) taught in German, Italian and English; 170 EU + 5 non-EU places.",
+  "links": {
+    "website": "https://www.unibz.it/en/",
+    "admissions": "https://www.unibz.it/en/faculties/economics-management/bachelor-economics-management",
+    "internationalAdmissions": "https://www.unibz.it/en/applicants/international/international-degree-seeking-applicants/degree-seeking-non-eu-citizens-living-abroad",
+    "applicationPortal": "https://www.unibz.it/en/applicants/international/international-degree-seeking-applicants/degree-seeking-non-eu-citizens-living-abroad",
+    "scholarships": null,
+    "financialAid": null,
+    "programs": "https://www.unibz.it/en/faculties/economics-management/bachelor-economics-management",
+    "cost": "https://www.unibz.it/en/applicants/international/international-degree-seeking-applicants/degree-seeking-non-eu-citizens-living-abroad"
+  },
+  "admissions": {
+    "platforms": [
+      "unibz application portal",
+      "Universitaly"
+    ],
+    "deadlines": [
+      {
+        "name": "Early Bird application — the only round for non-EU applicants abroad",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-04-28",
+        "date": "28 April 2027",
+        "time": "12:00",
+        "timezone": "CET",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "Non-EU applicants living abroad",
+        "conditions": "Opens 1 March 2027, closes at noon local time. Language exams online 19–23 April 2027 (register by 11 April); rankings by 26 May 2027.",
+        "source": "https://www.unibz.it/en/faculties/economics-management/bachelor-economics-management",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://www.unibz.it/en/faculties/economics-management/bachelor-economics-management",
+          "verified": "2026-12-02",
+          "quote": "Deadlines and important dates Early Bird Application Application: 01/03 - 28/04/2027 (by noon local time)"
+        }
+      },
+      {
+        "name": "First tuition instalment to secure the place",
+        "kind": "deposit",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-06-03",
+        "date": "3 June 2027",
+        "time": "12:00",
+        "timezone": "CET",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "Non-EU applicants living abroad",
+        "conditions": null,
+        "source": "https://www.unibz.it/en/faculties/economics-management/bachelor-economics-management",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://www.unibz.it/en/faculties/economics-management/bachelor-economics-management",
+          "verified": "2026-12-02",
+          "quote": "Payment of the 1st instalment of the tuition fees: by 03/06/2027 (by noon local time)"
+        }
+      }
+    ],
+    "applicationFee": {
+      "amount": 50,
+      "currency": "EUR",
+      "waiverAvailableToInternational": null,
+      "waiver": null,
+      "note": "Application (administration) fee, non-refundable.",
+      "source": "https://www.unibz.it/en/applicants/international/international-degree-seeking-applicants/degree-seeking-non-eu-citizens-living-abroad",
+      "verified": "2026-12-02"
+    },
+    "documents": [
+      "School diploma with an official Italian translation (not needed for German or English documents).",
+      "CIMEA Statement of Verification (and Statement of Comparability for countries outside the Lisbon Convention).",
+      "Language certificates or unibz language exams."
+    ],
+    "recommendations": null,
+    "essay": null,
+    "interview": null,
+    "notes": []
+  },
+  "english": {
+    "ielts": {
+      "min": null,
+      "recommended": null,
+      "note": "Trilingual programme: B2 is required in two of the three teaching languages (German, Italian, English) to be admitted; B1 in the third is needed to take exams in it. Certificates or the university’s online language exams (19–23 April 2027) are accepted."
+    },
+    "toefl": {
+      "min": null,
+      "recommended": null,
+      "note": "Trilingual programme: B2 is required in two of the three teaching languages (German, Italian, English) to be admitted; B1 in the third is needed to take exams in it. Certificates or the university’s online language exams (19–23 April 2027) are accepted."
+    },
+    "duolingo": null,
+    "waiver": null,
+    "note": "Trilingual programme: B2 is required in two of the three teaching languages (German, Italian, English) to be admitted; B1 in the third is needed to take exams in it. Certificates or the university’s online language exams (19–23 April 2027) are accepted."
+  },
+  "academics": {
+    "gpa": null,
+    "sat": {
+      "policy": null,
+      "note": "Ranking-based admission; no SAT requirement is named."
+    },
+    "act": {
+      "policy": null,
+      "note": "Ranking-based admission; no SAT requirement is named."
+    },
+    "otherTests": null,
+    "internationalQualifications": "A school leaving certificate after 12 years of education, with at least the last two years in the same foreign school system; a national aptitude test where the home country requires one. Ministry rules apply to some certificates."
+  },
+  "costs": {
+    "currency": "EUR",
+    "academicYear": null,
+    "status": "confirmed",
+    "breakdown": {
+      "tuition": 1200,
+      "period": "year"
+    },
+    "headline": "Tuition about €1,200 a year, paid in two instalments. The university estimates at least €800 a month for living costs in Bolzano.",
+    "items": [
+      {
+        "label": "Tuition (approximate, university’s wording)",
+        "amount": 1200,
+        "group": "tuition"
+      }
+    ],
+    "billedSubtotal": null,
+    "totalText": null,
+    "note": "“About” is the university’s own wording; the year is not stated. Non-EU students living abroad cannot apply for provincial scholarships in their first year.",
+    "source": "https://www.unibz.it/en/applicants/international/international-degree-seeking-applicants/degree-seeking-non-eu-citizens-living-abroad",
+    "verified": "2026-12-02"
+  },
+  "scholarships": {
+    "fullRide": {
+      "available": null,
+      "internationalEligible": null,
+      "basis": null,
+      "covers": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "insurance": null,
+        "books": null
+      },
+      "renewable": null,
+      "competitiveness": null,
+      "howToApply": null,
+      "note": null
+    },
+    "merit": [],
+    "needBased": {
+      "availableToInternational": null,
+      "meetsFullNeed": null,
+      "needBlindInternational": null,
+      "forms": [],
+      "deadlines": null,
+      "note": null
+    }
+  },
+  "photos": {
+    "main": null,
+    "gallery": [],
+    "city": null
+  },
+  "sources": [
+    {
+      "label": "Bachelor in Economics and Management",
+      "url": "https://www.unibz.it/en/faculties/economics-management/bachelor-economics-management",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "Information for non-EU citizens living abroad",
+      "url": "https://www.unibz.it/en/applicants/international/international-degree-seeking-applicants/degree-seeking-non-eu-citizens-living-abroad",
+      "verified": "2026-12-02"
+    }
+  ],
+  "verification": {
+    "level": "partial",
+    "checked": [
+      "Named programme, campus, teaching language and international entry route."
+    ],
+    "unconfirmed": [
+      "Accepted language certificates and their scores; the year of the €1,200 tuition figure."
+    ]
+  },
+  "lastVerified": "2026-12-02",
+  "programsStatus": "partial",
+  "programsBasis": {
+    "status": "partial",
+    "note": "Only the named bachelor programme was reviewed; other subject areas are not ruled out."
+  },
+  "admissionRequirements": [
+    {
+      "id": "free-university-of-bozen-bolzano-programme",
+      "label": "Economics and Management — a three-year bachelor’s degree (180 ECTS) taught in German, Italian and English; 170 EU + 5 non-EU places.",
+      "language": "ge",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "economics",
+        "business"
+      ],
+      "applicability": {
+        "label": "Current programme rules; intake year not stated unless explicitly identified below",
+        "entryYears": [],
+        "status": "year-not-stated"
+      },
+      "english": {
+        "requirement": "required",
+        "note": "Trilingual programme: B2 is required in two of the three teaching languages (German, Italian, English) to be admitted; B1 in the third is needed to take exams in it. Certificates or the university’s online language exams (19–23 April 2027) are accepted.",
+        "waiver": null,
+        "ielts": {
+          "accepted": null,
+          "variant": "IELTS; variant not stated in this source",
+          "min": null,
+          "sections": {},
+          "role": "admission"
+        }
+      },
+      "academic": {
+        "satPolicy": null,
+        "entryRequirements": "A school leaving certificate after 12 years of education, with at least the last two years in the same foreign school system; a national aptitude test where the home country requires one. Ministry rules apply to some certificates.",
+        "note": "Ranking-based admission; no SAT requirement is named."
+      },
+      "localLanguage": [],
+      "documents": [
+        "School diploma with an official Italian translation (not needed for German or English documents).",
+        "CIMEA Statement of Verification (and Statement of Comparability for countries outside the Lisbon Convention).",
+        "Language certificates or unibz language exams."
+      ],
+      "sources": [
+        {
+          "label": "Bachelor in Economics and Management",
+          "url": "https://www.unibz.it/en/faculties/economics-management/bachelor-economics-management",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "Information for non-EU citizens living abroad",
+          "url": "https://www.unibz.it/en/applicants/international/international-degree-seeking-applicants/degree-seeking-non-eu-citizens-living-abroad",
+          "verified": "2026-12-02"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "john-cabot-university",
+  "name": "John Cabot University",
+  "shortName": "JCU",
+  "country": "it",
+  "city": "Rome",
+  "region": "Lazio",
+  "founded": null,
+  "type": "Private university",
+  "institutionKind": "private",
+  "degrees": [
+    "bachelor"
+  ],
+  "brand": {
+    "c1": "#1f3a5f",
+    "c2": "#0f1f33",
+    "initials": "JC"
+  },
+  "description": "Undergraduate degree programmes taught in English in Rome, with US-style admission: application rounds, optional SAT/ACT and an English proficiency requirement.",
+  "englishTaught": true,
+  "languageOfInstruction": "English",
+  "programs": [
+    "business",
+    "social-sciences",
+    "humanities"
+  ],
+  "englishTaughtPrograms": [
+    "business",
+    "social-sciences",
+    "humanities"
+  ],
+  "programNote": "Undergraduate degree programmes taught in English in Rome, with US-style admission: application rounds, optional SAT/ACT and an English proficiency requirement.",
+  "links": {
+    "website": "https://www.johncabot.edu/",
+    "admissions": "https://www.johncabot.edu/admissions/undergraduate/",
+    "internationalAdmissions": "https://www.johncabot.edu/admissions/undergraduate/",
+    "applicationPortal": "https://www.johncabot.edu/admissions/undergraduate/",
+    "scholarships": null,
+    "financialAid": null,
+    "programs": "https://www.johncabot.edu/",
+    "cost": "https://www.johncabot.edu/admissions/tuition-and-fees/fall-2027-spring-2028-eur.aspx"
+  },
+  "admissions": {
+    "platforms": [
+      "JCU online application"
+    ],
+    "deadlines": [
+      {
+        "name": "Early Action",
+        "kind": "EA",
+        "entryTerm": null,
+        "entryYear": null,
+        "dateISO": null,
+        "date": "15 November",
+        "status": "annual-rule",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Decision by 15 December; deposit by 15 May; full payment by 15 July.",
+        "source": "https://www.johncabot.edu/admissions/undergraduate/",
+        "verified": "2026-12-02",
+        "note": "The official page states a recurring date without establishing the entry cycle. No year or time zone has been inferred from the date of this review.",
+        "cycleEvidence": {
+          "basis": "annual-rule",
+          "entryTerm": null,
+          "entryYear": null,
+          "source": "https://www.johncabot.edu/admissions/undergraduate/",
+          "verified": "2026-12-02",
+          "quote": "Application Deadlines … Fall Deadline Type Application Deadline Notification Date Deposit Deadline Full Payment Deadline Early Action November 15 December 15 May 15 July 15"
+        }
+      },
+      {
+        "name": "Regular Decision",
+        "kind": "RD",
+        "entryTerm": null,
+        "entryYear": null,
+        "dateISO": null,
+        "date": "1 March",
+        "status": "annual-rule",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Rolling decisions; deposit by 15 May.",
+        "source": "https://www.johncabot.edu/admissions/undergraduate/",
+        "verified": "2026-12-02",
+        "note": "The official page states a recurring date without establishing the entry cycle. No year or time zone has been inferred from the date of this review.",
+        "cycleEvidence": {
+          "basis": "annual-rule",
+          "entryTerm": null,
+          "entryYear": null,
+          "source": "https://www.johncabot.edu/admissions/undergraduate/",
+          "verified": "2026-12-02",
+          "quote": "Application Deadlines … Fall Deadline Type Application Deadline Notification Date Deposit Deadline Full Payment Deadline Regular Decision March 1 Rolling Admission May 15 July 15"
+        }
+      },
+      {
+        "name": "Late Decision I",
+        "kind": "RD",
+        "entryTerm": null,
+        "entryYear": null,
+        "dateISO": null,
+        "date": "1 May",
+        "status": "annual-rule",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Larger scholarship amounts may be available earlier in the cycle.",
+        "source": "https://www.johncabot.edu/admissions/undergraduate/",
+        "verified": "2026-12-02",
+        "note": "The official page states a recurring date without establishing the entry cycle. No year or time zone has been inferred from the date of this review.",
+        "cycleEvidence": {
+          "basis": "annual-rule",
+          "entryTerm": null,
+          "entryYear": null,
+          "source": "https://www.johncabot.edu/admissions/undergraduate/",
+          "verified": "2026-12-02",
+          "quote": "Application Deadlines … Fall Deadline Type Application Deadline Notification Date Deposit Deadline Full Payment Deadline Late Decision I May 1 Rolling Admission May 15 July 15"
+        }
+      }
+    ],
+    "applicationFee": {
+      "amount": null,
+      "currency": "EUR",
+      "waiverAvailableToInternational": null,
+      "waiver": null
+    },
+    "documents": [
+      "Official high-school transcripts.",
+      "Evidence of English proficiency.",
+      "SAT/ACT (optional)."
+    ],
+    "recommendations": null,
+    "essay": null,
+    "interview": null,
+    "notes": []
+  },
+  "english": {
+    "ielts": {
+      "min": null,
+      "recommended": null,
+      "note": "Minimum for admission: TOEFL iBT 95, IELTS at CEFR C1, Cambridge C1 (180) or the JCU placement test; Duolingo results are reviewed case by case. Lower scores lead to placement in the ENLUS intensive English programme instead."
+    },
+    "toefl": {
+      "min": 95,
+      "recommended": null,
+      "note": "Minimum for admission: TOEFL iBT 95, IELTS at CEFR C1, Cambridge C1 (180) or the JCU placement test; Duolingo results are reviewed case by case. Lower scores lead to placement in the ENLUS intensive English programme instead."
+    },
+    "duolingo": null,
+    "waiver": null,
+    "note": "Minimum for admission: TOEFL iBT 95, IELTS at CEFR C1, Cambridge C1 (180) or the JCU placement test; Duolingo results are reviewed case by case. Lower scores lead to placement in the ENLUS intensive English programme instead."
+  },
+  "academics": {
+    "gpa": null,
+    "sat": {
+      "policy": "optional",
+      "note": "SAT or ACT results are optional."
+    },
+    "act": {
+      "policy": "optional",
+      "note": "SAT or ACT results are optional."
+    },
+    "otherTests": null,
+    "internationalQualifications": "Official high-school transcripts; evidence of English proficiency."
+  },
+  "costs": {
+    "currency": "EUR",
+    "academicYear": "2027–2028",
+    "status": "confirmed",
+    "breakdown": {
+      "tuition": 23700,
+      "period": "year"
+    },
+    "headline": "Fall 2027 – Spring 2028, students paying in euros: full-time tuition €23,700 a year (€11,850 a semester, including a €320 activity fee); with the fees listed, €24,870 a year before health insurance.",
+    "items": [
+      {
+        "label": "Full-time tuition 2027/28",
+        "amount": 23700,
+        "group": "tuition"
+      }
+    ],
+    "billedSubtotal": null,
+    "totalText": null,
+    "note": "Citizens of countries other than the US or Canada are billed in euros. Housing and living costs are separate.",
+    "source": "https://www.johncabot.edu/admissions/tuition-and-fees/fall-2027-spring-2028-eur.aspx",
+    "verified": "2026-12-02"
+  },
+  "scholarships": {
+    "fullRide": {
+      "available": null,
+      "internationalEligible": null,
+      "basis": null,
+      "covers": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "insurance": null,
+        "books": null
+      },
+      "renewable": null,
+      "competitiveness": null,
+      "howToApply": null,
+      "note": null
+    },
+    "merit": [],
+    "needBased": {
+      "availableToInternational": null,
+      "meetsFullNeed": null,
+      "needBlindInternational": null,
+      "forms": [],
+      "deadlines": null,
+      "note": null
+    }
+  },
+  "photos": {
+    "main": null,
+    "gallery": [],
+    "city": null
+  },
+  "sources": [
+    {
+      "label": "Undergraduate admissions and deadlines",
+      "url": "https://www.johncabot.edu/admissions/undergraduate/",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "English language requirements",
+      "url": "https://www.johncabot.edu/admissions/undergraduate/english-language-requirements",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "Tuition Fall 2027 – Spring 2028 (EUR)",
+      "url": "https://www.johncabot.edu/admissions/tuition-and-fees/fall-2027-spring-2028-eur.aspx",
+      "verified": "2026-12-02"
+    }
+  ],
+  "verification": {
+    "level": "partial",
+    "checked": [
+      "Named programme, campus, teaching language and international entry route."
+    ],
+    "unconfirmed": [
+      "Programme list and duration; how this degree is recognised in Italy."
+    ]
+  },
+  "lastVerified": "2026-12-02",
+  "programsStatus": "partial",
+  "programsBasis": {
+    "status": "partial",
+    "note": "Only the named bachelor programme was reviewed; other subject areas are not ruled out."
+  },
+  "admissionRequirements": [
+    {
+      "id": "john-cabot-university-programme",
+      "label": "Undergraduate degree programmes taught in English in Rome, with US-style admission: application rounds, optional SAT/ACT and an English proficiency requirement.",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "business",
+        "social-sciences",
+        "humanities"
+      ],
+      "applicability": {
+        "label": "Current programme rules; intake year not stated unless explicitly identified below",
+        "entryYears": [],
+        "status": "year-not-stated"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "Minimum for admission: TOEFL iBT 95, IELTS at CEFR C1, Cambridge C1 (180) or the JCU placement test; Duolingo results are reviewed case by case. Lower scores lead to placement in the ENLUS intensive English programme instead.",
+        "waiver": null,
+        "ielts": {
+          "accepted": null,
+          "variant": "IELTS; variant not stated in this source",
+          "min": null,
+          "sections": {},
+          "role": "admission"
+        }
+      },
+      "academic": {
+        "satPolicy": "optional",
+        "entryRequirements": "Official high-school transcripts; evidence of English proficiency.",
+        "note": "SAT or ACT results are optional."
+      },
+      "localLanguage": [],
+      "documents": [
+        "Official high-school transcripts.",
+        "Evidence of English proficiency.",
+        "SAT/ACT (optional)."
+      ],
+      "sources": [
+        {
+          "label": "Undergraduate admissions and deadlines",
+          "url": "https://www.johncabot.edu/admissions/undergraduate/",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "English language requirements",
+          "url": "https://www.johncabot.edu/admissions/undergraduate/english-language-requirements",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "Tuition Fall 2027 – Spring 2028 (EUR)",
+          "url": "https://www.johncabot.edu/admissions/tuition-and-fees/fall-2027-spring-2028-eur.aspx",
+          "verified": "2026-12-02"
+        }
+      ]
+    }
+  ]
 }
 );

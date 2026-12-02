@@ -475,5 +475,14 @@ Object.assign(window.UNIPATH.match.annualCost, {
     "year": "2027–2028",
     "source": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students",
     "verified": "2026-12-02"
+  },
+  "john-cabot-university": {
+    "min": 23700,
+    "max": 23700,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://www.johncabot.edu/admissions/tuition-and-fees/fall-2027-spring-2028-eur.aspx",
+    "verified": "2026-12-02"
   }
 });

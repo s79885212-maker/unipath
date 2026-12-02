@@ -26,6 +26,8 @@ def T(en, ru):
 
 
 FY = T('International first-year bachelor applicants', 'Иностранные абитуриенты первого курса бакалавриата')
+EA = T('Early Action', 'Early Action (ранняя подача)')
+RD = T('Regular Decision', 'Regular Decision (основная подача)')
 APPLY_DEADLINE = T('Application deadline', 'Срок подачи')
 NONEU = T('Non-EU applicants living abroad', 'Кандидаты из стран вне ЕС, живущие за границей')
 ANNUAL_NOTE = T('The official page states a recurring date without establishing the entry cycle. No year or time zone has been inferred from the date of this review.',
