@@ -458,6 +458,42 @@ Object.assign(window.UNIPATH.match.annualCost, {
     "source": "https://www.epita.fr/en/fees-and-funding/",
     "verified": "2026-11-22"
   },
+  "escp-business-school": {
+    "min": 23900,
+    "max": 23900,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://escp.eu/programmes/bachelor-in-management-BSc",
+    "verified": "2026-12-02"
+  },
+  "emlyon-business-school": {
+    "min": 15500,
+    "max": 15500,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://em-lyon.com/en/student/bachelor/global-bba",
+    "verified": "2026-12-02"
+  },
+  "edhec-business-school": {
+    "min": 24900,
+    "max": 24900,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+    "verified": "2026-12-02"
+  },
+  "ieseg-school-of-management": {
+    "min": 13500,
+    "max": 13500,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/",
+    "verified": "2026-12-02"
+  },
   "bocconi-university": {
     "min": 17700,
     "max": 17700,

@@ -758,5 +758,1461 @@ window.UNIPATH.universities.push(
       ]
     }
   ]
+},
+{
+  "id": "sciences-po",
+  "name": "Sciences Po",
+  "shortName": "Sciences Po",
+  "country": "fr",
+  "city": "Paris",
+  "region": "Île-de-France",
+  "founded": null,
+  "type": "Public research university (grande école)",
+  "institutionKind": "public",
+  "degrees": [
+    "bachelor"
+  ],
+  "brand": {
+    "c1": "#6b1d4f",
+    "c2": "#360f28",
+    "initials": "SP"
+  },
+  "description": "Bachelor’s degree of the Undergraduate College, studied at one of six regional campuses (Dijon, Le Havre, Menton, Nancy, Poitiers, Reims) with programmes taught in French and in English; applicants name two programmes.",
+  "englishTaught": true,
+  "languageOfInstruction": "English and French",
+  "programs": [
+    "social-sciences",
+    "economics",
+    "law"
+  ],
+  "englishTaughtPrograms": [
+    "social-sciences",
+    "economics",
+    "law"
+  ],
+  "programNote": "Bachelor’s degree of the Undergraduate College, studied at one of six regional campuses (Dijon, Le Havre, Menton, Nancy, Poitiers, Reims) with programmes taught in French and in English; applicants name two programmes.",
+  "links": {
+    "website": "https://www.sciencespo.fr/en/",
+    "admissions": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+    "internationalAdmissions": "https://www.sciencespo.fr/en/news/candidates-all-you-need-to-know-about-undergraduate-admissions-through-the-international-admiss/",
+    "applicationPortal": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+    "scholarships": null,
+    "financialAid": null,
+    "programs": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+    "cost": "https://www.sciencespo.fr/en/admissions-and-financial-aid/tuition-fees/"
+  },
+  "admissions": {
+    "platforms": [
+      "Sciences Po admissions website"
+    ],
+    "deadlines": [
+      {
+        "name": "Application deadline",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-03-01",
+        "date": "1 March 2027",
+        "time": "23:59",
+        "timezone": "CET",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "Applicants preparing a non-French secondary school diploma",
+        "conditions": "Rolling admissions: the Émile Boutmy scholarship page names 13 January 2027 as the undergraduate deadline for foreign-school applicants seeking that scholarship.",
+        "source": "https://www.sciencespo.fr/en/news/candidates-all-you-need-to-know-about-undergraduate-admissions-through-the-international-admiss/",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://www.sciencespo.fr/en/news/candidates-all-you-need-to-know-about-undergraduate-admissions-through-the-international-admiss/",
+          "verified": "2026-12-02",
+          "quote": "Candidates: About the Undergraduate International Admissions Pathway for the September 2027 Intake … Applications are open and will close on 1 March 2027, 11:59pm (Paris time)."
+        }
+      }
+    ],
+    "applicationFee": {
+      "amount": 150,
+      "currency": "EUR",
+      "waiverAvailableToInternational": null,
+      "waiver": null,
+      "note": "Application fee, non-refundable.",
+      "source": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+      "verified": "2026-12-02"
+    },
+    "documents": [
+      "School transcripts of the last three years (with predicted grades where available).",
+      "Written pieces on motivation and academic project."
+    ],
+    "recommendations": null,
+    "essay": null,
+    "interview": null,
+    "notes": []
+  },
+  "english": {
+    "ielts": {
+      "min": null,
+      "recommended": null,
+      "note": "Written pieces are completed in the teaching language(s) of the two chosen programmes. A specific English certificate and minimum score were not stated on the pages read."
+    },
+    "toefl": {
+      "min": null,
+      "recommended": null,
+      "note": "Written pieces are completed in the teaching language(s) of the two chosen programmes. A specific English certificate and minimum score were not stated on the pages read."
+    },
+    "duolingo": null,
+    "waiver": null,
+    "note": "Written pieces are completed in the teaching language(s) of the two chosen programmes. A specific English certificate and minimum score were not stated on the pages read."
+  },
+  "academics": {
+    "gpa": null,
+    "sat": {
+      "policy": null,
+      "note": "Three marked parts (academic record of the last three years of school, written pieces, and a further evaluation) give a mark out of 50; candidates above the yearly threshold are interviewed remotely, and the total out of 100 decides admission."
+    },
+    "act": {
+      "policy": null,
+      "note": "Three marked parts (academic record of the last three years of school, written pieces, and a further evaluation) give a mark out of 50; candidates above the yearly threshold are interviewed remotely, and the total out of 100 decides admission."
+    },
+    "otherTests": null,
+    "internationalQualifications": "The international pathway is chosen by the type of school diploma, not by nationality; anyone preparing the French baccalauréat applies through Parcoursup."
+  },
+  "costs": {
+    "currency": "EUR",
+    "academicYear": "2026–2027",
+    "status": "previous-cycle",
+    "breakdown": {
+      "tuition": 14900,
+      "period": "year"
+    },
+    "headline": "2026/27: €14,900 a year at undergraduate level for students whose parents’ tax residence is outside the European Economic Area (first enrolment in September 2026).",
+    "items": [
+      {
+        "label": "Non-EEA undergraduate tuition 2026/27",
+        "amount": 14900,
+        "group": "tuition"
+      }
+    ],
+    "billedSubtotal": null,
+    "totalText": null,
+    "note": "The 2027/28 amount is not published yet. Living costs are separate.",
+    "source": "https://www.sciencespo.fr/en/admissions-and-financial-aid/tuition-fees/",
+    "verified": "2026-12-02"
+  },
+  "scholarships": {
+    "fullRide": {
+      "available": null,
+      "internationalEligible": null,
+      "basis": null,
+      "covers": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "insurance": null,
+        "books": null
+      },
+      "renewable": null,
+      "competitiveness": null,
+      "howToApply": null,
+      "note": null
+    },
+    "merit": [],
+    "needBased": {
+      "availableToInternational": null,
+      "meetsFullNeed": null,
+      "needBlindInternational": null,
+      "forms": [],
+      "deadlines": null,
+      "note": null
+    }
+  },
+  "photos": {
+    "main": null,
+    "gallery": [],
+    "city": null
+  },
+  "sources": [
+    {
+      "label": "International admissions pathway, September 2027 intake",
+      "url": "https://www.sciencespo.fr/en/news/candidates-all-you-need-to-know-about-undergraduate-admissions-through-the-international-admiss/",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "Applicants from foreign secondary schools",
+      "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "Tuition fees",
+      "url": "https://www.sciencespo.fr/en/admissions-and-financial-aid/tuition-fees/",
+      "verified": "2026-12-02"
+    }
+  ],
+  "verification": {
+    "level": "partial",
+    "checked": [
+      "Named programme, campus, teaching language and international entry route."
+    ],
+    "unconfirmed": [
+      "English or French certificate requirements; the 2027/28 fee; the published minimum marks."
+    ]
+  },
+  "lastVerified": "2026-12-02",
+  "programsStatus": "partial",
+  "programsBasis": {
+    "status": "partial",
+    "note": "Only the named bachelor programme was reviewed; other subject areas are not ruled out."
+  },
+  "admissionRequirements": [
+    {
+      "id": "sciences-po-programme",
+      "label": "Bachelor’s degree of the Undergraduate College, studied at one of six regional campuses (Dijon, Le Havre, Menton, Nancy, Poitiers, Reims) with programmes taught in French and in English; applicants name two programmes.",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "social-sciences",
+        "economics",
+        "law"
+      ],
+      "applicability": {
+        "label": "Current programme rules; intake year not stated unless explicitly identified below",
+        "entryYears": [],
+        "status": "year-not-stated"
+      },
+      "english": {
+        "requirement": "unknown",
+        "note": "Written pieces are completed in the teaching language(s) of the two chosen programmes. A specific English certificate and minimum score were not stated on the pages read.",
+        "waiver": null,
+        "ielts": {
+          "accepted": null,
+          "variant": "IELTS; variant not stated in this source",
+          "min": null,
+          "sections": {},
+          "role": "admission"
+        }
+      },
+      "academic": {
+        "satPolicy": null,
+        "entryRequirements": "The international pathway is chosen by the type of school diploma, not by nationality; anyone preparing the French baccalauréat applies through Parcoursup.",
+        "note": "Three marked parts (academic record of the last three years of school, written pieces, and a further evaluation) give a mark out of 50; candidates above the yearly threshold are interviewed remotely, and the total out of 100 decides admission."
+      },
+      "localLanguage": [],
+      "documents": [
+        "School transcripts of the last three years (with predicted grades where available).",
+        "Written pieces on motivation and academic project."
+      ],
+      "sources": [
+        {
+          "label": "International admissions pathway, September 2027 intake",
+          "url": "https://www.sciencespo.fr/en/news/candidates-all-you-need-to-know-about-undergraduate-admissions-through-the-international-admiss/",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "Applicants from foreign secondary schools",
+          "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "Tuition fees",
+          "url": "https://www.sciencespo.fr/en/admissions-and-financial-aid/tuition-fees/",
+          "verified": "2026-12-02"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "escp-business-school",
+  "name": "ESCP Business School",
+  "shortName": "ESCP",
+  "country": "fr",
+  "city": "Paris",
+  "region": "Île-de-France",
+  "founded": null,
+  "type": "Private business school",
+  "institutionKind": "private",
+  "degrees": [
+    "bachelor"
+  ],
+  "brand": {
+    "c1": "#1f4d3a",
+    "c2": "#0f2a1f",
+    "initials": "EBS"
+  },
+  "description": "Bachelor in Management (BSc) — a three-year programme (180 ECTS) taught in English with some classes in French, studied on three ESCP campuses in three countries (first year in Berlin, London, Paris or Turin).",
+  "englishTaught": true,
+  "languageOfInstruction": "English",
+  "programs": [
+    "business",
+    "economics"
+  ],
+  "englishTaughtPrograms": [
+    "business",
+    "economics"
+  ],
+  "programNote": "Bachelor in Management (BSc) — a three-year programme (180 ECTS) taught in English with some classes in French, studied on three ESCP campuses in three countries (first year in Berlin, London, Paris or Turin).",
+  "links": {
+    "website": "https://escp.eu/",
+    "admissions": "https://escp.eu/programmes/bachelor-in-management-BSc",
+    "internationalAdmissions": "https://escp.eu/programmes/bachelor-in-management-BSc",
+    "applicationPortal": "https://escp.eu/programmes/bachelor-in-management-BSc",
+    "scholarships": null,
+    "financialAid": null,
+    "programs": "https://escp.eu/programmes/bachelor-in-management-BSc",
+    "cost": "https://escp.eu/programmes/bachelor-in-management-BSc"
+  },
+  "admissions": {
+    "platforms": [
+      "ESCP online application"
+    ],
+    "deadlines": [
+      {
+        "name": "Round 1",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2026-11-18",
+        "date": "18 November 2026",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Results no later than 18 December 2026. Rounds for a first year in Berlin, London and Madrid; Paris and Turin publish similar but not identical dates.",
+        "source": "https://escp.eu/programmes/bachelor-in-management-BSc",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://escp.eu/programmes/bachelor-in-management-BSc",
+          "verified": "2026-12-02",
+          "quote": "Application deadlines Admission Results (no later than) 1st round 18 Nov 2026 18 Dec 2026"
+        }
+      },
+      {
+        "name": "Round 2",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-01-14",
+        "date": "14 January 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Results no later than 12 February 2027. Rounds for a first year in Berlin, London and Madrid; Paris and Turin publish similar but not identical dates.",
+        "source": "https://escp.eu/programmes/bachelor-in-management-BSc",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://escp.eu/programmes/bachelor-in-management-BSc",
+          "verified": "2026-12-02",
+          "quote": "Application deadlines Admission Results (no later than) 2nd round 14 Jan 2027 12 Feb 2027"
+        }
+      },
+      {
+        "name": "Round 3",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-02-17",
+        "date": "17 February 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Results no later than 18 March 2027. Rounds for a first year in Berlin, London and Madrid; Paris and Turin publish similar but not identical dates.",
+        "source": "https://escp.eu/programmes/bachelor-in-management-BSc",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://escp.eu/programmes/bachelor-in-management-BSc",
+          "verified": "2026-12-02",
+          "quote": "Application deadlines Admission Results (no later than) 3rd round 17 Feb 2027 18 Mar 2027"
+        }
+      },
+      {
+        "name": "Round 4",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-03-29",
+        "date": "29 March 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Results no later than 23 April 2027. Rounds for a first year in Berlin, London and Madrid; Paris and Turin publish similar but not identical dates.",
+        "source": "https://escp.eu/programmes/bachelor-in-management-BSc",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://escp.eu/programmes/bachelor-in-management-BSc",
+          "verified": "2026-12-02",
+          "quote": "Application deadlines Admission Results (no later than) 4th round 29 Mar 2027 23 Apr 2027"
+        }
+      },
+      {
+        "name": "Round 5",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-04-20",
+        "date": "20 April 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Results no later than 14 May 2027. Rounds for a first year in Berlin, London and Madrid; Paris and Turin publish similar but not identical dates.",
+        "source": "https://escp.eu/programmes/bachelor-in-management-BSc",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://escp.eu/programmes/bachelor-in-management-BSc",
+          "verified": "2026-12-02",
+          "quote": "Application deadlines Admission Results (no later than) 5th round 20 Apr 2027 14 May 2027"
+        }
+      },
+      {
+        "name": "Round 6",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-05-20",
+        "date": "20 May 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Results no later than 15 June 2027. Rounds for a first year in Berlin, London and Madrid; Paris and Turin publish similar but not identical dates.",
+        "source": "https://escp.eu/programmes/bachelor-in-management-BSc",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://escp.eu/programmes/bachelor-in-management-BSc",
+          "verified": "2026-12-02",
+          "quote": "Application deadlines Admission Results (no later than) 6th round 20 May 2027 15 Jun 2027"
+        }
+      }
+    ],
+    "applicationFee": {
+      "amount": 80,
+      "currency": "EUR",
+      "waiverAvailableToInternational": null,
+      "waiver": null,
+      "note": "Non-refundable; €40 if the applicant has already applied to the Bachelor in Management, Science & Technology.",
+      "source": "https://escp.eu/programmes/bachelor-in-management-BSc",
+      "verified": "2026-12-02"
+    },
+    "documents": [
+      "Transcripts of the last three years, translated into English.",
+      "Personal statement in English and CV.",
+      "English certificate (if required)."
+    ],
+    "recommendations": null,
+    "essay": null,
+    "interview": null,
+    "notes": []
+  },
+  "english": {
+    "ielts": {
+      "min": 6.5,
+      "recommended": null,
+      "note": "IELTS 6.5, TOEFL iBT 4.5 (new scale) or Cambridge CAE 180, if not exempt; the certificate may follow later. Some certificates accepted for admission are not valid for a UK visa."
+    },
+    "toefl": {
+      "min": null,
+      "recommended": null,
+      "note": "IELTS 6.5, TOEFL iBT 4.5 (new scale) or Cambridge CAE 180, if not exempt; the certificate may follow later. Some certificates accepted for admission are not valid for a UK visa."
+    },
+    "duolingo": null,
+    "waiver": null,
+    "note": "IELTS 6.5, TOEFL iBT 4.5 (new scale) or Cambridge CAE 180, if not exempt; the certificate may follow later. Some certificates accepted for admission are not valid for a UK visa."
+  },
+  "academics": {
+    "gpa": null,
+    "sat": {
+      "policy": null,
+      "note": "Selection on the application and an online interview, usually within two weeks of the round deadline."
+    },
+    "act": {
+      "policy": null,
+      "note": "Selection on the application and an online interview, usually within two weeks of the round deadline."
+    },
+    "otherTests": null,
+    "internationalQualifications": "Transcripts of the last three years (translated into English) and school examination certificates when obtained; applicants preparing the French baccalauréat who want Paris apply through Parcoursup."
+  },
+  "costs": {
+    "currency": "EUR",
+    "academicYear": "2027–2028",
+    "status": "confirmed",
+    "breakdown": {
+      "tuition": 23900,
+      "period": "year"
+    },
+    "headline": "Programme starting September 2027, non-European students: €23,900 tuition plus €2,900 additional fees, €26,800 a year.",
+    "items": [
+      {
+        "label": "Tuition, non-European students (from September 2027)",
+        "amount": 23900,
+        "group": "tuition"
+      }
+    ],
+    "billedSubtotal": null,
+    "totalText": null,
+    "note": "Travel and accommodation are not included.",
+    "source": "https://escp.eu/programmes/bachelor-in-management-BSc",
+    "verified": "2026-12-02"
+  },
+  "scholarships": {
+    "fullRide": {
+      "available": null,
+      "internationalEligible": null,
+      "basis": null,
+      "covers": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "insurance": null,
+        "books": null
+      },
+      "renewable": null,
+      "competitiveness": null,
+      "howToApply": null,
+      "note": null
+    },
+    "merit": [],
+    "needBased": {
+      "availableToInternational": null,
+      "meetsFullNeed": null,
+      "needBlindInternational": null,
+      "forms": [],
+      "deadlines": null,
+      "note": null
+    }
+  },
+  "photos": {
+    "main": null,
+    "gallery": [],
+    "city": null
+  },
+  "sources": [
+    {
+      "label": "Bachelor in Management (BSc): programme, deadlines and fees",
+      "url": "https://escp.eu/programmes/bachelor-in-management-BSc",
+      "verified": "2026-12-02"
+    }
+  ],
+  "verification": {
+    "level": "partial",
+    "checked": [
+      "Named programme, campus, teaching language and international entry route."
+    ],
+    "unconfirmed": [
+      "Scholarships for non-European students; the enrolment deposit."
+    ]
+  },
+  "lastVerified": "2026-12-02",
+  "programsStatus": "partial",
+  "programsBasis": {
+    "status": "partial",
+    "note": "Only the named bachelor programme was reviewed; other subject areas are not ruled out."
+  },
+  "admissionRequirements": [
+    {
+      "id": "escp-business-school-programme",
+      "label": "Bachelor in Management (BSc) — a three-year programme (180 ECTS) taught in English with some classes in French, studied on three ESCP campuses in three countries (first year in Berlin, London, Paris or Turin).",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "business",
+        "economics"
+      ],
+      "applicability": {
+        "label": "Current programme rules; intake year not stated unless explicitly identified below",
+        "entryYears": [],
+        "status": "year-not-stated"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "IELTS 6.5, TOEFL iBT 4.5 (new scale) or Cambridge CAE 180, if not exempt; the certificate may follow later. Some certificates accepted for admission are not valid for a UK visa.",
+        "waiver": null,
+        "ielts": {
+          "accepted": true,
+          "variant": "IELTS; variant not stated in this source",
+          "min": 6.5,
+          "sections": {},
+          "role": "admission"
+        }
+      },
+      "academic": {
+        "satPolicy": null,
+        "entryRequirements": "Transcripts of the last three years (translated into English) and school examination certificates when obtained; applicants preparing the French baccalauréat who want Paris apply through Parcoursup.",
+        "note": "Selection on the application and an online interview, usually within two weeks of the round deadline."
+      },
+      "localLanguage": [],
+      "documents": [
+        "Transcripts of the last three years, translated into English.",
+        "Personal statement in English and CV.",
+        "English certificate (if required)."
+      ],
+      "sources": [
+        {
+          "label": "Bachelor in Management (BSc): programme, deadlines and fees",
+          "url": "https://escp.eu/programmes/bachelor-in-management-BSc",
+          "verified": "2026-12-02"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "emlyon-business-school",
+  "name": "emlyon business school",
+  "shortName": "emlyon",
+  "country": "fr",
+  "city": "Lyon",
+  "region": "Auvergne-Rhône-Alpes",
+  "founded": null,
+  "type": "Private business school",
+  "institutionKind": "private",
+  "degrees": [
+    "bachelor"
+  ],
+  "brand": {
+    "c1": "#4b2e83",
+    "c2": "#2c1a4d",
+    "initials": "EBS"
+  },
+  "description": "Global BBA — a four-year bachelor in management in Lyon, taught in French or in English, with up to 75% of studies abroad from the third year.",
+  "englishTaught": true,
+  "languageOfInstruction": "English or French",
+  "programs": [
+    "business"
+  ],
+  "englishTaughtPrograms": [
+    "business"
+  ],
+  "programNote": "Global BBA — a four-year bachelor in management in Lyon, taught in French or in English, with up to 75% of studies abroad from the third year.",
+  "links": {
+    "website": "https://em-lyon.com/en",
+    "admissions": "https://em-lyon.com/en/student/bachelor/global-bba",
+    "internationalAdmissions": "https://em-lyon.com/en/student/bachelor/global-bba",
+    "applicationPortal": "https://em-lyon.com/en/student/bachelor/global-bba",
+    "scholarships": null,
+    "financialAid": null,
+    "programs": "https://em-lyon.com/en/student/bachelor/global-bba",
+    "cost": "https://em-lyon.com/en/student/bachelor/global-bba"
+  },
+  "admissions": {
+    "platforms": [
+      "emlyon online application"
+    ],
+    "deadlines": [
+      {
+        "name": "Applications close",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-07-16",
+        "date": "16 July 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Applications open 6 October 2026; admission sessions run regularly from November 2026 to July 2027.",
+        "source": "https://em-lyon.com/en/student/bachelor/global-bba",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://em-lyon.com/en/student/bachelor/global-bba",
+          "verified": "2026-12-02",
+          "quote": "Format: Full-time (next intake: September 2027) … 2026-10-06 – 2027-07-16 … Admissions sessions are organized from November 2026 to July 2027."
+        }
+      }
+    ],
+    "applicationFee": {
+      "amount": null,
+      "currency": "EUR",
+      "waiverAvailableToInternational": null,
+      "waiver": null
+    },
+    "documents": [
+      "Online application with supporting documents."
+    ],
+    "recommendations": null,
+    "essay": null,
+    "interview": null,
+    "notes": []
+  },
+  "english": {
+    "ielts": {
+      "min": null,
+      "recommended": null,
+      "note": "Applying through the English pages means the application and the online tests are in English. A required English certificate and minimum score were not stated on the page read."
+    },
+    "toefl": {
+      "min": null,
+      "recommended": null,
+      "note": "Applying through the English pages means the application and the online tests are in English. A required English certificate and minimum score were not stated on the page read."
+    },
+    "duolingo": null,
+    "waiver": null,
+    "note": "Applying through the English pages means the application and the online tests are in English. A required English certificate and minimum score were not stated on the page read."
+  },
+  "academics": {
+    "gpa": null,
+    "sat": {
+      "policy": null,
+      "note": "Online assessments for international first-year applicants: a cognitive test, a general-knowledge test and a behavioural assessment, plus a video interview. Weighting: application 5, online tests 2, interview 3 (out of 10)."
+    },
+    "act": {
+      "policy": null,
+      "note": "Online assessments for international first-year applicants: a cognitive test, a general-knowledge test and a behavioural assessment, plus a video interview. Weighting: application 5, online tests 2, interview 3 (out of 10)."
+    },
+    "otherTests": null,
+    "internationalQualifications": "Holders of the French baccalauréat apply through the SESAME exam instead."
+  },
+  "costs": {
+    "currency": "EUR",
+    "academicYear": "2027–2028",
+    "status": "confirmed",
+    "breakdown": {
+      "tuition": 15500,
+      "period": "year"
+    },
+    "headline": "2027 intake, first-year admission: €15,500 a year (€15,050 tuition + €450 administrative fees); second year €16,000, third year €16,700. Admitted international students from the first session get a 10% discount.",
+    "items": [
+      {
+        "label": "First-year fee, 2027 intake",
+        "amount": 15500,
+        "group": "tuition"
+      }
+    ],
+    "billedSubtotal": null,
+    "totalText": null,
+    "note": "Living costs are separate.",
+    "source": "https://em-lyon.com/en/student/bachelor/global-bba",
+    "verified": "2026-12-02"
+  },
+  "scholarships": {
+    "fullRide": {
+      "available": null,
+      "internationalEligible": null,
+      "basis": null,
+      "covers": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "insurance": null,
+        "books": null
+      },
+      "renewable": null,
+      "competitiveness": null,
+      "howToApply": null,
+      "note": null
+    },
+    "merit": [],
+    "needBased": {
+      "availableToInternational": null,
+      "meetsFullNeed": null,
+      "needBlindInternational": null,
+      "forms": [],
+      "deadlines": null,
+      "note": null
+    }
+  },
+  "photos": {
+    "main": null,
+    "gallery": [],
+    "city": null
+  },
+  "sources": [
+    {
+      "label": "Global BBA: programme, admission and fees",
+      "url": "https://em-lyon.com/en/student/bachelor/global-bba",
+      "verified": "2026-12-02"
+    }
+  ],
+  "verification": {
+    "level": "partial",
+    "checked": [
+      "Named programme, campus, teaching language and international entry route."
+    ],
+    "unconfirmed": [
+      "English certificate requirement; dates of individual admission sessions."
+    ]
+  },
+  "lastVerified": "2026-12-02",
+  "programsStatus": "partial",
+  "programsBasis": {
+    "status": "partial",
+    "note": "Only the named bachelor programme was reviewed; other subject areas are not ruled out."
+  },
+  "admissionRequirements": [
+    {
+      "id": "emlyon-business-school-programme",
+      "label": "Global BBA — a four-year bachelor in management in Lyon, taught in French or in English, with up to 75% of studies abroad from the third year.",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "business"
+      ],
+      "applicability": {
+        "label": "Current programme rules; intake year not stated unless explicitly identified below",
+        "entryYears": [],
+        "status": "year-not-stated"
+      },
+      "english": {
+        "requirement": "unknown",
+        "note": "Applying through the English pages means the application and the online tests are in English. A required English certificate and minimum score were not stated on the page read.",
+        "waiver": null,
+        "ielts": {
+          "accepted": null,
+          "variant": "IELTS; variant not stated in this source",
+          "min": null,
+          "sections": {},
+          "role": "admission"
+        }
+      },
+      "academic": {
+        "satPolicy": null,
+        "entryRequirements": "Holders of the French baccalauréat apply through the SESAME exam instead.",
+        "note": "Online assessments for international first-year applicants: a cognitive test, a general-knowledge test and a behavioural assessment, plus a video interview. Weighting: application 5, online tests 2, interview 3 (out of 10)."
+      },
+      "localLanguage": [],
+      "documents": [
+        "Online application with supporting documents."
+      ],
+      "sources": [
+        {
+          "label": "Global BBA: programme, admission and fees",
+          "url": "https://em-lyon.com/en/student/bachelor/global-bba",
+          "verified": "2026-12-02"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "edhec-business-school",
+  "name": "EDHEC Business School",
+  "shortName": "EDHEC",
+  "country": "fr",
+  "city": "Nice",
+  "region": "Provence-Alpes-Côte d’Azur",
+  "founded": null,
+  "type": "Private business school",
+  "institutionKind": "private",
+  "degrees": [
+    "bachelor"
+  ],
+  "brand": {
+    "c1": "#5a1f2e",
+    "c2": "#2e0f17",
+    "initials": "EBS"
+  },
+  "description": "International BBA, Global Business track — a four-year programme taught entirely in English: year 1 at EDHEC in Nice, year 2 at UCLA Extension in Los Angeles, years 3–4 at Nanyang Technological University in Singapore.",
+  "englishTaught": true,
+  "languageOfInstruction": "English",
+  "programs": [
+    "business"
+  ],
+  "englishTaughtPrograms": [
+    "business"
+  ],
+  "programNote": "International BBA, Global Business track — a four-year programme taught entirely in English: year 1 at EDHEC in Nice, year 2 at UCLA Extension in Los Angeles, years 3–4 at Nanyang Technological University in Singapore.",
+  "links": {
+    "website": "https://www.edhec.edu/en",
+    "admissions": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+    "internationalAdmissions": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+    "applicationPortal": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+    "scholarships": null,
+    "financialAid": null,
+    "programs": "https://www.edhec.edu/en/programmes/bba/degrees/global-business-track",
+    "cost": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions"
+  },
+  "admissions": {
+    "platforms": [
+      "EDHEC online application",
+      "Emage-me"
+    ],
+    "deadlines": [
+      {
+        "name": "Round 1",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2026-11-03",
+        "date": "3 November 2026",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Online interview 26 November – 8 December 2026; results 17 December 2026.",
+        "source": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+          "verified": "2026-12-02",
+          "quote": "Apply to one of our five admission sessions … Round 1 Application deadline: from 1st October to 3rd November 2026"
+        }
+      },
+      {
+        "name": "Round 2",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-01-07",
+        "date": "7 January 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Online interview 28 January – 9 February 2027; results 18 February 2027.",
+        "source": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+          "verified": "2026-12-02",
+          "quote": "Apply to one of our five admission sessions … Round 2 Application deadline: from 5 November 2026 to 7 January 2027"
+        }
+      },
+      {
+        "name": "Round 3",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-02-11",
+        "date": "11 February 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Online interview 4–16 March 2027; results 25 March 2027.",
+        "source": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+          "verified": "2026-12-02",
+          "quote": "Apply to one of our five admission sessions … Round 3 Application deadline: from 12 January to 11 February 2027"
+        }
+      },
+      {
+        "name": "Round 4",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-04-01",
+        "date": "1 April 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Online interview 26 April – 5 May 2027; results 20 May 2027.",
+        "source": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+          "verified": "2026-12-02",
+          "quote": "Apply to one of our five admission sessions … Round 4 Application deadline: from 16 February to 1st April 2027"
+        }
+      },
+      {
+        "name": "Round 5",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-06-08",
+        "date": "8 June 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Online interview 21–27 June 2027; results 2 July 2027.",
+        "source": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+          "verified": "2026-12-02",
+          "quote": "Apply to one of our five admission sessions … Round 5 Application deadline: from 6 April to 8 June 2027"
+        }
+      }
+    ],
+    "applicationFee": {
+      "amount": 100,
+      "currency": "EUR",
+      "waiverAvailableToInternational": null,
+      "waiver": null,
+      "note": "Application fee.",
+      "source": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+      "verified": "2026-12-02"
+    },
+    "documents": [
+      "High-school transcripts of the last three semesters.",
+      "CV and one-page personal statement.",
+      "ID documents; optional recommendation letters and language certificate."
+    ],
+    "recommendations": null,
+    "essay": null,
+    "interview": null,
+    "notes": []
+  },
+  "english": {
+    "ielts": {
+      "min": null,
+      "recommended": null,
+      "note": "Every candidate takes EDHEC’s online English assessment; an official language certificate is optional."
+    },
+    "toefl": {
+      "min": null,
+      "recommended": null,
+      "note": "Every candidate takes EDHEC’s online English assessment; an official language certificate is optional."
+    },
+    "duolingo": null,
+    "waiver": null,
+    "note": "Every candidate takes EDHEC’s online English assessment; an official language certificate is optional."
+  },
+  "academics": {
+    "gpa": null,
+    "sat": {
+      "policy": null,
+      "note": "Steps: Emage-me personality test, online English assessment and an online interview. Only the full IB Diploma is accepted (not IB Certificates or the Career-related Programme)."
+    },
+    "act": {
+      "policy": null,
+      "note": "Steps: Emage-me personality test, online English assessment and an online interview. Only the full IB Diploma is accepted (not IB Certificates or the Career-related Programme)."
+    },
+    "otherTests": null,
+    "internationalQualifications": "Transcripts of the last three semesters of secondary school, with priority on science grades."
+  },
+  "costs": {
+    "currency": "EUR",
+    "academicYear": "2027–2028",
+    "status": "confirmed",
+    "breakdown": {
+      "tuition": 24900,
+      "period": "year"
+    },
+    "headline": "2027 intake, before scholarships: Global Business track €24,900 a year (Business Management track €15,900), for payment of the whole programme in one instalment. A €5,000 deposit is due two weeks after admission.",
+    "items": [
+      {
+        "label": "Global Business track, 2027 intake",
+        "amount": 24900,
+        "group": "tuition"
+      }
+    ],
+    "billedSubtotal": null,
+    "totalText": null,
+    "note": "Monthly payment over 44 months is possible. Living costs in Nice, Los Angeles and Singapore are separate.",
+    "source": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+    "verified": "2026-12-02"
+  },
+  "scholarships": {
+    "fullRide": {
+      "available": null,
+      "internationalEligible": null,
+      "basis": null,
+      "covers": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "insurance": null,
+        "books": null
+      },
+      "renewable": null,
+      "competitiveness": null,
+      "howToApply": null,
+      "note": null
+    },
+    "merit": [],
+    "needBased": {
+      "availableToInternational": null,
+      "meetsFullNeed": null,
+      "needBlindInternational": null,
+      "forms": [],
+      "deadlines": null,
+      "note": null
+    }
+  },
+  "photos": {
+    "main": null,
+    "gallery": [],
+    "city": null
+  },
+  "sources": [
+    {
+      "label": "International admissions, rounds and fees",
+      "url": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "Global Business track",
+      "url": "https://www.edhec.edu/en/programmes/bba/degrees/global-business-track",
+      "verified": "2026-12-02"
+    }
+  ],
+  "verification": {
+    "level": "partial",
+    "checked": [
+      "Named programme, campus, teaching language and international entry route."
+    ],
+    "unconfirmed": [
+      "Minimum English level for admission; visas for the US and Singapore years."
+    ]
+  },
+  "lastVerified": "2026-12-02",
+  "programsStatus": "partial",
+  "programsBasis": {
+    "status": "partial",
+    "note": "Only the named bachelor programme was reviewed; other subject areas are not ruled out."
+  },
+  "admissionRequirements": [
+    {
+      "id": "edhec-business-school-programme",
+      "label": "International BBA, Global Business track — a four-year programme taught entirely in English: year 1 at EDHEC in Nice, year 2 at UCLA Extension in Los Angeles, years 3–4 at Nanyang Technological University in Singapore.",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "business"
+      ],
+      "applicability": {
+        "label": "Current programme rules; intake year not stated unless explicitly identified below",
+        "entryYears": [],
+        "status": "year-not-stated"
+      },
+      "english": {
+        "requirement": "required",
+        "note": "Every candidate takes EDHEC’s online English assessment; an official language certificate is optional.",
+        "waiver": null,
+        "ielts": {
+          "accepted": null,
+          "variant": "IELTS; variant not stated in this source",
+          "min": null,
+          "sections": {},
+          "role": "admission"
+        }
+      },
+      "academic": {
+        "satPolicy": null,
+        "entryRequirements": "Transcripts of the last three semesters of secondary school, with priority on science grades.",
+        "note": "Steps: Emage-me personality test, online English assessment and an online interview. Only the full IB Diploma is accepted (not IB Certificates or the Career-related Programme)."
+      },
+      "localLanguage": [],
+      "documents": [
+        "High-school transcripts of the last three semesters.",
+        "CV and one-page personal statement.",
+        "ID documents; optional recommendation letters and language certificate."
+      ],
+      "sources": [
+        {
+          "label": "International admissions, rounds and fees",
+          "url": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "Global Business track",
+          "url": "https://www.edhec.edu/en/programmes/bba/degrees/global-business-track",
+          "verified": "2026-12-02"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "ieseg-school-of-management",
+  "name": "IÉSEG School of Management",
+  "shortName": "IÉSEG",
+  "country": "fr",
+  "city": "Lille",
+  "region": "Hauts-de-France",
+  "founded": null,
+  "type": "Private business school",
+  "institutionKind": "private",
+  "degrees": [
+    "bachelor"
+  ],
+  "brand": {
+    "c1": "#6b1d4f",
+    "c2": "#360f28",
+    "initials": "ISS"
+  },
+  "description": "Bachelor in International Business — a three-year programme taught in English (a French track also exists), campuses in Lille and Paris.",
+  "englishTaught": true,
+  "languageOfInstruction": "English",
+  "programs": [
+    "business"
+  ],
+  "englishTaughtPrograms": [
+    "business"
+  ],
+  "programNote": "Bachelor in International Business — a three-year programme taught in English (a French track also exists), campuses in Lille and Paris.",
+  "links": {
+    "website": "https://www.ieseg.fr/en/",
+    "admissions": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/",
+    "internationalAdmissions": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/",
+    "applicationPortal": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/",
+    "scholarships": null,
+    "financialAid": null,
+    "programs": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/",
+    "cost": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/"
+  },
+  "admissions": {
+    "platforms": [
+      "IÉSEG application platform"
+    ],
+    "deadlines": [
+      {
+        "name": "Early-bird deadline (10% tuition reduction)",
+        "kind": "priority",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-02-01",
+        "date": "1 February 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Nine monthly sessions run from 1 November 2026 to 15 June 2027; a decision comes about two weeks after the file is complete.",
+        "source": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/",
+          "verified": "2026-12-02",
+          "quote": "Admission is offered on a rolling basis to qualified students from October 2026. Early bird deadline: February 1st, 2027"
+        }
+      },
+      {
+        "name": "Last application deadline for non-European candidates",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-06-01",
+        "date": "1 June 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Session 8; results 15 June 2027.",
+        "source": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/",
+          "verified": "2026-12-02",
+          "quote": "Admission is offered on a rolling basis to qualified students from October 2026. Application deadlines: > for non-European candidates: June 1st, 2027"
+        }
+      }
+    ],
+    "applicationFee": {
+      "amount": 100,
+      "currency": "EUR",
+      "waiverAvailableToInternational": null,
+      "waiver": null,
+      "note": "Application fee.",
+      "source": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/",
+      "verified": "2026-12-02"
+    },
+    "documents": [
+      "High-school transcripts (grade 11 and first term of grade 12).",
+      "English test result (unless exempt)."
+    ],
+    "recommendations": null,
+    "essay": null,
+    "interview": null,
+    "notes": []
+  },
+  "english": {
+    "ielts": {
+      "min": 6.5,
+      "recommended": null,
+      "note": "Recommended levels: IELTS 6.5, TOEFL iBT 85, TOEIC (4 skills) 850, Duolingo 115, Cambridge B2. Lower scores (e.g. IELTS 6.0, TOEFL 75) may be considered after an individual assessment. These are recommended levels, not fixed minimums."
+    },
+    "toefl": {
+      "min": 85,
+      "recommended": null,
+      "note": "Recommended levels: IELTS 6.5, TOEFL iBT 85, TOEIC (4 skills) 850, Duolingo 115, Cambridge B2. Lower scores (e.g. IELTS 6.0, TOEFL 75) may be considered after an individual assessment. These are recommended levels, not fixed minimums."
+    },
+    "duolingo": null,
+    "waiver": "Native English speakers and those with two years of English-taught courses are exempt.",
+    "note": "Recommended levels: IELTS 6.5, TOEFL iBT 85, TOEIC (4 skills) 850, Duolingo 115, Cambridge B2. Lower scores (e.g. IELTS 6.0, TOEFL 75) may be considered after an individual assessment. These are recommended levels, not fixed minimums."
+  },
+  "academics": {
+    "gpa": null,
+    "sat": {
+      "policy": null,
+      "note": "A motivation interview in English; mathematics up to the final school year is required."
+    },
+    "act": {
+      "policy": null,
+      "note": "A motivation interview in English; mathematics up to the final school year is required."
+    },
+    "otherTests": null,
+    "internationalQualifications": "Official high-school transcripts (in English or French) including grade 11 and the first term of grade 12; predicted grades accepted."
+  },
+  "costs": {
+    "currency": "EUR",
+    "academicYear": "2027–2028",
+    "status": "confirmed",
+    "breakdown": {
+      "tuition": 13500,
+      "period": "year"
+    },
+    "headline": "€13,500 a year (2027–2028), first year. Applying by 1 February 2027 gives a 10% early-bird reduction.",
+    "items": [
+      {
+        "label": "Tuition 2027/28",
+        "amount": 13500,
+        "group": "tuition"
+      }
+    ],
+    "billedSubtotal": null,
+    "totalText": null,
+    "note": "Living costs are separate.",
+    "source": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/",
+    "verified": "2026-12-02"
+  },
+  "scholarships": {
+    "fullRide": {
+      "available": null,
+      "internationalEligible": null,
+      "basis": null,
+      "covers": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "insurance": null,
+        "books": null
+      },
+      "renewable": null,
+      "competitiveness": null,
+      "howToApply": null,
+      "note": null
+    },
+    "merit": [],
+    "needBased": {
+      "availableToInternational": null,
+      "meetsFullNeed": null,
+      "needBlindInternational": null,
+      "forms": [],
+      "deadlines": null,
+      "note": null
+    }
+  },
+  "photos": {
+    "main": null,
+    "gallery": [],
+    "city": null
+  },
+  "sources": [
+    {
+      "label": "Bachelor in International Business: admission and fees",
+      "url": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/",
+      "verified": "2026-12-02"
+    }
+  ],
+  "verification": {
+    "level": "partial",
+    "checked": [
+      "Named programme, campus, teaching language and international entry route."
+    ],
+    "unconfirmed": [
+      "Additional mandatory fees (alumni membership, student life contribution) in English sources."
+    ]
+  },
+  "lastVerified": "2026-12-02",
+  "programsStatus": "partial",
+  "programsBasis": {
+    "status": "partial",
+    "note": "Only the named bachelor programme was reviewed; other subject areas are not ruled out."
+  },
+  "admissionRequirements": [
+    {
+      "id": "ieseg-school-of-management-programme",
+      "label": "Bachelor in International Business — a three-year programme taught in English (a French track also exists), campuses in Lille and Paris.",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "business"
+      ],
+      "applicability": {
+        "label": "Current programme rules; intake year not stated unless explicitly identified below",
+        "entryYears": [],
+        "status": "year-not-stated"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "Recommended levels: IELTS 6.5, TOEFL iBT 85, TOEIC (4 skills) 850, Duolingo 115, Cambridge B2. Lower scores (e.g. IELTS 6.0, TOEFL 75) may be considered after an individual assessment. These are recommended levels, not fixed minimums.",
+        "waiver": "Native English speakers and those with two years of English-taught courses are exempt.",
+        "ielts": {
+          "accepted": true,
+          "variant": "IELTS; variant not stated in this source",
+          "min": 6.5,
+          "sections": {},
+          "role": "admission"
+        }
+      },
+      "academic": {
+        "satPolicy": null,
+        "entryRequirements": "Official high-school transcripts (in English or French) including grade 11 and the first term of grade 12; predicted grades accepted.",
+        "note": "A motivation interview in English; mathematics up to the final school year is required."
+      },
+      "localLanguage": [],
+      "documents": [
+        "High-school transcripts (grade 11 and first term of grade 12).",
+        "English test result (unless exempt)."
+      ],
+      "sources": [
+        {
+          "label": "Bachelor in International Business: admission and fees",
+          "url": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/",
+          "verified": "2026-12-02"
+        }
+      ]
+    }
+  ]
 }
 );

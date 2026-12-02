@@ -111,6 +111,12 @@ def uni(code, uid, name, short, city, region, kind, typ, programme, fields, link
 
 PLAN = {}
 COUNTRY = {}
+# Shown strings that are built by the site from record fields (date + time + zone, teaching language).
+SHOWN = [T('English and Italian', 'Английский и итальянский'), T('German, Italian and English', 'Немецкий, итальянский и английский'),
+         T('7 March 2027, 23:59 CET', '7 марта 2027, 23:59 по центральноевропейскому времени'),
+         T('28 April 2027, 12:00 CET', '28 апреля 2027, 12:00 по центральноевропейскому времени'),
+         T('1 March 2027, 23:59 CET', '1 марта 2027, 23:59 по центральноевропейскому времени'), T('English and French', 'Английский и французский'),
+         T('English or French', 'Английский или французский')]
 
 here = os.path.dirname(os.path.abspath(__file__))
 for code in ('it', 'fr', 'es'):
@@ -135,6 +141,8 @@ def main():
             d['country'].update(COUNTRY[code])
         p.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding='utf-8')
         print(code, len(out), 'profiles;', len(kept), 'kept unchanged')
+    p = ROOT / 'research/europe/expansion-shown-strings.json'
+    p.write_text(json.dumps(SHOWN, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
 
 if __name__ == '__main__':
