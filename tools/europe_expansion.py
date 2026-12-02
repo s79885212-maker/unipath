@@ -119,7 +119,12 @@ SHOWN = [T('English and Italian', 'Английский и итальянски�
          T('28 April 2027, 12:00 CET', '28 апреля 2027, 12:00 по центральноевропейскому времени'),
          T('1 March 2027, 23:59 CET', '1 марта 2027, 23:59 по центральноевропейскому времени'), T('English and French', 'Английский и французский'),
          T('English or French', 'Английский или французский'), T('English and Spanish', 'Английский и испанский'),
-         T('Spanish and English', 'Испанский и английский'), T('English or bilingual', 'Английский или двуязычно'), T('Spanish', 'Испанский')]
+         T('Spanish and English', 'Испанский и английский'), T('English or bilingual', 'Английский или двуязычно'), T('Spanish', 'Испанский'),
+         T('18 November 2026, 23:59 CET', '18 ноября 2026, 23:59 по центральноевропейскому времени'),
+         T('20 January 2027, 23:59 CET', '20 января 2027, 23:59 по центральноевропейскому времени'),
+         T('3 June 2027, 12:00 CET', '3 июня 2027, 12:00 по центральноевропейскому времени'),
+         T('Universidad Europea admission advisers', 'Консультанты по приёму Universidad Europea'),
+         T('Valencian pre-enrolment', 'Предрегистрация в вузы Валенсии')]
 
 here = os.path.dirname(os.path.abspath(__file__))
 for code in ('it', 'fr', 'es'):

@@ -21137,4 +21137,9 @@ window.UNIPATH_I18N.ru = {
   "Fifteen universities, each described through one named bachelor’s route. Private universities often teach fully in English with their own tests; public universities teach mainly in Spanish and admit non-EU school leavers through homologation and UNEDasiss.": "Пятнадцать университетов, у каждого описан один конкретный маршрут бакалавриата. Частные вузы часто учат полностью на английском и проводят свои тесты; государственные учат в основном на испанском и принимают выпускников школ вне ЕС через омологацию и UNEDasiss.",
   "Fifteen institutions, mostly business schools and private universities with bachelor’s programmes taught in English. Public universities, whose first-cycle degrees are taught in French through Campus France, are not covered yet.": "Пятнадцать вузов, в основном бизнес-школы и частные университеты с бакалавриатом на английском. Государственные университеты, где бакалавриат на французском через Campus France, пока не охвачены.",
   "Fifteen universities, each with one named bachelor’s programme and campus. Recognition of foreign school qualifications and Universitaly visa pre-enrolment are separate from selection by the university.": "Пятнадцать университетов, у каждого — одна конкретная программа бакалавриата и кампус. Признание иностранного аттестата и визовая предрегистрация Universitaly отделены от отбора университетом.",
+  "18 November 2026, 23:59 CET": "18 ноября 2026, 23:59 по центральноевропейскому времени",
+  "20 January 2027, 23:59 CET": "20 января 2027, 23:59 по центральноевропейскому времени",
+  "3 June 2027, 12:00 CET": "3 июня 2027, 12:00 по центральноевропейскому времени",
+  "Universidad Europea admission advisers": "Консультанты по приёму Universidad Europea",
+  "Valencian pre-enrolment": "Предрегистрация в вузы Валенсии",
 };
