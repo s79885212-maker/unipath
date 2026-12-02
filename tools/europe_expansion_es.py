@@ -112,3 +112,133 @@ uni('es', 'universidad-europea-de-madrid', 'Universidad Europea de Madrid', 'UE 
     deadlines=[],
     sources=[(T('Bachelor of International Business', 'Bachelor of International Business'), ue)],
     gaps=[T('Tuition; application deadlines; accepted English certificates.', 'Стоимость; сроки подачи; признаваемые сертификаты английского.')])
+
+# ---------------------------------------------------------------- Universidad Pontificia Comillas (ICADE)
+cm = 'https://www.comillas.edu/en/degrees/bachelors-degree-in-business-administration-and-management-ade-e-2-english/'
+cm_adm = 'https://www.comillas.edu/informacion-de-admision-grado/'
+cmq = 'Consulta el proceso de admisión de nuestras titulaciones de Grado para el curso académico 2027-28. … '
+uni('es', 'comillas-pontifical-university', 'Comillas Pontifical University (ICADE)', 'Comillas', T('Madrid', 'Мадрид'), T('Community of Madrid', 'Мадридское сообщество'),
+    'private', T('Private university', 'Частный университет'),
+    T('Bachelor’s Degree in Business Administration and Management (ADE, E-2 English) — an official four-year programme (240 ECTS) taught entirely in English at Comillas ICADE in Madrid; start 1 September 2027.',
+      'Bachelor’s Degree in Business Administration and Management (ADE, E-2 English) — официальная четырёхлетняя программа (240 ECTS) полностью на английском в Comillas ICADE, Мадрид; начало 1 сентября 2027.'),
+    ['business', 'economics'],
+    {'website': 'https://www.comillas.edu/en/', 'admissions': cm_adm, 'international': cm_adm, 'portal': cm_adm, 'programs': cm, 'cost': cm},
+    day=D,
+    english={'requirement': 'unknown', 'note': T('Comillas runs its own English test as part of admission; a certificate minimum was not stated on the pages read.', 'Comillas проводит собственный тест по английскому при приёме; минимум для сертификатов на прочитанных страницах не указан.')},
+    academic={'sat': 'required-alternatives',
+              'note': T('International route: submit SAT/PAA results through the College Board, or take the Comillas admission tests online on the set dates; some programmes add an interview.',
+                        'Международный путь: результаты SAT/PAA через College Board или онлайн-тесты Comillas в назначенные даты; на части программ есть собеседование.'),
+              'quals': T('The academic record of the last three completed years and the admission test are assessed.', 'Оцениваются оценки за последние три завершённых года и вступительный тест.')},
+    documents=[T('Academic record of the last three completed school years.', 'Оценки за последние три завершённых школьных года.'), T('SAT/PAA result or Comillas test.', 'Результат SAT/PAA или тест Comillas.')],
+    platforms=['Comillas admissions portal', 'College Board'],
+    costs=cost(None, 'confirmed', cm, D,
+               T('Programme starting 1 September 2027: registration €1,659.42 plus monthly payments of €1,574.46, €15,829.56 in total for the year.',
+                 'Программа с 1 сентября 2027: регистрация €1 659,42 плюс ежемесячно €1 574,46, всего €15 829,56 за год.'),
+               T('The academic year of the amount is not labelled next to it. Living costs are separate.', 'Учебный год рядом с суммой не указан. Проживание отдельно.'),
+               tuition=15829.56, items=[(T('Total for the year', 'Итого за год'), 15829.56)]),
+    deadlines=[C(D, T('Application for the January admission tests', 'Заявка на январские вступительные тесты'), 'admission', '2027-01-13', cm_adm,
+                 cmq + 'Próxima fecha de pruebas online: 30 de enero de 2027. Para participar en esta convocatoria debes presentar tu solicitud de admisión antes del 13 de enero de 2027.', 'page-context', FY, None,
+                 T('Tests online or in person on 30 January 2027.', 'Тесты онлайн или очно 30 января 2027.')),
+               C(D, T('Application for the May admission tests', 'Заявка на майские вступительные тесты'), 'admission', '2027-04-14', cm_adm,
+                 cmq + 'Segunda convocatoria de pruebas: 8 de mayo de 2027. Puedes presentar tu solicitud desde este momento hasta el 14 de abril de 2027.', 'page-context', FY, None,
+                 T('Second test session on 8 May 2027.', 'Вторая сессия тестов — 8 мая 2027.'))],
+    sources=[(T('ADE E-2 English programme and fees', 'Программа ADE E-2 English и оплата'), cm), (T('Undergraduate admission 2027-28', 'Приём в бакалавриат 2027-28'), cm_adm)],
+    gaps=[T('English certificate requirement; recognition of non-EU school diplomas; places in the English group.', 'Требование к сертификату английского; признание иностранных аттестатов; число мест в английской группе.')])
+
+# ---------------------------------------------------------------- University of Deusto
+du_app = 'https://www.deusto.es/en/home/study/admissions/undergraduate/undergraduate-application-for-admission/tramite'
+du_fee = 'https://www.deusto.es/en/home/study/financial-information/bachelors-degrees/fees-first-year'
+uni('es', 'university-of-deusto', 'University of Deusto', 'Deusto', T('Bilbao', 'Бильбао'), T('Basque Country', 'Страна Басков'),
+    'private', T('Private university', 'Частный университет'),
+    T('Business Management and Administration (BMA) in English — a bachelor’s degree offered in English at the Bilbao and San Sebastián campuses.',
+      'Business Management and Administration (BMA) на английском — бакалавриат на английском в кампусах Бильбао и Сан-Себастьяна.'),
+    ['business'],
+    {'website': 'https://www.deusto.es/en/', 'admissions': du_app, 'international': du_app, 'portal': du_app, 'programs': du_fee, 'cost': du_fee},
+    day=D,
+    english={'requirement': 'unknown', 'note': T('The English entry requirement was not read.', 'Требование к английскому при поступлении не прочитано.')},
+    academic={'sat': None, 'note': T('Deusto holds its own undergraduate admission tests.', 'Deusto проводит собственные вступительные тесты.'),
+              'quals': T('Not read for non-EU qualifications.', 'Для иностранных аттестатов не прочитано.')},
+    documents=[T('Undergraduate application and admission tests.', 'Заявка и вступительные тесты.')],
+    platforms=['Deusto online application'],
+    fee={'amount': 50, 'note': T('Application fee per applicant.', 'Сбор за заявку на одного кандидата.'), 'source': du_app, 'verified': D},
+    costs=cost('2026–2027', 'previous-cycle', du_fee, D,
+               T('2026/2027, first year, BMA (English), Bilbao campus: 60 credits, €10,470 (enrolment €2,094 plus eight monthly instalments of €1,047); San Sebastián €10,662.',
+                 '2026/2027, первый курс, BMA (English), кампус Бильбао: 60 кредитов, €10 470 (зачисление €2 094 плюс восемь ежемесячных платежей по €1 047); Сан-Себастьян — €10 662.'),
+               T('2027/2028 fees are not published yet. Living costs are separate.', 'Суммы 2027/2028 пока не опубликованы. Проживание отдельно.'),
+               tuition=10470, items=[(T('First year 2026/27, Bilbao', 'Первый курс 2026/27, Бильбао'), 10470)]),
+    deadlines=[C(D, APPLY_DEADLINE, 'admission', '2026-11-30', du_app,
+                 'INTERNATIONAL The application period for undergraduate programmes for the 2027–2028 academic year will be open until 30 November 2026.', 'explicit-date', FY, None,
+                 T('This period closed on 30 November 2026; later places, if any, should be checked with the university.', 'Этот период закрылся 30 ноября 2026; о возможных оставшихся местах нужно узнавать у вуза.'))],
+    sources=[(T('Undergraduate application for admission 2027–2028', 'Подача в бакалавриат 2027–2028'), du_app), (T('First-year tuition fees 2026/2027', 'Оплата первого курса 2026/2027'), du_fee)],
+    gaps=[T('English requirement; whether any later round is open for international applicants.', 'Требование к английскому; есть ли более поздний раунд для иностранцев.')])
+
+# ---------------------------------------------------------------- Nebrija University
+nb = 'https://www.nebrija.com/en/bachelors-degrees/international-relations/'
+nb_fee = 'https://www.nebrija.com/en/admission/tuition-fees/'
+nb_int = 'https://www.nebrija.com/en/admission/proceso-de-admision-programa-internacional/'
+uni('es', 'nebrija-university', 'Nebrija University', 'Nebrija', T('Madrid', 'Мадрид'), T('Community of Madrid', 'Мадридское сообщество'),
+    'private', T('Private university', 'Частный университет'),
+    T('Bachelor’s Degree in International Relations — four years, 240 ECTS, studied in Spanish and/or English at the Madrid-Princesa campus.',
+      'Бакалавриат International Relations — четыре года, 240 ECTS, на испанском и/или английском в кампусе Мадрид-Принсеса.'),
+    ['social-sciences'],
+    {'website': 'https://www.nebrija.com/en/', 'admissions': nb_int, 'international': nb_int, 'portal': nb_int, 'programs': nb, 'cost': nb_fee},
+    day=D, language='English and Spanish',
+    english={'requirement': 'unknown', 'note': T('The English entry level for this degree was not stated on the pages read.', 'Уровень английского для поступления на прочитанных страницах не указан.')},
+    academic={'sat': None, 'note': T('Same admission process for international and domestic applicants, with a dedicated academic adviser.', 'Единый порядок приёма для иностранцев и местных, с отдельным академическим консультантом.'),
+              'quals': T('A school qualification from outside the EHEA must be recognised (homologated) in Spain; documents must be apostilled before submission.', 'Школьный документ из страны вне ЕПВО нужно признать (омологировать) в Испании; документы — с апостилем до подачи.')},
+    documents=[T('Apostilled school diploma and academic certificate.', 'Школьный аттестат и выписка оценок с апостилем.'), T('Recognition (homologation) of the qualification in Spain.', 'Признание (омологация) документа в Испании.')],
+    platforms=['Nebrija admissions'],
+    costs=cost('2027–2028', 'confirmed', nb_fee, D,
+               T('2027–2028 first year, International Relations: €2,500 enrolment deposit plus €8,180 annual tuition (10 payments of €818), €10,680 in total.',
+                 '2027–2028, первый курс, International Relations: депозит €2 500 плюс годовая плата €8 180 (10 платежей по €818), всего €10 680.'),
+               T('Living costs are separate.', 'Проживание отдельно.'),
+               tuition=10680, items=[(T('Total first-year tuition and fees 2027/28', 'Итого за первый год 2027/28'), 10680)]),
+    deadlines=[],
+    sources=[(T('Bachelor in International Relations', 'Бакалавриат International Relations'), nb), (T('Tuition fees 2027–2028', 'Оплата 2027–2028'), nb_fee),
+             (T('Admission process for international students', 'Порядок приёма иностранцев'), nb_int)],
+    gaps=[T('Application deadlines; English requirement; share of the degree available in English.', 'Сроки подачи; требование к английскому; какая часть программы доступна на английском.')])
+
+# ---------------------------------------------------------------- Universidad Francisco de Vitoria
+uf = 'https://www.ufv.es/en/international-admission-from-high-school/'
+uni('es', 'universidad-francisco-de-vitoria', 'Universidad Francisco de Vitoria', 'UFV', T('Pozuelo de Alarcón (Madrid)', 'Посуэло-де-Аларкон (Мадрид)'), T('Community of Madrid', 'Мадридское сообщество'),
+    'private', T('Private university', 'Частный университет'),
+    T('Bachelor’s Degree in Economics and Finance, offered bilingual or fully in English at the UFV Madrid campus; 2027–2028 admissions are open.',
+      'Бакалавриат Economics and Finance, двуязычный или полностью на английском, в кампусе UFV в Мадриде; приём на 2027–2028 открыт.'),
+    ['economics', 'business'],
+    {'website': 'https://www.ufv.es/en/', 'admissions': uf, 'international': uf, 'portal': uf, 'programs': uf, 'cost': None},
+    day=D, language='English or bilingual',
+    english={'requirement': 'unknown', 'note': T('The admission test is taken in the language of the chosen programme; a certificate minimum was not stated.', 'Вступительный тест сдаётся на языке выбранной программы; минимум для сертификата не указан.')},
+    academic={'sat': None,
+              'note': T('Admission tests are held every week, online; the fee is €80 (non-refundable). After passing, a place is reserved with a €950 enrolment fee (refunded only if the student is not legally eligible to attend).',
+                        'Вступительные тесты — каждую неделю, онлайн; сбор €80 (не возвращается). После успешной сдачи место бронируется взносом €950 (возвращается, только если студент юридически не может учиться).'),
+              'quals': T('Enrolment depends on the legal route of admission (homologation, UNED accreditation, credit transfer); a Spanish bank account is needed for payments.', 'Зачисление зависит от юридического пути (омологация, аккредитация UNED, перезачёт); для оплаты нужен испанский банковский счёт.')},
+    documents=[T('Documents for the chosen legal admission route (homologation or UNED accreditation).', 'Документы по выбранному пути (омологация или аккредитация UNED).')],
+    platforms=['UFV Candidate Portal'],
+    fee={'amount': 80, 'note': T('Admission test fee (€170 for Medicine), non-refundable.', 'Сбор за вступительный тест (€170 для медицины), не возвращается.'), 'source': uf, 'verified': D},
+    costs=cost(None, 'not-checked', None, D, None, T('Tuition for the programme was not found on the pages read; the €950 enrolment fee reserves the place.', 'Стоимость программы на прочитанных страницах не найдена; место бронирует взнос €950.')),
+    deadlines=[A(D, ROLL_EU, 'rolling', NOFIX_EU, uf, "Bachelor's Degree 's 2027–2028 Admissions Process Is Now Open … We hold admission exams every week", FY,
+                 note=T('Weekly admission tests; no closing date is published. International students may have registration extended to 30 October.', 'Вступительные тесты еженедельно; дата закрытия не опубликована. Иностранцам регистрация может продлеваться до 30 октября.'))],
+    sources=[(T('International admission from high school', 'Международный приём после школы'), uf)],
+    gaps=[T('Tuition; English certificate requirement.', 'Стоимость; требование к сертификату английского.')])
+
+# ---------------------------------------------------------------- Complutense University of Madrid
+uc_ = 'https://www.ucm.es/early-admission'
+uni('es', 'complutense-university-of-madrid', 'Complutense University of Madrid', 'UCM', T('Madrid', 'Мадрид'), T('Community of Madrid', 'Мадридское сообщество'),
+    'public', T('Public university', 'Государственный университет'),
+    T('Official undergraduate degrees, mostly taught in Spanish, open to international students through the specific Early Admission procedure for applicants from foreign education systems living outside Spain.',
+      'Официальные программы бакалавриата, в основном на испанском, доступны иностранцам через специальную процедуру Early Admission для выпускников иностранных школ, живущих вне Испании.'),
+    ['social-sciences', 'economics', 'humanities'],
+    {'website': 'https://www.ucm.es/english', 'admissions': uc_, 'international': uc_, 'portal': uc_, 'programs': None, 'cost': None},
+    day=D, language='Spanish',
+    english={'requirement': 'unknown', 'note': T('Most degrees are taught in Spanish; the Spanish-language requirement was not read on the Early Admission page.', 'Большинство программ на испанском; требование к испанскому на странице Early Admission не прочитано.')},
+    academic={'sat': None, 'note': T('Places for the procedure are listed in Annex I of the yearly call.', 'Места по этой процедуре перечислены в Приложении I ежегодного положения.'),
+              'quals': T('A qualification equivalent to the Spanish Bachillerato from a non-EU system, an EU or reciprocity system, or the IB/EB; the UCM International Foundation Program (or an equivalent one under agreement) also qualifies.',
+                         'Документ, равный испанскому Bachillerato, из системы вне ЕС, ЕС или страны с соглашением, либо IB/EB; подходит и International Foundation Program UCM (или равноценный по соглашению).')},
+    documents=[T('Application for a place and the signed declaration (Annex II).', 'Заявка на место и подписанная декларация (Приложение II).')],
+    platforms=['UCM Early Admission'],
+    costs=cost(None, 'not-checked', None, D, None, T('Fees were not read.', 'Стоимость не прочитана.')),
+    deadlines=[P(D, T('Early Admission pre-registration (2026-27)', 'Предрегистрация Early Admission (2026-27)'), 'admission', '2026-04-01', uc_,
+                 'Estudiantes Internacionales: Early Admission 2026-27 … Deadline for pre-registration: from 22 January to 1 April 2026.',
+                 note=T('The page still shows the 2026-27 call; the 2027-28 dates are not published there yet.', 'Страница всё ещё показывает положение 2026-27; даты 2027-28 там пока не опубликованы.'))],
+    sources=[(T('International students: Early Admission', 'Иностранные студенты: Early Admission'), uc_)],
+    gaps=[T('2027-28 call; Spanish-language level; fees; which degrees have places.', 'Положение 2027-28; уровень испанского; стоимость; на какие программы есть места.')])

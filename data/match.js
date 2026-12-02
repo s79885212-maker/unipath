@@ -449,6 +449,15 @@ Object.assign(window.UNIPATH.match.annualCost, {
     "source": "https://www.esade.edu/bachelor/en/programmes/business-administration",
     "verified": "2026-12-02"
   },
+  "nebrija-university": {
+    "min": 10680,
+    "max": 10680,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://www.nebrija.com/en/admission/tuition-fees/",
+    "verified": "2026-12-02"
+  },
   "essec-business-school": {
     "min": 20900,
     "max": 20900,

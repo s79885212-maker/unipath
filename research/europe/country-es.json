@@ -2098,6 +2098,1269 @@
       "deadlines": [],
       "languageOfInstruction": "English",
       "verified": "2026-12-02"
+    },
+    {
+      "id": "comillas-pontifical-university",
+      "name": "Comillas Pontifical University (ICADE)",
+      "shortName": "Comillas",
+      "city": {
+        "en": "Madrid",
+        "ru": "Мадрид"
+      },
+      "region": {
+        "en": "Community of Madrid",
+        "ru": "Мадридское сообщество"
+      },
+      "institutionKind": "private",
+      "type": {
+        "en": "Private university",
+        "ru": "Частный университет"
+      },
+      "description": {
+        "en": "Bachelor’s Degree in Business Administration and Management (ADE, E-2 English) — an official four-year programme (240 ECTS) taught entirely in English at Comillas ICADE in Madrid; start 1 September 2027.",
+        "ru": "Bachelor’s Degree in Business Administration and Management (ADE, E-2 English) — официальная четырёхлетняя программа (240 ECTS) полностью на английском в Comillas ICADE, Мадрид; начало 1 сентября 2027."
+      },
+      "programme": {
+        "en": "Bachelor’s Degree in Business Administration and Management (ADE, E-2 English) — an official four-year programme (240 ECTS) taught entirely in English at Comillas ICADE in Madrid; start 1 September 2027.",
+        "ru": "Bachelor’s Degree in Business Administration and Management (ADE, E-2 English) — официальная четырёхлетняя программа (240 ECTS) полностью на английском в Comillas ICADE, Мадрид; начало 1 сентября 2027."
+      },
+      "fields": [
+        "business",
+        "economics"
+      ],
+      "links": {
+        "website": "https://www.comillas.edu/en/",
+        "admissions": "https://www.comillas.edu/informacion-de-admision-grado/",
+        "international": "https://www.comillas.edu/informacion-de-admision-grado/",
+        "portal": "https://www.comillas.edu/informacion-de-admision-grado/",
+        "programs": "https://www.comillas.edu/en/degrees/bachelors-degree-in-business-administration-and-management-ade-e-2-english/",
+        "cost": "https://www.comillas.edu/en/degrees/bachelors-degree-in-business-administration-and-management-ade-e-2-english/"
+      },
+      "documents": [
+        {
+          "en": "Academic record of the last three completed school years.",
+          "ru": "Оценки за последние три завершённых школьных года."
+        },
+        {
+          "en": "SAT/PAA result or Comillas test.",
+          "ru": "Результат SAT/PAA или тест Comillas."
+        }
+      ],
+      "notes": [],
+      "platforms": [
+        "Comillas admissions portal",
+        "College Board"
+      ],
+      "english": {
+        "ielts": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "Comillas runs its own English test as part of admission; a certificate minimum was not stated on the pages read.",
+            "ru": "Comillas проводит собственный тест по английскому при приёме; минимум для сертификатов на прочитанных страницах не указан."
+          }
+        },
+        "toefl": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "Comillas runs its own English test as part of admission; a certificate minimum was not stated on the pages read.",
+            "ru": "Comillas проводит собственный тест по английскому при приёме; минимум для сертификатов на прочитанных страницах не указан."
+          }
+        },
+        "waiver": null,
+        "note": {
+          "en": "Comillas runs its own English test as part of admission; a certificate minimum was not stated on the pages read.",
+          "ru": "Comillas проводит собственный тест по английскому при приёме; минимум для сертификатов на прочитанных страницах не указан."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": "required-alternatives",
+          "note": {
+            "en": "International route: submit SAT/PAA results through the College Board, or take the Comillas admission tests online on the set dates; some programmes add an interview.",
+            "ru": "Международный путь: результаты SAT/PAA через College Board или онлайн-тесты Comillas в назначенные даты; на части программ есть собеседование."
+          }
+        },
+        "act": {
+          "policy": "required-alternatives",
+          "note": {
+            "en": "International route: submit SAT/PAA results through the College Board, or take the Comillas admission tests online on the set dates; some programmes add an interview.",
+            "ru": "Международный путь: результаты SAT/PAA через College Board или онлайн-тесты Comillas в назначенные даты; на части программ есть собеседование."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "The academic record of the last three completed years and the admission test are assessed.",
+          "ru": "Оцениваются оценки за последние три завершённых года и вступительный тест."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": null,
+        "status": "confirmed",
+        "breakdown": {
+          "tuition": 15829.56,
+          "period": "year"
+        },
+        "headline": {
+          "en": "Programme starting 1 September 2027: registration €1,659.42 plus monthly payments of €1,574.46, €15,829.56 in total for the year.",
+          "ru": "Программа с 1 сентября 2027: регистрация €1 659,42 плюс ежемесячно €1 574,46, всего €15 829,56 за год."
+        },
+        "items": [
+          {
+            "label": {
+              "en": "Total for the year",
+              "ru": "Итого за год"
+            },
+            "amount": 15829.56,
+            "group": "tuition"
+          }
+        ],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "The academic year of the amount is not labelled next to it. Living costs are separate.",
+          "ru": "Учебный год рядом с суммой не указан. Проживание отдельно."
+        },
+        "source": "https://www.comillas.edu/en/degrees/bachelors-degree-in-business-administration-and-management-ade-e-2-english/",
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "ADE E-2 English programme and fees",
+            "ru": "Программа ADE E-2 English и оплата"
+          },
+          "url": "https://www.comillas.edu/en/degrees/bachelors-degree-in-business-administration-and-management-ade-e-2-english/"
+        },
+        {
+          "label": {
+            "en": "Undergraduate admission 2027-28",
+            "ru": "Приём в бакалавриат 2027-28"
+          },
+          "url": "https://www.comillas.edu/informacion-de-admision-grado/"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "English certificate requirement; recognition of non-EU school diplomas; places in the English group.",
+          "ru": "Требование к сертификату английского; признание иностранных аттестатов; число мест в английской группе."
+        }
+      ],
+      "route": {
+        "id": "comillas-pontifical-university-programme",
+        "label": {
+          "en": "Bachelor’s Degree in Business Administration and Management (ADE, E-2 English) — an official four-year programme (240 ECTS) taught entirely in English at Comillas ICADE in Madrid; start 1 September 2027.",
+          "ru": "Bachelor’s Degree in Business Administration and Management (ADE, E-2 English) — официальная четырёхлетняя программа (240 ECTS) полностью на английском в Comillas ICADE, Мадрид; начало 1 сентября 2027."
+        },
+        "language": "en",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "business",
+          "economics"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "unknown",
+          "note": {
+            "en": "Comillas runs its own English test as part of admission; a certificate minimum was not stated on the pages read.",
+            "ru": "Comillas проводит собственный тест по английскому при приёме; минимум для сертификатов на прочитанных страницах не указан."
+          },
+          "waiver": null,
+          "ielts": {
+            "accepted": null,
+            "variant": "IELTS; variant not stated in this source",
+            "min": null,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": "required-alternatives",
+          "entryRequirements": {
+            "en": "The academic record of the last three completed years and the admission test are assessed.",
+            "ru": "Оцениваются оценки за последние три завершённых года и вступительный тест."
+          },
+          "note": {
+            "en": "International route: submit SAT/PAA results through the College Board, or take the Comillas admission tests online on the set dates; some programmes add an interview.",
+            "ru": "Международный путь: результаты SAT/PAA через College Board или онлайн-тесты Comillas в назначенные даты; на части программ есть собеседование."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "Academic record of the last three completed school years.",
+            "ru": "Оценки за последние три завершённых школьных года."
+          },
+          {
+            "en": "SAT/PAA result or Comillas test.",
+            "ru": "Результат SAT/PAA или тест Comillas."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "ADE E-2 English programme and fees",
+              "ru": "Программа ADE E-2 English и оплата"
+            },
+            "url": "https://www.comillas.edu/en/degrees/bachelors-degree-in-business-administration-and-management-ade-e-2-english/",
+            "verified": "2026-12-02"
+          },
+          {
+            "label": {
+              "en": "Undergraduate admission 2027-28",
+              "ru": "Приём в бакалавриат 2027-28"
+            },
+            "url": "https://www.comillas.edu/informacion-de-admision-grado/",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [
+        {
+          "name": {
+            "en": "Application for the January admission tests",
+            "ru": "Заявка на январские вступительные тесты"
+          },
+          "kind": "admission",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "dateISO": "2027-01-13",
+          "date": "13 January 2027",
+          "status": "confirmed",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": {
+            "en": "Tests online or in person on 30 January 2027.",
+            "ru": "Тесты онлайн или очно 30 января 2027."
+          },
+          "source": "https://www.comillas.edu/informacion-de-admision-grado/",
+          "verified": "2026-12-02",
+          "note": null,
+          "cycleEvidence": {
+            "basis": "page-context",
+            "entryTerm": "Autumn",
+            "entryYear": "2027",
+            "source": "https://www.comillas.edu/informacion-de-admision-grado/",
+            "verified": "2026-12-02",
+            "quote": "Consulta el proceso de admisión de nuestras titulaciones de Grado para el curso académico 2027-28. … Próxima fecha de pruebas online: 30 de enero de 2027. Para participar en esta convocatoria debes presentar tu solicitud de admisión antes del 13 de enero de 2027."
+          }
+        },
+        {
+          "name": {
+            "en": "Application for the May admission tests",
+            "ru": "Заявка на майские вступительные тесты"
+          },
+          "kind": "admission",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "dateISO": "2027-04-14",
+          "date": "14 April 2027",
+          "status": "confirmed",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": {
+            "en": "Second test session on 8 May 2027.",
+            "ru": "Вторая сессия тестов — 8 мая 2027."
+          },
+          "source": "https://www.comillas.edu/informacion-de-admision-grado/",
+          "verified": "2026-12-02",
+          "note": null,
+          "cycleEvidence": {
+            "basis": "page-context",
+            "entryTerm": "Autumn",
+            "entryYear": "2027",
+            "source": "https://www.comillas.edu/informacion-de-admision-grado/",
+            "verified": "2026-12-02",
+            "quote": "Consulta el proceso de admisión de nuestras titulaciones de Grado para el curso académico 2027-28. … Segunda convocatoria de pruebas: 8 de mayo de 2027. Puedes presentar tu solicitud desde este momento hasta el 14 de abril de 2027."
+          }
+        }
+      ],
+      "languageOfInstruction": "English",
+      "verified": "2026-12-02"
+    },
+    {
+      "id": "university-of-deusto",
+      "name": "University of Deusto",
+      "shortName": "Deusto",
+      "city": {
+        "en": "Bilbao",
+        "ru": "Бильбао"
+      },
+      "region": {
+        "en": "Basque Country",
+        "ru": "Страна Басков"
+      },
+      "institutionKind": "private",
+      "type": {
+        "en": "Private university",
+        "ru": "Частный университет"
+      },
+      "description": {
+        "en": "Business Management and Administration (BMA) in English — a bachelor’s degree offered in English at the Bilbao and San Sebastián campuses.",
+        "ru": "Business Management and Administration (BMA) на английском — бакалавриат на английском в кампусах Бильбао и Сан-Себастьяна."
+      },
+      "programme": {
+        "en": "Business Management and Administration (BMA) in English — a bachelor’s degree offered in English at the Bilbao and San Sebastián campuses.",
+        "ru": "Business Management and Administration (BMA) на английском — бакалавриат на английском в кампусах Бильбао и Сан-Себастьяна."
+      },
+      "fields": [
+        "business"
+      ],
+      "links": {
+        "website": "https://www.deusto.es/en/",
+        "admissions": "https://www.deusto.es/en/home/study/admissions/undergraduate/undergraduate-application-for-admission/tramite",
+        "international": "https://www.deusto.es/en/home/study/admissions/undergraduate/undergraduate-application-for-admission/tramite",
+        "portal": "https://www.deusto.es/en/home/study/admissions/undergraduate/undergraduate-application-for-admission/tramite",
+        "programs": "https://www.deusto.es/en/home/study/financial-information/bachelors-degrees/fees-first-year",
+        "cost": "https://www.deusto.es/en/home/study/financial-information/bachelors-degrees/fees-first-year"
+      },
+      "documents": [
+        {
+          "en": "Undergraduate application and admission tests.",
+          "ru": "Заявка и вступительные тесты."
+        }
+      ],
+      "notes": [],
+      "platforms": [
+        "Deusto online application"
+      ],
+      "english": {
+        "ielts": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "The English entry requirement was not read.",
+            "ru": "Требование к английскому при поступлении не прочитано."
+          }
+        },
+        "toefl": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "The English entry requirement was not read.",
+            "ru": "Требование к английскому при поступлении не прочитано."
+          }
+        },
+        "waiver": null,
+        "note": {
+          "en": "The English entry requirement was not read.",
+          "ru": "Требование к английскому при поступлении не прочитано."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": null,
+          "note": {
+            "en": "Deusto holds its own undergraduate admission tests.",
+            "ru": "Deusto проводит собственные вступительные тесты."
+          }
+        },
+        "act": {
+          "policy": null,
+          "note": {
+            "en": "Deusto holds its own undergraduate admission tests.",
+            "ru": "Deusto проводит собственные вступительные тесты."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "Not read for non-EU qualifications.",
+          "ru": "Для иностранных аттестатов не прочитано."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": "2026–2027",
+        "status": "previous-cycle",
+        "breakdown": {
+          "tuition": 10470,
+          "period": "year"
+        },
+        "headline": {
+          "en": "2026/2027, first year, BMA (English), Bilbao campus: 60 credits, €10,470 (enrolment €2,094 plus eight monthly instalments of €1,047); San Sebastián €10,662.",
+          "ru": "2026/2027, первый курс, BMA (English), кампус Бильбао: 60 кредитов, €10 470 (зачисление €2 094 плюс восемь ежемесячных платежей по €1 047); Сан-Себастьян — €10 662."
+        },
+        "items": [
+          {
+            "label": {
+              "en": "First year 2026/27, Bilbao",
+              "ru": "Первый курс 2026/27, Бильбао"
+            },
+            "amount": 10470,
+            "group": "tuition"
+          }
+        ],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "2027/2028 fees are not published yet. Living costs are separate.",
+          "ru": "Суммы 2027/2028 пока не опубликованы. Проживание отдельно."
+        },
+        "source": "https://www.deusto.es/en/home/study/financial-information/bachelors-degrees/fees-first-year",
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "Undergraduate application for admission 2027–2028",
+            "ru": "Подача в бакалавриат 2027–2028"
+          },
+          "url": "https://www.deusto.es/en/home/study/admissions/undergraduate/undergraduate-application-for-admission/tramite"
+        },
+        {
+          "label": {
+            "en": "First-year tuition fees 2026/2027",
+            "ru": "Оплата первого курса 2026/2027"
+          },
+          "url": "https://www.deusto.es/en/home/study/financial-information/bachelors-degrees/fees-first-year"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "English requirement; whether any later round is open for international applicants.",
+          "ru": "Требование к английскому; есть ли более поздний раунд для иностранцев."
+        }
+      ],
+      "route": {
+        "id": "university-of-deusto-programme",
+        "label": {
+          "en": "Business Management and Administration (BMA) in English — a bachelor’s degree offered in English at the Bilbao and San Sebastián campuses.",
+          "ru": "Business Management and Administration (BMA) на английском — бакалавриат на английском в кампусах Бильбао и Сан-Себастьяна."
+        },
+        "language": "en",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "business"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "unknown",
+          "note": {
+            "en": "The English entry requirement was not read.",
+            "ru": "Требование к английскому при поступлении не прочитано."
+          },
+          "waiver": null,
+          "ielts": {
+            "accepted": null,
+            "variant": "IELTS; variant not stated in this source",
+            "min": null,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": null,
+          "entryRequirements": {
+            "en": "Not read for non-EU qualifications.",
+            "ru": "Для иностранных аттестатов не прочитано."
+          },
+          "note": {
+            "en": "Deusto holds its own undergraduate admission tests.",
+            "ru": "Deusto проводит собственные вступительные тесты."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "Undergraduate application and admission tests.",
+            "ru": "Заявка и вступительные тесты."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Undergraduate application for admission 2027–2028",
+              "ru": "Подача в бакалавриат 2027–2028"
+            },
+            "url": "https://www.deusto.es/en/home/study/admissions/undergraduate/undergraduate-application-for-admission/tramite",
+            "verified": "2026-12-02"
+          },
+          {
+            "label": {
+              "en": "First-year tuition fees 2026/2027",
+              "ru": "Оплата первого курса 2026/2027"
+            },
+            "url": "https://www.deusto.es/en/home/study/financial-information/bachelors-degrees/fees-first-year",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [
+        {
+          "name": {
+            "en": "Application deadline",
+            "ru": "Срок подачи"
+          },
+          "kind": "admission",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "dateISO": "2026-11-30",
+          "date": "30 November 2026",
+          "status": "confirmed",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": {
+            "en": "This period closed on 30 November 2026; later places, if any, should be checked with the university.",
+            "ru": "Этот период закрылся 30 ноября 2026; о возможных оставшихся местах нужно узнавать у вуза."
+          },
+          "source": "https://www.deusto.es/en/home/study/admissions/undergraduate/undergraduate-application-for-admission/tramite",
+          "verified": "2026-12-02",
+          "note": null,
+          "cycleEvidence": {
+            "basis": "explicit-date",
+            "entryTerm": "Autumn",
+            "entryYear": "2027",
+            "source": "https://www.deusto.es/en/home/study/admissions/undergraduate/undergraduate-application-for-admission/tramite",
+            "verified": "2026-12-02",
+            "quote": "INTERNATIONAL The application period for undergraduate programmes for the 2027–2028 academic year will be open until 30 November 2026."
+          }
+        }
+      ],
+      "languageOfInstruction": "English",
+      "verified": "2026-12-02",
+      "fee": {
+        "amount": 50,
+        "note": {
+          "en": "Application fee per applicant.",
+          "ru": "Сбор за заявку на одного кандидата."
+        },
+        "source": "https://www.deusto.es/en/home/study/admissions/undergraduate/undergraduate-application-for-admission/tramite",
+        "verified": "2026-12-02"
+      }
+    },
+    {
+      "id": "nebrija-university",
+      "name": "Nebrija University",
+      "shortName": "Nebrija",
+      "city": {
+        "en": "Madrid",
+        "ru": "Мадрид"
+      },
+      "region": {
+        "en": "Community of Madrid",
+        "ru": "Мадридское сообщество"
+      },
+      "institutionKind": "private",
+      "type": {
+        "en": "Private university",
+        "ru": "Частный университет"
+      },
+      "description": {
+        "en": "Bachelor’s Degree in International Relations — four years, 240 ECTS, studied in Spanish and/or English at the Madrid-Princesa campus.",
+        "ru": "Бакалавриат International Relations — четыре года, 240 ECTS, на испанском и/или английском в кампусе Мадрид-Принсеса."
+      },
+      "programme": {
+        "en": "Bachelor’s Degree in International Relations — four years, 240 ECTS, studied in Spanish and/or English at the Madrid-Princesa campus.",
+        "ru": "Бакалавриат International Relations — четыре года, 240 ECTS, на испанском и/или английском в кампусе Мадрид-Принсеса."
+      },
+      "fields": [
+        "social-sciences"
+      ],
+      "links": {
+        "website": "https://www.nebrija.com/en/",
+        "admissions": "https://www.nebrija.com/en/admission/proceso-de-admision-programa-internacional/",
+        "international": "https://www.nebrija.com/en/admission/proceso-de-admision-programa-internacional/",
+        "portal": "https://www.nebrija.com/en/admission/proceso-de-admision-programa-internacional/",
+        "programs": "https://www.nebrija.com/en/bachelors-degrees/international-relations/",
+        "cost": "https://www.nebrija.com/en/admission/tuition-fees/"
+      },
+      "documents": [
+        {
+          "en": "Apostilled school diploma and academic certificate.",
+          "ru": "Школьный аттестат и выписка оценок с апостилем."
+        },
+        {
+          "en": "Recognition (homologation) of the qualification in Spain.",
+          "ru": "Признание (омологация) документа в Испании."
+        }
+      ],
+      "notes": [],
+      "platforms": [
+        "Nebrija admissions"
+      ],
+      "english": {
+        "ielts": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "The English entry level for this degree was not stated on the pages read.",
+            "ru": "Уровень английского для поступления на прочитанных страницах не указан."
+          }
+        },
+        "toefl": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "The English entry level for this degree was not stated on the pages read.",
+            "ru": "Уровень английского для поступления на прочитанных страницах не указан."
+          }
+        },
+        "waiver": null,
+        "note": {
+          "en": "The English entry level for this degree was not stated on the pages read.",
+          "ru": "Уровень английского для поступления на прочитанных страницах не указан."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": null,
+          "note": {
+            "en": "Same admission process for international and domestic applicants, with a dedicated academic adviser.",
+            "ru": "Единый порядок приёма для иностранцев и местных, с отдельным академическим консультантом."
+          }
+        },
+        "act": {
+          "policy": null,
+          "note": {
+            "en": "Same admission process for international and domestic applicants, with a dedicated academic adviser.",
+            "ru": "Единый порядок приёма для иностранцев и местных, с отдельным академическим консультантом."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "A school qualification from outside the EHEA must be recognised (homologated) in Spain; documents must be apostilled before submission.",
+          "ru": "Школьный документ из страны вне ЕПВО нужно признать (омологировать) в Испании; документы — с апостилем до подачи."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": "2027–2028",
+        "status": "confirmed",
+        "breakdown": {
+          "tuition": 10680,
+          "period": "year"
+        },
+        "headline": {
+          "en": "2027–2028 first year, International Relations: €2,500 enrolment deposit plus €8,180 annual tuition (10 payments of €818), €10,680 in total.",
+          "ru": "2027–2028, первый курс, International Relations: депозит €2 500 плюс годовая плата €8 180 (10 платежей по €818), всего €10 680."
+        },
+        "items": [
+          {
+            "label": {
+              "en": "Total first-year tuition and fees 2027/28",
+              "ru": "Итого за первый год 2027/28"
+            },
+            "amount": 10680,
+            "group": "tuition"
+          }
+        ],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "Living costs are separate.",
+          "ru": "Проживание отдельно."
+        },
+        "source": "https://www.nebrija.com/en/admission/tuition-fees/",
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "Bachelor in International Relations",
+            "ru": "Бакалавриат International Relations"
+          },
+          "url": "https://www.nebrija.com/en/bachelors-degrees/international-relations/"
+        },
+        {
+          "label": {
+            "en": "Tuition fees 2027–2028",
+            "ru": "Оплата 2027–2028"
+          },
+          "url": "https://www.nebrija.com/en/admission/tuition-fees/"
+        },
+        {
+          "label": {
+            "en": "Admission process for international students",
+            "ru": "Порядок приёма иностранцев"
+          },
+          "url": "https://www.nebrija.com/en/admission/proceso-de-admision-programa-internacional/"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "Application deadlines; English requirement; share of the degree available in English.",
+          "ru": "Сроки подачи; требование к английскому; какая часть программы доступна на английском."
+        }
+      ],
+      "route": {
+        "id": "nebrija-university-programme",
+        "label": {
+          "en": "Bachelor’s Degree in International Relations — four years, 240 ECTS, studied in Spanish and/or English at the Madrid-Princesa campus.",
+          "ru": "Бакалавриат International Relations — четыре года, 240 ECTS, на испанском и/или английском в кампусе Мадрид-Принсеса."
+        },
+        "language": "en",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "social-sciences"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "unknown",
+          "note": {
+            "en": "The English entry level for this degree was not stated on the pages read.",
+            "ru": "Уровень английского для поступления на прочитанных страницах не указан."
+          },
+          "waiver": null,
+          "ielts": {
+            "accepted": null,
+            "variant": "IELTS; variant not stated in this source",
+            "min": null,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": null,
+          "entryRequirements": {
+            "en": "A school qualification from outside the EHEA must be recognised (homologated) in Spain; documents must be apostilled before submission.",
+            "ru": "Школьный документ из страны вне ЕПВО нужно признать (омологировать) в Испании; документы — с апостилем до подачи."
+          },
+          "note": {
+            "en": "Same admission process for international and domestic applicants, with a dedicated academic adviser.",
+            "ru": "Единый порядок приёма для иностранцев и местных, с отдельным академическим консультантом."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "Apostilled school diploma and academic certificate.",
+            "ru": "Школьный аттестат и выписка оценок с апостилем."
+          },
+          {
+            "en": "Recognition (homologation) of the qualification in Spain.",
+            "ru": "Признание (омологация) документа в Испании."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Bachelor in International Relations",
+              "ru": "Бакалавриат International Relations"
+            },
+            "url": "https://www.nebrija.com/en/bachelors-degrees/international-relations/",
+            "verified": "2026-12-02"
+          },
+          {
+            "label": {
+              "en": "Tuition fees 2027–2028",
+              "ru": "Оплата 2027–2028"
+            },
+            "url": "https://www.nebrija.com/en/admission/tuition-fees/",
+            "verified": "2026-12-02"
+          },
+          {
+            "label": {
+              "en": "Admission process for international students",
+              "ru": "Порядок приёма иностранцев"
+            },
+            "url": "https://www.nebrija.com/en/admission/proceso-de-admision-programa-internacional/",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [],
+      "languageOfInstruction": "English and Spanish",
+      "verified": "2026-12-02"
+    },
+    {
+      "id": "universidad-francisco-de-vitoria",
+      "name": "Universidad Francisco de Vitoria",
+      "shortName": "UFV",
+      "city": {
+        "en": "Pozuelo de Alarcón (Madrid)",
+        "ru": "Посуэло-де-Аларкон (Мадрид)"
+      },
+      "region": {
+        "en": "Community of Madrid",
+        "ru": "Мадридское сообщество"
+      },
+      "institutionKind": "private",
+      "type": {
+        "en": "Private university",
+        "ru": "Частный университет"
+      },
+      "description": {
+        "en": "Bachelor’s Degree in Economics and Finance, offered bilingual or fully in English at the UFV Madrid campus; 2027–2028 admissions are open.",
+        "ru": "Бакалавриат Economics and Finance, двуязычный или полностью на английском, в кампусе UFV в Мадриде; приём на 2027–2028 открыт."
+      },
+      "programme": {
+        "en": "Bachelor’s Degree in Economics and Finance, offered bilingual or fully in English at the UFV Madrid campus; 2027–2028 admissions are open.",
+        "ru": "Бакалавриат Economics and Finance, двуязычный или полностью на английском, в кампусе UFV в Мадриде; приём на 2027–2028 открыт."
+      },
+      "fields": [
+        "economics",
+        "business"
+      ],
+      "links": {
+        "website": "https://www.ufv.es/en/",
+        "admissions": "https://www.ufv.es/en/international-admission-from-high-school/",
+        "international": "https://www.ufv.es/en/international-admission-from-high-school/",
+        "portal": "https://www.ufv.es/en/international-admission-from-high-school/",
+        "programs": "https://www.ufv.es/en/international-admission-from-high-school/",
+        "cost": null
+      },
+      "documents": [
+        {
+          "en": "Documents for the chosen legal admission route (homologation or UNED accreditation).",
+          "ru": "Документы по выбранному пути (омологация или аккредитация UNED)."
+        }
+      ],
+      "notes": [],
+      "platforms": [
+        "UFV Candidate Portal"
+      ],
+      "english": {
+        "ielts": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "The admission test is taken in the language of the chosen programme; a certificate minimum was not stated.",
+            "ru": "Вступительный тест сдаётся на языке выбранной программы; минимум для сертификата не указан."
+          }
+        },
+        "toefl": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "The admission test is taken in the language of the chosen programme; a certificate minimum was not stated.",
+            "ru": "Вступительный тест сдаётся на языке выбранной программы; минимум для сертификата не указан."
+          }
+        },
+        "waiver": null,
+        "note": {
+          "en": "The admission test is taken in the language of the chosen programme; a certificate minimum was not stated.",
+          "ru": "Вступительный тест сдаётся на языке выбранной программы; минимум для сертификата не указан."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": null,
+          "note": {
+            "en": "Admission tests are held every week, online; the fee is €80 (non-refundable). After passing, a place is reserved with a €950 enrolment fee (refunded only if the student is not legally eligible to attend).",
+            "ru": "Вступительные тесты — каждую неделю, онлайн; сбор €80 (не возвращается). После успешной сдачи место бронируется взносом €950 (возвращается, только если студент юридически не может учиться)."
+          }
+        },
+        "act": {
+          "policy": null,
+          "note": {
+            "en": "Admission tests are held every week, online; the fee is €80 (non-refundable). After passing, a place is reserved with a €950 enrolment fee (refunded only if the student is not legally eligible to attend).",
+            "ru": "Вступительные тесты — каждую неделю, онлайн; сбор €80 (не возвращается). После успешной сдачи место бронируется взносом €950 (возвращается, только если студент юридически не может учиться)."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "Enrolment depends on the legal route of admission (homologation, UNED accreditation, credit transfer); a Spanish bank account is needed for payments.",
+          "ru": "Зачисление зависит от юридического пути (омологация, аккредитация UNED, перезачёт); для оплаты нужен испанский банковский счёт."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": null,
+        "status": "not-checked",
+        "breakdown": null,
+        "headline": null,
+        "items": [],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "Tuition for the programme was not found on the pages read; the €950 enrolment fee reserves the place.",
+          "ru": "Стоимость программы на прочитанных страницах не найдена; место бронирует взнос €950."
+        },
+        "source": null,
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "International admission from high school",
+            "ru": "Международный приём после школы"
+          },
+          "url": "https://www.ufv.es/en/international-admission-from-high-school/"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "Tuition; English certificate requirement.",
+          "ru": "Стоимость; требование к сертификату английского."
+        }
+      ],
+      "route": {
+        "id": "universidad-francisco-de-vitoria-programme",
+        "label": {
+          "en": "Bachelor’s Degree in Economics and Finance, offered bilingual or fully in English at the UFV Madrid campus; 2027–2028 admissions are open.",
+          "ru": "Бакалавриат Economics and Finance, двуязычный или полностью на английском, в кампусе UFV в Мадриде; приём на 2027–2028 открыт."
+        },
+        "language": "en",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "economics",
+          "business"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "unknown",
+          "note": {
+            "en": "The admission test is taken in the language of the chosen programme; a certificate minimum was not stated.",
+            "ru": "Вступительный тест сдаётся на языке выбранной программы; минимум для сертификата не указан."
+          },
+          "waiver": null,
+          "ielts": {
+            "accepted": null,
+            "variant": "IELTS; variant not stated in this source",
+            "min": null,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": null,
+          "entryRequirements": {
+            "en": "Enrolment depends on the legal route of admission (homologation, UNED accreditation, credit transfer); a Spanish bank account is needed for payments.",
+            "ru": "Зачисление зависит от юридического пути (омологация, аккредитация UNED, перезачёт); для оплаты нужен испанский банковский счёт."
+          },
+          "note": {
+            "en": "Admission tests are held every week, online; the fee is €80 (non-refundable). After passing, a place is reserved with a €950 enrolment fee (refunded only if the student is not legally eligible to attend).",
+            "ru": "Вступительные тесты — каждую неделю, онлайн; сбор €80 (не возвращается). После успешной сдачи место бронируется взносом €950 (возвращается, только если студент юридически не может учиться)."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "Documents for the chosen legal admission route (homologation or UNED accreditation).",
+            "ru": "Документы по выбранному пути (омологация или аккредитация UNED)."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "International admission from high school",
+              "ru": "Международный приём после школы"
+            },
+            "url": "https://www.ufv.es/en/international-admission-from-high-school/",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [
+        {
+          "name": {
+            "en": "Rolling admission",
+            "ru": "Приём по мере поступления"
+          },
+          "kind": "rolling",
+          "entryTerm": null,
+          "entryYear": null,
+          "dateISO": null,
+          "date": {
+            "en": "No fixed application deadline",
+            "ru": "Нет фиксированного срока подачи"
+          },
+          "status": "annual-rule",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": null,
+          "source": "https://www.ufv.es/en/international-admission-from-high-school/",
+          "verified": "2026-12-02",
+          "note": {
+            "en": "Weekly admission tests; no closing date is published. International students may have registration extended to 30 October.",
+            "ru": "Вступительные тесты еженедельно; дата закрытия не опубликована. Иностранцам регистрация может продлеваться до 30 октября."
+          },
+          "cycleEvidence": {
+            "basis": "annual-rule",
+            "entryTerm": null,
+            "entryYear": null,
+            "source": "https://www.ufv.es/en/international-admission-from-high-school/",
+            "verified": "2026-12-02",
+            "quote": "Bachelor's Degree 's 2027–2028 Admissions Process Is Now Open … We hold admission exams every week"
+          }
+        }
+      ],
+      "languageOfInstruction": "English or bilingual",
+      "verified": "2026-12-02",
+      "fee": {
+        "amount": 80,
+        "note": {
+          "en": "Admission test fee (€170 for Medicine), non-refundable.",
+          "ru": "Сбор за вступительный тест (€170 для медицины), не возвращается."
+        },
+        "source": "https://www.ufv.es/en/international-admission-from-high-school/",
+        "verified": "2026-12-02"
+      }
+    },
+    {
+      "id": "complutense-university-of-madrid",
+      "name": "Complutense University of Madrid",
+      "shortName": "UCM",
+      "city": {
+        "en": "Madrid",
+        "ru": "Мадрид"
+      },
+      "region": {
+        "en": "Community of Madrid",
+        "ru": "Мадридское сообщество"
+      },
+      "institutionKind": "public",
+      "type": {
+        "en": "Public university",
+        "ru": "Государственный университет"
+      },
+      "description": {
+        "en": "Official undergraduate degrees, mostly taught in Spanish, open to international students through the specific Early Admission procedure for applicants from foreign education systems living outside Spain.",
+        "ru": "Официальные программы бакалавриата, в основном на испанском, доступны иностранцам через специальную процедуру Early Admission для выпускников иностранных школ, живущих вне Испании."
+      },
+      "programme": {
+        "en": "Official undergraduate degrees, mostly taught in Spanish, open to international students through the specific Early Admission procedure for applicants from foreign education systems living outside Spain.",
+        "ru": "Официальные программы бакалавриата, в основном на испанском, доступны иностранцам через специальную процедуру Early Admission для выпускников иностранных школ, живущих вне Испании."
+      },
+      "fields": [
+        "social-sciences",
+        "economics",
+        "humanities"
+      ],
+      "links": {
+        "website": "https://www.ucm.es/english",
+        "admissions": "https://www.ucm.es/early-admission",
+        "international": "https://www.ucm.es/early-admission",
+        "portal": "https://www.ucm.es/early-admission",
+        "programs": null,
+        "cost": null
+      },
+      "documents": [
+        {
+          "en": "Application for a place and the signed declaration (Annex II).",
+          "ru": "Заявка на место и подписанная декларация (Приложение II)."
+        }
+      ],
+      "notes": [],
+      "platforms": [
+        "UCM Early Admission"
+      ],
+      "english": {
+        "ielts": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "Most degrees are taught in Spanish; the Spanish-language requirement was not read on the Early Admission page.",
+            "ru": "Большинство программ на испанском; требование к испанскому на странице Early Admission не прочитано."
+          }
+        },
+        "toefl": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "Most degrees are taught in Spanish; the Spanish-language requirement was not read on the Early Admission page.",
+            "ru": "Большинство программ на испанском; требование к испанскому на странице Early Admission не прочитано."
+          }
+        },
+        "waiver": null,
+        "note": {
+          "en": "Most degrees are taught in Spanish; the Spanish-language requirement was not read on the Early Admission page.",
+          "ru": "Большинство программ на испанском; требование к испанскому на странице Early Admission не прочитано."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": null,
+          "note": {
+            "en": "Places for the procedure are listed in Annex I of the yearly call.",
+            "ru": "Места по этой процедуре перечислены в Приложении I ежегодного положения."
+          }
+        },
+        "act": {
+          "policy": null,
+          "note": {
+            "en": "Places for the procedure are listed in Annex I of the yearly call.",
+            "ru": "Места по этой процедуре перечислены в Приложении I ежегодного положения."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "A qualification equivalent to the Spanish Bachillerato from a non-EU system, an EU or reciprocity system, or the IB/EB; the UCM International Foundation Program (or an equivalent one under agreement) also qualifies.",
+          "ru": "Документ, равный испанскому Bachillerato, из системы вне ЕС, ЕС или страны с соглашением, либо IB/EB; подходит и International Foundation Program UCM (или равноценный по соглашению)."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": null,
+        "status": "not-checked",
+        "breakdown": null,
+        "headline": null,
+        "items": [],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "Fees were not read.",
+          "ru": "Стоимость не прочитана."
+        },
+        "source": null,
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "International students: Early Admission",
+            "ru": "Иностранные студенты: Early Admission"
+          },
+          "url": "https://www.ucm.es/early-admission"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "2027-28 call; Spanish-language level; fees; which degrees have places.",
+          "ru": "Положение 2027-28; уровень испанского; стоимость; на какие программы есть места."
+        }
+      ],
+      "route": {
+        "id": "complutense-university-of-madrid-programme",
+        "label": {
+          "en": "Official undergraduate degrees, mostly taught in Spanish, open to international students through the specific Early Admission procedure for applicants from foreign education systems living outside Spain.",
+          "ru": "Официальные программы бакалавриата, в основном на испанском, доступны иностранцам через специальную процедуру Early Admission для выпускников иностранных школ, живущих вне Испании."
+        },
+        "language": "sp",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "social-sciences",
+          "economics",
+          "humanities"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "unknown",
+          "note": {
+            "en": "Most degrees are taught in Spanish; the Spanish-language requirement was not read on the Early Admission page.",
+            "ru": "Большинство программ на испанском; требование к испанскому на странице Early Admission не прочитано."
+          },
+          "waiver": null,
+          "ielts": {
+            "accepted": null,
+            "variant": "IELTS; variant not stated in this source",
+            "min": null,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": null,
+          "entryRequirements": {
+            "en": "A qualification equivalent to the Spanish Bachillerato from a non-EU system, an EU or reciprocity system, or the IB/EB; the UCM International Foundation Program (or an equivalent one under agreement) also qualifies.",
+            "ru": "Документ, равный испанскому Bachillerato, из системы вне ЕС, ЕС или страны с соглашением, либо IB/EB; подходит и International Foundation Program UCM (или равноценный по соглашению)."
+          },
+          "note": {
+            "en": "Places for the procedure are listed in Annex I of the yearly call.",
+            "ru": "Места по этой процедуре перечислены в Приложении I ежегодного положения."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "Application for a place and the signed declaration (Annex II).",
+            "ru": "Заявка на место и подписанная декларация (Приложение II)."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "International students: Early Admission",
+              "ru": "Иностранные студенты: Early Admission"
+            },
+            "url": "https://www.ucm.es/early-admission",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [
+        {
+          "name": {
+            "en": "Early Admission pre-registration (2026-27)",
+            "ru": "Предрегистрация Early Admission (2026-27)"
+          },
+          "kind": "admission",
+          "entryTerm": "Autumn",
+          "entryYear": "2026",
+          "dateISO": "2026-04-01",
+          "date": "1 April 2026",
+          "status": "previous-cycle",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": null,
+          "source": "https://www.ucm.es/early-admission",
+          "verified": "2026-12-02",
+          "note": {
+            "en": "The page still shows the 2026-27 call; the 2027-28 dates are not published there yet.",
+            "ru": "Страница всё ещё показывает положение 2026-27; даты 2027-28 там пока не опубликованы."
+          },
+          "quote": "Estudiantes Internacionales: Early Admission 2026-27 … Deadline for pre-registration: from 22 January to 1 April 2026."
+        }
+      ],
+      "languageOfInstruction": "Spanish",
+      "verified": "2026-12-02"
     }
   ]
 }

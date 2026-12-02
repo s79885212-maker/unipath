@@ -26,5 +26,21 @@
   {
     "en": "English or French",
     "ru": "Английский или французский"
+  },
+  {
+    "en": "English and Spanish",
+    "ru": "Английский и испанский"
+  },
+  {
+    "en": "Spanish and English",
+    "ru": "Испанский и английский"
+  },
+  {
+    "en": "English or bilingual",
+    "ru": "Английский или двуязычно"
+  },
+  {
+    "en": "Spanish",
+    "ru": "Испанский"
   }
 ]
