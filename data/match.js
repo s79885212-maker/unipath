@@ -494,6 +494,15 @@ Object.assign(window.UNIPATH.match.annualCost, {
     "source": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/",
     "verified": "2026-12-02"
   },
+  "essca-school-of-management": {
+    "min": 12500,
+    "max": 12500,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/tuition-fees-and-financing/",
+    "verified": "2026-12-02"
+  },
   "bocconi-university": {
     "min": 17700,
     "max": 17700,

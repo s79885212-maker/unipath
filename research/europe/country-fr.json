@@ -2580,6 +2580,2104 @@
         "source": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/",
         "verified": "2026-12-02"
       }
+    },
+    {
+      "id": "american-university-of-paris",
+      "name": "The American University of Paris",
+      "shortName": "AUP",
+      "city": {
+        "en": "Paris",
+        "ru": "Париж"
+      },
+      "region": {
+        "en": "Île-de-France",
+        "ru": "Иль-де-Франс"
+      },
+      "institutionKind": "private",
+      "type": {
+        "en": "Private university",
+        "ru": "Частный университет"
+      },
+      "description": {
+        "en": "Undergraduate degrees taught in English in Paris, with US-style admission in review rounds; SAT/ACT optional.",
+        "ru": "Бакалавриат на английском в Париже с приёмом по американской модели, по раундам рассмотрения; SAT/ACT по желанию."
+      },
+      "programme": {
+        "en": "Undergraduate degrees taught in English in Paris, with US-style admission in review rounds; SAT/ACT optional.",
+        "ru": "Бакалавриат на английском в Париже с приёмом по американской модели, по раундам рассмотрения; SAT/ACT по желанию."
+      },
+      "fields": [
+        "business",
+        "social-sciences",
+        "humanities"
+      ],
+      "links": {
+        "website": "https://www.aup.edu/",
+        "admissions": "https://www.aup.edu/admissions/undergraduate/apply",
+        "international": "https://www.aup.edu/admissions/undergraduate/apply",
+        "portal": "https://www.aup.edu/admissions/undergraduate/apply",
+        "programs": "https://www.aup.edu/",
+        "cost": "https://www.aup.edu/admissions/undergraduate/tuition-costs"
+      },
+      "documents": [
+        {
+          "en": "Online application (AUP portal or Common App).",
+          "ru": "Онлайн-заявка (портал AUP или Common App)."
+        },
+        {
+          "en": "Personal statement and supplemental essay in English.",
+          "ru": "Личное эссе и дополнительное эссе на английском."
+        },
+        {
+          "en": "Two letters of recommendation; activities list.",
+          "ru": "Два рекомендательных письма; список занятий."
+        },
+        {
+          "en": "Official transcripts of the past three years; English test.",
+          "ru": "Официальные оценки за три года; тест английского."
+        }
+      ],
+      "notes": [],
+      "platforms": [
+        "AUP Application Portal",
+        "Common App"
+      ],
+      "english": {
+        "ielts": {
+          "min": 6.5,
+          "recommended": null,
+          "note": {
+            "en": "Results no older than two years: IELTS Academic 6.5, TOEFL iBT 88 (or 4.5 for tests from 21 January 2026), Cambridge 176, TOEIC Listening and Reading 810 or Duolingo 120 with four sub-scores.",
+            "ru": "Результаты не старше двух лет: IELTS Academic 6,5, TOEFL iBT 88 (или 4,5 для тестов с 21 января 2026), Cambridge 176, TOEIC (чтение и аудирование) 810 или Duolingo 120 с четырьмя подбаллами."
+          }
+        },
+        "toefl": {
+          "min": 88,
+          "recommended": null,
+          "note": {
+            "en": "Results no older than two years: IELTS Academic 6.5, TOEFL iBT 88 (or 4.5 for tests from 21 January 2026), Cambridge 176, TOEIC Listening and Reading 810 or Duolingo 120 with four sub-scores.",
+            "ru": "Результаты не старше двух лет: IELTS Academic 6,5, TOEFL iBT 88 (или 4,5 для тестов с 21 января 2026), Cambridge 176, TOEIC (чтение и аудирование) 810 или Duolingo 120 с четырьмя подбаллами."
+          }
+        },
+        "waiver": {
+          "en": "Waived for applicants who meet the university’s listed criteria (for example native speakers or English-medium schooling).",
+          "ru": "Не требуется тем, кто подходит под критерии вуза (например, носителям языка или после школы на английском)."
+        },
+        "note": {
+          "en": "Results no older than two years: IELTS Academic 6.5, TOEFL iBT 88 (or 4.5 for tests from 21 January 2026), Cambridge 176, TOEIC Listening and Reading 810 or Duolingo 120 with four sub-scores.",
+          "ru": "Результаты не старше двух лет: IELTS Academic 6,5, TOEFL iBT 88 (или 4,5 для тестов с 21 января 2026), Cambridge 176, TOEIC (чтение и аудирование) 810 или Duolingo 120 с четырьмя подбаллами."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": "optional",
+          "note": {
+            "en": "SAT/ACT scores are optional.",
+            "ru": "SAT/ACT — по желанию."
+          }
+        },
+        "act": {
+          "policy": "optional",
+          "note": {
+            "en": "SAT/ACT scores are optional.",
+            "ru": "SAT/ACT — по желанию."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "Official transcripts of the past three years of schooling, in English or French or with a certified translation.",
+          "ru": "Официальные оценки за последние три года школы на английском или французском либо с заверенным переводом."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": "2026–2027",
+        "status": "previous-cycle",
+        "breakdown": {
+          "tuition": 38080,
+          "period": "year"
+        },
+        "headline": {
+          "en": "Fall 2026 – Spring 2027: tuition €38,080 a year (€19,040 a semester); with health fees and the one-time campus development fee, €40,470 for the year.",
+          "ru": "Осень 2026 – весна 2027: обучение €38 080 в год (€19 040 за семестр); с медицинскими сборами и разовым сбором на развитие кампуса — €40 470 за год."
+        },
+        "items": [
+          {
+            "label": {
+              "en": "Tuition 2026/27",
+              "ru": "Обучение 2026/27"
+            },
+            "amount": 38080,
+            "group": "tuition"
+          }
+        ],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "2027–2028 fees are not published yet. Housing and living costs are separate.",
+          "ru": "Суммы 2027–2028 пока не опубликованы. Жильё и проживание отдельно."
+        },
+        "source": "https://www.aup.edu/admissions/undergraduate/tuition-costs",
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "How to apply: rounds and requirements",
+            "ru": "Как подать: раунды и требования"
+          },
+          "url": "https://www.aup.edu/admissions/undergraduate/apply"
+        },
+        {
+          "label": {
+            "en": "Tuition and costs",
+            "ru": "Стоимость"
+          },
+          "url": "https://www.aup.edu/admissions/undergraduate/tuition-costs"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "2027–2028 tuition; how the degree is recognised in France.",
+          "ru": "Стоимость 2027–2028; как диплом признаётся во Франции."
+        }
+      ],
+      "route": {
+        "id": "american-university-of-paris-programme",
+        "label": {
+          "en": "Undergraduate degrees taught in English in Paris, with US-style admission in review rounds; SAT/ACT optional.",
+          "ru": "Бакалавриат на английском в Париже с приёмом по американской модели, по раундам рассмотрения; SAT/ACT по желанию."
+        },
+        "language": "en",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "business",
+          "social-sciences",
+          "humanities"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "required-unless-exempt",
+          "note": {
+            "en": "Results no older than two years: IELTS Academic 6.5, TOEFL iBT 88 (or 4.5 for tests from 21 January 2026), Cambridge 176, TOEIC Listening and Reading 810 or Duolingo 120 with four sub-scores.",
+            "ru": "Результаты не старше двух лет: IELTS Academic 6,5, TOEFL iBT 88 (или 4,5 для тестов с 21 января 2026), Cambridge 176, TOEIC (чтение и аудирование) 810 или Duolingo 120 с четырьмя подбаллами."
+          },
+          "waiver": {
+            "en": "Waived for applicants who meet the university’s listed criteria (for example native speakers or English-medium schooling).",
+            "ru": "Не требуется тем, кто подходит под критерии вуза (например, носителям языка или после школы на английском)."
+          },
+          "ielts": {
+            "accepted": true,
+            "variant": "IELTS Academic",
+            "min": 6.5,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": "optional",
+          "entryRequirements": {
+            "en": "Official transcripts of the past three years of schooling, in English or French or with a certified translation.",
+            "ru": "Официальные оценки за последние три года школы на английском или французском либо с заверенным переводом."
+          },
+          "note": {
+            "en": "SAT/ACT scores are optional.",
+            "ru": "SAT/ACT — по желанию."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "Online application (AUP portal or Common App).",
+            "ru": "Онлайн-заявка (портал AUP или Common App)."
+          },
+          {
+            "en": "Personal statement and supplemental essay in English.",
+            "ru": "Личное эссе и дополнительное эссе на английском."
+          },
+          {
+            "en": "Two letters of recommendation; activities list.",
+            "ru": "Два рекомендательных письма; список занятий."
+          },
+          {
+            "en": "Official transcripts of the past three years; English test.",
+            "ru": "Официальные оценки за три года; тест английского."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "How to apply: rounds and requirements",
+              "ru": "Как подать: раунды и требования"
+            },
+            "url": "https://www.aup.edu/admissions/undergraduate/apply",
+            "verified": "2026-12-02"
+          },
+          {
+            "label": {
+              "en": "Tuition and costs",
+              "ru": "Стоимость"
+            },
+            "url": "https://www.aup.edu/admissions/undergraduate/tuition-costs",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [
+        {
+          "name": {
+            "en": "Early Action",
+            "ru": "Early Action (ранняя подача)"
+          },
+          "kind": "EA",
+          "entryTerm": null,
+          "entryYear": null,
+          "dateISO": null,
+          "date": "15 November",
+          "status": "annual-rule",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": null,
+          "source": "https://www.aup.edu/admissions/undergraduate/apply",
+          "verified": "2026-12-02",
+          "note": {
+            "en": "The official page states a recurring date without establishing the entry cycle. No year or time zone has been inferred from the date of this review.",
+            "ru": "Официальная страница указывает ежегодный срок, но не устанавливает набор. Год и часовой пояс не выведены из даты просмотра."
+          },
+          "cycleEvidence": {
+            "basis": "annual-rule",
+            "entryTerm": null,
+            "entryYear": null,
+            "source": "https://www.aup.edu/admissions/undergraduate/apply",
+            "verified": "2026-12-02",
+            "quote": "Application deadlines … Fall Admission Review Rounds Application round deadline Early Action Admission by 15 November"
+          }
+        },
+        {
+          "name": {
+            "en": "Priority admission",
+            "ru": "Приоритетный приём"
+          },
+          "kind": "priority",
+          "entryTerm": null,
+          "entryYear": null,
+          "dateISO": null,
+          "date": "1 February",
+          "status": "annual-rule",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": {
+            "en": "The university strongly encourages applying by this date.",
+            "ru": "Вуз настоятельно советует подать заявку к этой дате."
+          },
+          "source": "https://www.aup.edu/admissions/undergraduate/apply",
+          "verified": "2026-12-02",
+          "note": {
+            "en": "The official page states a recurring date without establishing the entry cycle. No year or time zone has been inferred from the date of this review.",
+            "ru": "Официальная страница указывает ежегодный срок, но не устанавливает набор. Год и часовой пояс не выведены из даты просмотра."
+          },
+          "cycleEvidence": {
+            "basis": "annual-rule",
+            "entryTerm": null,
+            "entryYear": null,
+            "source": "https://www.aup.edu/admissions/undergraduate/apply",
+            "verified": "2026-12-02",
+            "quote": "Application deadlines … Fall Admission Review Rounds Application round deadline Priority Admission by 1 February"
+          }
+        },
+        {
+          "name": {
+            "en": "Regular admission",
+            "ru": "Основной приём"
+          },
+          "kind": "RD",
+          "entryTerm": null,
+          "entryYear": null,
+          "dateISO": null,
+          "date": "15 March",
+          "status": "annual-rule",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": {
+            "en": "After 1 April applications are reviewed as late or international admission.",
+            "ru": "После 1 апреля заявки рассматриваются как поздние или международные."
+          },
+          "source": "https://www.aup.edu/admissions/undergraduate/apply",
+          "verified": "2026-12-02",
+          "note": {
+            "en": "The official page states a recurring date without establishing the entry cycle. No year or time zone has been inferred from the date of this review.",
+            "ru": "Официальная страница указывает ежегодный срок, но не устанавливает набор. Год и часовой пояс не выведены из даты просмотра."
+          },
+          "cycleEvidence": {
+            "basis": "annual-rule",
+            "entryTerm": null,
+            "entryYear": null,
+            "source": "https://www.aup.edu/admissions/undergraduate/apply",
+            "verified": "2026-12-02",
+            "quote": "Application deadlines … Fall Admission Review Rounds Application round deadline Regular Admission by 15 March"
+          }
+        }
+      ],
+      "languageOfInstruction": "English",
+      "verified": "2026-12-02",
+      "fee": {
+        "amount": 50,
+        "note": {
+          "en": "€50 on the AUP portal ($50 via the Common App), non-refundable.",
+          "ru": "€50 на портале AUP ($50 через Common App), не возвращается."
+        },
+        "source": "https://www.aup.edu/admissions/undergraduate/apply",
+        "verified": "2026-12-02"
+      }
+    },
+    {
+      "id": "neoma-business-school",
+      "name": "NEOMA Business School",
+      "shortName": "NEOMA",
+      "city": {
+        "en": "Reims",
+        "ru": "Реймс"
+      },
+      "region": {
+        "en": "Grand Est",
+        "ru": "Гранд-Эст"
+      },
+      "institutionKind": "private",
+      "type": {
+        "en": "Private business school",
+        "ru": "Частная бизнес-школа"
+      },
+      "description": {
+        "en": "Global BBA — a four-year bachelor in management taught in English or French; years 1–2 at the Reims, Rouen or Paris campus, next intake September 2027.",
+        "ru": "Global BBA — четырёхлетний бакалавриат по менеджменту на английском или французском; 1–2-й годы в кампусах Реймса, Руана или Парижа, ближайший набор — сентябрь 2027."
+      },
+      "programme": {
+        "en": "Global BBA — a four-year bachelor in management taught in English or French; years 1–2 at the Reims, Rouen or Paris campus, next intake September 2027.",
+        "ru": "Global BBA — четырёхлетний бакалавриат по менеджменту на английском или французском; 1–2-й годы в кампусах Реймса, Руана или Парижа, ближайший набор — сентябрь 2027."
+      },
+      "fields": [
+        "business"
+      ],
+      "links": {
+        "website": "https://neoma-bs.com/",
+        "admissions": "https://neoma-bs.com/programmes/global-bba",
+        "international": "https://neoma-bs.com/programmes/global-bba",
+        "portal": "https://neoma-bs.com/programmes/global-bba",
+        "programs": "https://neoma-bs.com/programmes/global-bba",
+        "cost": "https://neoma-bs.com/programmes/global-bba"
+      },
+      "documents": [
+        {
+          "en": "Scanned documents in English or French.",
+          "ru": "Сканы документов на английском или французском."
+        },
+        {
+          "en": "English test result.",
+          "ru": "Результат теста английского."
+        }
+      ],
+      "notes": [],
+      "platforms": [
+        "NEOMA online application"
+      ],
+      "english": {
+        "ielts": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "English track: a TOEIC 4-skills, TOEFL iBT, IELTS, Cambridge or Duolingo result. Minimum scores were not stated on the programme page.",
+            "ru": "Английский трек: результат TOEIC (4 навыка), TOEFL iBT, IELTS, Cambridge или Duolingo. Минимальные баллы на странице программы не указаны."
+          }
+        },
+        "toefl": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "English track: a TOEIC 4-skills, TOEFL iBT, IELTS, Cambridge or Duolingo result. Minimum scores were not stated on the programme page.",
+            "ru": "Английский трек: результат TOEIC (4 навыка), TOEFL iBT, IELTS, Cambridge или Duolingo. Минимальные баллы на странице программы не указаны."
+          }
+        },
+        "waiver": null,
+        "note": {
+          "en": "English track: a TOEIC 4-skills, TOEFL iBT, IELTS, Cambridge or Duolingo result. Minimum scores were not stated on the programme page.",
+          "ru": "Английский трек: результат TOEIC (4 навыка), TOEFL iBT, IELTS, Cambridge или Duolingo. Минимальные баллы на странице программы не указаны."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": null,
+          "note": {
+            "en": "Online application with scanned documents in English or French, then a deferred interview; the decision comes two weeks after the interview.",
+            "ru": "Онлайн-заявка со сканами на английском или французском, затем отложенное собеседование; решение через две недели после него."
+          }
+        },
+        "act": {
+          "policy": null,
+          "note": {
+            "en": "Online application with scanned documents in English or French, then a deferred interview; the decision comes two weeks after the interview.",
+            "ru": "Онлайн-заявка со сканами на английском или французском, затем отложенное собеседование; решение через две недели после него."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "An international high-school diploma equivalent to the French baccalauréat.",
+          "ru": "Иностранный школьный диплом, равный французскому бакалавриату."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": null,
+        "status": "confirmed",
+        "breakdown": {
+          "tuition": 14000,
+          "period": "year"
+        },
+        "headline": {
+          "en": "Tuition €14,000 a year plus an administrative fee of €500 a year, shown on the programme page with the September 2027 intake.",
+          "ru": "Обучение €14 000 в год плюс административный сбор €500 в год — на странице программы рядом с набором сентября 2027."
+        },
+        "items": [
+          {
+            "label": {
+              "en": "Tuition per year",
+              "ru": "Обучение в год"
+            },
+            "amount": 14000,
+            "group": "tuition"
+          }
+        ],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "The page does not label the amount with an academic year. Living costs are separate.",
+          "ru": "Страница не указывает учебный год у этой суммы. Проживание отдельно."
+        },
+        "source": "https://neoma-bs.com/programmes/global-bba",
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "Global BBA: programme, admission and fees",
+            "ru": "Global BBA: программа, приём и оплата"
+          },
+          "url": "https://neoma-bs.com/programmes/global-bba"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "Minimum English scores; the year of the tuition figure.",
+          "ru": "Минимальные баллы английского; год суммы оплаты."
+        }
+      ],
+      "route": {
+        "id": "neoma-business-school-programme",
+        "label": {
+          "en": "Global BBA — a four-year bachelor in management taught in English or French; years 1–2 at the Reims, Rouen or Paris campus, next intake September 2027.",
+          "ru": "Global BBA — четырёхлетний бакалавриат по менеджменту на английском или французском; 1–2-й годы в кампусах Реймса, Руана или Парижа, ближайший набор — сентябрь 2027."
+        },
+        "language": "en",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "business"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "required",
+          "note": {
+            "en": "English track: a TOEIC 4-skills, TOEFL iBT, IELTS, Cambridge or Duolingo result. Minimum scores were not stated on the programme page.",
+            "ru": "Английский трек: результат TOEIC (4 навыка), TOEFL iBT, IELTS, Cambridge или Duolingo. Минимальные баллы на странице программы не указаны."
+          },
+          "waiver": null,
+          "ielts": {
+            "accepted": null,
+            "variant": "IELTS; variant not stated in this source",
+            "min": null,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": null,
+          "entryRequirements": {
+            "en": "An international high-school diploma equivalent to the French baccalauréat.",
+            "ru": "Иностранный школьный диплом, равный французскому бакалавриату."
+          },
+          "note": {
+            "en": "Online application with scanned documents in English or French, then a deferred interview; the decision comes two weeks after the interview.",
+            "ru": "Онлайн-заявка со сканами на английском или французском, затем отложенное собеседование; решение через две недели после него."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "Scanned documents in English or French.",
+            "ru": "Сканы документов на английском или французском."
+          },
+          {
+            "en": "English test result.",
+            "ru": "Результат теста английского."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Global BBA: programme, admission and fees",
+              "ru": "Global BBA: программа, приём и оплата"
+            },
+            "url": "https://neoma-bs.com/programmes/global-bba",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [
+        {
+          "name": {
+            "en": "Final application deadline",
+            "ru": "Последний срок подачи"
+          },
+          "kind": "admission",
+          "entryTerm": null,
+          "entryYear": null,
+          "dateISO": null,
+          "date": {
+            "en": "End of June",
+            "ru": "Конец июня"
+          },
+          "status": "annual-rule",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": {
+            "en": "Rolling admission from September; places are limited, so applying early is advised.",
+            "ru": "Приём по мере поступления с сентября; мест мало, лучше подавать раньше."
+          },
+          "source": "https://neoma-bs.com/programmes/global-bba",
+          "verified": "2026-12-02",
+          "note": {
+            "en": "The official page states a recurring date without establishing the entry cycle. No year or time zone has been inferred from the date of this review.",
+            "ru": "Официальная страница указывает ежегодный срок, но не устанавливает набор. Год и часовой пояс не выведены из даты просмотра."
+          },
+          "cycleEvidence": {
+            "basis": "annual-rule",
+            "entryTerm": null,
+            "entryYear": null,
+            "source": "https://neoma-bs.com/programmes/global-bba",
+            "verified": "2026-12-02",
+            "quote": "Applications are accepted on a rolling basis, from September with a final deadline for submissions at the end of June."
+          }
+        }
+      ],
+      "languageOfInstruction": "English or French",
+      "verified": "2026-12-02",
+      "fee": {
+        "amount": 80,
+        "note": {
+          "en": "Application fee.",
+          "ru": "Сбор за заявку."
+        },
+        "source": "https://neoma-bs.com/programmes/global-bba",
+        "verified": "2026-12-02"
+      }
+    },
+    {
+      "id": "kedge-business-school",
+      "name": "KEDGE Business School",
+      "shortName": "KEDGE",
+      "city": {
+        "en": "Marseille",
+        "ru": "Марсель"
+      },
+      "region": {
+        "en": "Provence-Alpes-Côte d’Azur",
+        "ru": "Прованс — Альпы — Лазурный Берег"
+      },
+      "institutionKind": "private",
+      "type": {
+        "en": "Private business school",
+        "ru": "Частная бизнес-школа"
+      },
+      "description": {
+        "en": "International BBA — a four-year bachelor in management taught in French and English at the Marseille and Paris campuses, September intake, about 100 first-year places admitted on record.",
+        "ru": "International BBA — четырёхлетний бакалавриат по менеджменту на французском и английском в кампусах Марселя и Парижа, набор в сентябре, около 100 мест на первый курс по документам."
+      },
+      "programme": {
+        "en": "International BBA — a four-year bachelor in management taught in French and English at the Marseille and Paris campuses, September intake, about 100 first-year places admitted on record.",
+        "ru": "International BBA — четырёхлетний бакалавриат по менеджменту на французском и английском в кампусах Марселя и Парижа, набор в сентябре, около 100 мест на первый курс по документам."
+      },
+      "fields": [
+        "business"
+      ],
+      "links": {
+        "website": "https://student.kedge.edu/",
+        "admissions": "https://student.kedge.edu/programmes/international-bba/admission-and-funding",
+        "international": "https://student.kedge.edu/programmes/international-bba/admission-and-funding",
+        "portal": "https://join.kedge.edu/",
+        "programs": "https://student.kedge.edu/programmes/international-bba/admission-and-funding",
+        "cost": "https://student.kedge.edu/programmes/international-bba/admission-and-funding"
+      },
+      "documents": [
+        {
+          "en": "Transcripts of the last two years of high school.",
+          "ru": "Оценки за последние два года школы."
+        },
+        {
+          "en": "English test result.",
+          "ru": "Результат теста английского."
+        }
+      ],
+      "notes": [],
+      "platforms": [
+        "join.kedge.edu"
+      ],
+      "english": {
+        "ielts": {
+          "min": 5.5,
+          "recommended": null,
+          "note": {
+            "en": "First-year entry: IELTS 5.5, Duolingo 95 or PTE 36. To complete the programme and graduate, IELTS 6.5, TOEFL iBT 79 or TOEIC 785 is required.",
+            "ru": "Поступление на первый курс: IELTS 5,5, Duolingo 95 или PTE 36. Для окончания программы и диплома нужен IELTS 6,5, TOEFL iBT 79 или TOEIC 785."
+          }
+        },
+        "toefl": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "First-year entry: IELTS 5.5, Duolingo 95 or PTE 36. To complete the programme and graduate, IELTS 6.5, TOEFL iBT 79 or TOEIC 785 is required.",
+            "ru": "Поступление на первый курс: IELTS 5,5, Duolingo 95 или PTE 36. Для окончания программы и диплома нужен IELTS 6,5, TOEFL iBT 79 или TOEIC 785."
+          }
+        },
+        "waiver": null,
+        "note": {
+          "en": "First-year entry: IELTS 5.5, Duolingo 95 or PTE 36. To complete the programme and graduate, IELTS 6.5, TOEFL iBT 79 or TOEIC 785 is required.",
+          "ru": "Поступление на первый курс: IELTS 5,5, Duolingo 95 или PTE 36. Для окончания программы и диплома нужен IELTS 6,5, TOEFL iBT 79 или TOEIC 785."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": null,
+          "note": {
+            "en": "Admission on record, then an online interview with four motivational questions answered in English beforehand.",
+            "ru": "Приём по документам, затем онлайн-собеседование; до него — четыре мотивационных вопроса, ответы на английском."
+          }
+        },
+        "act": {
+          "policy": null,
+          "note": {
+            "en": "Admission on record, then an online interview with four motivational questions answered in English beforehand.",
+            "ru": "Приём по документам, затем онлайн-собеседование; до него — четыре мотивационных вопроса, ответы на английском."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "Academic records with official equivalence to the French baccalauréat; transcripts of the last two years of high school.",
+          "ru": "Документы об образовании с официальной равноценностью французскому бакалавриату; оценки за последние два года школы."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": null,
+        "status": "confirmed",
+        "breakdown": {
+          "tuition": 12500,
+          "period": "year"
+        },
+        "headline": {
+          "en": "Four-year programme: €12,500 a year.",
+          "ru": "Четырёхлетняя программа: €12 500 в год."
+        },
+        "items": [
+          {
+            "label": {
+              "en": "Tuition per year",
+              "ru": "Обучение в год"
+            },
+            "amount": 12500,
+            "group": "tuition"
+          }
+        ],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "The page does not name the academic year of this amount. Living costs are separate.",
+          "ru": "Страница не указывает учебный год этой суммы. Проживание отдельно."
+        },
+        "source": "https://student.kedge.edu/programmes/international-bba/admission-and-funding",
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "International BBA: admission and funding",
+            "ru": "International BBA: приём и финансирование"
+          },
+          "url": "https://student.kedge.edu/programmes/international-bba/admission-and-funding"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "Which share of courses is taught in English; the year of the tuition figure.",
+          "ru": "Какая часть курсов на английском; год суммы оплаты."
+        }
+      ],
+      "route": {
+        "id": "kedge-business-school-programme",
+        "label": {
+          "en": "International BBA — a four-year bachelor in management taught in French and English at the Marseille and Paris campuses, September intake, about 100 first-year places admitted on record.",
+          "ru": "International BBA — четырёхлетний бакалавриат по менеджменту на французском и английском в кампусах Марселя и Парижа, набор в сентябре, около 100 мест на первый курс по документам."
+        },
+        "language": "en",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "business"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "required",
+          "note": {
+            "en": "First-year entry: IELTS 5.5, Duolingo 95 or PTE 36. To complete the programme and graduate, IELTS 6.5, TOEFL iBT 79 or TOEIC 785 is required.",
+            "ru": "Поступление на первый курс: IELTS 5,5, Duolingo 95 или PTE 36. Для окончания программы и диплома нужен IELTS 6,5, TOEFL iBT 79 или TOEIC 785."
+          },
+          "waiver": null,
+          "ielts": {
+            "accepted": true,
+            "variant": "IELTS; variant not stated in this source",
+            "min": 5.5,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": null,
+          "entryRequirements": {
+            "en": "Academic records with official equivalence to the French baccalauréat; transcripts of the last two years of high school.",
+            "ru": "Документы об образовании с официальной равноценностью французскому бакалавриату; оценки за последние два года школы."
+          },
+          "note": {
+            "en": "Admission on record, then an online interview with four motivational questions answered in English beforehand.",
+            "ru": "Приём по документам, затем онлайн-собеседование; до него — четыре мотивационных вопроса, ответы на английском."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "Transcripts of the last two years of high school.",
+            "ru": "Оценки за последние два года школы."
+          },
+          {
+            "en": "English test result.",
+            "ru": "Результат теста английского."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "International BBA: admission and funding",
+              "ru": "International BBA: приём и финансирование"
+            },
+            "url": "https://student.kedge.edu/programmes/international-bba/admission-and-funding",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [
+        {
+          "name": {
+            "en": "Rolling admission",
+            "ru": "Приём по мере поступления"
+          },
+          "kind": "rolling",
+          "entryTerm": null,
+          "entryYear": null,
+          "dateISO": null,
+          "date": {
+            "en": "No fixed application deadline",
+            "ru": "Нет фиксированного срока подачи"
+          },
+          "status": "annual-rule",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": null,
+          "source": "https://student.kedge.edu/programmes/international-bba/admission-and-funding",
+          "verified": "2026-12-02",
+          "note": {
+            "en": "No dated deadline is published on the programme page.",
+            "ru": "На странице программы срок с датой не опубликован."
+          },
+          "cycleEvidence": {
+            "basis": "annual-rule",
+            "entryTerm": null,
+            "entryYear": null,
+            "source": "https://student.kedge.edu/programmes/international-bba/admission-and-funding",
+            "verified": "2026-12-02",
+            "quote": "HOW DO I APPLY? Apply online at join.kedge.edu APPLICATIONS ACCEPTED THROUGHOUT THE YEAR"
+          }
+        }
+      ],
+      "languageOfInstruction": "English and French",
+      "verified": "2026-12-02",
+      "fee": {
+        "amount": 120,
+        "note": {
+          "en": "Non-refundable, paid by card when the application is submitted.",
+          "ru": "Не возвращается, оплачивается картой при подаче заявки."
+        },
+        "source": "https://student.kedge.edu/programmes/international-bba/admission-and-funding",
+        "verified": "2026-12-02"
+      }
+    },
+    {
+      "id": "audencia",
+      "name": "Audencia",
+      "shortName": "Audencia",
+      "city": {
+        "en": "Nantes",
+        "ru": "Нант"
+      },
+      "region": {
+        "en": "Pays de la Loire",
+        "ru": "Земли Луары"
+      },
+      "institutionKind": "private",
+      "type": {
+        "en": "Private business school",
+        "ru": "Частная бизнес-школа"
+      },
+      "description": {
+        "en": "Bachelor in Management — a three-year programme in English or French on the Nantes, Paris or Vendée campus, intake 1 September 2027.",
+        "ru": "Bachelor in Management — трёхлетняя программа на английском или французском в кампусах Нанта, Парижа или Вандеи, начало 1 сентября 2027."
+      },
+      "programme": {
+        "en": "Bachelor in Management — a three-year programme in English or French on the Nantes, Paris or Vendée campus, intake 1 September 2027.",
+        "ru": "Bachelor in Management — трёхлетняя программа на английском или французском в кампусах Нанта, Парижа или Вандеи, начало 1 сентября 2027."
+      },
+      "fields": [
+        "business"
+      ],
+      "links": {
+        "website": "https://www.audencia.com/en",
+        "admissions": "https://www.audencia.com/en/our-programs/bachelor-in-management/admission",
+        "international": "https://www.audencia.com/en/our-programs/bachelor-in-management/admission",
+        "portal": "https://www.audencia.com/en/our-programs/bachelor-in-management/admission",
+        "programs": "https://www.audencia.com/en/our-programs/bachelor-in-management/admission",
+        "cost": "https://www.audencia.com/en/our-programs/bachelor-in-management/admission"
+      },
+      "documents": [
+        {
+          "en": "Online application.",
+          "ru": "Онлайн-заявка."
+        },
+        {
+          "en": "English proof.",
+          "ru": "Подтверждение английского."
+        }
+      ],
+      "notes": [],
+      "platforms": [
+        "Audencia online application"
+      ],
+      "english": {
+        "ielts": {
+          "min": 5.5,
+          "recommended": null,
+          "note": {
+            "en": "English track: TOEFL iBT 60, TOEIC 600, IELTS 5.5 or a Cambridge qualification at B2.",
+            "ru": "Английский трек: TOEFL iBT 60, TOEIC 600, IELTS 5,5 или Cambridge уровня B2."
+          }
+        },
+        "toefl": {
+          "min": 60,
+          "recommended": null,
+          "note": {
+            "en": "English track: TOEFL iBT 60, TOEIC 600, IELTS 5.5 or a Cambridge qualification at B2.",
+            "ru": "Английский трек: TOEFL iBT 60, TOEIC 600, IELTS 5,5 или Cambridge уровня B2."
+          }
+        },
+        "waiver": {
+          "en": "Secondary education taught in English.",
+          "ru": "Школьное образование на английском."
+        },
+        "note": {
+          "en": "English track: TOEFL iBT 60, TOEIC 600, IELTS 5.5 or a Cambridge qualification at B2.",
+          "ru": "Английский трек: TOEFL iBT 60, TOEIC 600, IELTS 5,5 или Cambridge уровня B2."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": null,
+          "note": {
+            "en": "Online application, then an interview by video-conference for selected applicants.",
+            "ru": "Онлайн-заявка, затем собеседование по видеосвязи для отобранных."
+          }
+        },
+        "act": {
+          "policy": null,
+          "note": {
+            "en": "Online application, then an interview by video-conference for selected applicants.",
+            "ru": "Онлайн-заявка, затем собеседование по видеосвязи для отобранных."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "Secondary-school qualification; documents as listed in the application.",
+          "ru": "Школьный документ; документы — по списку в заявке."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": null,
+        "status": "confirmed",
+        "breakdown": {
+          "tuition": 11250,
+          "period": "year"
+        },
+        "headline": {
+          "en": "International school fees: €11,250 a year, plus mandatory service fees of €500 a year.",
+          "ru": "Плата для иностранцев: €11 250 в год плюс обязательный сервисный сбор €500 в год."
+        },
+        "items": [
+          {
+            "label": {
+              "en": "International school fees per year",
+              "ru": "Плата для иностранцев в год"
+            },
+            "amount": 11250,
+            "group": "tuition"
+          }
+        ],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "The page does not name the academic year. Living costs are separate.",
+          "ru": "Страница не указывает учебный год. Проживание отдельно."
+        },
+        "source": "https://www.audencia.com/en/our-programs/bachelor-in-management/admission",
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "Bachelor in Management: admission and fees",
+            "ru": "Bachelor in Management: приём и оплата"
+          },
+          "url": "https://www.audencia.com/en/our-programs/bachelor-in-management/admission"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "The year of the fee; scholarship amounts.",
+          "ru": "Год суммы оплаты; размер стипендий."
+        }
+      ],
+      "route": {
+        "id": "audencia-programme",
+        "label": {
+          "en": "Bachelor in Management — a three-year programme in English or French on the Nantes, Paris or Vendée campus, intake 1 September 2027.",
+          "ru": "Bachelor in Management — трёхлетняя программа на английском или французском в кампусах Нанта, Парижа или Вандеи, начало 1 сентября 2027."
+        },
+        "language": "en",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "business"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "required-unless-exempt",
+          "note": {
+            "en": "English track: TOEFL iBT 60, TOEIC 600, IELTS 5.5 or a Cambridge qualification at B2.",
+            "ru": "Английский трек: TOEFL iBT 60, TOEIC 600, IELTS 5,5 или Cambridge уровня B2."
+          },
+          "waiver": {
+            "en": "Secondary education taught in English.",
+            "ru": "Школьное образование на английском."
+          },
+          "ielts": {
+            "accepted": true,
+            "variant": "IELTS; variant not stated in this source",
+            "min": 5.5,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": null,
+          "entryRequirements": {
+            "en": "Secondary-school qualification; documents as listed in the application.",
+            "ru": "Школьный документ; документы — по списку в заявке."
+          },
+          "note": {
+            "en": "Online application, then an interview by video-conference for selected applicants.",
+            "ru": "Онлайн-заявка, затем собеседование по видеосвязи для отобранных."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "Online application.",
+            "ru": "Онлайн-заявка."
+          },
+          {
+            "en": "English proof.",
+            "ru": "Подтверждение английского."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Bachelor in Management: admission and fees",
+              "ru": "Bachelor in Management: приём и оплата"
+            },
+            "url": "https://www.audencia.com/en/our-programs/bachelor-in-management/admission",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [
+        {
+          "name": {
+            "en": "Early application (scholarship eligibility)",
+            "ru": "Ранняя подача (шанс на стипендию)"
+          },
+          "kind": "priority",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "dateISO": "2027-01-31",
+          "date": "31 January 2027",
+          "status": "confirmed",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": {
+            "en": "Admissions stay open until June 2027 but may close earlier if the class fills.",
+            "ru": "Приём открыт до июня 2027, но может закрыться раньше, если мест не останется."
+          },
+          "source": "https://www.audencia.com/en/our-programs/bachelor-in-management/admission",
+          "verified": "2026-12-02",
+          "note": null,
+          "cycleEvidence": {
+            "basis": "explicit-date",
+            "entryTerm": "Autumn",
+            "entryYear": "2027",
+            "source": "https://www.audencia.com/en/our-programs/bachelor-in-management/admission",
+            "verified": "2026-12-02",
+            "quote": "Applicants are kindly encouraged to consider submitting their applications before the Early Application deadline on January 31st 2027"
+          }
+        }
+      ],
+      "languageOfInstruction": "English or French",
+      "verified": "2026-12-02",
+      "fee": {
+        "amount": 100,
+        "note": {
+          "en": "Application fee paid by card.",
+          "ru": "Сбор за заявку, оплата картой."
+        },
+        "source": "https://www.audencia.com/en/our-programs/bachelor-in-management/admission",
+        "verified": "2026-12-02"
+      }
+    },
+    {
+      "id": "rennes-school-of-business",
+      "name": "Rennes School of Business",
+      "shortName": "RSB",
+      "city": {
+        "en": "Rennes",
+        "ru": "Ренн"
+      },
+      "region": {
+        "en": "Brittany",
+        "ru": "Бретань"
+      },
+      "institutionKind": "private",
+      "type": {
+        "en": "Private business school",
+        "ru": "Частная бизнес-школа"
+      },
+      "description": {
+        "en": "Bachelor in Management — 100% English track, three years, on the Rennes or Paris campus; all courses in English from the first year.",
+        "ru": "Bachelor in Management — трек полностью на английском, три года, кампус в Ренне или Париже; все предметы на английском с первого курса."
+      },
+      "programme": {
+        "en": "Bachelor in Management — 100% English track, three years, on the Rennes or Paris campus; all courses in English from the first year.",
+        "ru": "Bachelor in Management — трек полностью на английском, три года, кампус в Ренне или Париже; все предметы на английском с первого курса."
+      },
+      "fields": [
+        "business"
+      ],
+      "links": {
+        "website": "https://www.rennes-sb.com/",
+        "admissions": "https://www.rennes-sb.com/programmes/bachelors/bachelor-in-management-in-english/",
+        "international": "https://www.rennes-sb.com/programmes/bachelors/bachelor-in-management-in-english/",
+        "portal": "https://www.rennes-sb.com/programmes/bachelors/bachelor-in-management-in-english/",
+        "programs": "https://www.rennes-sb.com/programmes/bachelors/bachelor-in-management-in-english/",
+        "cost": "https://www.rennes-sb.com/fees-and-scholarships/"
+      },
+      "documents": [
+        {
+          "en": "Online application form.",
+          "ru": "Онлайн-заявка."
+        },
+        {
+          "en": "English proof as listed.",
+          "ru": "Подтверждение английского из списка."
+        }
+      ],
+      "notes": [],
+      "platforms": [
+        "RSB application platform"
+      ],
+      "english": {
+        "ielts": {
+          "min": 6,
+          "recommended": null,
+          "note": {
+            "en": "One of: TOEFL above 80, TOEIC above 750, IELTS above 6.0, the school’s free placement test (after acceptance), at least two years of studies in English, or IELTS 5.5 plus the school’s online intensive English course.",
+            "ru": "Одно из: TOEFL выше 80, TOEIC выше 750, IELTS выше 6,0, бесплатный тест школы (после зачисления), не менее двух лет учёбы на английском или IELTS 5,5 плюс онлайн-курс английского школы."
+          }
+        },
+        "toefl": {
+          "min": 80,
+          "recommended": null,
+          "note": {
+            "en": "One of: TOEFL above 80, TOEIC above 750, IELTS above 6.0, the school’s free placement test (after acceptance), at least two years of studies in English, or IELTS 5.5 plus the school’s online intensive English course.",
+            "ru": "Одно из: TOEFL выше 80, TOEIC выше 750, IELTS выше 6,0, бесплатный тест школы (после зачисления), не менее двух лет учёбы на английском или IELTS 5,5 плюс онлайн-курс английского школы."
+          }
+        },
+        "waiver": null,
+        "note": {
+          "en": "One of: TOEFL above 80, TOEIC above 750, IELTS above 6.0, the school’s free placement test (after acceptance), at least two years of studies in English, or IELTS 5.5 plus the school’s online intensive English course.",
+          "ru": "Одно из: TOEFL выше 80, TOEIC выше 750, IELTS выше 6,0, бесплатный тест школы (после зачисления), не менее двух лет учёбы на английском или IELTS 5,5 плюс онлайн-курс английского школы."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": null,
+          "note": {
+            "en": "International applicants: online application form, an English test depending on the profile, and an online interview.",
+            "ru": "Иностранцы: онлайн-заявка, тест английского в зависимости от профиля и онлайн-собеседование."
+          }
+        },
+        "act": {
+          "policy": null,
+          "note": {
+            "en": "International applicants: online application form, an English test depending on the profile, and an online interview.",
+            "ru": "Иностранцы: онлайн-заявка, тест английского в зависимости от профиля и онлайн-собеседование."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "An international secondary qualification; French baccalauréat holders use Parcoursup instead.",
+          "ru": "Иностранный школьный документ; обладатели французского бакалавриата поступают через Parcoursup."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": null,
+        "status": "confirmed",
+        "breakdown": {
+          "tuition": 11700,
+          "period": "year"
+        },
+        "headline": {
+          "en": "Bachelor in Management, non-EU students: €11,700 a year in years 1, 2 and 3.",
+          "ru": "Bachelor in Management, студенты вне ЕС: €11 700 в год на 1-м, 2-м и 3-м курсе."
+        },
+        "items": [
+          {
+            "label": {
+              "en": "Non-EU tuition, year 1",
+              "ru": "Обучение вне ЕС, 1-й курс"
+            },
+            "amount": 11700,
+            "group": "tuition"
+          }
+        ],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "The fee page does not name the academic year; a student life fee is charged separately. Living costs are separate.",
+          "ru": "Страница оплаты не указывает учебный год; студенческий сбор взимается отдельно. Проживание отдельно."
+        },
+        "source": "https://www.rennes-sb.com/fees-and-scholarships/",
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "Bachelor in Management — 100% English",
+            "ru": "Bachelor in Management — полностью на английском"
+          },
+          "url": "https://www.rennes-sb.com/programmes/bachelors/bachelor-in-management-in-english/"
+        },
+        {
+          "label": {
+            "en": "Fees and scholarships",
+            "ru": "Оплата и стипендии"
+          },
+          "url": "https://www.rennes-sb.com/fees-and-scholarships/"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "Application deadlines for international applicants (on the separate application portal, not read); the fee year.",
+          "ru": "Сроки подачи для иностранцев (на отдельном портале подачи, не прочитан); год суммы оплаты."
+        }
+      ],
+      "route": {
+        "id": "rennes-school-of-business-programme",
+        "label": {
+          "en": "Bachelor in Management — 100% English track, three years, on the Rennes or Paris campus; all courses in English from the first year.",
+          "ru": "Bachelor in Management — трек полностью на английском, три года, кампус в Ренне или Париже; все предметы на английском с первого курса."
+        },
+        "language": "en",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "business"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "required-unless-exempt",
+          "note": {
+            "en": "One of: TOEFL above 80, TOEIC above 750, IELTS above 6.0, the school’s free placement test (after acceptance), at least two years of studies in English, or IELTS 5.5 plus the school’s online intensive English course.",
+            "ru": "Одно из: TOEFL выше 80, TOEIC выше 750, IELTS выше 6,0, бесплатный тест школы (после зачисления), не менее двух лет учёбы на английском или IELTS 5,5 плюс онлайн-курс английского школы."
+          },
+          "waiver": null,
+          "ielts": {
+            "accepted": true,
+            "variant": "IELTS; variant not stated in this source",
+            "min": 6,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": null,
+          "entryRequirements": {
+            "en": "An international secondary qualification; French baccalauréat holders use Parcoursup instead.",
+            "ru": "Иностранный школьный документ; обладатели французского бакалавриата поступают через Parcoursup."
+          },
+          "note": {
+            "en": "International applicants: online application form, an English test depending on the profile, and an online interview.",
+            "ru": "Иностранцы: онлайн-заявка, тест английского в зависимости от профиля и онлайн-собеседование."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "Online application form.",
+            "ru": "Онлайн-заявка."
+          },
+          {
+            "en": "English proof as listed.",
+            "ru": "Подтверждение английского из списка."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Bachelor in Management — 100% English",
+              "ru": "Bachelor in Management — полностью на английском"
+            },
+            "url": "https://www.rennes-sb.com/programmes/bachelors/bachelor-in-management-in-english/",
+            "verified": "2026-12-02"
+          },
+          {
+            "label": {
+              "en": "Fees and scholarships",
+              "ru": "Оплата и стипендии"
+            },
+            "url": "https://www.rennes-sb.com/fees-and-scholarships/",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [],
+      "languageOfInstruction": "English",
+      "verified": "2026-12-02",
+      "fee": {
+        "amount": 95,
+        "note": {
+          "en": "Application fee.",
+          "ru": "Сбор за заявку."
+        },
+        "source": "https://www.rennes-sb.com/fees-and-scholarships/",
+        "verified": "2026-12-02"
+      }
+    },
+    {
+      "id": "grenoble-ecole-de-management",
+      "name": "Grenoble Ecole de Management",
+      "shortName": "GEM",
+      "city": {
+        "en": "Grenoble",
+        "ru": "Гренобль"
+      },
+      "region": {
+        "en": "Auvergne-Rhône-Alpes",
+        "ru": "Овернь — Рона — Альпы"
+      },
+      "institutionKind": "private",
+      "type": {
+        "en": "Private business school",
+        "ru": "Частная бизнес-школа"
+      },
+      "description": {
+        "en": "International BBA — four years on the Grenoble or Paris campus, courses 100% in English (a French track exists in year 1); 120 first-year places for 2027.",
+        "ru": "International BBA — четыре года в кампусе Гренобля или Парижа, предметы полностью на английском (в 1-й год есть французский трек); 120 мест на первый курс в 2027."
+      },
+      "programme": {
+        "en": "International BBA — four years on the Grenoble or Paris campus, courses 100% in English (a French track exists in year 1); 120 first-year places for 2027.",
+        "ru": "International BBA — четыре года в кампусе Гренобля или Парижа, предметы полностью на английском (в 1-й год есть французский трек); 120 мест на первый курс в 2027."
+      },
+      "fields": [
+        "business"
+      ],
+      "links": {
+        "website": "https://www.grenoble-em.com/en/",
+        "admissions": "https://www.grenoble-em.com/en/programs/international-bba/",
+        "international": "https://www.grenoble-em.com/en/programs/international-bba/",
+        "portal": "https://www.grenoble-em.com/en/programs/international-bba/",
+        "programs": "https://www.grenoble-em.com/en/programs/international-bba/",
+        "cost": "https://www.grenoble-em.com/en/programs/international-bba/"
+      },
+      "documents": [
+        {
+          "en": "Academic transcripts, CV in English, ID photo, passport scan.",
+          "ru": "Оценки, резюме на английском, фото, скан паспорта."
+        },
+        {
+          "en": "English certificate (if applicable).",
+          "ru": "Сертификат английского (если нужен)."
+        }
+      ],
+      "notes": [],
+      "platforms": [
+        "GEM admission platform"
+      ],
+      "english": {
+        "ielts": {
+          "min": 6,
+          "recommended": null,
+          "note": {
+            "en": "TOEFL iBT 80, IELTS Academic/Indicator 6.0, Cambridge C1 (grades A–C) or Duolingo 100; TOEIC, ITP TOEFL, Cambridge First and PTE are not accepted. Results are due before the academic year starts.",
+            "ru": "TOEFL iBT 80, IELTS Academic/Indicator 6,0, Cambridge C1 (оценки A–C) или Duolingo 100; TOEIC, ITP TOEFL, Cambridge First и PTE не принимаются. Результат нужен до начала учебного года."
+          }
+        },
+        "toefl": {
+          "min": 80,
+          "recommended": null,
+          "note": {
+            "en": "TOEFL iBT 80, IELTS Academic/Indicator 6.0, Cambridge C1 (grades A–C) or Duolingo 100; TOEIC, ITP TOEFL, Cambridge First and PTE are not accepted. Results are due before the academic year starts.",
+            "ru": "TOEFL iBT 80, IELTS Academic/Indicator 6,0, Cambridge C1 (оценки A–C) или Duolingo 100; TOEIC, ITP TOEFL, Cambridge First и PTE не принимаются. Результат нужен до начала учебного года."
+          }
+        },
+        "waiver": {
+          "en": "A waiver may be granted to IB holders or after at least three years of full studies in English.",
+          "ru": "Освобождение возможно для обладателей IB или после не менее трёх лет учёбы на английском."
+        },
+        "note": {
+          "en": "TOEFL iBT 80, IELTS Academic/Indicator 6.0, Cambridge C1 (grades A–C) or Duolingo 100; TOEIC, ITP TOEFL, Cambridge First and PTE are not accepted. Results are due before the academic year starts.",
+          "ru": "TOEFL iBT 80, IELTS Academic/Indicator 6,0, Cambridge C1 (оценки A–C) или Duolingo 100; TOEIC, ITP TOEFL, Cambridge First и PTE не принимаются. Результат нужен до начала учебного года."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": null,
+          "note": {
+            "en": "International first-year entry: selection on the application file, applications open all year online.",
+            "ru": "Международный приём на первый курс: отбор по документам, онлайн-подача весь год."
+          }
+        },
+        "act": {
+          "policy": null,
+          "note": {
+            "en": "International first-year entry: selection on the application file, applications open all year online.",
+            "ru": "Международный приём на первый курс: отбор по документам, онлайн-подача весь год."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "An international secondary diploma (for example High School Diploma, IB, A-Levels) held or being completed.",
+          "ru": "Иностранный школьный диплом (например, High School Diploma, IB, A-Levels), полученный или в процессе получения."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": null,
+        "status": "confirmed",
+        "breakdown": {
+          "tuition": 11950,
+          "period": "year"
+        },
+        "headline": {
+          "en": "€11,950 a year in years 1 and 2, €12,550 in years 3 and 4. An early-admission scholarship of €2,000 applies to applications before 31 January 2027.",
+          "ru": "€11 950 в год на 1–2-м курсе, €12 550 на 3–4-м. Стипендия за раннюю подачу €2 000 — для заявок до 31 января 2027."
+        },
+        "items": [
+          {
+            "label": {
+              "en": "Year 1 tuition",
+              "ru": "Обучение, 1-й курс"
+            },
+            "amount": 11950,
+            "group": "tuition"
+          }
+        ],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "The fee table does not name the academic year. Living costs are separate.",
+          "ru": "Таблица оплаты не указывает учебный год. Проживание отдельно."
+        },
+        "source": "https://www.grenoble-em.com/en/programs/international-bba/",
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "International BBA: admission, fees and deadlines",
+            "ru": "International BBA: приём, оплата и сроки"
+          },
+          "url": "https://www.grenoble-em.com/en/programs/international-bba/"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "The year of the fee table.",
+          "ru": "Год таблицы оплаты."
+        }
+      ],
+      "route": {
+        "id": "grenoble-ecole-de-management-programme",
+        "label": {
+          "en": "International BBA — four years on the Grenoble or Paris campus, courses 100% in English (a French track exists in year 1); 120 first-year places for 2027.",
+          "ru": "International BBA — четыре года в кампусе Гренобля или Парижа, предметы полностью на английском (в 1-й год есть французский трек); 120 мест на первый курс в 2027."
+        },
+        "language": "en",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "business"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "required-unless-exempt",
+          "note": {
+            "en": "TOEFL iBT 80, IELTS Academic/Indicator 6.0, Cambridge C1 (grades A–C) or Duolingo 100; TOEIC, ITP TOEFL, Cambridge First and PTE are not accepted. Results are due before the academic year starts.",
+            "ru": "TOEFL iBT 80, IELTS Academic/Indicator 6,0, Cambridge C1 (оценки A–C) или Duolingo 100; TOEIC, ITP TOEFL, Cambridge First и PTE не принимаются. Результат нужен до начала учебного года."
+          },
+          "waiver": {
+            "en": "A waiver may be granted to IB holders or after at least three years of full studies in English.",
+            "ru": "Освобождение возможно для обладателей IB или после не менее трёх лет учёбы на английском."
+          },
+          "ielts": {
+            "accepted": true,
+            "variant": "IELTS Academic or IELTS Indicator",
+            "min": 6,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": null,
+          "entryRequirements": {
+            "en": "An international secondary diploma (for example High School Diploma, IB, A-Levels) held or being completed.",
+            "ru": "Иностранный школьный диплом (например, High School Diploma, IB, A-Levels), полученный или в процессе получения."
+          },
+          "note": {
+            "en": "International first-year entry: selection on the application file, applications open all year online.",
+            "ru": "Международный приём на первый курс: отбор по документам, онлайн-подача весь год."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "Academic transcripts, CV in English, ID photo, passport scan.",
+            "ru": "Оценки, резюме на английском, фото, скан паспорта."
+          },
+          {
+            "en": "English certificate (if applicable).",
+            "ru": "Сертификат английского (если нужен)."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "International BBA: admission, fees and deadlines",
+              "ru": "International BBA: приём, оплата и сроки"
+            },
+            "url": "https://www.grenoble-em.com/en/programs/international-bba/",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [
+        {
+          "name": {
+            "en": "Early-admission scholarship (€2,000)",
+            "ru": "Стипендия за раннюю подачу (€2 000)"
+          },
+          "kind": "scholarship",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "dateISO": "2027-01-31",
+          "date": "31 January 2027",
+          "status": "confirmed",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": null,
+          "source": "https://www.grenoble-em.com/en/programs/international-bba/",
+          "verified": "2026-12-02",
+          "note": null,
+          "cycleEvidence": {
+            "basis": "explicit-date",
+            "entryTerm": "Autumn",
+            "entryYear": "2027",
+            "source": "https://www.grenoble-em.com/en/programs/international-bba/",
+            "verified": "2026-12-02",
+            "quote": "The Early Admissions Scholarship rewards international candidates who apply early … €2,000 scholarship for applications submitted before January 31, 2027."
+          }
+        },
+        {
+          "name": {
+            "en": "Application deadline",
+            "ru": "Срок подачи"
+          },
+          "kind": "admission",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "dateISO": "2027-08-31",
+          "date": "31 August 2027",
+          "status": "confirmed",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": {
+            "en": "Applications are open all year; a visa needs time, so applying this late is not realistic for students who need one.",
+            "ru": "Подача открыта весь год; на визу нужно время, поэтому так поздно подавать нереально тем, кому она нужна."
+          },
+          "source": "https://www.grenoble-em.com/en/programs/international-bba/",
+          "verified": "2026-12-02",
+          "note": null,
+          "cycleEvidence": {
+            "basis": "explicit-date",
+            "entryTerm": "Autumn",
+            "entryYear": "2027",
+            "source": "https://www.grenoble-em.com/en/programs/international-bba/",
+            "verified": "2026-12-02",
+            "quote": "Admission to the 1st Year Full-time … Enrollment capacity for 2027: 120. … Application deadline: 08/31/2027"
+          }
+        }
+      ],
+      "languageOfInstruction": "English",
+      "verified": "2026-12-02",
+      "fee": {
+        "amount": 98,
+        "note": {
+          "en": "Application fee for international admission.",
+          "ru": "Сбор за заявку при международном приёме."
+        },
+        "source": "https://www.grenoble-em.com/en/programs/international-bba/",
+        "verified": "2026-12-02"
+      }
+    },
+    {
+      "id": "essca-school-of-management",
+      "name": "ESSCA School of Management",
+      "shortName": "ESSCA",
+      "city": {
+        "en": "Angers",
+        "ru": "Анже"
+      },
+      "region": {
+        "en": "Pays de la Loire",
+        "ru": "Земли Луары"
+      },
+      "institutionKind": "private",
+      "type": {
+        "en": "Private business school",
+        "ru": "Частная бизнес-школа"
+      },
+      "description": {
+        "en": "Bachelor in International Management — a bachelor recognised by the French Ministry of Higher Education, taught in French and English; international first-year entry for holders of a non-French school diploma.",
+        "ru": "Bachelor in International Management — бакалавриат, признанный Министерством высшего образования Франции, на французском и английском; приём на первый курс для обладателей иностранного школьного диплома."
+      },
+      "programme": {
+        "en": "Bachelor in International Management — a bachelor recognised by the French Ministry of Higher Education, taught in French and English; international first-year entry for holders of a non-French school diploma.",
+        "ru": "Bachelor in International Management — бакалавриат, признанный Министерством высшего образования Франции, на французском и английском; приём на первый курс для обладателей иностранного школьного диплома."
+      },
+      "fields": [
+        "business"
+      ],
+      "links": {
+        "website": "https://www.essca.eu/en/",
+        "admissions": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/admissions/",
+        "international": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/admissions/",
+        "portal": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/admissions/",
+        "programs": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/admissions/",
+        "cost": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/tuition-fees-and-financing/"
+      },
+      "documents": [
+        {
+          "en": "ID, CV and cover letter in the language of study.",
+          "ru": "Документ, удостоверяющий личность, резюме и мотивационное письмо на языке обучения."
+        },
+        {
+          "en": "Transcripts of the last two years and a certificate for the current year.",
+          "ru": "Оценки за последние два года и справка за текущий год."
+        },
+        {
+          "en": "English and/or French test score.",
+          "ru": "Результат теста английского и/или французского."
+        }
+      ],
+      "notes": [
+        {
+          "en": "Sessions 1–3 closed on 15 October, 15 November and 15 December 2026.",
+          "ru": "Сессии 1–3 закрылись 15 октября, 15 ноября и 15 декабря 2026."
+        }
+      ],
+      "platforms": [
+        "ESSCA online application"
+      ],
+      "english": {
+        "ielts": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "An official English and/or French test is mandatory for the chosen language of study; minimum scores were not stated on the page read.",
+            "ru": "Официальный тест английского и/или французского обязателен для выбранного языка обучения; минимальные баллы на прочитанной странице не указаны."
+          }
+        },
+        "toefl": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "An official English and/or French test is mandatory for the chosen language of study; minimum scores were not stated on the page read.",
+            "ru": "Официальный тест английского и/или французского обязателен для выбранного языка обучения; минимальные баллы на прочитанной странице не указаны."
+          }
+        },
+        "waiver": {
+          "en": "Exempt after at least one year of study in that language or if it is the mother tongue.",
+          "ru": "Освобождение — после не менее года учёбы на этом языке или если он родной."
+        },
+        "note": {
+          "en": "An official English and/or French test is mandatory for the chosen language of study; minimum scores were not stated on the page read.",
+          "ru": "Официальный тест английского и/или французского обязателен для выбранного языка обучения; минимальные баллы на прочитанной странице не указаны."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": null,
+          "note": {
+            "en": "A preliminary academic assessment of the file (may be eliminatory), then an online motivation interview for shortlisted candidates.",
+            "ru": "Предварительная академическая оценка документов (может быть отсеивающей), затем онлайн-собеседование для отобранных."
+          }
+        },
+        "act": {
+          "policy": null,
+          "note": {
+            "en": "A preliminary academic assessment of the file (may be eliminatory), then an online motivation interview for shortlisted candidates.",
+            "ru": "Предварительная академическая оценка документов (может быть отсеивающей), затем онлайн-собеседование для отобранных."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "A non-French high-school diploma or equivalent, held or in progress; transcripts of the last two years.",
+          "ru": "Иностранный школьный диплом или эквивалент, полученный или в процессе; оценки за последние два года."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": "2027–2028",
+        "status": "confirmed",
+        "breakdown": {
+          "tuition": 12500,
+          "period": "year"
+        },
+        "headline": {
+          "en": "2027/2028: €12,500 tuition. Applying by 15 February 2027 (decision by 25 March 2027) gives a 15% early-bird reduction. A registration payment of 30% of first-year tuition confirms the place; other charges: associative contribution €100 or €60, alumni membership €550, student tax €105 a year.",
+          "ru": "2027/2028: обучение €12 500. Подача до 15 февраля 2027 (решение до 25 марта 2027) даёт скидку 15%. Место подтверждается взносом 30% от платы за первый год; прочие сборы: ассоциативный взнос €100 или €60, членство выпускников €550, студенческий налог €105 в год."
+        },
+        "items": [
+          {
+            "label": {
+              "en": "Tuition 2027/28",
+              "ru": "Обучение 2027/28"
+            },
+            "amount": 12500,
+            "group": "tuition"
+          }
+        ],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "Living costs are separate.",
+          "ru": "Проживание отдельно."
+        },
+        "source": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/tuition-fees-and-financing/",
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "Bachelor in International Management: admissions",
+            "ru": "Bachelor in International Management: приём"
+          },
+          "url": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/admissions/"
+        },
+        {
+          "label": {
+            "en": "Tuition fees and financing 2027/28",
+            "ru": "Оплата и финансирование 2027/28"
+          },
+          "url": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/tuition-fees-and-financing/"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "Minimum language scores; campus of the international track.",
+          "ru": "Минимальные языковые баллы; кампус международного трека."
+        }
+      ],
+      "route": {
+        "id": "essca-school-of-management-programme",
+        "label": {
+          "en": "Bachelor in International Management — a bachelor recognised by the French Ministry of Higher Education, taught in French and English; international first-year entry for holders of a non-French school diploma.",
+          "ru": "Bachelor in International Management — бакалавриат, признанный Министерством высшего образования Франции, на французском и английском; приём на первый курс для обладателей иностранного школьного диплома."
+        },
+        "language": "en",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "business"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "required-unless-exempt",
+          "note": {
+            "en": "An official English and/or French test is mandatory for the chosen language of study; minimum scores were not stated on the page read.",
+            "ru": "Официальный тест английского и/или французского обязателен для выбранного языка обучения; минимальные баллы на прочитанной странице не указаны."
+          },
+          "waiver": {
+            "en": "Exempt after at least one year of study in that language or if it is the mother tongue.",
+            "ru": "Освобождение — после не менее года учёбы на этом языке или если он родной."
+          },
+          "ielts": {
+            "accepted": null,
+            "variant": "IELTS; variant not stated in this source",
+            "min": null,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": null,
+          "entryRequirements": {
+            "en": "A non-French high-school diploma or equivalent, held or in progress; transcripts of the last two years.",
+            "ru": "Иностранный школьный диплом или эквивалент, полученный или в процессе; оценки за последние два года."
+          },
+          "note": {
+            "en": "A preliminary academic assessment of the file (may be eliminatory), then an online motivation interview for shortlisted candidates.",
+            "ru": "Предварительная академическая оценка документов (может быть отсеивающей), затем онлайн-собеседование для отобранных."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "ID, CV and cover letter in the language of study.",
+            "ru": "Документ, удостоверяющий личность, резюме и мотивационное письмо на языке обучения."
+          },
+          {
+            "en": "Transcripts of the last two years and a certificate for the current year.",
+            "ru": "Оценки за последние два года и справка за текущий год."
+          },
+          {
+            "en": "English and/or French test score.",
+            "ru": "Результат теста английского и/или французского."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Bachelor in International Management: admissions",
+              "ru": "Bachelor in International Management: приём"
+            },
+            "url": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/admissions/",
+            "verified": "2026-12-02"
+          },
+          {
+            "label": {
+              "en": "Tuition fees and financing 2027/28",
+              "ru": "Оплата и финансирование 2027/28"
+            },
+            "url": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/tuition-fees-and-financing/",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [
+        {
+          "name": {
+            "en": "Session 4",
+            "ru": "Сессия 4"
+          },
+          "kind": "admission",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "dateISO": "2027-01-15",
+          "date": "15 January 2027",
+          "status": "confirmed",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": {
+            "en": "Results 15 February 2027.",
+            "ru": "Результаты — 15 февраля 2027."
+          },
+          "source": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/admissions/",
+          "verified": "2026-12-02",
+          "note": null,
+          "cycleEvidence": {
+            "basis": "explicit-date",
+            "entryTerm": "Autumn",
+            "entryYear": "2027",
+            "source": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/admissions/",
+            "verified": "2026-12-02",
+            "quote": "International Admissions … Admissions in 1st year … Admission Session Calendar … Session 4 Submission deadline 15 January 2027 … Admission results 15 February 2027"
+          }
+        },
+        {
+          "name": {
+            "en": "Session 5",
+            "ru": "Сессия 5"
+          },
+          "kind": "admission",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "dateISO": "2027-02-15",
+          "date": "15 February 2027",
+          "status": "confirmed",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": {
+            "en": "Results 25 March 2027; also the early-bird date for the 15% reduction.",
+            "ru": "Результаты — 25 марта 2027; это же срок скидки 15%."
+          },
+          "source": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/admissions/",
+          "verified": "2026-12-02",
+          "note": null,
+          "cycleEvidence": {
+            "basis": "explicit-date",
+            "entryTerm": "Autumn",
+            "entryYear": "2027",
+            "source": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/admissions/",
+            "verified": "2026-12-02",
+            "quote": "International Admissions … Admissions in 1st year … Admission Session Calendar … Session 5 Submission deadline 15 February 2027 … Admission results 25 March 2027"
+          }
+        },
+        {
+          "name": {
+            "en": "Session 6",
+            "ru": "Сессия 6"
+          },
+          "kind": "admission",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "dateISO": "2027-03-15",
+          "date": "15 March 2027",
+          "status": "confirmed",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": {
+            "en": "Results 15 April 2027.",
+            "ru": "Результаты — 15 апреля 2027."
+          },
+          "source": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/admissions/",
+          "verified": "2026-12-02",
+          "note": null,
+          "cycleEvidence": {
+            "basis": "explicit-date",
+            "entryTerm": "Autumn",
+            "entryYear": "2027",
+            "source": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/admissions/",
+            "verified": "2026-12-02",
+            "quote": "International Admissions … Admissions in 1st year … Admission Session Calendar … Session 6 Submission deadline 15 March 2027 … Admission results 15 April 2027"
+          }
+        },
+        {
+          "name": {
+            "en": "Session 7",
+            "ru": "Сессия 7"
+          },
+          "kind": "admission",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "dateISO": "2027-04-15",
+          "date": "15 April 2027",
+          "status": "confirmed",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": {
+            "en": "Results 15 May 2027.",
+            "ru": "Результаты — 15 мая 2027."
+          },
+          "source": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/admissions/",
+          "verified": "2026-12-02",
+          "note": null,
+          "cycleEvidence": {
+            "basis": "explicit-date",
+            "entryTerm": "Autumn",
+            "entryYear": "2027",
+            "source": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/admissions/",
+            "verified": "2026-12-02",
+            "quote": "International Admissions … Admissions in 1st year … Admission Session Calendar … Session 7 Submission deadline 15 April 2027 … Admission results 15 May 2027"
+          }
+        },
+        {
+          "name": {
+            "en": "Session 8",
+            "ru": "Сессия 8"
+          },
+          "kind": "admission",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "dateISO": "2027-05-15",
+          "date": "15 May 2027",
+          "status": "confirmed",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": {
+            "en": "Results 15 June 2027.",
+            "ru": "Результаты — 15 июня 2027."
+          },
+          "source": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/admissions/",
+          "verified": "2026-12-02",
+          "note": null,
+          "cycleEvidence": {
+            "basis": "explicit-date",
+            "entryTerm": "Autumn",
+            "entryYear": "2027",
+            "source": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/admissions/",
+            "verified": "2026-12-02",
+            "quote": "International Admissions … Admissions in 1st year … Admission Session Calendar … Session 8 Submission deadline 15 May 2027 … Admission results 15 June 2027"
+          }
+        }
+      ],
+      "languageOfInstruction": "English and French",
+      "verified": "2026-12-02",
+      "fee": {
+        "amount": 100,
+        "note": {
+          "en": "Non-refundable.",
+          "ru": "Не возвращается."
+        },
+        "source": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/admissions/",
+        "verified": "2026-12-02"
+      }
     }
   ]
 }
