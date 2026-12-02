@@ -1523,3 +1523,6 @@ Google уже показывает uniatlas.college, но с пустым зна
 
 ## v294 — 2 декабря 2026: CEO и основатель
 По просьбе владельца у Farrukh Akhmedov на странице About указано «CEO & Founder» («CEO и основатель»).
+
+## v295 — 2 декабря 2026: Италия, партия 1 (+4)
+Начато расширение Италии, Франции и Испании до 15 профилей. Новый инструмент tools/europe_expansion.py (данные — tools/europe_expansion_<код>.py) пишет профили в research/europe/country-<код>.json, затем прежний tools/europe_batch.py собирает data/universities.<код>.js; у каждой записи своя дата проверки. Добавлены: Politecnico di Milano (Engineering Science; английский IELTS 5 / TOEFL 59; тест TOL до 29 мая 2027; оплата 2026/27 по доходу до €3 943), University of Padua (Information Engineering; окно для кандидатов вне ЕС 7 января – 7 марта 2027; плата 2026/27 €2 990), University of Milan (ECON; даты только 2026/27; страницы оплаты закрыты Cloudflare — не обходили), Politecnico di Torino (Computer Engineering; плата по стране гражданства — в PDF, не читалась). Sapienza: внутренние страницы отдают HTTP 500 — профиль отложен.

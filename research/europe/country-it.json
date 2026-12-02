@@ -633,6 +633,1110 @@
           "ru": "Economics and Finance (CLEF) — трёхлетний англоязычный бакалавриат в Болонье с конкурсным приёмом. Прочитанная страница зачисления описывает маршрут 2026/27: иностранный диплом после не менее 12 лет школы, вступительный экзамен, Studenti Online и отдельные шаги Universitaly для визовых кандидатов. Точный конкурс 2027/28, правила теста и языковые минимумы не установлены."
         }
       ]
+    },
+    {
+      "id": "politecnico-di-milano",
+      "name": "Politecnico di Milano",
+      "shortName": "PoliMi",
+      "city": {
+        "en": "Milan",
+        "ru": "Милан"
+      },
+      "region": {
+        "en": "Lombardy",
+        "ru": "Ломбардия"
+      },
+      "institutionKind": "public",
+      "type": {
+        "en": "Public technical university",
+        "ru": "Государственный технический университет"
+      },
+      "description": {
+        "en": "Engineering Science — a Bachelor of Science taught fully in English at the Milano Leonardo and Bovisa campuses, first offered from September 2026.",
+        "ru": "Engineering Science — бакалавриат полностью на английском в кампусах Milano Leonardo и Bovisa, набор с сентября 2026."
+      },
+      "programme": {
+        "en": "Engineering Science — a Bachelor of Science taught fully in English at the Milano Leonardo and Bovisa campuses, first offered from September 2026.",
+        "ru": "Engineering Science — бакалавриат полностью на английском в кампусах Milano Leonardo и Bovisa, набор с сентября 2026."
+      },
+      "fields": [
+        "engineering"
+      ],
+      "links": {
+        "website": "https://www.polimi.it/en",
+        "admissions": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/students-with-non-italian-qualification",
+        "international": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/students-with-non-italian-qualification",
+        "portal": "https://www.polimi.it/en/online-services",
+        "programs": "https://www.polimi.it/en/prospective-students/politecnico-programmes/new-undergraduate-programmes",
+        "cost": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/laurea-laurea-magistrale-and-single-cycle-programmes"
+      },
+      "documents": [
+        {
+          "en": "Secondary-school qualification and the documents set by the Ministry for foreign qualifications, uploaded to Online Services.",
+          "ru": "Школьный документ и документы, которые Министерство требует для иностранных квалификаций, загружаются в Online Services."
+        },
+        {
+          "en": "Accepted English certificate before enrolment (unless exempt).",
+          "ru": "Признаваемый сертификат английского до зачисления (если нет освобождения)."
+        },
+        {
+          "en": "Non-EU applicants living abroad need an Italian study visa before classes start.",
+          "ru": "Кандидатам вне ЕС, живущим за границей, нужна итальянская учебная виза до начала занятий."
+        }
+      ],
+      "notes": [],
+      "platforms": [
+        "Online Services (PoliMi)",
+        "Universitaly"
+      ],
+      "english": {
+        "ielts": {
+          "min": 5,
+          "recommended": null,
+          "note": {
+            "en": "For Bachelor of Science programmes taught in English: IELTS Academic or General Training 5 or higher, TOEFL iBT 59 (or 3.5 on the new scale), Cambridge B2 First grade C, TOEIC 650 listening and reading plus 280 speaking and writing, Trinity ISE II. The certificate is needed before enrolment is completed.",
+            "ru": "Для бакалавриата на английском: IELTS Academic или General Training от 5, TOEFL iBT от 59 (или 3,5 по новой шкале), Cambridge B2 First с оценкой C, TOEIC 650 (чтение и аудирование) плюс 280 (говорение и письмо), Trinity ISE II. Сертификат нужен до завершения зачисления."
+          }
+        },
+        "toefl": {
+          "min": 59,
+          "recommended": null,
+          "note": {
+            "en": "For Bachelor of Science programmes taught in English: IELTS Academic or General Training 5 or higher, TOEFL iBT 59 (or 3.5 on the new scale), Cambridge B2 First grade C, TOEIC 650 listening and reading plus 280 speaking and writing, Trinity ISE II. The certificate is needed before enrolment is completed.",
+            "ru": "Для бакалавриата на английском: IELTS Academic или General Training от 5, TOEFL iBT от 59 (или 3,5 по новой шкале), Cambridge B2 First с оценкой C, TOEIC 650 (чтение и аудирование) плюс 280 (говорение и письмо), Trinity ISE II. Сертификат нужен до завершения зачисления."
+          }
+        },
+        "waiver": {
+          "en": "Not required from citizens of countries where English is an official language or from holders of a school qualification awarded in English.",
+          "ru": "Не требуется от граждан стран, где английский официальный, и от тех, у кого школьный документ получен на английском."
+        },
+        "note": {
+          "en": "For Bachelor of Science programmes taught in English: IELTS Academic or General Training 5 or higher, TOEFL iBT 59 (or 3.5 on the new scale), Cambridge B2 First grade C, TOEIC 650 listening and reading plus 280 speaking and writing, Trinity ISE II. The certificate is needed before enrolment is completed.",
+          "ru": "Для бакалавриата на английском: IELTS Academic или General Training от 5, TOEFL iBT от 59 (или 3,5 по новой шкале), Cambridge B2 First с оценкой C, TOEIC 650 (чтение и аудирование) плюс 280 (говорение и письмо), Trinity ISE II. Сертификат нужен до завершения зачисления."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": "required-alternatives",
+          "note": {
+            "en": "Admission is by the TOL test (minimum 30/100). SAT and CEnT-S taken in English are accepted as alternatives and converted to a TOL-equivalent score.",
+            "ru": "Приём по тесту TOL (минимум 30 из 100). SAT и CEnT-S на английском принимаются как альтернатива и пересчитываются в балл TOL."
+          }
+        },
+        "act": {
+          "policy": "required-alternatives",
+          "note": {
+            "en": "Admission is by the TOL test (minimum 30/100). SAT and CEnT-S taken in English are accepted as alternatives and converted to a TOL-equivalent score.",
+            "ru": "Приём по тесту TOL (минимум 30 из 100). SAT и CEnT-S на английском принимаются как альтернатива и пересчитываются в балл TOL."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "A non-Italian school qualification must meet the Italian Ministry requirements for the year, which may include an academic eligibility test in the country of study; the university checks the documents uploaded at test registration and enrolment.",
+          "ru": "Иностранный школьный документ должен соответствовать требованиям Министерства университетов Италии на этот год, в том числе может понадобиться академический экзамен страны обучения; вуз проверяет документы, загруженные при регистрации на тест и зачислении."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": "2026–2027",
+        "status": "previous-cycle",
+        "breakdown": null,
+        "headline": {
+          "en": "2026/27: fees depend on family income (ISEE). For a standard study plan of 46–74 ECTS they range from €157.04 up to a maximum of €3,943.04 a year; the first instalment is €880.",
+          "ru": "2026/27: сумма зависит от дохода семьи (ISEE). При стандартном плане 46–74 ECTS — от €157,04 до максимума €3 943,04 в год; первый взнос — €880."
+        },
+        "items": [],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "The page does not state which bracket a non-EU bachelor student without an Italian income certificate is placed in, and 2027/28 amounts are not published yet. Living costs are separate.",
+          "ru": "Страница не говорит, в какую категорию попадает студент бакалавриата из страны вне ЕС без итальянской справки о доходе; суммы 2027/28 ещё не опубликованы. Проживание оплачивается отдельно."
+        },
+        "source": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/laurea-laurea-magistrale-and-single-cycle-programmes",
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "New English-taught bachelor programmes",
+            "ru": "Новые бакалавриаты на английском"
+          },
+          "url": "https://www.polimi.it/en/prospective-students/politecnico-programmes/new-undergraduate-programmes"
+        },
+        {
+          "label": {
+            "en": "Admission with a non-Italian qualification",
+            "ru": "Приём с иностранной квалификацией"
+          },
+          "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/students-with-non-italian-qualification"
+        },
+        {
+          "label": {
+            "en": "Bachelor language requirements",
+            "ru": "Языковые требования бакалавриата"
+          },
+          "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/language-requirements"
+        },
+        {
+          "label": {
+            "en": "Standard TOL calendar 2027",
+            "ru": "Календарь стандартного TOL 2027"
+          },
+          "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/tol-test-on-line/standard-tol-calendar"
+        },
+        {
+          "label": {
+            "en": "Fees 2026/27",
+            "ru": "Оплата 2026/27"
+          },
+          "url": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/laurea-laurea-magistrale-and-single-cycle-programmes"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "2027/28 fees and the fee bracket for non-EU bachelor students; duration and credits of the programme; programme-specific places for non-EU applicants; Universitaly pre-enrolment dates for 2027.",
+          "ru": "Оплата 2027/28 и категория оплаты для бакалавров из стран вне ЕС; длительность и кредиты программы; места для кандидатов вне ЕС; даты предварительной регистрации Universitaly на 2027."
+        }
+      ],
+      "route": {
+        "id": "politecnico-di-milano-programme",
+        "label": {
+          "en": "Engineering Science — a Bachelor of Science taught fully in English at the Milano Leonardo and Bovisa campuses, first offered from September 2026.",
+          "ru": "Engineering Science — бакалавриат полностью на английском в кампусах Milano Leonardo и Bovisa, набор с сентября 2026."
+        },
+        "language": "en",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "engineering"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "required-unless-exempt",
+          "note": {
+            "en": "For Bachelor of Science programmes taught in English: IELTS Academic or General Training 5 or higher, TOEFL iBT 59 (or 3.5 on the new scale), Cambridge B2 First grade C, TOEIC 650 listening and reading plus 280 speaking and writing, Trinity ISE II. The certificate is needed before enrolment is completed.",
+            "ru": "Для бакалавриата на английском: IELTS Academic или General Training от 5, TOEFL iBT от 59 (или 3,5 по новой шкале), Cambridge B2 First с оценкой C, TOEIC 650 (чтение и аудирование) плюс 280 (говорение и письмо), Trinity ISE II. Сертификат нужен до завершения зачисления."
+          },
+          "waiver": {
+            "en": "Not required from citizens of countries where English is an official language or from holders of a school qualification awarded in English.",
+            "ru": "Не требуется от граждан стран, где английский официальный, и от тех, у кого школьный документ получен на английском."
+          },
+          "ielts": {
+            "accepted": true,
+            "variant": "IELTS Academic or General Training",
+            "min": 5,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": "required-alternatives",
+          "entryRequirements": {
+            "en": "A non-Italian school qualification must meet the Italian Ministry requirements for the year, which may include an academic eligibility test in the country of study; the university checks the documents uploaded at test registration and enrolment.",
+            "ru": "Иностранный школьный документ должен соответствовать требованиям Министерства университетов Италии на этот год, в том числе может понадобиться академический экзамен страны обучения; вуз проверяет документы, загруженные при регистрации на тест и зачислении."
+          },
+          "note": {
+            "en": "Admission is by the TOL test (minimum 30/100). SAT and CEnT-S taken in English are accepted as alternatives and converted to a TOL-equivalent score.",
+            "ru": "Приём по тесту TOL (минимум 30 из 100). SAT и CEnT-S на английском принимаются как альтернатива и пересчитываются в балл TOL."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "Secondary-school qualification and the documents set by the Ministry for foreign qualifications, uploaded to Online Services.",
+            "ru": "Школьный документ и документы, которые Министерство требует для иностранных квалификаций, загружаются в Online Services."
+          },
+          {
+            "en": "Accepted English certificate before enrolment (unless exempt).",
+            "ru": "Признаваемый сертификат английского до зачисления (если нет освобождения)."
+          },
+          {
+            "en": "Non-EU applicants living abroad need an Italian study visa before classes start.",
+            "ru": "Кандидатам вне ЕС, живущим за границей, нужна итальянская учебная виза до начала занятий."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "New English-taught bachelor programmes",
+              "ru": "Новые бакалавриаты на английском"
+            },
+            "url": "https://www.polimi.it/en/prospective-students/politecnico-programmes/new-undergraduate-programmes",
+            "verified": "2026-12-02"
+          },
+          {
+            "label": {
+              "en": "Admission with a non-Italian qualification",
+              "ru": "Приём с иностранной квалификацией"
+            },
+            "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/students-with-non-italian-qualification",
+            "verified": "2026-12-02"
+          },
+          {
+            "label": {
+              "en": "Bachelor language requirements",
+              "ru": "Языковые требования бакалавриата"
+            },
+            "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/language-requirements",
+            "verified": "2026-12-02"
+          },
+          {
+            "label": {
+              "en": "Standard TOL calendar 2027",
+              "ru": "Календарь стандартного TOL 2027"
+            },
+            "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/tol-test-on-line/standard-tol-calendar",
+            "verified": "2026-12-02"
+          },
+          {
+            "label": {
+              "en": "Fees 2026/27",
+              "ru": "Оплата 2026/27"
+            },
+            "url": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/laurea-laurea-magistrale-and-single-cycle-programmes",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [
+        {
+          "name": {
+            "en": "TOL admission test — last standard session closes",
+            "ru": "Вступительный тест TOL — последняя стандартная сессия"
+          },
+          "kind": "admission",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "dateISO": "2027-05-29",
+          "date": "29 May 2027",
+          "status": "confirmed",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": {
+            "en": "Standard TOL is for students in the final year of school. Two sessions: 1 February – 9 March 2027 and 10 March – 29 May 2027; each test date has its own earlier registration deadline. The test may be taken twice, once per session.",
+            "ru": "Стандартный TOL — для учеников выпускного класса. Две сессии: 1 февраля – 9 марта 2027 и 10 марта – 29 мая 2027; у каждой даты теста свой более ранний срок регистрации. Тест можно сдать дважды, по одному разу в сессию."
+          },
+          "source": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/tol-test-on-line/standard-tol-calendar",
+          "verified": "2026-12-02",
+          "note": null,
+          "cycleEvidence": {
+            "basis": "explicit-date",
+            "entryTerm": "Autumn",
+            "entryYear": "2027",
+            "source": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/tol-test-on-line/standard-tol-calendar",
+            "verified": "2026-12-02",
+            "quote": "Standard TOL sessions 2027 … 2nd session from 10 March 2027 to 29 May 2027"
+          }
+        }
+      ],
+      "languageOfInstruction": "English",
+      "verified": "2026-12-02"
+    },
+    {
+      "id": "university-of-padua",
+      "name": "University of Padua",
+      "shortName": "Padova",
+      "city": {
+        "en": "Padua",
+        "ru": "Падуя"
+      },
+      "region": {
+        "en": "Veneto",
+        "ru": "Венето"
+      },
+      "institutionKind": "public",
+      "type": {
+        "en": "Public university",
+        "ru": "Государственный университет"
+      },
+      "description": {
+        "en": "Information Engineering — a three-year bachelor’s degree (180 ECTS) taught in English in Padua, with limited places (100 for non-EU applicants living outside Italy).",
+        "ru": "Information Engineering — трёхлетний бакалавриат (180 ECTS) на английском в Падуе, число мест ограничено (100 для кандидатов вне ЕС, живущих за пределами Италии)."
+      },
+      "programme": {
+        "en": "Information Engineering — a three-year bachelor’s degree (180 ECTS) taught in English in Padua, with limited places (100 for non-EU applicants living outside Italy).",
+        "ru": "Information Engineering — трёхлетний бакалавриат (180 ECTS) на английском в Падуе, число мест ограничено (100 для кандидатов вне ЕС, живущих за пределами Италии)."
+      },
+      "fields": [
+        "engineering",
+        "computer-science"
+      ],
+      "links": {
+        "website": "https://www.unipd.it/en",
+        "admissions": "https://apply.unipd.it/courses/course/182-information-engineering",
+        "international": "https://apply.unipd.it/courses/course/182-information-engineering",
+        "portal": "https://apply.unipd.it/",
+        "programs": "https://apply.unipd.it/courses/course/182-information-engineering",
+        "cost": "https://www.unipd.it/en/tuition-fees"
+      },
+      "documents": [
+        {
+          "en": "Secondary-school diploma and transcript (English or Italian, or with official translation).",
+          "ru": "Школьный аттестат и оценки (на английском или итальянском, либо с официальным переводом)."
+        },
+        {
+          "en": "CEnT-S weighted score, uploaded as soon as it is issued.",
+          "ru": "Результат CEnT-S, загружается сразу после получения."
+        },
+        {
+          "en": "Proof of English at B2.",
+          "ru": "Подтверждение английского уровня B2."
+        }
+      ],
+      "notes": [],
+      "platforms": [
+        "apply.unipd.it (DreamApply)",
+        "CISIA CEnT-S",
+        "Universitaly"
+      ],
+      "english": {
+        "ielts": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "English at B2 (CEFR) or equivalent. The list of accepted certificates, minimum scores and exemptions is on a separate university page that was not read here.",
+            "ru": "Английский на уровне B2 (CEFR) или эквивалент. Список сертификатов, минимальные баллы и освобождения — на отдельной странице вуза, здесь не прочитанной."
+          }
+        },
+        "toefl": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "English at B2 (CEFR) or equivalent. The list of accepted certificates, minimum scores and exemptions is on a separate university page that was not read here.",
+            "ru": "Английский на уровне B2 (CEFR) или эквивалент. Список сертификатов, минимальные баллы и освобождения — на отдельной странице вуза, здесь не прочитанной."
+          }
+        },
+        "waiver": null,
+        "note": {
+          "en": "English at B2 (CEFR) or equivalent. The list of accepted certificates, minimum scores and exemptions is on a separate university page that was not read here.",
+          "ru": "Английский на уровне B2 (CEFR) или эквивалент. Список сертификатов, минимальные баллы и освобождения — на отдельной странице вуза, здесь не прочитанной."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": null,
+          "note": {
+            "en": "The programme requires the CISIA CEnT-S entry test (registration €55, paid to CISIA). From 2026/27 the test runs in macro-periods and may be taken once per period; the first period has dates on 26 November 2026, 17 December 2026 and 12 January 2027.",
+            "ru": "Нужен вступительный тест CISIA CEnT-S (регистрация €55, оплата CISIA). С 2026/27 тест проходит по макропериодам, сдать можно один раз за период; первые даты — 26 ноября 2026, 17 декабря 2026 и 12 января 2027."
+          }
+        },
+        "act": {
+          "policy": null,
+          "note": {
+            "en": "The programme requires the CISIA CEnT-S entry test (registration €55, paid to CISIA). From 2026/27 the test runs in macro-periods and may be taken once per period; the first period has dates on 26 November 2026, 17 December 2026 and 12 January 2027.",
+            "ru": "Нужен вступительный тест CISIA CEnT-S (регистрация €55, оплата CISIA). С 2026/27 тест проходит по макропериодам, сдать можно один раз за период; первые даты — 26 ноября 2026, 17 декабря 2026 и 12 января 2027."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "Secondary studies diploma or equivalent; country-specific entry-title rules apply. Documents in English or Italian are accepted at application; legalised documents are needed only after admission.",
+          "ru": "Школьный аттестат или эквивалент; действуют правила для конкретной страны. При подаче принимаются документы на английском или итальянском; легализация нужна только после зачисления."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": "2026–2027",
+        "status": "previous-cycle",
+        "breakdown": {
+          "tuition": 2990,
+          "period": "year"
+        },
+        "headline": {
+          "en": "2026/27: fixed all-inclusive fee for non-EU citizens whose household is not resident in Italy — €2,990 a year for scientific programmes (Group B); €996.66 for students from countries on the Ministry’s low human development list.",
+          "ru": "2026/27: фиксированная плата для граждан стран вне ЕС, чья семья не живёт в Италии, — €2 990 в год для научных программ (группа B); €996,66 для студентов из стран списка Министерства с низким индексом развития."
+        },
+        "items": [
+          {
+            "label": {
+              "en": "Non-EU, household abroad, scientific programmes (2026/27)",
+              "ru": "Вне ЕС, семья за границей, научные программы (2026/27)"
+            },
+            "amount": 2990,
+            "group": "tuition"
+          }
+        ],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "The 2027/28 programme page shows “€2,950 per year” without naming the year or student category; the fee page’s 2026/27 figure is used. Living costs are separate.",
+          "ru": "Страница программы на 2027/28 показывает «€2 950 в год», не называя год и категорию студента; использована сумма 2026/27 со страницы оплаты. Проживание оплачивается отдельно."
+        },
+        "source": "https://www.unipd.it/en/tuition-fees",
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "Information Engineering — programme and 2027/28 call",
+            "ru": "Information Engineering — программа и конкурс 2027/28"
+          },
+          "url": "https://apply.unipd.it/courses/course/182-information-engineering"
+        },
+        {
+          "label": {
+            "en": "Tuition fees 2026/27",
+            "ru": "Оплата 2026/27"
+          },
+          "url": "https://www.unipd.it/en/tuition-fees"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "Accepted English certificates and minimum scores; the 2027/28 fee for non-EU students; the published call document for non-EU applicants (marked “TBD” on the programme page).",
+          "ru": "Признаваемые сертификаты английского и минимальные баллы; плата 2027/28 для студентов вне ЕС; документ конкурса для кандидатов вне ЕС (на странице программы — «TBD»)."
+        }
+      ],
+      "route": {
+        "id": "university-of-padua-programme",
+        "label": {
+          "en": "Information Engineering — a three-year bachelor’s degree (180 ECTS) taught in English in Padua, with limited places (100 for non-EU applicants living outside Italy).",
+          "ru": "Information Engineering — трёхлетний бакалавриат (180 ECTS) на английском в Падуе, число мест ограничено (100 для кандидатов вне ЕС, живущих за пределами Италии)."
+        },
+        "language": "en",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "engineering",
+          "computer-science"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "required-unless-exempt",
+          "note": {
+            "en": "English at B2 (CEFR) or equivalent. The list of accepted certificates, minimum scores and exemptions is on a separate university page that was not read here.",
+            "ru": "Английский на уровне B2 (CEFR) или эквивалент. Список сертификатов, минимальные баллы и освобождения — на отдельной странице вуза, здесь не прочитанной."
+          },
+          "waiver": null,
+          "ielts": {
+            "accepted": null,
+            "variant": "IELTS; variant not stated in this source",
+            "min": null,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": null,
+          "entryRequirements": {
+            "en": "Secondary studies diploma or equivalent; country-specific entry-title rules apply. Documents in English or Italian are accepted at application; legalised documents are needed only after admission.",
+            "ru": "Школьный аттестат или эквивалент; действуют правила для конкретной страны. При подаче принимаются документы на английском или итальянском; легализация нужна только после зачисления."
+          },
+          "note": {
+            "en": "The programme requires the CISIA CEnT-S entry test (registration €55, paid to CISIA). From 2026/27 the test runs in macro-periods and may be taken once per period; the first period has dates on 26 November 2026, 17 December 2026 and 12 January 2027.",
+            "ru": "Нужен вступительный тест CISIA CEnT-S (регистрация €55, оплата CISIA). С 2026/27 тест проходит по макропериодам, сдать можно один раз за период; первые даты — 26 ноября 2026, 17 декабря 2026 и 12 января 2027."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "Secondary-school diploma and transcript (English or Italian, or with official translation).",
+            "ru": "Школьный аттестат и оценки (на английском или итальянском, либо с официальным переводом)."
+          },
+          {
+            "en": "CEnT-S weighted score, uploaded as soon as it is issued.",
+            "ru": "Результат CEnT-S, загружается сразу после получения."
+          },
+          {
+            "en": "Proof of English at B2.",
+            "ru": "Подтверждение английского уровня B2."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Information Engineering — programme and 2027/28 call",
+              "ru": "Information Engineering — программа и конкурс 2027/28"
+            },
+            "url": "https://apply.unipd.it/courses/course/182-information-engineering",
+            "verified": "2026-12-02"
+          },
+          {
+            "label": {
+              "en": "Tuition fees 2026/27",
+              "ru": "Оплата 2026/27"
+            },
+            "url": "https://www.unipd.it/en/tuition-fees",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [
+        {
+          "name": {
+            "en": "Application window for non-EU applicants living abroad",
+            "ru": "Окно подачи для кандидатов вне ЕС, живущих за границей"
+          },
+          "kind": "admission",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "dateISO": "2027-03-07",
+          "date": "7 March 2027",
+          "time": "23:59",
+          "timezone": "CET",
+          "status": "confirmed",
+          "binding": null,
+          "appliesTo": {
+            "en": "Non-EU applicants living abroad",
+            "ru": "Кандидаты из стран вне ЕС, живущие за границей"
+          },
+          "conditions": {
+            "en": "Opens 7 January 2027. Studies start 1 October 2027. One application per academic year.",
+            "ru": "Открывается 7 января 2027. Занятия с 1 октября 2027. Подать можно один раз за учебный год."
+          },
+          "source": "https://apply.unipd.it/courses/course/182-information-engineering",
+          "verified": "2026-12-02",
+          "note": null,
+          "cycleEvidence": {
+            "basis": "explicit-date",
+            "entryTerm": "Autumn",
+            "entryYear": "2027",
+            "source": "https://apply.unipd.it/courses/course/182-information-engineering",
+            "verified": "2026-12-02",
+            "quote": "Apply now! Academic year 2027/28 Application start 7 Jan 2027 Application deadline 7 Mar 2027, 23:59:59 Central European Time Only for NON-EU applicants residing outside Italy."
+          }
+        }
+      ],
+      "languageOfInstruction": "English",
+      "verified": "2026-12-02",
+      "fee": {
+        "amount": null,
+        "note": {
+          "en": "No University of Padua application fee if the applicant applies only to programmes that need CEnT-S; the CEnT-S registration costs €55.",
+          "ru": "Сбор Падуи не взимается, если подавать только на программы с CEnT-S; регистрация на CEnT-S стоит €55."
+        },
+        "source": "https://apply.unipd.it/courses/course/182-information-engineering",
+        "verified": "2026-12-02"
+      }
+    },
+    {
+      "id": "university-of-milan",
+      "name": "University of Milan",
+      "shortName": "UniMi",
+      "city": {
+        "en": "Milan",
+        "ru": "Милан"
+      },
+      "region": {
+        "en": "Lombardy",
+        "ru": "Ломбардия"
+      },
+      "institutionKind": "public",
+      "type": {
+        "en": "Public university",
+        "ru": "Государственный университет"
+      },
+      "description": {
+        "en": "Economics: Behavior, Data and Policy (ECON) — a three-year bachelor’s degree (180 ECTS) taught in English in Milan; limited places, with 15 reserved for non-EU citizens in 2026/27.",
+        "ru": "Economics: Behavior, Data and Policy (ECON) — трёхлетний бакалавриат (180 ECTS) на английском в Милане; мест ограничено, в 2026/27 — 15 для граждан стран вне ЕС."
+      },
+      "programme": {
+        "en": "Economics: Behavior, Data and Policy (ECON) — a three-year bachelor’s degree (180 ECTS) taught in English in Milan; limited places, with 15 reserved for non-EU citizens in 2026/27.",
+        "ru": "Economics: Behavior, Data and Policy (ECON) — трёхлетний бакалавриат (180 ECTS) на английском в Милане; мест ограничено, в 2026/27 — 15 для граждан стран вне ЕС."
+      },
+      "fields": [
+        "economics",
+        "data-science"
+      ],
+      "links": {
+        "website": "https://www.unimi.it/en",
+        "admissions": "https://econ.cdl.unimi.it/en/enrolment",
+        "international": "https://apply.unimi.it/courses/course/120-visa-economics-behavior-data-and-policy-visa-applicants",
+        "portal": "https://apply.unimi.it/",
+        "programs": "https://econ.cdl.unimi.it/en",
+        "cost": null
+      },
+      "documents": [
+        {
+          "en": "Secondary-school qualification (or official translation).",
+          "ru": "Школьный документ об образовании (или официальный перевод)."
+        },
+        {
+          "en": "CEnT-S result.",
+          "ru": "Результат CEnT-S."
+        },
+        {
+          "en": "Universitaly pre-enrolment and a study visa for non-EU applicants living abroad.",
+          "ru": "Предварительная регистрация Universitaly и учебная виза для кандидатов вне ЕС, живущих за границей."
+        }
+      ],
+      "notes": [],
+      "platforms": [
+        "apply.unimi.it (DreamApply)",
+        "CISIA CEnT-S",
+        "Universitaly"
+      ],
+      "english": {
+        "ielts": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "Visa applicants must show B2 in English (the language of the programme) to obtain the study visa. During studies, B2 is needed to sit exams: a certificate issued within three years, an English-medium school diploma, or the university placement test in October.",
+            "ru": "Для учебной визы нужно подтвердить английский B2 (язык программы). Во время учёбы B2 нужен для сдачи экзаменов: сертификат не старше трёх лет, школьный диплом на английском или вузовский тест в октябре."
+          }
+        },
+        "toefl": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "Visa applicants must show B2 in English (the language of the programme) to obtain the study visa. During studies, B2 is needed to sit exams: a certificate issued within three years, an English-medium school diploma, or the university placement test in October.",
+            "ru": "Для учебной визы нужно подтвердить английский B2 (язык программы). Во время учёбы B2 нужен для сдачи экзаменов: сертификат не старше трёх лет, школьный диплом на английском или вузовский тест в октябре."
+          }
+        },
+        "waiver": null,
+        "note": {
+          "en": "Visa applicants must show B2 in English (the language of the programme) to obtain the study visa. During studies, B2 is needed to sit exams: a certificate issued within three years, an English-medium school diploma, or the university placement test in October.",
+          "ru": "Для учебной визы нужно подтвердить английский B2 (язык программы). Во время учёбы B2 нужен для сдачи экзаменов: сертификат не старше трёх лет, школьный диплом на английском или вузовский тест в октябре."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": null,
+          "note": {
+            "en": "Admission is by ranking on the CISIA CEnT-S online test in English. Admitted students below the minimum in the Mathematics section receive additional learning requirements (OFA).",
+            "ru": "Приём по рейтингу онлайн-теста CISIA CEnT-S на английском. Принятым с баллом ниже минимума по математике назначаются дополнительные учебные обязательства (OFA)."
+          }
+        },
+        "act": {
+          "policy": null,
+          "note": {
+            "en": "Admission is by ranking on the CISIA CEnT-S online test in English. Admitted students below the minimum in the Mathematics section receive additional learning requirements (OFA).",
+            "ru": "Приём по рейтингу онлайн-теста CISIA CEnT-S на английском. Принятым с баллом ниже минимума по математике назначаются дополнительные учебные обязательства (OFA)."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "School qualification documents are accepted in English, German, French, Spanish or Italian; other languages need official translations.",
+          "ru": "Школьные документы принимаются на английском, немецком, французском, испанском или итальянском; на других языках — с официальным переводом."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": null,
+        "status": "not-checked",
+        "breakdown": null,
+        "headline": null,
+        "items": [],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "The university’s fee pages are behind an automated access check that was not bypassed, so tuition is not recorded.",
+          "ru": "Страницы оплаты вуза закрыты автоматической проверкой доступа, которую мы не обходили, поэтому стоимость не записана."
+        },
+        "source": null,
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "ECON admission and enrolment (2026/27)",
+            "ru": "ECON: приём и зачисление (2026/27)"
+          },
+          "url": "https://econ.cdl.unimi.it/en/enrolment"
+        },
+        {
+          "label": {
+            "en": "Application portal — visa applicants",
+            "ru": "Портал подачи — визовые кандидаты"
+          },
+          "url": "https://apply.unimi.it/courses/course/120-visa-economics-behavior-data-and-policy-visa-applicants"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "Tuition for non-EU students; the 2027/28 call, test dates and minimum scores; Universitaly dates for 2027.",
+          "ru": "Стоимость для студентов вне ЕС; конкурс 2027/28, даты теста и минимальные баллы; даты Universitaly на 2027."
+        }
+      ],
+      "route": {
+        "id": "university-of-milan-programme",
+        "label": {
+          "en": "Economics: Behavior, Data and Policy (ECON) — a three-year bachelor’s degree (180 ECTS) taught in English in Milan; limited places, with 15 reserved for non-EU citizens in 2026/27.",
+          "ru": "Economics: Behavior, Data and Policy (ECON) — трёхлетний бакалавриат (180 ECTS) на английском в Милане; мест ограничено, в 2026/27 — 15 для граждан стран вне ЕС."
+        },
+        "language": "en",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "economics",
+          "data-science"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "required-unless-exempt",
+          "note": {
+            "en": "Visa applicants must show B2 in English (the language of the programme) to obtain the study visa. During studies, B2 is needed to sit exams: a certificate issued within three years, an English-medium school diploma, or the university placement test in October.",
+            "ru": "Для учебной визы нужно подтвердить английский B2 (язык программы). Во время учёбы B2 нужен для сдачи экзаменов: сертификат не старше трёх лет, школьный диплом на английском или вузовский тест в октябре."
+          },
+          "waiver": null,
+          "ielts": {
+            "accepted": null,
+            "variant": "IELTS; variant not stated in this source",
+            "min": null,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": null,
+          "entryRequirements": {
+            "en": "School qualification documents are accepted in English, German, French, Spanish or Italian; other languages need official translations.",
+            "ru": "Школьные документы принимаются на английском, немецком, французском, испанском или итальянском; на других языках — с официальным переводом."
+          },
+          "note": {
+            "en": "Admission is by ranking on the CISIA CEnT-S online test in English. Admitted students below the minimum in the Mathematics section receive additional learning requirements (OFA).",
+            "ru": "Приём по рейтингу онлайн-теста CISIA CEnT-S на английском. Принятым с баллом ниже минимума по математике назначаются дополнительные учебные обязательства (OFA)."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "Secondary-school qualification (or official translation).",
+            "ru": "Школьный документ об образовании (или официальный перевод)."
+          },
+          {
+            "en": "CEnT-S result.",
+            "ru": "Результат CEnT-S."
+          },
+          {
+            "en": "Universitaly pre-enrolment and a study visa for non-EU applicants living abroad.",
+            "ru": "Предварительная регистрация Universitaly и учебная виза для кандидатов вне ЕС, живущих за границей."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "ECON admission and enrolment (2026/27)",
+              "ru": "ECON: приём и зачисление (2026/27)"
+            },
+            "url": "https://econ.cdl.unimi.it/en/enrolment",
+            "verified": "2026-12-02"
+          },
+          {
+            "label": {
+              "en": "Application portal — visa applicants",
+              "ru": "Портал подачи — визовые кандидаты"
+            },
+            "url": "https://apply.unimi.it/courses/course/120-visa-economics-behavior-data-and-policy-visa-applicants",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [
+        {
+          "name": {
+            "en": "Admission application (2026/27 cycle)",
+            "ru": "Заявка на приём (цикл 2026/27)"
+          },
+          "kind": "admission",
+          "entryTerm": "Autumn",
+          "entryYear": "2026",
+          "dateISO": "2026-07-06",
+          "date": "6 July 2026",
+          "status": "previous-cycle",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": null,
+          "source": "https://econ.cdl.unimi.it/en/enrolment",
+          "verified": "2026-12-02",
+          "note": {
+            "en": "The programme page still shows the 2026/27 timetable; the 2027/28 call is not published there yet. The DreamApply page for visa applicants says the programme is not open for applying at the moment.",
+            "ru": "Страница программы всё ещё показывает график 2026/27; конкурс 2027/28 там пока не опубликован. Страница DreamApply для визовых кандидатов пишет, что подача сейчас закрыта."
+          },
+          "quote": "Admissions A.Y. 2026/2027 … Application for admission: from 12/03/2026 to 06/07/2026"
+        }
+      ],
+      "languageOfInstruction": "English",
+      "verified": "2026-12-02"
+    },
+    {
+      "id": "politecnico-di-torino",
+      "name": "Politecnico di Torino",
+      "shortName": "PoliTo",
+      "city": {
+        "en": "Turin",
+        "ru": "Турин"
+      },
+      "region": {
+        "en": "Piedmont",
+        "ru": "Пьемонт"
+      },
+      "institutionKind": "public",
+      "type": {
+        "en": "Public technical university",
+        "ru": "Государственный технический университет"
+      },
+      "description": {
+        "en": "Computer Engineering — a bachelor’s degree taught in Italian and in English at the Turin main campus, with a capped number of places and a compulsory admission test.",
+        "ru": "Computer Engineering — бакалавриат на итальянском и английском в главном кампусе Турина; число мест ограничено, вступительный тест обязателен."
+      },
+      "programme": {
+        "en": "Computer Engineering — a bachelor’s degree taught in Italian and in English at the Turin main campus, with a capped number of places and a compulsory admission test.",
+        "ru": "Computer Engineering — бакалавриат на итальянском и английском в главном кампусе Турина; число мест ограничено, вступительный тест обязателен."
+      },
+      "fields": [
+        "engineering",
+        "computer-science"
+      ],
+      "links": {
+        "website": "https://www.polito.it/en",
+        "admissions": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/applicants-with-a-non-italian-qualification",
+        "international": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/applicants-with-a-non-italian-qualification",
+        "portal": "https://didattica.polito.it/inte/en/home",
+        "programs": "https://www.polito.it/en/education/bachelor-s-degree-programmes/computer-engineering",
+        "cost": null
+      },
+      "documents": [
+        {
+          "en": "Secondary-school diploma (or provisional records) and, where applicable, the national entrance-exam certificate.",
+          "ru": "Школьный аттестат (или промежуточные оценки) и, если требуется, справка о национальном вступительном экзамене."
+        },
+        {
+          "en": "English certificate at B2 or above, or an exemption statement.",
+          "ru": "Сертификат английского от B2 или документ об освобождении."
+        },
+        {
+          "en": "Declaration of Value or CIMEA statement, which some embassies ask for at the visa stage.",
+          "ru": "Declaration of Value или справка CIMEA — некоторые посольства просят их для визы."
+        }
+      ],
+      "notes": [],
+      "platforms": [
+        "Apply@polito",
+        "Universitaly"
+      ],
+      "english": {
+        "ielts": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "English-taught programmes require English at B2 or above, entered in the “Language skills” section of Apply@polito. In 2026/27 the deadline for non-EU applicants needing a visa was 22 May 2026; missing it cancels the enrolment.",
+            "ru": "Для программ на английском нужен английский от B2, сведения вносятся в раздел «Language skills» на Apply@polito. В 2026/27 срок для кандидатов вне ЕС с визой был 22 мая 2026; пропуск срока отменяет зачисление."
+          }
+        },
+        "toefl": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "English-taught programmes require English at B2 or above, entered in the “Language skills” section of Apply@polito. In 2026/27 the deadline for non-EU applicants needing a visa was 22 May 2026; missing it cancels the enrolment.",
+            "ru": "Для программ на английском нужен английский от B2, сведения вносятся в раздел «Language skills» на Apply@polito. В 2026/27 срок для кандидатов вне ЕС с визой был 22 мая 2026; пропуск срока отменяет зачисление."
+          }
+        },
+        "waiver": {
+          "en": "Exempt: an IB Diploma taught entirely in English, or a school qualification taught in English from the countries listed by the university.",
+          "ru": "Освобождение: IB Diploma полностью на английском или школьный документ на английском из стран списка вуза."
+        },
+        "note": {
+          "en": "English-taught programmes require English at B2 or above, entered in the “Language skills” section of Apply@polito. In 2026/27 the deadline for non-EU applicants needing a visa was 22 May 2026; missing it cancels the enrolment.",
+          "ru": "Для программ на английском нужен английский от B2, сведения вносятся в раздел «Language skills» на Apply@polito. В 2026/27 срок для кандидатов вне ЕС с визой был 22 мая 2026; пропуск срока отменяет зачисление."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": "required-alternatives",
+          "note": {
+            "en": "Admission requires passing the TIL admission test or submitting a SAT score.",
+            "ru": "Для приёма нужно сдать тест TIL или представить результат SAT."
+          }
+        },
+        "act": {
+          "policy": "required-alternatives",
+          "note": {
+            "en": "Admission requires passing the TIL admission test or submitting a SAT score.",
+            "ru": "Для приёма нужно сдать тест TIL или представить результат SAT."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "Where a country requires a national university entrance exam, a certificate of passing it must be uploaded. Documents in Italian, English, French or Spanish are accepted; others need an official translation.",
+          "ru": "Если в стране обязателен национальный вступительный экзамен, нужно загрузить справку о его сдаче. Принимаются документы на итальянском, английском, французском или испанском; остальные — с официальным переводом."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": null,
+        "status": "not-checked",
+        "breakdown": null,
+        "headline": null,
+        "items": [],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "Fees for non-EU students are set per country of citizenship in the university’s tuition regulations, published as PDF documents that were not read here.",
+          "ru": "Плата для студентов вне ЕС зависит от страны гражданства и указана в положении об оплате в PDF-документах, которые здесь не читались."
+        },
+        "source": null,
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "Computer Engineering programme",
+            "ru": "Программа Computer Engineering"
+          },
+          "url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/computer-engineering"
+        },
+        {
+          "label": {
+            "en": "Applicants with a non-Italian qualification (2026/27)",
+            "ru": "Кандидаты с иностранной квалификацией (2026/27)"
+          },
+          "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/applicants-with-a-non-italian-qualification"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "Tuition for students from Uzbekistan and other countries; 2027/28 call, TIL calendar and places; which courses of the programme are taught in English.",
+          "ru": "Стоимость для студентов из Узбекистана и других стран; конкурс 2027/28, календарь TIL и число мест; какие предметы программы преподаются на английском."
+        }
+      ],
+      "route": {
+        "id": "politecnico-di-torino-programme",
+        "label": {
+          "en": "Computer Engineering — a bachelor’s degree taught in Italian and in English at the Turin main campus, with a capped number of places and a compulsory admission test.",
+          "ru": "Computer Engineering — бакалавриат на итальянском и английском в главном кампусе Турина; число мест ограничено, вступительный тест обязателен."
+        },
+        "language": "en",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "engineering",
+          "computer-science"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "required-unless-exempt",
+          "note": {
+            "en": "English-taught programmes require English at B2 or above, entered in the “Language skills” section of Apply@polito. In 2026/27 the deadline for non-EU applicants needing a visa was 22 May 2026; missing it cancels the enrolment.",
+            "ru": "Для программ на английском нужен английский от B2, сведения вносятся в раздел «Language skills» на Apply@polito. В 2026/27 срок для кандидатов вне ЕС с визой был 22 мая 2026; пропуск срока отменяет зачисление."
+          },
+          "waiver": {
+            "en": "Exempt: an IB Diploma taught entirely in English, or a school qualification taught in English from the countries listed by the university.",
+            "ru": "Освобождение: IB Diploma полностью на английском или школьный документ на английском из стран списка вуза."
+          },
+          "ielts": {
+            "accepted": null,
+            "variant": "IELTS; variant not stated in this source",
+            "min": null,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": "required-alternatives",
+          "entryRequirements": {
+            "en": "Where a country requires a national university entrance exam, a certificate of passing it must be uploaded. Documents in Italian, English, French or Spanish are accepted; others need an official translation.",
+            "ru": "Если в стране обязателен национальный вступительный экзамен, нужно загрузить справку о его сдаче. Принимаются документы на итальянском, английском, французском или испанском; остальные — с официальным переводом."
+          },
+          "note": {
+            "en": "Admission requires passing the TIL admission test or submitting a SAT score.",
+            "ru": "Для приёма нужно сдать тест TIL или представить результат SAT."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "Secondary-school diploma (or provisional records) and, where applicable, the national entrance-exam certificate.",
+            "ru": "Школьный аттестат (или промежуточные оценки) и, если требуется, справка о национальном вступительном экзамене."
+          },
+          {
+            "en": "English certificate at B2 or above, or an exemption statement.",
+            "ru": "Сертификат английского от B2 или документ об освобождении."
+          },
+          {
+            "en": "Declaration of Value or CIMEA statement, which some embassies ask for at the visa stage.",
+            "ru": "Declaration of Value или справка CIMEA — некоторые посольства просят их для визы."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Computer Engineering programme",
+              "ru": "Программа Computer Engineering"
+            },
+            "url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/computer-engineering",
+            "verified": "2026-12-02"
+          },
+          {
+            "label": {
+              "en": "Applicants with a non-Italian qualification (2026/27)",
+              "ru": "Кандидаты с иностранной квалификацией (2026/27)"
+            },
+            "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/applicants-with-a-non-italian-qualification",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [
+        {
+          "name": {
+            "en": "Universitaly pre-enrolment (2026/27, indicative)",
+            "ru": "Предварительная регистрация Universitaly (2026/27, ориентир)"
+          },
+          "kind": "admission",
+          "entryTerm": "Autumn",
+          "entryYear": "2026",
+          "dateISO": "2026-06-30",
+          "date": "30 June 2026",
+          "status": "previous-cycle",
+          "binding": null,
+          "appliesTo": {
+            "en": "Non-EU applicants living abroad",
+            "ru": "Кандидаты из стран вне ЕС, живущие за границей"
+          },
+          "conditions": null,
+          "source": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/applicants-with-a-non-italian-qualification",
+          "verified": "2026-12-02",
+          "note": {
+            "en": "The page describes 2026/27; the 2027/28 admission calls and test calendar were not published on it.",
+            "ru": "Страница описывает 2026/27; конкурсы и календарь тестов 2027/28 на ней не опубликованы."
+          },
+          "quote": "STUDY VISA APPLICATION FOR NON-EU APPLICANTS NOT LIVING IN ITALY … You must submit your application by 30th June 2026."
+        }
+      ],
+      "languageOfInstruction": "English and Italian",
+      "verified": "2026-12-02"
     }
   ]
 }
