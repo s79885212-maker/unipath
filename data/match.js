@@ -440,6 +440,15 @@ Object.assign(window.UNIPATH.match.annualCost, {
     "source": "https://www.ie.edu/university/studies/academic-programs/bachelor-computer-science-artificial-intelligence/admissions-fees/",
     "verified": "2026-11-22"
   },
+  "esade": {
+    "min": 21300,
+    "max": 21300,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://www.esade.edu/bachelor/en/programmes/business-administration",
+    "verified": "2026-12-02"
+  },
   "essec-business-school": {
     "min": 20900,
     "max": 20900,

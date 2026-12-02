@@ -1020,6 +1020,1084 @@
           }
         ]
       }
+    },
+    {
+      "id": "esade",
+      "name": "Esade (Universitat Ramon Llull)",
+      "shortName": "Esade",
+      "city": {
+        "en": "Sant Cugat del Vallès (Barcelona)",
+        "ru": "Сант-Кугат-дель-Вальес (Барселона)"
+      },
+      "region": {
+        "en": "Catalonia",
+        "ru": "Каталония"
+      },
+      "institutionKind": "private",
+      "type": {
+        "en": "Private university",
+        "ru": "Частный университет"
+      },
+      "description": {
+        "en": "Bachelor of Business Administration (BBA) — four years, 240 ECTS, 100% in English (English section) at the Barcelona-Sant Cugat campus; 475 places in a bilingual and an English section; start September 2027.",
+        "ru": "Bachelor of Business Administration (BBA) — четыре года, 240 ECTS, полностью на английском (английская секция) в кампусе Барселона — Сант-Кугат; 475 мест в двуязычной и английской секциях; начало — сентябрь 2027."
+      },
+      "programme": {
+        "en": "Bachelor of Business Administration (BBA) — four years, 240 ECTS, 100% in English (English section) at the Barcelona-Sant Cugat campus; 475 places in a bilingual and an English section; start September 2027.",
+        "ru": "Bachelor of Business Administration (BBA) — четыре года, 240 ECTS, полностью на английском (английская секция) в кампусе Барселона — Сант-Кугат; 475 мест в двуязычной и английской секциях; начало — сентябрь 2027."
+      },
+      "fields": [
+        "business"
+      ],
+      "links": {
+        "website": "https://www.esade.edu/en",
+        "admissions": "https://www.esade.edu/bachelor/en/degrees/admissions",
+        "international": "https://www.esade.edu/bachelor/en/degrees/admissions",
+        "portal": "https://www.esade.edu/bachelor/en/degrees/admissions",
+        "programs": "https://www.esade.edu/bachelor/en/programmes/business-administration",
+        "cost": "https://www.esade.edu/bachelor/en/degrees/tuition-fees"
+      },
+      "documents": [
+        {
+          "en": "Transcripts of the last three years of secondary school.",
+          "ru": "Оценки за последние три года школы."
+        },
+        {
+          "en": "Esade test or SAT/ACT result.",
+          "ru": "Результат теста Esade или SAT/ACT."
+        },
+        {
+          "en": "Official English certificate if available.",
+          "ru": "Официальный сертификат английского, если есть."
+        }
+      ],
+      "notes": [
+        {
+          "en": "Admissions for September 2027 are open and stay open until June 2027 while places remain; no exact closing day is published.",
+          "ru": "Приём на сентябрь 2027 открыт до июня 2027, пока есть места; точный день закрытия не опубликован."
+        }
+      ],
+      "platforms": [
+        "Esade online application"
+      ],
+      "english": {
+        "ielts": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "An official English certificate (TOEFL, Cambridge, IELTS, Michigan, etc.) is submitted if available; a minimum score was not stated. In the English section, Spanish is the default compulsory foreign language.",
+            "ru": "Официальный сертификат английского (TOEFL, Cambridge, IELTS, Michigan и др.) подаётся, если есть; минимальный балл не указан. В английской секции обязательный иностранный язык по умолчанию — испанский."
+          }
+        },
+        "toefl": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "An official English certificate (TOEFL, Cambridge, IELTS, Michigan, etc.) is submitted if available; a minimum score was not stated. In the English section, Spanish is the default compulsory foreign language.",
+            "ru": "Официальный сертификат английского (TOEFL, Cambridge, IELTS, Michigan и др.) подаётся, если есть; минимальный балл не указан. В английской секции обязательный иностранный язык по умолчанию — испанский."
+          }
+        },
+        "waiver": null,
+        "note": {
+          "en": "An official English certificate (TOEFL, Cambridge, IELTS, Michigan, etc.) is submitted if available; a minimum score was not stated. In the English section, Spanish is the default compulsory foreign language.",
+          "ru": "Официальный сертификат английского (TOEFL, Cambridge, IELTS, Michigan и др.) подаётся, если есть; минимальный балл не указан. В английской секции обязательный иностранный язык по умолчанию — испанский."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": "required-alternatives",
+          "note": {
+            "en": "An admission test is required: the Esade admission test, or the SAT or ACT. There are no minimum entry grades; the record, test, documents and English result are assessed together.",
+            "ru": "Нужен вступительный тест: тест Esade, либо SAT или ACT. Минимальных проходных оценок нет; оцениваются вместе успеваемость, тест, документы и результат по английскому."
+          }
+        },
+        "act": {
+          "policy": "required-alternatives",
+          "note": {
+            "en": "An admission test is required: the Esade admission test, or the SAT or ACT. There are no minimum entry grades; the record, test, documents and English result are assessed together.",
+            "ru": "Нужен вступительный тест: тест Esade, либо SAT или ACT. Минимальных проходных оценок нет; оцениваются вместе успеваемость, тест, документы и результат по английскому."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "Final transcripts of the last three years of secondary education.",
+          "ru": "Итоговые оценки за последние три года школы."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": "2027–2028",
+        "status": "confirmed",
+        "breakdown": {
+          "tuition": 21300,
+          "period": "year"
+        },
+        "headline": {
+          "en": "2027–2028: €21,300 for the BBA (first year). A place is reserved by paying 25% of the first-year fee by the date in the acceptance letter.",
+          "ru": "2027–2028: €21 300 за BBA (первый год). Место бронируется оплатой 25% от суммы первого года к дате из письма о зачислении."
+        },
+        "items": [
+          {
+            "label": {
+              "en": "BBA tuition 2027/28",
+              "ru": "Обучение BBA 2027/28"
+            },
+            "amount": 21300,
+            "group": "tuition"
+          }
+        ],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "Includes teaching, language learning and exchange academic fees; travel, accommodation and living costs are not included.",
+          "ru": "Включает обучение, языки и академические сборы обменов; дорога, жильё и проживание не включены."
+        },
+        "source": "https://www.esade.edu/bachelor/en/programmes/business-administration",
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "Admissions for undergraduate degrees",
+            "ru": "Приём в бакалавриат"
+          },
+          "url": "https://www.esade.edu/bachelor/en/degrees/admissions"
+        },
+        {
+          "label": {
+            "en": "BBA programme",
+            "ru": "Программа BBA"
+          },
+          "url": "https://www.esade.edu/bachelor/en/programmes/business-administration"
+        },
+        {
+          "label": {
+            "en": "Tuition fees",
+            "ru": "Оплата"
+          },
+          "url": "https://www.esade.edu/bachelor/en/degrees/tuition-fees"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "Minimum English level; homologation of a non-EU school diploma in Spain.",
+          "ru": "Минимальный уровень английского; признание иностранного аттестата в Испании."
+        }
+      ],
+      "route": {
+        "id": "esade-programme",
+        "label": {
+          "en": "Bachelor of Business Administration (BBA) — four years, 240 ECTS, 100% in English (English section) at the Barcelona-Sant Cugat campus; 475 places in a bilingual and an English section; start September 2027.",
+          "ru": "Bachelor of Business Administration (BBA) — четыре года, 240 ECTS, полностью на английском (английская секция) в кампусе Барселона — Сант-Кугат; 475 мест в двуязычной и английской секциях; начало — сентябрь 2027."
+        },
+        "language": "en",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "business"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "unknown",
+          "note": {
+            "en": "An official English certificate (TOEFL, Cambridge, IELTS, Michigan, etc.) is submitted if available; a minimum score was not stated. In the English section, Spanish is the default compulsory foreign language.",
+            "ru": "Официальный сертификат английского (TOEFL, Cambridge, IELTS, Michigan и др.) подаётся, если есть; минимальный балл не указан. В английской секции обязательный иностранный язык по умолчанию — испанский."
+          },
+          "waiver": null,
+          "ielts": {
+            "accepted": null,
+            "variant": "IELTS; variant not stated in this source",
+            "min": null,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": "required-alternatives",
+          "entryRequirements": {
+            "en": "Final transcripts of the last three years of secondary education.",
+            "ru": "Итоговые оценки за последние три года школы."
+          },
+          "note": {
+            "en": "An admission test is required: the Esade admission test, or the SAT or ACT. There are no minimum entry grades; the record, test, documents and English result are assessed together.",
+            "ru": "Нужен вступительный тест: тест Esade, либо SAT или ACT. Минимальных проходных оценок нет; оцениваются вместе успеваемость, тест, документы и результат по английскому."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "Transcripts of the last three years of secondary school.",
+            "ru": "Оценки за последние три года школы."
+          },
+          {
+            "en": "Esade test or SAT/ACT result.",
+            "ru": "Результат теста Esade или SAT/ACT."
+          },
+          {
+            "en": "Official English certificate if available.",
+            "ru": "Официальный сертификат английского, если есть."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Admissions for undergraduate degrees",
+              "ru": "Приём в бакалавриат"
+            },
+            "url": "https://www.esade.edu/bachelor/en/degrees/admissions",
+            "verified": "2026-12-02"
+          },
+          {
+            "label": {
+              "en": "BBA programme",
+              "ru": "Программа BBA"
+            },
+            "url": "https://www.esade.edu/bachelor/en/programmes/business-administration",
+            "verified": "2026-12-02"
+          },
+          {
+            "label": {
+              "en": "Tuition fees",
+              "ru": "Оплата"
+            },
+            "url": "https://www.esade.edu/bachelor/en/degrees/tuition-fees",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [],
+      "languageOfInstruction": "English",
+      "verified": "2026-12-02",
+      "fee": {
+        "amount": 180,
+        "note": {
+          "en": "Application fee, completely non-refundable.",
+          "ru": "Сбор за заявку, не возвращается."
+        },
+        "source": "https://www.esade.edu/bachelor/en/degrees/admissions",
+        "verified": "2026-12-02"
+      }
+    },
+    {
+      "id": "university-of-navarra",
+      "name": "University of Navarra",
+      "shortName": "UNAV",
+      "city": {
+        "en": "Pamplona",
+        "ru": "Памплона"
+      },
+      "region": {
+        "en": "Navarre",
+        "ru": "Наварра"
+      },
+      "institutionKind": "private",
+      "type": {
+        "en": "Private university",
+        "ru": "Частный университет"
+      },
+      "description": {
+        "en": "Business Administration and Management + General Management and Strategy (bilingual) at the School of Economics and Business; admission by an online test for international applicants.",
+        "ru": "Business Administration and Management + General Management and Strategy (двуязычная программа) в Школе экономики и бизнеса; для иностранцев — онлайн-вступительный тест."
+      },
+      "programme": {
+        "en": "Business Administration and Management + General Management and Strategy (bilingual) at the School of Economics and Business; admission by an online test for international applicants.",
+        "ru": "Business Administration and Management + General Management and Strategy (двуязычная программа) в Школе экономики и бизнеса; для иностранцев — онлайн-вступительный тест."
+      },
+      "fields": [
+        "business",
+        "economics"
+      ],
+      "links": {
+        "website": "https://en.unav.edu/",
+        "admissions": "https://en.unav.edu/admission-and-financial-aid/degree/admission/deadlines",
+        "international": "https://en.unav.edu/admission-and-financial-aid/degree/admission/deadlines",
+        "portal": "https://en.unav.edu/admission-and-financial-aid/degree/admission/deadlines",
+        "programs": "https://en.unav.edu/admission-and-financial-aid/degree/how-much-does-it-cost-to-study-at-university/precios-de-primer-curso",
+        "cost": "https://en.unav.edu/admission-and-financial-aid/degree/how-much-does-it-cost-to-study-at-university/precios-de-primer-curso"
+      },
+      "documents": [
+        {
+          "en": "Online application and admission test.",
+          "ru": "Онлайн-заявка и вступительный тест."
+        }
+      ],
+      "notes": [],
+      "platforms": [
+        "University of Navarra admission portal"
+      ],
+      "english": {
+        "ielts": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "The programme is bilingual (Spanish and English); the language requirements for international applicants were not read.",
+            "ru": "Программа двуязычная (испанский и английский); языковые требования для иностранцев не прочитаны."
+          }
+        },
+        "toefl": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "The programme is bilingual (Spanish and English); the language requirements for international applicants were not read.",
+            "ru": "Программа двуязычная (испанский и английский); языковые требования для иностранцев не прочитаны."
+          }
+        },
+        "waiver": null,
+        "note": {
+          "en": "The programme is bilingual (Spanish and English); the language requirements for international applicants were not read.",
+          "ru": "Программа двуязычная (испанский и английский); языковые требования для иностранцев не прочитаны."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": null,
+          "note": {
+            "en": "International applicants take the admission test online (in person or at a BMAT centre only for Medicine). Students studying outside Spain need no minimum grade average except for Medicine (7 or higher).",
+            "ru": "Иностранцы сдают вступительный тест онлайн (очно или в центре BMAT — только для медицины). Учащимся за пределами Испании минимальный средний балл не нужен, кроме медицины (от 7)."
+          }
+        },
+        "act": {
+          "policy": null,
+          "note": {
+            "en": "International applicants take the admission test online (in person or at a BMAT centre only for Medicine). Students studying outside Spain need no minimum grade average except for Medicine (7 or higher).",
+            "ru": "Иностранцы сдают вступительный тест онлайн (очно или в центре BMAT — только для медицины). Учащимся за пределами Испании минимальный средний балл не нужен, кроме медицины (от 7)."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "Secondary qualification; Spanish homologation rules for non-EU diplomas were not read.",
+          "ru": "Школьный документ; правила признания иностранных аттестатов в Испании не прочитаны."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": "2026–2027",
+        "status": "previous-cycle",
+        "breakdown": {
+          "tuition": 19250.4,
+          "period": "year"
+        },
+        "headline": {
+          "en": "2026–27: €320.84 per ECTS credit, €19,250.40 for the first year of this double programme.",
+          "ru": "2026–27: €320,84 за кредит ECTS, €19 250,40 за первый курс этой двойной программы."
+        },
+        "items": [
+          {
+            "label": {
+              "en": "First-year price 2026/27",
+              "ru": "Цена первого курса 2026/27"
+            },
+            "amount": 19250.4,
+            "group": "tuition"
+          }
+        ],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "2027–28 prices are not published yet. Living costs are separate.",
+          "ru": "Цены 2027–28 пока не опубликованы. Проживание отдельно."
+        },
+        "source": "https://en.unav.edu/admission-and-financial-aid/degree/how-much-does-it-cost-to-study-at-university/precios-de-primer-curso",
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "Admission deadlines 2027–2028",
+            "ru": "Сроки приёма 2027–2028"
+          },
+          "url": "https://en.unav.edu/admission-and-financial-aid/degree/admission/deadlines"
+        },
+        {
+          "label": {
+            "en": "First-year prices 2026–27",
+            "ru": "Цены первого курса 2026–27"
+          },
+          "url": "https://en.unav.edu/admission-and-financial-aid/degree/how-much-does-it-cost-to-study-at-university/precios-de-primer-curso"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "Language requirements; recognition of non-EU school diplomas; share of English-taught courses.",
+          "ru": "Языковые требования; признание иностранных аттестатов; доля предметов на английском."
+        }
+      ],
+      "route": {
+        "id": "university-of-navarra-programme",
+        "label": {
+          "en": "Business Administration and Management + General Management and Strategy (bilingual) at the School of Economics and Business; admission by an online test for international applicants.",
+          "ru": "Business Administration and Management + General Management and Strategy (двуязычная программа) в Школе экономики и бизнеса; для иностранцев — онлайн-вступительный тест."
+        },
+        "language": "sp",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "business",
+          "economics"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "unknown",
+          "note": {
+            "en": "The programme is bilingual (Spanish and English); the language requirements for international applicants were not read.",
+            "ru": "Программа двуязычная (испанский и английский); языковые требования для иностранцев не прочитаны."
+          },
+          "waiver": null,
+          "ielts": {
+            "accepted": null,
+            "variant": "IELTS; variant not stated in this source",
+            "min": null,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": null,
+          "entryRequirements": {
+            "en": "Secondary qualification; Spanish homologation rules for non-EU diplomas were not read.",
+            "ru": "Школьный документ; правила признания иностранных аттестатов в Испании не прочитаны."
+          },
+          "note": {
+            "en": "International applicants take the admission test online (in person or at a BMAT centre only for Medicine). Students studying outside Spain need no minimum grade average except for Medicine (7 or higher).",
+            "ru": "Иностранцы сдают вступительный тест онлайн (очно или в центре BMAT — только для медицины). Учащимся за пределами Испании минимальный средний балл не нужен, кроме медицины (от 7)."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "Online application and admission test.",
+            "ru": "Онлайн-заявка и вступительный тест."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Admission deadlines 2027–2028",
+              "ru": "Сроки приёма 2027–2028"
+            },
+            "url": "https://en.unav.edu/admission-and-financial-aid/degree/admission/deadlines",
+            "verified": "2026-12-02"
+          },
+          {
+            "label": {
+              "en": "First-year prices 2026–27",
+              "ru": "Цены первого курса 2026–27"
+            },
+            "url": "https://en.unav.edu/admission-and-financial-aid/degree/how-much-does-it-cost-to-study-at-university/precios-de-primer-curso",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [
+        {
+          "name": {
+            "en": "December round (international applicants)",
+            "ru": "Декабрьский раунд (иностранцы)"
+          },
+          "kind": "admission",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "dateISO": "2026-12-09",
+          "date": "9 December 2026",
+          "status": "confirmed",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": {
+            "en": "Admission exam 12 December 2026; resolution 21 January 2027; enrolment by 23 February 2027.",
+            "ru": "Экзамен 12 декабря 2026; решение 21 января 2027; зачисление до 23 февраля 2027."
+          },
+          "source": "https://en.unav.edu/admission-and-financial-aid/degree/admission/deadlines",
+          "verified": "2026-12-02",
+          "note": null,
+          "cycleEvidence": {
+            "basis": "page-context",
+            "entryTerm": "Autumn",
+            "entryYear": "2027",
+            "source": "https://en.unav.edu/admission-and-financial-aid/degree/admission/deadlines",
+            "verified": "2026-12-02",
+            "quote": "On October 1, 2026, the admissions period the 2027–2028 academic year begins. Complete your application for admission before 9'DEC All Degrees … international students only"
+          }
+        },
+        {
+          "name": {
+            "en": "March round (all degrees)",
+            "ru": "Мартовский раунд (все программы)"
+          },
+          "kind": "admission",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "dateISO": "2027-03-09",
+          "date": "9 March 2027",
+          "status": "confirmed",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": {
+            "en": "Admission exam 13 March 2027; resolution 15 April 2027; enrolment by 31 May 2027.",
+            "ru": "Экзамен 13 марта 2027; решение 15 апреля 2027; зачисление до 31 мая 2027."
+          },
+          "source": "https://en.unav.edu/admission-and-financial-aid/degree/admission/deadlines",
+          "verified": "2026-12-02",
+          "note": null,
+          "cycleEvidence": {
+            "basis": "page-context",
+            "entryTerm": "Autumn",
+            "entryYear": "2027",
+            "source": "https://en.unav.edu/admission-and-financial-aid/degree/admission/deadlines",
+            "verified": "2026-12-02",
+            "quote": "On October 1, 2026, the admissions period the 2027–2028 academic year begins. Complete your application for admission before 9'MAR All Degrees."
+          }
+        },
+        {
+          "name": {
+            "en": "April round (degrees with places left)",
+            "ru": "Апрельский раунд (программы, где остались места)"
+          },
+          "kind": "admission",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "dateISO": "2027-04-15",
+          "date": "15 April 2027",
+          "status": "confirmed",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": null,
+          "source": "https://en.unav.edu/admission-and-financial-aid/degree/admission/deadlines",
+          "verified": "2026-12-02",
+          "note": null,
+          "cycleEvidence": {
+            "basis": "page-context",
+            "entryTerm": "Autumn",
+            "entryYear": "2027",
+            "source": "https://en.unav.edu/admission-and-financial-aid/degree/admission/deadlines",
+            "verified": "2026-12-02",
+            "quote": "On October 1, 2026, the admissions period the 2027–2028 academic year begins. Complete your application for admission before April 15 Degrees availability places."
+          }
+        }
+      ],
+      "languageOfInstruction": "Spanish and English",
+      "verified": "2026-12-02"
+    },
+    {
+      "id": "saint-louis-university-madrid",
+      "name": "Saint Louis University – Madrid",
+      "shortName": "SLU-Madrid",
+      "city": {
+        "en": "Madrid",
+        "ru": "Мадрид"
+      },
+      "region": {
+        "en": "Community of Madrid",
+        "ru": "Мадридское сообщество"
+      },
+      "institutionKind": "private",
+      "type": {
+        "en": "Private university (campus of a US university)",
+        "ru": "Частный университет (кампус американского университета)"
+      },
+      "description": {
+        "en": "Undergraduate degrees of Saint Louis University taught in English on its Madrid campus; first-year applications through the Common App or the SLU application.",
+        "ru": "Бакалавриат Saint Louis University на английском в кампусе Мадрида; подача через Common App или анкету SLU."
+      },
+      "programme": {
+        "en": "Undergraduate degrees of Saint Louis University taught in English on its Madrid campus; first-year applications through the Common App or the SLU application.",
+        "ru": "Бакалавриат Saint Louis University на английском в кампусе Мадрида; подача через Common App или анкету SLU."
+      },
+      "fields": [
+        "business",
+        "social-sciences",
+        "humanities"
+      ],
+      "links": {
+        "website": "https://www.slu.edu/madrid/",
+        "admissions": "https://www.slu.edu/madrid/admissions/admissions-timeline.php",
+        "international": "https://www.slu.edu/madrid/admissions/admissions-timeline.php",
+        "portal": "https://www.slu.edu/madrid/admissions/admissions-timeline.php",
+        "programs": "https://www.slu.edu/madrid/",
+        "cost": "https://www.slu.edu/madrid/admissions/tuition-fees.php"
+      },
+      "documents": [
+        {
+          "en": "Application (Common App or SLU application).",
+          "ru": "Заявка (Common App или анкета SLU)."
+        },
+        {
+          "en": "Final transcripts and official test scores.",
+          "ru": "Итоговые оценки и официальные результаты тестов."
+        }
+      ],
+      "notes": [],
+      "platforms": [
+        "Common App",
+        "SLU application"
+      ],
+      "english": {
+        "ielts": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "The English language requirements page was not read.",
+            "ru": "Страница требований к английскому не прочитана."
+          }
+        },
+        "toefl": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "The English language requirements page was not read.",
+            "ru": "Страница требований к английскому не прочитана."
+          }
+        },
+        "waiver": null,
+        "note": {
+          "en": "The English language requirements page was not read.",
+          "ru": "Страница требований к английскому не прочитана."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": null,
+          "note": {
+            "en": "Not read.",
+            "ru": "Не прочитано."
+          }
+        },
+        "act": {
+          "policy": null,
+          "note": {
+            "en": "Not read.",
+            "ru": "Не прочитано."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "Final transcripts and official test scores are sent once available.",
+          "ru": "Итоговые оценки и официальные результаты тестов отправляются по готовности."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": "2026–2027",
+        "status": "previous-cycle",
+        "breakdown": {
+          "tuition": 27600,
+          "period": "year"
+        },
+        "headline": {
+          "en": "2026–2027, permanent undergraduate full-time (12–18 credits): €13,800 per term (fall and spring), €27,600 for the year; a non-refundable tuition confirmation fee applies.",
+          "ru": "2026–2027, бакалавриат, полная нагрузка (12–18 кредитов): €13 800 за семестр (осень и весна), €27 600 за год; плюс невозвратный сбор за подтверждение места."
+        },
+        "items": [
+          {
+            "label": {
+              "en": "Two terms at €13,800 (2026/27)",
+              "ru": "Два семестра по €13 800 (2026/27)"
+            },
+            "amount": 27600,
+            "group": "tuition"
+          }
+        ],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "2027–2028 rates are not published. Housing and living costs are separate.",
+          "ru": "Суммы 2027–2028 не опубликованы. Жильё и проживание отдельно."
+        },
+        "source": "https://www.slu.edu/madrid/admissions/tuition-fees.php",
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "Admissions timeline — Fall 2027 applicants",
+            "ru": "График приёма — поступающие на осень 2027"
+          },
+          "url": "https://www.slu.edu/madrid/admissions/admissions-timeline.php"
+        },
+        {
+          "label": {
+            "en": "Tuition and fees 2026–2027",
+            "ru": "Оплата 2026–2027"
+          },
+          "url": "https://www.slu.edu/madrid/admissions/tuition-fees.php"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "English requirement; 2027–2028 tuition; recognition of the degree in Spain.",
+          "ru": "Требование к английскому; плата 2027–2028; признание диплома в Испании."
+        }
+      ],
+      "route": {
+        "id": "saint-louis-university-madrid-programme",
+        "label": {
+          "en": "Undergraduate degrees of Saint Louis University taught in English on its Madrid campus; first-year applications through the Common App or the SLU application.",
+          "ru": "Бакалавриат Saint Louis University на английском в кампусе Мадрида; подача через Common App или анкету SLU."
+        },
+        "language": "en",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "business",
+          "social-sciences",
+          "humanities"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "unknown",
+          "note": {
+            "en": "The English language requirements page was not read.",
+            "ru": "Страница требований к английскому не прочитана."
+          },
+          "waiver": null,
+          "ielts": {
+            "accepted": null,
+            "variant": "IELTS; variant not stated in this source",
+            "min": null,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": null,
+          "entryRequirements": {
+            "en": "Final transcripts and official test scores are sent once available.",
+            "ru": "Итоговые оценки и официальные результаты тестов отправляются по готовности."
+          },
+          "note": {
+            "en": "Not read.",
+            "ru": "Не прочитано."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "Application (Common App or SLU application).",
+            "ru": "Заявка (Common App или анкета SLU)."
+          },
+          {
+            "en": "Final transcripts and official test scores.",
+            "ru": "Итоговые оценки и официальные результаты тестов."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Admissions timeline — Fall 2027 applicants",
+              "ru": "График приёма — поступающие на осень 2027"
+            },
+            "url": "https://www.slu.edu/madrid/admissions/admissions-timeline.php",
+            "verified": "2026-12-02"
+          },
+          {
+            "label": {
+              "en": "Tuition and fees 2026–2027",
+              "ru": "Оплата 2026–2027"
+            },
+            "url": "https://www.slu.edu/madrid/admissions/tuition-fees.php",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [
+        {
+          "name": {
+            "en": "Complete application — students needing a Spanish visa",
+            "ru": "Полная заявка — для тех, кому нужна виза в Испанию"
+          },
+          "kind": "admission",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "dateISO": "2027-04-01",
+          "date": "1 April 2027",
+          "status": "confirmed",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": {
+            "en": "Decisions on a rolling basis from 1 December 2026; the Rector’s Scholarship deadline is 1 March 2027.",
+            "ru": "Решения по мере рассмотрения с 1 декабря 2026; срок стипендии ректора — 1 марта 2027."
+          },
+          "source": "https://www.slu.edu/madrid/admissions/admissions-timeline.php",
+          "verified": "2026-12-02",
+          "note": null,
+          "cycleEvidence": {
+            "basis": "page-context",
+            "entryTerm": "Autumn",
+            "entryYear": "2027",
+            "source": "https://www.slu.edu/madrid/admissions/admissions-timeline.php",
+            "verified": "2026-12-02",
+            "quote": "Fall 2027 applicants … April 2027 April 1: Complete application deadline for students needing a visa for Spain."
+          }
+        },
+        {
+          "name": {
+            "en": "Accept the offer — confirmation fee and passport details",
+            "ru": "Принять предложение — сбор и паспортные данные"
+          },
+          "kind": "deposit",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "dateISO": "2027-05-01",
+          "date": "1 May 2027",
+          "status": "confirmed",
+          "binding": null,
+          "appliesTo": {
+            "en": "International first-year bachelor applicants",
+            "ru": "Иностранные абитуриенты первого курса бакалавриата"
+          },
+          "conditions": null,
+          "source": "https://www.slu.edu/madrid/admissions/admissions-timeline.php",
+          "verified": "2026-12-02",
+          "note": null,
+          "cycleEvidence": {
+            "basis": "page-context",
+            "entryTerm": "Autumn",
+            "entryYear": "2027",
+            "source": "https://www.slu.edu/madrid/admissions/admissions-timeline.php",
+            "verified": "2026-12-02",
+            "quote": "Fall 2027 applicants … May 2027 May 1: Accept the offer of admission by paying your confirmation fee"
+          }
+        }
+      ],
+      "languageOfInstruction": "English",
+      "verified": "2026-12-02"
+    },
+    {
+      "id": "universidad-europea-de-madrid",
+      "name": "Universidad Europea de Madrid",
+      "shortName": "UE Madrid",
+      "city": {
+        "en": "Villaviciosa de Odón (Madrid)",
+        "ru": "Вильявисиоса-де-Одон (Мадрид)"
+      },
+      "region": {
+        "en": "Community of Madrid",
+        "ru": "Мадридское сообщество"
+      },
+      "institutionKind": "private",
+      "type": {
+        "en": "Private university",
+        "ru": "Частный университет"
+      },
+      "description": {
+        "en": "Bachelor of International Business — four years, 240 ECTS, taught in English at the Villaviciosa de Odón campus; start September 2027.",
+        "ru": "Bachelor of International Business — четыре года, 240 ECTS, на английском в кампусе Вильявисиоса-де-Одон; начало — сентябрь 2027."
+      },
+      "programme": {
+        "en": "Bachelor of International Business — four years, 240 ECTS, taught in English at the Villaviciosa de Odón campus; start September 2027.",
+        "ru": "Bachelor of International Business — четыре года, 240 ECTS, на английском в кампусе Вильявисиоса-де-Одон; начало — сентябрь 2027."
+      },
+      "fields": [
+        "business"
+      ],
+      "links": {
+        "website": "https://universidadeuropea.com/en/",
+        "admissions": "https://universidadeuropea.com/en/degree-international-business-madrid/",
+        "international": "https://universidadeuropea.com/en/degree-international-business-madrid/",
+        "portal": "https://universidadeuropea.com/en/degree-international-business-madrid/",
+        "programs": "https://universidadeuropea.com/en/degree-international-business-madrid/",
+        "cost": null
+      },
+      "documents": [
+        {
+          "en": "Recognised secondary qualification.",
+          "ru": "Признанный школьный документ."
+        },
+        {
+          "en": "Proof of English at B2.",
+          "ru": "Подтверждение английского уровня B2."
+        }
+      ],
+      "notes": [],
+      "platforms": [
+        "Universidad Europea admission advisers"
+      ],
+      "english": {
+        "ielts": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "Minimum English level required: B2. Accepted certificates were not listed on the programme page.",
+            "ru": "Минимальный уровень английского — B2. Признаваемые сертификаты на странице программы не перечислены."
+          }
+        },
+        "toefl": {
+          "min": null,
+          "recommended": null,
+          "note": {
+            "en": "Minimum English level required: B2. Accepted certificates were not listed on the programme page.",
+            "ru": "Минимальный уровень английского — B2. Признаваемые сертификаты на странице программы не перечислены."
+          }
+        },
+        "waiver": null,
+        "note": {
+          "en": "Minimum English level required: B2. Accepted certificates were not listed on the programme page.",
+          "ru": "Минимальный уровень английского — B2. Признаваемые сертификаты на странице программы не перечислены."
+        }
+      },
+      "academic": {
+        "sat": {
+          "policy": null,
+          "note": {
+            "en": "The university’s own admission exams; after admission a reservation fee secures the place.",
+            "ru": "Собственные вступительные испытания вуза; после зачисления место закрепляется взносом."
+          }
+        },
+        "act": {
+          "policy": null,
+          "note": {
+            "en": "The university’s own admission exams; after admission a reservation fee secures the place.",
+            "ru": "Собственные вступительные испытания вуза; после зачисления место закрепляется взносом."
+          }
+        },
+        "otherTests": null,
+        "internationalQualifications": {
+          "en": "Students from countries without an international agreement with Spain must have their school qualification recognised and take the university test(s).",
+          "ru": "Студенты из стран без международного соглашения с Испанией должны признать свой школьный документ и сдать вузовские тесты."
+        }
+      },
+      "costs": {
+        "currency": "EUR",
+        "academicYear": null,
+        "status": "not-checked",
+        "breakdown": null,
+        "headline": null,
+        "items": [],
+        "billedSubtotal": null,
+        "totalText": null,
+        "note": {
+          "en": "Tuition is not published on the programme page.",
+          "ru": "Стоимость на странице программы не опубликована."
+        },
+        "source": null,
+        "verified": "2026-12-02"
+      },
+      "fundingNote": null,
+      "sources": [
+        {
+          "label": {
+            "en": "Bachelor of International Business",
+            "ru": "Bachelor of International Business"
+          },
+          "url": "https://universidadeuropea.com/en/degree-international-business-madrid/"
+        }
+      ],
+      "gaps": [
+        {
+          "en": "Tuition; application deadlines; accepted English certificates.",
+          "ru": "Стоимость; сроки подачи; признаваемые сертификаты английского."
+        }
+      ],
+      "route": {
+        "id": "universidad-europea-de-madrid-programme",
+        "label": {
+          "en": "Bachelor of International Business — four years, 240 ECTS, taught in English at the Villaviciosa de Odón campus; start September 2027.",
+          "ru": "Bachelor of International Business — четыре года, 240 ECTS, на английском в кампусе Вильявисиоса-де-Одон; начало — сентябрь 2027."
+        },
+        "language": "en",
+        "kind": "direct",
+        "level": "bachelor",
+        "applicant": "international-first-year",
+        "programmeIds": [
+          "business"
+        ],
+        "applicability": {
+          "label": {
+            "en": "Current programme rules; intake year not stated unless explicitly identified below",
+            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+          },
+          "entryYears": [],
+          "status": "year-not-stated"
+        },
+        "english": {
+          "requirement": "required",
+          "note": {
+            "en": "Minimum English level required: B2. Accepted certificates were not listed on the programme page.",
+            "ru": "Минимальный уровень английского — B2. Признаваемые сертификаты на странице программы не перечислены."
+          },
+          "waiver": null,
+          "ielts": {
+            "accepted": null,
+            "variant": "IELTS; variant not stated in this source",
+            "min": null,
+            "sections": {},
+            "role": "admission"
+          }
+        },
+        "academic": {
+          "satPolicy": null,
+          "entryRequirements": {
+            "en": "Students from countries without an international agreement with Spain must have their school qualification recognised and take the university test(s).",
+            "ru": "Студенты из стран без международного соглашения с Испанией должны признать свой школьный документ и сдать вузовские тесты."
+          },
+          "note": {
+            "en": "The university’s own admission exams; after admission a reservation fee secures the place.",
+            "ru": "Собственные вступительные испытания вуза; после зачисления место закрепляется взносом."
+          }
+        },
+        "localLanguage": [],
+        "documents": [
+          {
+            "en": "Recognised secondary qualification.",
+            "ru": "Признанный школьный документ."
+          },
+          {
+            "en": "Proof of English at B2.",
+            "ru": "Подтверждение английского уровня B2."
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Bachelor of International Business",
+              "ru": "Bachelor of International Business"
+            },
+            "url": "https://universidadeuropea.com/en/degree-international-business-madrid/",
+            "verified": "2026-12-02"
+          }
+        ]
+      },
+      "deadlines": [],
+      "languageOfInstruction": "English",
+      "verified": "2026-12-02"
     }
   ]
 }
