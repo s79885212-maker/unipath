@@ -3034,5 +3034,678 @@ window.UNIPATH.universities.push(
       ]
     }
   ]
+},
+{
+  "id": "autonomous-university-of-madrid",
+  "name": "Autonomous University of Madrid",
+  "shortName": "UAM",
+  "country": "es",
+  "city": "Madrid",
+  "region": "Community of Madrid",
+  "founded": null,
+  "type": "Public university",
+  "institutionKind": "public",
+  "degrees": [
+    "bachelor"
+  ],
+  "brand": {
+    "c1": "#7a3b12",
+    "c2": "#3d1d09",
+    "initials": "AM"
+  },
+  "description": "Grado en Estudios Internacionales (International Studies) — four years, 240 ECTS, taught in Spanish with some subjects in English, Faculty of Philosophy and Letters; 63 places.",
+  "englishTaught": true,
+  "languageOfInstruction": "Spanish",
+  "programs": [
+    "social-sciences"
+  ],
+  "englishTaughtPrograms": [
+    "social-sciences"
+  ],
+  "programNote": "Grado en Estudios Internacionales (International Studies) — four years, 240 ECTS, taught in Spanish with some subjects in English, Faculty of Philosophy and Letters; 63 places.",
+  "links": {
+    "website": "https://www.uam.es/uam/en/inicio",
+    "admissions": "https://www.uam.es/uam/en/admision-grado/early-admission",
+    "internationalAdmissions": "https://www.uam.es/uam/en/admision-grado/early-admission",
+    "applicationPortal": "https://www.uam.es/uam/en/admision-grado/early-admission",
+    "scholarships": null,
+    "financialAid": null,
+    "programs": "https://www.uam.es/uam/en/internacionales",
+    "cost": "https://www.uam.es/uam/en/internacionales"
+  },
+  "admissions": {
+    "platforms": [
+      "UAM Early Admission"
+    ],
+    "deadlines": [
+      {
+        "name": "Early Admission application",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-02-03",
+        "date": "3 February 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Opens 1 December 2026.",
+        "source": "https://www.uam.es/uam/en/admision-grado/early-admission",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://www.uam.es/uam/en/admision-grado/early-admission",
+          "verified": "2026-12-02",
+          "quote": "Abierto el plazo de solicitud de Admisión Temprana a Grado, curso 2027-2028 … Plazo de presentación de solicitudes: del 1 de diciembre 2026 al 3 de febrero de 2027."
+        }
+      }
+    ],
+    "applicationFee": {
+      "amount": 70,
+      "currency": "EUR",
+      "waiverAvailableToInternational": null,
+      "waiver": null,
+      "note": "Public fee per degree applied for in the Early Admission procedure, non-refundable.",
+      "source": "https://www.uam.es/uam/en/admision-grado/early-admission",
+      "verified": "2026-12-02"
+    },
+    "documents": [
+      "Proof of residence outside Spain.",
+      "Spanish B2 certificate (and English B2 where required)."
+    ],
+    "recommendations": null,
+    "essay": null,
+    "interview": null,
+    "notes": []
+  },
+  "english": {
+    "ielts": {
+      "min": null,
+      "recommended": null,
+      "note": "Spanish at B2 (CEFR) is required from applicants whose country’s official language is not Spanish, except for degrees taught in another language; degrees with their own admission rules also require English at B2."
+    },
+    "toefl": {
+      "min": null,
+      "recommended": null,
+      "note": "Spanish at B2 (CEFR) is required from applicants whose country’s official language is not Spanish, except for degrees taught in another language; degrees with their own admission rules also require English at B2."
+    },
+    "duolingo": null,
+    "waiver": null,
+    "note": "Spanish at B2 (CEFR) is required from applicants whose country’s official language is not Spanish, except for degrees taught in another language; degrees with their own admission rules also require English at B2."
+  },
+  "academics": {
+    "gpa": null,
+    "sat": {
+      "policy": null,
+      "note": "Early Admission (Admisión Temprana) for international students; admission becomes final only once studies are completed and all requirements are met. Cut-off grade for 2026-2027: 11.273."
+    },
+    "act": {
+      "policy": null,
+      "note": "Early Admission (Admisión Temprana) for international students; admission becomes final only once studies are completed and all requirements are met. Cut-off grade for 2026-2027: 11.273."
+    },
+    "otherTests": null,
+    "internationalQualifications": "Personal residence outside Spain in 2026-2027; the ordinary route for foreign systems goes through UNEDasiss accreditation."
+  },
+  "costs": {
+    "currency": "EUR",
+    "academicYear": null,
+    "status": "confirmed",
+    "breakdown": {
+      "tuition": 6823,
+      "period": "year"
+    },
+    "headline": "First enrolment: €1,015 a year, or €6,823 for non-EU students (extracomunitarios).",
+    "items": [
+      {
+        "label": "Non-EU first-enrolment fee",
+        "amount": 6823,
+        "group": "tuition"
+      }
+    ],
+    "billedSubtotal": null,
+    "totalText": null,
+    "note": "The fee is shown next to the 2026-2027 cut-off grade; its own academic year is not labelled. Living costs are separate.",
+    "source": "https://www.uam.es/uam/en/internacionales",
+    "verified": "2026-12-02"
+  },
+  "scholarships": {
+    "fullRide": {
+      "available": null,
+      "internationalEligible": null,
+      "basis": null,
+      "covers": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "insurance": null,
+        "books": null
+      },
+      "renewable": null,
+      "competitiveness": null,
+      "howToApply": null,
+      "note": null
+    },
+    "merit": [],
+    "needBased": {
+      "availableToInternational": null,
+      "meetsFullNeed": null,
+      "needBlindInternational": null,
+      "forms": [],
+      "deadlines": null,
+      "note": null
+    }
+  },
+  "photos": {
+    "main": null,
+    "gallery": [],
+    "city": null
+  },
+  "sources": [
+    {
+      "label": "Grado en Estudios Internacionales",
+      "url": "https://www.uam.es/uam/en/internacionales",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "Early Admission 2027-2028",
+      "url": "https://www.uam.es/uam/en/admision-grado/early-admission",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "Admission with foreign education systems",
+      "url": "https://www.uam.es/uam/en/admision-sistemas-educativos-extranjeros",
+      "verified": "2026-12-02"
+    }
+  ],
+  "verification": {
+    "level": "partial",
+    "checked": [
+      "Named programme, campus, teaching language and international entry route."
+    ],
+    "unconfirmed": [
+      "The year of the €6,823 fee; number of places in Early Admission."
+    ]
+  },
+  "lastVerified": "2026-12-02",
+  "programsStatus": "partial",
+  "programsBasis": {
+    "status": "partial",
+    "note": "Only the named bachelor programme was reviewed; other subject areas are not ruled out."
+  },
+  "admissionRequirements": [
+    {
+      "id": "autonomous-university-of-madrid-programme",
+      "label": "Grado en Estudios Internacionales (International Studies) — four years, 240 ECTS, taught in Spanish with some subjects in English, Faculty of Philosophy and Letters; 63 places.",
+      "language": "sp",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "social-sciences"
+      ],
+      "applicability": {
+        "label": "Current programme rules; intake year not stated unless explicitly identified below",
+        "entryYears": [],
+        "status": "year-not-stated"
+      },
+      "english": {
+        "requirement": "unknown",
+        "note": "Spanish at B2 (CEFR) is required from applicants whose country’s official language is not Spanish, except for degrees taught in another language; degrees with their own admission rules also require English at B2.",
+        "waiver": null,
+        "ielts": {
+          "accepted": null,
+          "variant": "IELTS; variant not stated in this source",
+          "min": null,
+          "sections": {},
+          "role": "admission"
+        }
+      },
+      "academic": {
+        "satPolicy": null,
+        "entryRequirements": "Personal residence outside Spain in 2026-2027; the ordinary route for foreign systems goes through UNEDasiss accreditation.",
+        "note": "Early Admission (Admisión Temprana) for international students; admission becomes final only once studies are completed and all requirements are met. Cut-off grade for 2026-2027: 11.273."
+      },
+      "localLanguage": [],
+      "documents": [
+        "Proof of residence outside Spain.",
+        "Spanish B2 certificate (and English B2 where required)."
+      ],
+      "sources": [
+        {
+          "label": "Grado en Estudios Internacionales",
+          "url": "https://www.uam.es/uam/en/internacionales",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "Early Admission 2027-2028",
+          "url": "https://www.uam.es/uam/en/admision-grado/early-admission",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "Admission with foreign education systems",
+          "url": "https://www.uam.es/uam/en/admision-sistemas-educativos-extranjeros",
+          "verified": "2026-12-02"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "university-of-granada",
+  "name": "University of Granada",
+  "shortName": "UGR",
+  "country": "es",
+  "city": "Granada",
+  "region": "Andalusia",
+  "founded": null,
+  "type": "Public university",
+  "institutionKind": "public",
+  "degrees": [
+    "bachelor"
+  ],
+  "brand": {
+    "c1": "#6b1d4f",
+    "c2": "#360f28",
+    "initials": "G"
+  },
+  "description": "Official undergraduate degrees, taught mainly in Spanish; applicants with a school qualification from a non-EU system without an agreement enter after homologation, either with the PAU or through the “foreign students” phase.",
+  "englishTaught": true,
+  "languageOfInstruction": "Spanish",
+  "programs": [
+    "social-sciences",
+    "humanities",
+    "economics"
+  ],
+  "englishTaughtPrograms": [
+    "social-sciences",
+    "humanities",
+    "economics"
+  ],
+  "programNote": "Official undergraduate degrees, taught mainly in Spanish; applicants with a school qualification from a non-EU system without an agreement enter after homologation, either with the PAU or through the “foreign students” phase.",
+  "links": {
+    "website": "https://www.ugr.es/en",
+    "admissions": "https://saap.ugr.es/grados/estudiantes-extranjeros/preuniversitarios-homologables",
+    "internationalAdmissions": "https://saap.ugr.es/grados/estudiantes-extranjeros/preuniversitarios-homologables",
+    "applicationPortal": "https://saap.ugr.es/grados/estudiantes-extranjeros/preuniversitarios-homologables",
+    "scholarships": null,
+    "financialAid": null,
+    "programs": null,
+    "cost": null
+  },
+  "admissions": {
+    "platforms": [
+      "UGR pre-enrolment",
+      "UNEDasiss"
+    ],
+    "deadlines": [],
+    "applicationFee": {
+      "amount": null,
+      "currency": "EUR",
+      "waiverAvailableToInternational": null,
+      "waiver": null
+    },
+    "documents": [
+      "Homologation of the school qualification (or the application receipt).",
+      "UNEDasiss accreditation if taking the PAU route."
+    ],
+    "recommendations": null,
+    "essay": null,
+    "interview": null,
+    "notes": []
+  },
+  "english": {
+    "ielts": {
+      "min": null,
+      "recommended": null,
+      "note": "Teaching is mainly in Spanish; the Spanish-language requirement was not read."
+    },
+    "toefl": {
+      "min": null,
+      "recommended": null,
+      "note": "Teaching is mainly in Spanish; the Spanish-language requirement was not read."
+    },
+    "duolingo": null,
+    "waiver": null,
+    "note": "Teaching is mainly in Spanish; the Spanish-language requirement was not read."
+  },
+  "academics": {
+    "gpa": null,
+    "sat": {
+      "policy": null,
+      "note": "Two routes: with the PAU (through UNEDasiss, in Spain or abroad), which gives access to all places in the ordinary phase; or without the PAU through the “Fase de Extranjeros” (for those who finished school abroad after 1 January 2023 — the rule for 2026/2027, updated each year) and the extraordinary phase for vacant places."
+    },
+    "act": {
+      "policy": null,
+      "note": "Two routes: with the PAU (through UNEDasiss, in Spain or abroad), which gives access to all places in the ordinary phase; or without the PAU through the “Fase de Extranjeros” (for those who finished school abroad after 1 January 2023 — the rule for 2026/2027, updated each year) and the extraordinary phase for vacant places."
+    },
+    "otherTests": null,
+    "internationalQualifications": "Homologation of the school qualification is mandatory; a provisional place can be requested with the homologation receipt, and the final credential must be presented during the first year."
+  },
+  "costs": {
+    "currency": "EUR",
+    "academicYear": null,
+    "status": "not-checked",
+    "breakdown": null,
+    "headline": null,
+    "items": [],
+    "billedSubtotal": null,
+    "totalText": null,
+    "note": "Fees were not read.",
+    "source": null,
+    "verified": "2026-12-02"
+  },
+  "scholarships": {
+    "fullRide": {
+      "available": null,
+      "internationalEligible": null,
+      "basis": null,
+      "covers": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "insurance": null,
+        "books": null
+      },
+      "renewable": null,
+      "competitiveness": null,
+      "howToApply": null,
+      "note": null
+    },
+    "merit": [],
+    "needBased": {
+      "availableToInternational": null,
+      "meetsFullNeed": null,
+      "needBlindInternational": null,
+      "forms": [],
+      "deadlines": null,
+      "note": null
+    }
+  },
+  "photos": {
+    "main": null,
+    "gallery": [],
+    "city": null
+  },
+  "sources": [
+    {
+      "label": "Admission with homologable pre-university studies",
+      "url": "https://saap.ugr.es/grados/estudiantes-extranjeros/preuniversitarios-homologables",
+      "verified": "2026-12-02"
+    }
+  ],
+  "verification": {
+    "level": "partial",
+    "checked": [
+      "Named programme, campus, teaching language and international entry route."
+    ],
+    "unconfirmed": [
+      "A named degree taught in English; 2027/2028 dates and places in the foreign-students phase; Spanish requirement; fees."
+    ]
+  },
+  "lastVerified": "2026-12-02",
+  "programsStatus": "partial",
+  "programsBasis": {
+    "status": "partial",
+    "note": "Only the named bachelor programme was reviewed; other subject areas are not ruled out."
+  },
+  "admissionRequirements": [
+    {
+      "id": "university-of-granada-programme",
+      "label": "Official undergraduate degrees, taught mainly in Spanish; applicants with a school qualification from a non-EU system without an agreement enter after homologation, either with the PAU or through the “foreign students” phase.",
+      "language": "sp",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "social-sciences",
+        "humanities",
+        "economics"
+      ],
+      "applicability": {
+        "label": "Current programme rules; intake year not stated unless explicitly identified below",
+        "entryYears": [],
+        "status": "year-not-stated"
+      },
+      "english": {
+        "requirement": "unknown",
+        "note": "Teaching is mainly in Spanish; the Spanish-language requirement was not read.",
+        "waiver": null,
+        "ielts": {
+          "accepted": null,
+          "variant": "IELTS; variant not stated in this source",
+          "min": null,
+          "sections": {},
+          "role": "admission"
+        }
+      },
+      "academic": {
+        "satPolicy": null,
+        "entryRequirements": "Homologation of the school qualification is mandatory; a provisional place can be requested with the homologation receipt, and the final credential must be presented during the first year.",
+        "note": "Two routes: with the PAU (through UNEDasiss, in Spain or abroad), which gives access to all places in the ordinary phase; or without the PAU through the “Fase de Extranjeros” (for those who finished school abroad after 1 January 2023 — the rule for 2026/2027, updated each year) and the extraordinary phase for vacant places."
+      },
+      "localLanguage": [],
+      "documents": [
+        "Homologation of the school qualification (or the application receipt).",
+        "UNEDasiss accreditation if taking the PAU route."
+      ],
+      "sources": [
+        {
+          "label": "Admission with homologable pre-university studies",
+          "url": "https://saap.ugr.es/grados/estudiantes-extranjeros/preuniversitarios-homologables",
+          "verified": "2026-12-02"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "university-of-valencia",
+  "name": "University of Valencia",
+  "shortName": "UV",
+  "country": "es",
+  "city": "Valencia",
+  "region": "Valencian Community",
+  "founded": null,
+  "type": "Public university",
+  "institutionKind": "public",
+  "degrees": [
+    "bachelor"
+  ],
+  "brand": {
+    "c1": "#1f4d3a",
+    "c2": "#0f2a1f",
+    "initials": "V"
+  },
+  "description": "Official undergraduate degrees, taught mainly in Spanish (and Valencian); applicants with a non-EU school certificate enter through homologation, UNEDasiss accreditation and the joint pre-enrolment of the five Valencian public universities.",
+  "englishTaught": true,
+  "languageOfInstruction": "Spanish",
+  "programs": [
+    "social-sciences",
+    "economics",
+    "humanities"
+  ],
+  "englishTaughtPrograms": [
+    "social-sciences",
+    "economics",
+    "humanities"
+  ],
+  "programNote": "Official undergraduate degrees, taught mainly in Spanish (and Valencian); applicants with a non-EU school certificate enter through homologation, UNEDasiss accreditation and the joint pre-enrolment of the five Valencian public universities.",
+  "links": {
+    "website": "https://www.uv.es/",
+    "admissions": "https://www.uv.es/uvweb/college/en/undergraduate-studies/admission/non-eu-secondary-school-certificate-1285846510741.html",
+    "internationalAdmissions": "https://www.uv.es/uvweb/college/en/undergraduate-studies/admission/non-eu-secondary-school-certificate-1285846510741.html",
+    "applicationPortal": "https://www.uv.es/uvweb/college/en/undergraduate-studies/admission/non-eu-secondary-school-certificate-1285846510741.html",
+    "scholarships": null,
+    "financialAid": null,
+    "programs": null,
+    "cost": null
+  },
+  "admissions": {
+    "platforms": [
+      "Valencian pre-enrolment",
+      "UNEDasiss"
+    ],
+    "deadlines": [],
+    "applicationFee": {
+      "amount": null,
+      "currency": "EUR",
+      "waiverAvailableToInternational": null,
+      "waiver": null
+    },
+    "documents": [
+      "Homologation request and UNEDasiss access certificate.",
+      "Apostilled or legalised documents with official translation."
+    ],
+    "recommendations": null,
+    "essay": null,
+    "interview": null,
+    "notes": []
+  },
+  "english": {
+    "ielts": {
+      "min": null,
+      "recommended": null,
+      "note": "Language requirements are listed per degree in a separate document (“degrees with special conditions”) that was not read."
+    },
+    "toefl": {
+      "min": null,
+      "recommended": null,
+      "note": "Language requirements are listed per degree in a separate document (“degrees with special conditions”) that was not read."
+    },
+    "duolingo": null,
+    "waiver": null,
+    "note": "Language requirements are listed per degree in a separate document (“degrees with special conditions”) that was not read."
+  },
+  "academics": {
+    "gpa": null,
+    "sat": {
+      "policy": null,
+      "note": "UNEDasiss issues an access certificate with an entrance grade (5–6 points on its own); optional Specific Competence Tests (PCE, 4–6 subjects, usually registration in February and exams in May) can raise it to 14 points. Places are assigned by grade in the joint pre-enrolment; results usually in mid-July."
+    },
+    "act": {
+      "policy": null,
+      "note": "UNEDasiss issues an access certificate with an entrance grade (5–6 points on its own); optional Specific Competence Tests (PCE, 4–6 subjects, usually registration in February and exams in May) can raise it to 14 points. Places are assigned by grade in the joint pre-enrolment; results usually in mid-July."
+    },
+    "otherTests": null,
+    "internationalQualifications": "Official recognition (homologation) requested first, then the UNEDasiss certification of completed pre-university studies."
+  },
+  "costs": {
+    "currency": "EUR",
+    "academicYear": null,
+    "status": "not-checked",
+    "breakdown": null,
+    "headline": null,
+    "items": [],
+    "billedSubtotal": null,
+    "totalText": null,
+    "note": "Fees were not read; non-EU students are treated as non-resident by default.",
+    "source": null,
+    "verified": "2026-12-02"
+  },
+  "scholarships": {
+    "fullRide": {
+      "available": null,
+      "internationalEligible": null,
+      "basis": null,
+      "covers": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "insurance": null,
+        "books": null
+      },
+      "renewable": null,
+      "competitiveness": null,
+      "howToApply": null,
+      "note": null
+    },
+    "merit": [],
+    "needBased": {
+      "availableToInternational": null,
+      "meetsFullNeed": null,
+      "needBlindInternational": null,
+      "forms": [],
+      "deadlines": null,
+      "note": null
+    }
+  },
+  "photos": {
+    "main": null,
+    "gallery": [],
+    "city": null
+  },
+  "sources": [
+    {
+      "label": "Admission with a non-EU secondary school certificate",
+      "url": "https://www.uv.es/uvweb/college/en/undergraduate-studies/admission/non-eu-secondary-school-certificate-1285846510741.html",
+      "verified": "2026-12-02"
+    }
+  ],
+  "verification": {
+    "level": "partial",
+    "checked": [
+      "Named programme, campus, teaching language and international entry route."
+    ],
+    "unconfirmed": [
+      "A named degree taught in English; 2027/2028 pre-enrolment dates; fees."
+    ]
+  },
+  "lastVerified": "2026-12-02",
+  "programsStatus": "partial",
+  "programsBasis": {
+    "status": "partial",
+    "note": "Only the named bachelor programme was reviewed; other subject areas are not ruled out."
+  },
+  "admissionRequirements": [
+    {
+      "id": "university-of-valencia-programme",
+      "label": "Official undergraduate degrees, taught mainly in Spanish (and Valencian); applicants with a non-EU school certificate enter through homologation, UNEDasiss accreditation and the joint pre-enrolment of the five Valencian public universities.",
+      "language": "sp",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "social-sciences",
+        "economics",
+        "humanities"
+      ],
+      "applicability": {
+        "label": "Current programme rules; intake year not stated unless explicitly identified below",
+        "entryYears": [],
+        "status": "year-not-stated"
+      },
+      "english": {
+        "requirement": "unknown",
+        "note": "Language requirements are listed per degree in a separate document (“degrees with special conditions”) that was not read.",
+        "waiver": null,
+        "ielts": {
+          "accepted": null,
+          "variant": "IELTS; variant not stated in this source",
+          "min": null,
+          "sections": {},
+          "role": "admission"
+        }
+      },
+      "academic": {
+        "satPolicy": null,
+        "entryRequirements": "Official recognition (homologation) requested first, then the UNEDasiss certification of completed pre-university studies.",
+        "note": "UNEDasiss issues an access certificate with an entrance grade (5–6 points on its own); optional Specific Competence Tests (PCE, 4–6 subjects, usually registration in February and exams in May) can raise it to 14 points. Places are assigned by grade in the joint pre-enrolment; results usually in mid-July."
+      },
+      "localLanguage": [],
+      "documents": [
+        "Homologation request and UNEDasiss access certificate.",
+        "Apostilled or legalised documents with official translation."
+      ],
+      "sources": [
+        {
+          "label": "Admission with a non-EU secondary school certificate",
+          "url": "https://www.uv.es/uvweb/college/en/undergraduate-studies/admission/non-eu-secondary-school-certificate-1285846510741.html",
+          "verified": "2026-12-02"
+        }
+      ]
+    }
+  ]
 }
 );

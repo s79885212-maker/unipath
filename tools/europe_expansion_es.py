@@ -242,3 +242,81 @@ uni('es', 'complutense-university-of-madrid', 'Complutense University of Madrid'
                  note=T('The page still shows the 2026-27 call; the 2027-28 dates are not published there yet.', 'Страница всё ещё показывает положение 2026-27; даты 2027-28 там пока не опубликованы.'))],
     sources=[(T('International students: Early Admission', 'Иностранные студенты: Early Admission'), uc_)],
     gaps=[T('2027-28 call; Spanish-language level; fees; which degrees have places.', 'Положение 2027-28; уровень испанского; стоимость; на какие программы есть места.')])
+
+# ---------------------------------------------------------------- Autonomous University of Madrid
+am = 'https://www.uam.es/uam/en/internacionales'
+am_ea = 'https://www.uam.es/uam/en/admision-grado/early-admission'
+am_fs = 'https://www.uam.es/uam/en/admision-sistemas-educativos-extranjeros'
+uni('es', 'autonomous-university-of-madrid', 'Autonomous University of Madrid', 'UAM', T('Madrid', 'Мадрид'), T('Community of Madrid', 'Мадридское сообщество'),
+    'public', T('Public university', 'Государственный университет'),
+    T('Grado en Estudios Internacionales (International Studies) — four years, 240 ECTS, taught in Spanish with some subjects in English, Faculty of Philosophy and Letters; 63 places.',
+      'Grado en Estudios Internacionales (международные исследования) — четыре года, 240 ECTS, на испанском с частью предметов на английском, факультет философии и литературы; 63 места.'),
+    ['social-sciences'],
+    {'website': 'https://www.uam.es/uam/en/inicio', 'admissions': am_ea, 'international': am_ea, 'portal': am_ea, 'programs': am, 'cost': am},
+    day=D, language='Spanish',
+    english={'requirement': 'unknown',
+             'note': T('Spanish at B2 (CEFR) is required from applicants whose country’s official language is not Spanish, except for degrees taught in another language; degrees with their own admission rules also require English at B2.',
+                       'От кандидатов из стран, где испанский не официальный, нужен испанский B2 (CEFR), кроме программ на другом языке; для программ с собственными правилами приёма нужен и английский B2.')},
+    academic={'sat': None,
+              'note': T('Early Admission (Admisión Temprana) for international students; admission becomes final only once studies are completed and all requirements are met. Cut-off grade for 2026-2027: 11.273.',
+                        'Ранний приём (Admisión Temprana) для иностранцев; зачисление окончательно только после окончания школы и выполнения всех требований. Проходной балл 2026-2027: 11,273.'),
+              'quals': T('Personal residence outside Spain in 2026-2027; the ordinary route for foreign systems goes through UNEDasiss accreditation.', 'Проживание вне Испании в 2026-2027; обычный путь для иностранных систем — через аккредитацию UNEDasiss.')},
+    documents=[T('Proof of residence outside Spain.', 'Подтверждение проживания вне Испании.'), T('Spanish B2 certificate (and English B2 where required).', 'Сертификат испанского B2 (и английского B2, где требуется).')],
+    platforms=['UAM Early Admission'],
+    fee={'amount': 70, 'note': T('Public fee per degree applied for in the Early Admission procedure, non-refundable.', 'Сбор за каждую выбранную программу в процедуре раннего приёма, не возвращается.'), 'source': am_ea, 'verified': D},
+    costs=cost(None, 'confirmed', am, D,
+               T('First enrolment: €1,015 a year, or €6,823 for non-EU students (extracomunitarios).', 'Первое зачисление: €1 015 в год, для студентов из стран вне ЕС — €6 823.'),
+               T('The fee is shown next to the 2026-2027 cut-off grade; its own academic year is not labelled. Living costs are separate.', 'Сумма показана рядом с проходным баллом 2026-2027; учебный год у неё не указан. Проживание отдельно.'),
+               tuition=6823, items=[(T('Non-EU first-enrolment fee', 'Плата для студентов вне ЕС, первое зачисление'), 6823)]),
+    deadlines=[C(D, T('Early Admission application', 'Заявка на ранний приём'), 'admission', '2027-02-03', am_ea,
+                 'Abierto el plazo de solicitud de Admisión Temprana a Grado, curso 2027-2028 … Plazo de presentación de solicitudes: del 1 de diciembre 2026 al 3 de febrero de 2027.', 'explicit-date', FY, None,
+                 T('Opens 1 December 2026.', 'Открывается 1 декабря 2026.'))],
+    sources=[(T('Grado en Estudios Internacionales', 'Grado en Estudios Internacionales'), am), (T('Early Admission 2027-2028', 'Ранний приём 2027-2028'), am_ea),
+             (T('Admission with foreign education systems', 'Приём с иностранным образованием'), am_fs)],
+    gaps=[T('The year of the €6,823 fee; number of places in Early Admission.', 'Год суммы €6 823; число мест в раннем приёме.')])
+
+# ---------------------------------------------------------------- University of Granada (route for non-EU school qualifications)
+gr = 'https://saap.ugr.es/grados/estudiantes-extranjeros/preuniversitarios-homologables'
+uni('es', 'university-of-granada', 'University of Granada', 'UGR', T('Granada', 'Гранада'), T('Andalusia', 'Андалусия'),
+    'public', T('Public university', 'Государственный университет'),
+    T('Official undergraduate degrees, taught mainly in Spanish; applicants with a school qualification from a non-EU system without an agreement enter after homologation, either with the PAU or through the “foreign students” phase.',
+      'Официальные программы бакалавриата, в основном на испанском; выпускники школ из стран вне ЕС без соглашения поступают после омологации — с экзаменом PAU или через «фазу для иностранцев».'),
+    ['social-sciences', 'humanities', 'economics'],
+    {'website': 'https://www.ugr.es/en', 'admissions': gr, 'international': gr, 'portal': gr, 'programs': None, 'cost': None},
+    day=D, language='Spanish',
+    english={'requirement': 'unknown', 'note': T('Teaching is mainly in Spanish; the Spanish-language requirement was not read.', 'Обучение в основном на испанском; требование к испанскому не прочитано.')},
+    academic={'sat': None,
+              'note': T('Two routes: with the PAU (through UNEDasiss, in Spain or abroad), which gives access to all places in the ordinary phase; or without the PAU through the “Fase de Extranjeros” (for those who finished school abroad after 1 January 2023 — the rule for 2026/2027, updated each year) and the extraordinary phase for vacant places.',
+                        'Два пути: с PAU (через UNEDasiss, в Испании или за рубежом) — доступ ко всем местам в основной фазе; или без PAU через «Fase de Extranjeros» (для окончивших школу за рубежом после 1 января 2023 — правило 2026/2027, меняется ежегодно) и дополнительную фазу на свободные места.'),
+              'quals': T('Homologation of the school qualification is mandatory; a provisional place can be requested with the homologation receipt, and the final credential must be presented during the first year.',
+                         'Омологация школьного документа обязательна; временное место можно получить по квитанции о подаче на омологацию, окончательный документ нужно представить в течение первого курса.')},
+    documents=[T('Homologation of the school qualification (or the application receipt).', 'Омологация школьного документа (или квитанция о подаче).'), T('UNEDasiss accreditation if taking the PAU route.', 'Аккредитация UNEDasiss при пути через PAU.')],
+    platforms=['UGR pre-enrolment', 'UNEDasiss'],
+    costs=cost(None, 'not-checked', None, D, None, T('Fees were not read.', 'Стоимость не прочитана.')),
+    deadlines=[],
+    sources=[(T('Admission with homologable pre-university studies', 'Приём с омологируемым школьным образованием'), gr)],
+    gaps=[T('A named degree taught in English; 2027/2028 dates and places in the foreign-students phase; Spanish requirement; fees.', 'Конкретная программа на английском; даты и места фазы для иностранцев 2027/2028; требование к испанскому; стоимость.')])
+
+# ---------------------------------------------------------------- University of Valencia (replaces University of Barcelona: its site is behind an automated access check)
+vl = 'https://www.uv.es/uvweb/college/en/undergraduate-studies/admission/non-eu-secondary-school-certificate-1285846510741.html'
+uni('es', 'university-of-valencia', 'University of Valencia', 'UV', T('Valencia', 'Валенсия'), T('Valencian Community', 'Валенсийское сообщество'),
+    'public', T('Public university', 'Государственный университет'),
+    T('Official undergraduate degrees, taught mainly in Spanish (and Valencian); applicants with a non-EU school certificate enter through homologation, UNEDasiss accreditation and the joint pre-enrolment of the five Valencian public universities.',
+      'Официальные программы бакалавриата, в основном на испанском (и валенсийском); выпускники школ вне ЕС поступают через омологацию, аккредитацию UNEDasiss и общую предварительную регистрацию пяти государственных университетов Валенсии.'),
+    ['social-sciences', 'economics', 'humanities'],
+    {'website': 'https://www.uv.es/', 'admissions': vl, 'international': vl, 'portal': vl, 'programs': None, 'cost': None},
+    day=D, language='Spanish',
+    english={'requirement': 'unknown', 'note': T('Language requirements are listed per degree in a separate document (“degrees with special conditions”) that was not read.', 'Языковые требования указаны для каждой программы в отдельном документе («программы с особыми условиями»), который не читался.')},
+    academic={'sat': None,
+              'note': T('UNEDasiss issues an access certificate with an entrance grade (5–6 points on its own); optional Specific Competence Tests (PCE, 4–6 subjects, usually registration in February and exams in May) can raise it to 14 points. Places are assigned by grade in the joint pre-enrolment; results usually in mid-July.',
+                        'UNEDasiss выдаёт сертификат доступа с проходным баллом (сам по себе 5–6 баллов); дополнительные тесты PCE (4–6 предметов, обычно запись в феврале и экзамены в мае) поднимают его до 14. Места распределяются по баллу в общей предрегистрации; результаты обычно в середине июля.'),
+              'quals': T('Official recognition (homologation) requested first, then the UNEDasiss certification of completed pre-university studies.', 'Сначала запрос на омологацию, затем сертификат UNEDasiss об окончании школы.')},
+    documents=[T('Homologation request and UNEDasiss access certificate.', 'Запрос на омологацию и сертификат доступа UNEDasiss.'), T('Apostilled or legalised documents with official translation.', 'Документы с апостилем или легализацией и официальным переводом.')],
+    platforms=['Valencian pre-enrolment', 'UNEDasiss'],
+    costs=cost(None, 'not-checked', None, D, None, T('Fees were not read; non-EU students are treated as non-resident by default.', 'Стоимость не прочитана; студенты вне ЕС по умолчанию считаются нерезидентами.')),
+    deadlines=[],
+    sources=[(T('Admission with a non-EU secondary school certificate', 'Приём с аттестатом из страны вне ЕС'), vl)],
+    gaps=[T('A named degree taught in English; 2027/2028 pre-enrolment dates; fees.', 'Конкретная программа на английском; даты предрегистрации 2027/2028; стоимость.')])
+
+COUNTRY['es'] = {'overview': T('Fifteen universities, each described through one named bachelor’s route. Private universities often teach fully in English with their own tests; public universities teach mainly in Spanish and admit non-EU school leavers through homologation and UNEDasiss.',
+                               'Пятнадцать университетов, у каждого описан один конкретный маршрут бакалавриата. Частные вузы часто учат полностью на английском и проводят свои тесты; государственные учат в основном на испанском и принимают выпускников школ вне ЕС через омологацию и UNEDasiss.')}

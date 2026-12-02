@@ -513,3 +513,6 @@ uni('it', 'john-cabot-university', 'John Cabot University', 'JCU', T('Rome', 'Р
              (T('English language requirements', 'Требования к английскому'), jc_eng),
              (T('Tuition Fall 2027 – Spring 2028 (EUR)', 'Оплата осень 2027 – весна 2028 (EUR)'), jc_fee)],
     gaps=[T('Programme list and duration; how this degree is recognised in Italy.', 'Список программ и длительность; как диплом признаётся в Италии.')])
+
+COUNTRY['it'] = {'overview': T('Fifteen universities, each with one named bachelor’s programme and campus. Recognition of foreign school qualifications and Universitaly visa pre-enrolment are separate from selection by the university.',
+                               'Пятнадцать университетов, у каждого — одна конкретная программа бакалавриата и кампус. Признание иностранного аттестата и визовая предрегистрация Universitaly отделены от отбора университетом.')}

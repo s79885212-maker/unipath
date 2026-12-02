@@ -395,3 +395,6 @@ uni('fr', 'essca-school-of-management', 'ESSCA School of Management', 'ESSCA', T
     notes=[T('Sessions 1–3 closed on 15 October, 15 November and 15 December 2026.', 'Сессии 1–3 закрылись 15 октября, 15 ноября и 15 декабря 2026.')],
     sources=[(T('Bachelor in International Management: admissions', 'Bachelor in International Management: приём'), ec), (T('Tuition fees and financing 2027/28', 'Оплата и финансирование 2027/28'), ec_fee)],
     gaps=[T('Minimum language scores; campus of the international track.', 'Минимальные языковые баллы; кампус международного трека.')])
+
+COUNTRY['fr'] = {'overview': T('Fifteen institutions, mostly business schools and private universities with bachelor’s programmes taught in English. Public universities, whose first-cycle degrees are taught in French through Campus France, are not covered yet.',
+                               'Пятнадцать вузов, в основном бизнес-школы и частные университеты с бакалавриатом на английском. Государственные университеты, где бакалавриат на французском через Campus France, пока не охвачены.')}

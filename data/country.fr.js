@@ -5,7 +5,7 @@ window.UNIPATH.countries.push({
   "flag": "🇫🇷",
   "currency": "EUR",
   "tagline": "Named English bachelor routes, with programme-specific selection and separate living costs.",
-  "overview": "The starter selection covers specific bachelor routes at three institutions. Campus, teaching language and the reviewed intake belong to each programme, not to every degree at the institution.",
+  "overview": "Fifteen institutions, mostly business schools and private universities with bachelor’s programmes taught in English. Public universities, whose first-cycle degrees are taught in French through Campus France, are not covered yet.",
   "applicationInfo": "Follow the programme-specific international procedure; do not substitute graduate admissions, another campus or one universal Campus France route.",
   "fieldsPopular": [
     "business",
