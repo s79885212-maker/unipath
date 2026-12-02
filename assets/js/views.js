@@ -221,7 +221,7 @@
 
   /* Founders shown on the About page (names as given by the owner, 2 December 2026). */
   var TEAM = [
-    { name: 'Farrukh Akhmedov', initials: 'FA', role: 'CEO — Chief Executive Officer' },
+    { name: 'Farrukh Akhmedov', initials: 'FA', role: 'CEO & Founder — Chief Executive Officer' },
     { name: 'Salmon Ashurmamadov', initials: 'SA', role: 'CTO — Chief Technology Officer' }
   ];
   function about() {
