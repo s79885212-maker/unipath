@@ -26,6 +26,7 @@ def T(en, ru):
 
 
 FY = T('International first-year bachelor applicants', 'Иностранные абитуриенты первого курса бакалавриата')
+APPLY_DEADLINE = T('Application deadline', 'Срок подачи')
 NONEU = T('Non-EU applicants living abroad', 'Кандидаты из стран вне ЕС, живущие за границей')
 ANNUAL_NOTE = T('The official page states a recurring date without establishing the entry cycle. No year or time zone has been inferred from the date of this review.',
                 'Официальная страница указывает ежегодный срок, но не устанавливает набор. Год и часовой пояс не выведены из даты просмотра.')

@@ -1522,5 +1522,889 @@ window.UNIPATH.universities.push(
       ]
     }
   ]
+},
+{
+  "id": "luiss-university",
+  "name": "LUISS Guido Carli University",
+  "shortName": "LUISS",
+  "country": "it",
+  "city": "Rome",
+  "region": "Lazio",
+  "founded": null,
+  "type": "Private university",
+  "institutionKind": "private",
+  "degrees": [
+    "bachelor"
+  ],
+  "brand": {
+    "c1": "#3d3d5c",
+    "c2": "#1f1f2e",
+    "initials": "LGC"
+  },
+  "description": "Business Administration — one of five bachelor’s programmes LUISS teaches in English in Rome (the others: Economics and Business, Global Law, Management and Artificial Intelligence, Politics: Philosophy and Economics).",
+  "englishTaught": true,
+  "languageOfInstruction": "English",
+  "programs": [
+    "business",
+    "economics"
+  ],
+  "englishTaughtPrograms": [
+    "business",
+    "economics"
+  ],
+  "programNote": "Business Administration — one of five bachelor’s programmes LUISS teaches in English in Rome (the others: Economics and Business, Global Law, Management and Artificial Intelligence, Politics: Philosophy and Economics).",
+  "links": {
+    "website": "https://www.luiss.it/en",
+    "admissions": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students",
+    "internationalAdmissions": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students",
+    "applicationPortal": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students",
+    "scholarships": null,
+    "financialAid": null,
+    "programs": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students",
+    "cost": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students"
+  },
+  "admissions": {
+    "platforms": [
+      "LUISS application platform",
+      "Universitaly"
+    ],
+    "deadlines": [
+      {
+        "name": "LUISS Test — application (non-EU/Schengen)",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-02-10",
+        "date": "10 February 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "Citizens of countries outside the EU and the Schengen area",
+        "conditions": "One programme only, binding after this date. The test runs online from 22 to 26 February 2027.",
+        "source": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students",
+          "verified": "2026-12-02",
+          "quote": "Applications are now open for the Luiss 2027/2028 Admissions Test … submit your application by 10 February 2027."
+        }
+      },
+      {
+        "name": "Selection with certifications — application (non-EU/Schengen)",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-02-10",
+        "date": "10 February 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "Citizens of countries outside the EU and the Schengen area",
+        "conditions": "The official SAT/IB/LSAT/ACT score must reach LUISS from the testing body by this date.",
+        "source": "https://www.luiss.it/en/guidance-and-admissions/admissions-procedures/admissions-to-undergraduate-and-single-cycle-law-degrees/non-eu-schengen-students/direct-admissions-with-qualifications-to-undergraduate-and-master%27s-degree-programmes-non-eu-students",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://www.luiss.it/en/guidance-and-admissions/admissions-procedures/admissions-to-undergraduate-and-single-cycle-law-degrees/non-eu-schengen-students/direct-admissions-with-qualifications-to-undergraduate-and-master%27s-degree-programmes-non-eu-students",
+          "verified": "2026-12-02",
+          "quote": "Applications are now open for the 2027/2028 Selection with Certifications … submit your application by 10 February 2027."
+        }
+      },
+      {
+        "name": "Reserve the place — first instalment €5,000",
+        "kind": "deposit",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-05-04",
+        "date": "4 May 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "Citizens of countries outside the EU and the Schengen area",
+        "conditions": null,
+        "source": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students",
+          "verified": "2026-12-02",
+          "quote": "You must reserve your place by 4 May 2027 by paying the first instalment of €5,000, which is non-refundable."
+        }
+      },
+      {
+        "name": "Complete enrolment",
+        "kind": "documents",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-07-22",
+        "date": "22 July 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "Citizens of countries outside the EU and the Schengen area",
+        "conditions": null,
+        "source": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students",
+          "verified": "2026-12-02",
+          "quote": "After obtaining your upper secondary school diploma, you will need to complete your enrolment by 22 July 2027."
+        }
+      }
+    ],
+    "applicationFee": {
+      "amount": 150,
+      "currency": "EUR",
+      "waiverAvailableToInternational": null,
+      "waiver": null,
+      "note": "LUISS Test participation fee, non-refundable.",
+      "source": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students",
+      "verified": "2026-12-02"
+    },
+    "documents": [
+      "School reports for the last two years of upper secondary school, with grades, years of schooling, final qualification and the school stamp.",
+      "Official SAT/IB/LSAT/ACT score sent by the testing body (certification route) or a booked LUISS Test."
+    ],
+    "recommendations": null,
+    "essay": null,
+    "interview": null,
+    "notes": []
+  },
+  "english": {
+    "ielts": {
+      "min": null,
+      "recommended": null,
+      "note": "For programmes taught in English the LUISS Test is held in English. An English certificate requirement and minimum score were not stated on the admission pages read."
+    },
+    "toefl": {
+      "min": null,
+      "recommended": null,
+      "note": "For programmes taught in English the LUISS Test is held in English. An English certificate requirement and minimum score were not stated on the admission pages read."
+    },
+    "duolingo": null,
+    "waiver": null,
+    "note": "For programmes taught in English the LUISS Test is held in English. An English certificate requirement and minimum score were not stated on the admission pages read."
+  },
+  "academics": {
+    "gpa": null,
+    "sat": {
+      "policy": "optional",
+      "note": "Two routes for 2027/28: the online LUISS Test (SAT-style logic, problem-solving and mathematics; 22–26 February 2027; fee €150), or selection with certifications — SAT at least 1200/1600, IB Diploma or predicted grade at least 36/45, or LSAT/ACT at the minimums in the admission notice."
+    },
+    "act": {
+      "policy": "optional",
+      "note": "Two routes for 2027/28: the online LUISS Test (SAT-style logic, problem-solving and mathematics; 22–26 February 2027; fee €150), or selection with certifications — SAT at least 1200/1600, IB Diploma or predicted grade at least 36/45, or LSAT/ACT at the minimums in the admission notice."
+    },
+    "otherTests": null,
+    "internationalQualifications": "A secondary-school diploma valid for Italian university enrolment, obtained by July 2027. School reports for the last two years (three for IB) in Italian, English or French."
+  },
+  "costs": {
+    "currency": "EUR",
+    "academicYear": "2027–2028",
+    "status": "confirmed",
+    "breakdown": {
+      "tuition": 15000,
+      "period": "year"
+    },
+    "headline": "2027/28: single annual tuition fee of €15,000 for the first year of bachelor’s programmes. A place is reserved by paying the first instalment of €5,000 (non-refundable).",
+    "items": [
+      {
+        "label": "Single annual tuition fee, first year (2027/28)",
+        "amount": 15000,
+        "group": "tuition"
+      }
+    ],
+    "billedSubtotal": null,
+    "totalText": null,
+    "note": "Tuition only; living costs are separate. Scholarships are not deducted.",
+    "source": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students",
+    "verified": "2026-12-02"
+  },
+  "scholarships": {
+    "fullRide": {
+      "available": null,
+      "internationalEligible": null,
+      "basis": null,
+      "covers": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "insurance": null,
+        "books": null
+      },
+      "renewable": null,
+      "competitiveness": null,
+      "howToApply": null,
+      "note": null
+    },
+    "merit": [],
+    "needBased": {
+      "availableToInternational": null,
+      "meetsFullNeed": null,
+      "needBlindInternational": null,
+      "forms": [],
+      "deadlines": null,
+      "note": null
+    }
+  },
+  "photos": {
+    "main": null,
+    "gallery": [],
+    "city": null
+  },
+  "sources": [
+    {
+      "label": "LUISS Test for non-EU/Schengen students 2027/28",
+      "url": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "Selection with certifications 2027/28",
+      "url": "https://www.luiss.it/en/guidance-and-admissions/admissions-procedures/admissions-to-undergraduate-and-single-cycle-law-degrees/non-eu-schengen-students/direct-admissions-with-qualifications-to-undergraduate-and-master%27s-degree-programmes-non-eu-students",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "Admissions 2027/28 announcement",
+      "url": "https://www.luiss.it/en/university/news-media/news/applications-are-now-open-luiss-bachelors-degree-programmes-and-single-cycle-masters-degree-programme-law-20272028-academic-year",
+      "verified": "2026-12-02"
+    }
+  ],
+  "verification": {
+    "level": "partial",
+    "checked": [
+      "Named programme, campus, teaching language and international entry route."
+    ],
+    "unconfirmed": [
+      "English certificate requirement and minimum; places for non-EU applicants; programme duration and credits; scholarships."
+    ]
+  },
+  "lastVerified": "2026-12-02",
+  "programsStatus": "partial",
+  "programsBasis": {
+    "status": "partial",
+    "note": "Only the named bachelor programme was reviewed; other subject areas are not ruled out."
+  },
+  "admissionRequirements": [
+    {
+      "id": "luiss-university-programme",
+      "label": "Business Administration — one of five bachelor’s programmes LUISS teaches in English in Rome (the others: Economics and Business, Global Law, Management and Artificial Intelligence, Politics: Philosophy and Economics).",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "business",
+        "economics"
+      ],
+      "applicability": {
+        "label": "Current programme rules; intake year not stated unless explicitly identified below",
+        "entryYears": [],
+        "status": "year-not-stated"
+      },
+      "english": {
+        "requirement": "unknown",
+        "note": "For programmes taught in English the LUISS Test is held in English. An English certificate requirement and minimum score were not stated on the admission pages read.",
+        "waiver": null,
+        "ielts": {
+          "accepted": null,
+          "variant": "IELTS; variant not stated in this source",
+          "min": null,
+          "sections": {},
+          "role": "admission"
+        }
+      },
+      "academic": {
+        "satPolicy": "optional",
+        "entryRequirements": "A secondary-school diploma valid for Italian university enrolment, obtained by July 2027. School reports for the last two years (three for IB) in Italian, English or French.",
+        "note": "Two routes for 2027/28: the online LUISS Test (SAT-style logic, problem-solving and mathematics; 22–26 February 2027; fee €150), or selection with certifications — SAT at least 1200/1600, IB Diploma or predicted grade at least 36/45, or LSAT/ACT at the minimums in the admission notice."
+      },
+      "localLanguage": [],
+      "documents": [
+        "School reports for the last two years of upper secondary school, with grades, years of schooling, final qualification and the school stamp.",
+        "Official SAT/IB/LSAT/ACT score sent by the testing body (certification route) or a booked LUISS Test."
+      ],
+      "sources": [
+        {
+          "label": "LUISS Test for non-EU/Schengen students 2027/28",
+          "url": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "Selection with certifications 2027/28",
+          "url": "https://www.luiss.it/en/guidance-and-admissions/admissions-procedures/admissions-to-undergraduate-and-single-cycle-law-degrees/non-eu-schengen-students/direct-admissions-with-qualifications-to-undergraduate-and-master%27s-degree-programmes-non-eu-students",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "Admissions 2027/28 announcement",
+          "url": "https://www.luiss.it/en/university/news-media/news/applications-are-now-open-luiss-bachelors-degree-programmes-and-single-cycle-masters-degree-programme-law-20272028-academic-year",
+          "verified": "2026-12-02"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "universita-cattolica-del-sacro-cuore",
+  "name": "Università Cattolica del Sacro Cuore",
+  "shortName": "Cattolica",
+  "country": "it",
+  "city": "Milan",
+  "region": "Lombardy",
+  "founded": null,
+  "type": "Private university",
+  "institutionKind": "private",
+  "degrees": [
+    "bachelor"
+  ],
+  "brand": {
+    "c1": "#6b1d4f",
+    "c2": "#360f28",
+    "initials": "UCD"
+  },
+  "description": "Economics and Management — a three-year bachelor’s degree (180 ECTS) taught in English at the Milan campus; next intake September 2027. A competitive, maths-focused programme.",
+  "englishTaught": true,
+  "languageOfInstruction": "English",
+  "programs": [
+    "economics",
+    "business"
+  ],
+  "englishTaughtPrograms": [
+    "economics",
+    "business"
+  ],
+  "programNote": "Economics and Management — a three-year bachelor’s degree (180 ECTS) taught in English at the Milan campus; next intake September 2027. A competitive, maths-focused programme.",
+  "links": {
+    "website": "https://www.unicatt.it/",
+    "admissions": "https://international.unicatt.it/ucscinternational-admission-and-tuition-entry-requirements",
+    "internationalAdmissions": "https://international.unicatt.it/ucscinternational-admission-and-tuition-entry-requirements",
+    "applicationPortal": "https://international.unicatt.it/ucscinternational-admission-and-tuition-application-timeline-5420",
+    "scholarships": null,
+    "financialAid": null,
+    "programs": "https://international.unicatt.it/ucscinternational-undergraduate-programs-economics-and-management",
+    "cost": "https://international.unicatt.it/ucscinternational-admission-and-tuition-tuition-fees-and-scholarships-economics-and-management"
+  },
+  "admissions": {
+    "platforms": [
+      "Cattolica International application portal",
+      "Universitaly"
+    ],
+    "deadlines": [
+      {
+        "name": "Application deadline",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-02-17",
+        "date": "17 February 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": "Applications open 4 November 2026. Feedback within eight weeks; waiting-list results by the end of July 2027.",
+        "source": "https://international.unicatt.it/ucscinternational-admission-and-tuition-application-timeline-5420",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://international.unicatt.it/ucscinternational-admission-and-tuition-application-timeline-5420",
+          "verified": "2026-12-02",
+          "quote": "Important dates to remember for the 2027/2028 academic year … The application process opens on 4 November 2026, and closes on 17 February 2027."
+        }
+      }
+    ],
+    "applicationFee": {
+      "amount": null,
+      "currency": "EUR",
+      "waiverAvailableToInternational": null,
+      "waiver": null
+    },
+    "documents": [
+      "High-school transcripts with mathematics results.",
+      "English certificate at B2 (unless exempt), uploaded with the application.",
+      "Optional SAT/ACT, or required where the curriculum lacked mathematics."
+    ],
+    "recommendations": null,
+    "essay": null,
+    "interview": null,
+    "notes": []
+  },
+  "english": {
+    "ielts": {
+      "min": 6,
+      "recommended": null,
+      "note": "2027/28: B2 at least, shown with a certificate dated 1 January 2025 or later and uploaded with the application — IELTS Academic 6.0, TOEFL iBT 84 (or 4.5 on the new scale), Cambridge 173, PTE Academic 65, Trinity ISE II or Oxford Test of English Advanced 111. A missing or low result means rejection, with no second evaluation."
+    },
+    "toefl": {
+      "min": 84,
+      "recommended": null,
+      "note": "2027/28: B2 at least, shown with a certificate dated 1 January 2025 or later and uploaded with the application — IELTS Academic 6.0, TOEFL iBT 84 (or 4.5 on the new scale), Cambridge 173, PTE Academic 65, Trinity ISE II or Oxford Test of English Advanced 111. A missing or low result means rejection, with no second evaluation."
+    },
+    "duolingo": null,
+    "waiver": "Automatic exemption for upper secondary studies in listed English-speaking national systems.",
+    "note": "2027/28: B2 at least, shown with a certificate dated 1 January 2025 or later and uploaded with the application — IELTS Academic 6.0, TOEFL iBT 84 (or 4.5 on the new scale), Cambridge 173, PTE Academic 65, Trinity ISE II or Oxford Test of English Advanced 111. A missing or low result means rejection, with no second evaluation."
+  },
+  "academics": {
+    "gpa": null,
+    "sat": {
+      "policy": "optional",
+      "note": "SAT (560 in each section) or ACT (23 composite and maths) may support the application; they or the Cattolica Admission Test are required when the school curriculum lacked mathematics in the last two years or the national diploma requires it. Superscores are not accepted."
+    },
+    "act": {
+      "policy": "optional",
+      "note": "SAT (560 in each section) or ACT (23 composite and maths) may support the application; they or the Cattolica Admission Test are required when the school curriculum lacked mathematics in the last two years or the national diploma requires it. Superscores are not accepted."
+    },
+    "otherTests": null,
+    "internationalQualifications": "High school diploma obtained by 30 August 2027; strong mathematics results in the transcripts are expected. Some national systems need extra exams (for example Gao Kao, CSAT)."
+  },
+  "costs": {
+    "currency": "EUR",
+    "academicYear": null,
+    "status": "confirmed",
+    "breakdown": {
+      "tuition": 8800,
+      "period": "year"
+    },
+    "headline": "Flat tuition of €8,800 a year when family income is produced outside the EU; the UCSC International Scholarship lowers it to about €5,900. Paid in five instalments; the 2027/28 schedule starts with €1,500 on admission.",
+    "items": [
+      {
+        "label": "Flat tuition, family income outside the EU",
+        "amount": 8800,
+        "group": "tuition"
+      }
+    ],
+    "billedSubtotal": null,
+    "totalText": null,
+    "note": "The fee is based on where family income is produced, not on citizenship. The page lists 2027/28 payment dates but says fees are published each spring for the next year, and the amount is not labelled with a year. Living costs are separate.",
+    "source": "https://international.unicatt.it/ucscinternational-admission-and-tuition-tuition-fees-and-scholarships-economics-and-management",
+    "verified": "2026-12-02"
+  },
+  "scholarships": {
+    "fullRide": {
+      "available": null,
+      "internationalEligible": null,
+      "basis": null,
+      "covers": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "insurance": null,
+        "books": null
+      },
+      "renewable": null,
+      "competitiveness": null,
+      "howToApply": null,
+      "note": null
+    },
+    "merit": [],
+    "needBased": {
+      "availableToInternational": null,
+      "meetsFullNeed": null,
+      "needBlindInternational": null,
+      "forms": [],
+      "deadlines": null,
+      "note": null
+    }
+  },
+  "photos": {
+    "main": null,
+    "gallery": [],
+    "city": null
+  },
+  "sources": [
+    {
+      "label": "Economics and Management programme",
+      "url": "https://international.unicatt.it/ucscinternational-undergraduate-programs-economics-and-management",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "Entry requirements",
+      "url": "https://international.unicatt.it/ucscinternational-admission-and-tuition-entry-requirements",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "English requirement 2027/28",
+      "url": "https://international.unicatt.it/ucscinternational-undergraduate-programmes-english-language-proficiency-requirement-undergraduate-degree-programmes",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "Application timeline 2027/28",
+      "url": "https://international.unicatt.it/ucscinternational-admission-and-tuition-application-timeline-5420",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "Tuition fees and scholarships",
+      "url": "https://international.unicatt.it/ucscinternational-admission-and-tuition-tuition-fees-and-scholarships-economics-and-management",
+      "verified": "2026-12-02"
+    }
+  ],
+  "verification": {
+    "level": "partial",
+    "checked": [
+      "Named programme, campus, teaching language and international entry route."
+    ],
+    "unconfirmed": [
+      "Whether the €8,800 figure applies to 2027/28; places for non-EU applicants; Universitaly dates."
+    ]
+  },
+  "lastVerified": "2026-12-02",
+  "programsStatus": "partial",
+  "programsBasis": {
+    "status": "partial",
+    "note": "Only the named bachelor programme was reviewed; other subject areas are not ruled out."
+  },
+  "admissionRequirements": [
+    {
+      "id": "universita-cattolica-del-sacro-cuore-programme",
+      "label": "Economics and Management — a three-year bachelor’s degree (180 ECTS) taught in English at the Milan campus; next intake September 2027. A competitive, maths-focused programme.",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "economics",
+        "business"
+      ],
+      "applicability": {
+        "label": "Current programme rules; intake year not stated unless explicitly identified below",
+        "entryYears": [],
+        "status": "year-not-stated"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "2027/28: B2 at least, shown with a certificate dated 1 January 2025 or later and uploaded with the application — IELTS Academic 6.0, TOEFL iBT 84 (or 4.5 on the new scale), Cambridge 173, PTE Academic 65, Trinity ISE II or Oxford Test of English Advanced 111. A missing or low result means rejection, with no second evaluation.",
+        "waiver": "Automatic exemption for upper secondary studies in listed English-speaking national systems.",
+        "ielts": {
+          "accepted": true,
+          "variant": "IELTS Academic (UKVI and one-skill retake accepted)",
+          "min": 6,
+          "sections": {},
+          "role": "admission"
+        }
+      },
+      "academic": {
+        "satPolicy": "optional",
+        "entryRequirements": "High school diploma obtained by 30 August 2027; strong mathematics results in the transcripts are expected. Some national systems need extra exams (for example Gao Kao, CSAT).",
+        "note": "SAT (560 in each section) or ACT (23 composite and maths) may support the application; they or the Cattolica Admission Test are required when the school curriculum lacked mathematics in the last two years or the national diploma requires it. Superscores are not accepted."
+      },
+      "localLanguage": [],
+      "documents": [
+        "High-school transcripts with mathematics results.",
+        "English certificate at B2 (unless exempt), uploaded with the application.",
+        "Optional SAT/ACT, or required where the curriculum lacked mathematics."
+      ],
+      "sources": [
+        {
+          "label": "Economics and Management programme",
+          "url": "https://international.unicatt.it/ucscinternational-undergraduate-programs-economics-and-management",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "Entry requirements",
+          "url": "https://international.unicatt.it/ucscinternational-admission-and-tuition-entry-requirements",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "English requirement 2027/28",
+          "url": "https://international.unicatt.it/ucscinternational-undergraduate-programmes-english-language-proficiency-requirement-undergraduate-degree-programmes",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "Application timeline 2027/28",
+          "url": "https://international.unicatt.it/ucscinternational-admission-and-tuition-application-timeline-5420",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "Tuition fees and scholarships",
+          "url": "https://international.unicatt.it/ucscinternational-admission-and-tuition-tuition-fees-and-scholarships-economics-and-management",
+          "verified": "2026-12-02"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "ca-foscari-university-of-venice",
+  "name": "Ca' Foscari University of Venice",
+  "shortName": "Ca' Foscari",
+  "country": "it",
+  "city": "Venice",
+  "region": "Veneto",
+  "founded": null,
+  "type": "Public university",
+  "institutionKind": "public",
+  "degrees": [
+    "bachelor"
+  ],
+  "brand": {
+    "c1": "#7a3b12",
+    "c2": "#3d1d09",
+    "initials": "CFV"
+  },
+  "description": "Economics and Business — a bachelor’s degree taught in English in Venice, open to non-EU visa applicants in the second and third 2027/28 admission rounds.",
+  "englishTaught": true,
+  "languageOfInstruction": "English",
+  "programs": [
+    "economics",
+    "business"
+  ],
+  "englishTaughtPrograms": [
+    "economics",
+    "business"
+  ],
+  "programNote": "Economics and Business — a bachelor’s degree taught in English in Venice, open to non-EU visa applicants in the second and third 2027/28 admission rounds.",
+  "links": {
+    "website": "https://www.unive.it/",
+    "admissions": "https://apply.unive.it/news/new/140-apply-admission---citizenship-group-1",
+    "internationalAdmissions": "https://apply.unive.it/news/new/140-apply-admission---citizenship-group-1",
+    "applicationPortal": "https://apply.unive.it/",
+    "scholarships": null,
+    "financialAid": null,
+    "programs": "https://apply.unive.it/news/new/140-apply-admission---citizenship-group-1",
+    "cost": null
+  },
+  "admissions": {
+    "platforms": [
+      "apply.unive.it (DreamApply)",
+      "Universitaly"
+    ],
+    "deadlines": [
+      {
+        "name": "Admission round 2 (all English-taught bachelor’s degrees)",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-03-04",
+        "date": "4 March 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "Non-EU applicants needing a visa, Citizenship Group 1 (includes Uzbekistan)",
+        "conditions": "Round 2 runs 4 February – 4 March 2027. Round 1 (17 December 2026 – 14 January 2027) is not available for English-taught bachelor’s degrees in this group. Feedback about six weeks after the round closes.",
+        "source": "https://drive.google.com/file/d/1_Hs_vHiFQ_K3d26kD84_tQBz8pC7gX37/view",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://drive.google.com/file/d/1_Hs_vHiFQ_K3d26kD84_tQBz8pC7gX37/view",
+          "verified": "2026-12-02",
+          "quote": "BACHELOR’S AND MASTER’S DEGREE ADMISSION ROUNDS FOR 2027/2028 FOR NON-EU APPLICANTS REQUIRING A VISA - CITIZENSHIP GROUP 1 … Admission round 2 4 Feb. - 4 Mar. 2027 … Bachelor’s degrees taught in English: All available"
+        }
+      },
+      {
+        "name": "Admission round 3 (selected programmes, including Economics and Business)",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-04-15",
+        "date": "15 April 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "Non-EU applicants needing a visa, Citizenship Group 1 (includes Uzbekistan)",
+        "conditions": "Open 25 March – 15 April 2027 only for Business Administration and Management, Digital Management, Economics and Business, Hospitality Innovation and E-tourism, Computer Science (Data Science) and Philosophy International and Economic Studies. Round 4 is not available for English-taught bachelor’s degrees.",
+        "source": "https://drive.google.com/file/d/1_Hs_vHiFQ_K3d26kD84_tQBz8pC7gX37/view",
+        "verified": "2026-12-02",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://drive.google.com/file/d/1_Hs_vHiFQ_K3d26kD84_tQBz8pC7gX37/view",
+          "verified": "2026-12-02",
+          "quote": "BACHELOR’S AND MASTER’S DEGREE ADMISSION ROUNDS FOR 2027/2028 FOR NON-EU APPLICANTS REQUIRING A VISA - CITIZENSHIP GROUP 1 … Admission round 3 25 March - 15 April 2027 … Economics and Business"
+        }
+      }
+    ],
+    "applicationFee": {
+      "amount": null,
+      "currency": "EUR",
+      "waiverAvailableToInternational": null,
+      "waiver": null
+    },
+    "documents": [
+      "School diploma and transcript, officially translated into Italian or English if needed.",
+      "CIMEA statement of comparability, Declaration of Value or ARDI statement.",
+      "Italian study visa (after Universitaly pre-enrolment)."
+    ],
+    "recommendations": null,
+    "essay": null,
+    "interview": null,
+    "notes": []
+  },
+  "english": {
+    "ielts": {
+      "min": null,
+      "recommended": null,
+      "note": "The English requirement for this programme was not read on the pages used here."
+    },
+    "toefl": {
+      "min": null,
+      "recommended": null,
+      "note": "The English requirement for this programme was not read on the pages used here."
+    },
+    "duolingo": null,
+    "waiver": null,
+    "note": "The English requirement for this programme was not read on the pages used here."
+  },
+  "academics": {
+    "gpa": null,
+    "sat": {
+      "policy": null,
+      "note": "Some bachelor’s degrees use the CISIA CEnT-S or a Selexi entry test; whether this programme does was not confirmed."
+    },
+    "act": {
+      "policy": null,
+      "note": "Some bachelor’s degrees use the CISIA CEnT-S or a Selexi entry test; whether this programme does was not confirmed."
+    },
+    "otherTests": null,
+    "internationalQualifications": "Applicants with an international entrance qualification apply on apply.unive.it. At enrolment bachelor’s students upload the study visa, the school diploma and transcript (officially translated into Italian or English if needed) and a CIMEA statement or Declaration of Value."
+  },
+  "costs": {
+    "currency": "EUR",
+    "academicYear": null,
+    "status": "not-checked",
+    "breakdown": null,
+    "headline": null,
+    "items": [],
+    "billedSubtotal": null,
+    "totalText": null,
+    "note": "Tuition for non-EU students is given in a PDF brochure that was not read here.",
+    "source": null,
+    "verified": "2026-12-02"
+  },
+  "scholarships": {
+    "fullRide": {
+      "available": null,
+      "internationalEligible": null,
+      "basis": null,
+      "covers": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "insurance": null,
+        "books": null
+      },
+      "renewable": null,
+      "competitiveness": null,
+      "howToApply": null,
+      "note": null
+    },
+    "merit": [],
+    "needBased": {
+      "availableToInternational": null,
+      "meetsFullNeed": null,
+      "needBlindInternational": null,
+      "forms": [],
+      "deadlines": null,
+      "note": null
+    }
+  },
+  "photos": {
+    "main": null,
+    "gallery": [],
+    "city": null
+  },
+  "sources": [
+    {
+      "label": "Admission rounds 2027/28, Citizenship Group 1 (linked from the application portal)",
+      "url": "https://drive.google.com/file/d/1_Hs_vHiFQ_K3d26kD84_tQBz8pC7gX37/view",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "When to apply — Citizenship Group 1",
+      "url": "https://apply.unive.it/news/new/140-apply-admission---citizenship-group-1",
+      "verified": "2026-12-02"
+    },
+    {
+      "label": "Enrolment for non-EU students who require a visa",
+      "url": "https://www.unive.it/pag/40976/",
+      "verified": "2026-12-02"
+    }
+  ],
+  "verification": {
+    "level": "partial",
+    "checked": [
+      "Named programme, campus, teaching language and international entry route."
+    ],
+    "unconfirmed": [
+      "English requirement and accepted certificates; entry test for the programme; tuition for non-EU students; programme duration and credits."
+    ]
+  },
+  "lastVerified": "2026-12-02",
+  "programsStatus": "partial",
+  "programsBasis": {
+    "status": "partial",
+    "note": "Only the named bachelor programme was reviewed; other subject areas are not ruled out."
+  },
+  "admissionRequirements": [
+    {
+      "id": "ca-foscari-university-of-venice-programme",
+      "label": "Economics and Business — a bachelor’s degree taught in English in Venice, open to non-EU visa applicants in the second and third 2027/28 admission rounds.",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "economics",
+        "business"
+      ],
+      "applicability": {
+        "label": "Current programme rules; intake year not stated unless explicitly identified below",
+        "entryYears": [],
+        "status": "year-not-stated"
+      },
+      "english": {
+        "requirement": "unknown",
+        "note": "The English requirement for this programme was not read on the pages used here.",
+        "waiver": null,
+        "ielts": {
+          "accepted": null,
+          "variant": "IELTS; variant not stated in this source",
+          "min": null,
+          "sections": {},
+          "role": "admission"
+        }
+      },
+      "academic": {
+        "satPolicy": null,
+        "entryRequirements": "Applicants with an international entrance qualification apply on apply.unive.it. At enrolment bachelor’s students upload the study visa, the school diploma and transcript (officially translated into Italian or English if needed) and a CIMEA statement or Declaration of Value.",
+        "note": "Some bachelor’s degrees use the CISIA CEnT-S or a Selexi entry test; whether this programme does was not confirmed."
+      },
+      "localLanguage": [],
+      "documents": [
+        "School diploma and transcript, officially translated into Italian or English if needed.",
+        "CIMEA statement of comparability, Declaration of Value or ARDI statement.",
+        "Italian study visa (after Universitaly pre-enrolment)."
+      ],
+      "sources": [
+        {
+          "label": "Admission rounds 2027/28, Citizenship Group 1 (linked from the application portal)",
+          "url": "https://drive.google.com/file/d/1_Hs_vHiFQ_K3d26kD84_tQBz8pC7gX37/view",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "When to apply — Citizenship Group 1",
+          "url": "https://apply.unive.it/news/new/140-apply-admission---citizenship-group-1",
+          "verified": "2026-12-02"
+        },
+        {
+          "label": "Enrolment for non-EU students who require a visa",
+          "url": "https://www.unive.it/pag/40976/",
+          "verified": "2026-12-02"
+        }
+      ]
+    }
+  ]
 }
 );
