@@ -20536,4 +20536,7 @@ window.UNIPATH_I18N.ru = {
   "Next photo": "Следующее фото",
   "{0} · {1} (yearly date, year not confirmed)": "{0} · {1} (ежегодная дата, год не подтверждён)",
   "{0} · {1} (not re-confirmed for this cycle)": "{0} · {1} (для этого набора не перепроверено)",
+  "CEO — Chief Executive Officer": "CEO — генеральный директор",
+  "CTO — Chief Technology Officer": "CTO — технический директор",
+  "Team": "Команда",
 };

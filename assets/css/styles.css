@@ -2004,6 +2004,19 @@ html.lightbox-open, html.lightbox-open body { overflow: hidden; }
   .lightbox-prev, .lightbox-next { top: auto; bottom: 12px; transform: none; }
   .lightbox-img { max-height: calc(100vh - 210px); max-height: calc(100dvh - 210px); }
 }
+/* About page: team */
+.team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 12px; }
+.team-card {
+  display: flex; align-items: center; gap: 14px; padding: 14px 16px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md);
+}
+.team-avatar {
+  flex: none; width: 48px; height: 48px; border-radius: 999px;
+  display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, #1e3a8a, #2563eb); color: #fff; font-weight: 700; letter-spacing: 0.02em;
+}
+.team-name { display: block; font-size: 1rem; }
+.team-role { display: block; color: var(--ink-500); font-size: 0.86rem; margin-top: 2px; }
 .credit {
   color: var(--ink-500);
   font-size: 0.74rem;

@@ -219,6 +219,11 @@
     return '<p>A public way to report errors has not been set up yet. Until it is, the official source linked at the bottom of every profile always takes precedence over anything shown here.</p>';
   }
 
+  /* Founders shown on the About page (names as given by the owner, 2 December 2026). */
+  var TEAM = [
+    { name: 'Farrukh Akhmedov', initials: 'FA', role: 'CEO — Chief Executive Officer' },
+    { name: 'Salmon Ashurmamadov', initials: 'SA', role: 'CTO — Chief Technology Officer' }
+  ];
   function about() {
     document.title = 'About — UniAtlas';
     var s = stats();
@@ -244,6 +249,13 @@
 
         '<h2 style="margin-top:36px">Who it is for</h2>' +
         '<p>Students applying to a bachelor’s degree outside their own country, and the parents and teachers helping them. It is most useful early on, when you are deciding where to apply and what you can afford.</p>' +
+
+        '<h2 style="margin-top:36px">Team</h2>' +
+        '<div class="team-grid">' + TEAM.map(function (m) {
+          return '<div class="team-card"><span class="team-avatar" aria-hidden="true" data-no-i18n>' + esc(m.initials) + '</span>' +
+            '<div><strong class="team-name" data-no-i18n>' + esc(m.name) + '</strong>' +
+            '<span class="team-role">' + esc(m.role) + '</span></div></div>';
+        }).join('') + '</div>' +
 
         '<h2 style="margin-top:36px">How the data is collected and checked</h2>' +
         '<p>Admission requirements, costs, deadlines, scholarship details and published student statistics are collected from official university sources. A field without a figure carries a status: ‘Not checked’ when the official page has not been read or could not be opened, ‘Not published in the official source checked’ when it was read and the figure is not there, and ‘Not applicable’ when the field does not apply. A page that could not be read is never reported as information the university does not publish.</p>' +
