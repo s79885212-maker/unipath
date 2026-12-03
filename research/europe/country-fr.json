@@ -112,18 +112,12 @@
         "ielts": {
           "min": 6.5,
           "recommended": null,
-          "note": {
-            "en": "The page describes C1 English and specifies IELTS 6.5 with every skill at least 6.0, TOEFL iBT 90 on the stated legacy scale, or Cambridge 176 with each skill 169. Certificates must be under two years old at entry. Native-speaker or two years of entirely English-medium education may support an exemption, subject to committee approval. A 2027 new-scale TOEFL minimum is not established.",
-            "ru": "Страница описывает английский C1 и указывает IELTS 6,5 с каждой секцией не ниже 6,0, TOEFL iBT 90 по указанной прежней шкале либо Cambridge 176 с каждой секцией 169. Сертификат должен быть моложе двух лет на момент поступления. Носители и кандидаты после двух лет полностью англоязычного образования могут запросить освобождение, которое утверждает комиссия. Минимум новой шкалы TOEFL на 2027 не установлен."
-          }
+          "note": null
         },
         "toefl": {
           "min": 90,
           "recommended": null,
-          "note": {
-            "en": "The page describes C1 English and specifies IELTS 6.5 with every skill at least 6.0, TOEFL iBT 90 on the stated legacy scale, or Cambridge 176 with each skill 169. Certificates must be under two years old at entry. Native-speaker or two years of entirely English-medium education may support an exemption, subject to committee approval. A 2027 new-scale TOEFL minimum is not established.",
-            "ru": "Страница описывает английский C1 и указывает IELTS 6,5 с каждой секцией не ниже 6,0, TOEFL iBT 90 по указанной прежней шкале либо Cambridge 176 с каждой секцией 169. Сертификат должен быть моложе двух лет на момент поступления. Носители и кандидаты после двух лет полностью англоязычного образования могут запросить освобождение, которое утверждает комиссия. Минимум новой шкалы TOEFL на 2027 не установлен."
-          },
+          "note": null,
           "scales": [
             {
               "period": "pre2026",
@@ -131,10 +125,7 @@
             }
           ]
         },
-        "waiver": {
-          "en": "The page describes C1 English and specifies IELTS 6.5 with every skill at least 6.0, TOEFL iBT 90 on the stated legacy scale, or Cambridge 176 with each skill 169. Certificates must be under two years old at entry. Native-speaker or two years of entirely English-medium education may support an exemption, subject to committee approval. A 2027 new-scale TOEFL minimum is not established.",
-          "ru": "Страница описывает английский C1 и указывает IELTS 6,5 с каждой секцией не ниже 6,0, TOEFL iBT 90 по указанной прежней шкале либо Cambridge 176 с каждой секцией 169. Сертификат должен быть моложе двух лет на момент поступления. Носители и кандидаты после двух лет полностью англоязычного образования могут запросить освобождение, которое утверждает комиссия. Минимум новой шкалы TOEFL на 2027 не установлен."
-        },
+        "waiver": null,
         "note": {
           "en": "The page describes C1 English and specifies IELTS 6.5 with every skill at least 6.0, TOEFL iBT 90 on the stated legacy scale, or Cambridge 176 with each skill 169. Certificates must be under two years old at entry. Native-speaker or two years of entirely English-medium education may support an exemption, subject to committee approval. A 2027 new-scale TOEFL minimum is not established.",
           "ru": "Страница описывает английский C1 и указывает IELTS 6,5 с каждой секцией не ниже 6,0, TOEFL iBT 90 по указанной прежней шкале либо Cambridge 176 с каждой секцией 169. Сертификат должен быть моложе двух лет на момент поступления. Носители и кандидаты после двух лет полностью англоязычного образования могут запросить освобождение, которое утверждает комиссия. Минимум новой шкалы TOEFL на 2027 не установлен."
@@ -149,26 +140,14 @@
       "academic": {
         "sat": {
           "policy": null,
-          "note": {
-            "en": "Year-one admission only. A recognised school-leaving or scientific university-entry qualification, advanced mathematics and at least one advanced science are required. Selection uses records, personal statement, CV, two referees and an English interview for shortlisted applicants. SAT/ACT policy is not established by the page.",
-            "ru": "Приём только на первый год. Нужны признанный школьный диплом либо квалификация доступа к естественно-научному вузу, углублённая математика и хотя бы один углублённый естественно-научный предмет. Отбор: документы, мотивация, CV, два рекомендателя и интервью на английском для прошедших предварительный отбор. Политика SAT/ACT на странице не установлена."
-          }
+          "note": null
         },
         "act": {
           "policy": null,
-          "note": {
-            "en": "Year-one admission only. A recognised school-leaving or scientific university-entry qualification, advanced mathematics and at least one advanced science are required. Selection uses records, personal statement, CV, two referees and an English interview for shortlisted applicants. SAT/ACT policy is not established by the page.",
-            "ru": "Приём только на первый год. Нужны признанный школьный диплом либо квалификация доступа к естественно-научному вузу, углублённая математика и хотя бы один углублённый естественно-научный предмет. Отбор: документы, мотивация, CV, два рекомендателя и интервью на английском для прошедших предварительный отбор. Политика SAT/ACT на странице не установлена."
-          }
+          "note": null
         },
-        "otherTests": {
-          "en": "Year-one admission only. A recognised school-leaving or scientific university-entry qualification, advanced mathematics and at least one advanced science are required. Selection uses records, personal statement, CV, two referees and an English interview for shortlisted applicants. SAT/ACT policy is not established by the page.",
-          "ru": "Приём только на первый год. Нужны признанный школьный диплом либо квалификация доступа к естественно-научному вузу, углублённая математика и хотя бы один углублённый естественно-научный предмет. Отбор: документы, мотивация, CV, два рекомендателя и интервью на английском для прошедших предварительный отбор. Политика SAT/ACT на странице не установлена."
-        },
-        "internationalQualifications": {
-          "en": "Year-one admission only. A recognised school-leaving or scientific university-entry qualification, advanced mathematics and at least one advanced science are required. Selection uses records, personal statement, CV, two referees and an English interview for shortlisted applicants. SAT/ACT policy is not established by the page.",
-          "ru": "Приём только на первый год. Нужны признанный школьный диплом либо квалификация доступа к естественно-научному вузу, углублённая математика и хотя бы один углублённый естественно-научный предмет. Отбор: документы, мотивация, CV, два рекомендателя и интервью на английском для прошедших предварительный отбор. Политика SAT/ACT на странице не установлена."
-        }
+        "otherTests": null,
+        "internationalQualifications": null
       },
       "costs": {
         "currency": "EUR",
@@ -204,18 +183,9 @@
         "source": "https://programmes.polytechnique.edu/en/bachelor/about-the-bachelor/bachelor-of-science",
         "verified": "2026-11-22"
       },
-      "interview": {
-        "en": "Year-one admission only. A recognised school-leaving or scientific university-entry qualification, advanced mathematics and at least one advanced science are required. Selection uses records, personal statement, CV, two referees and an English interview for shortlisted applicants. SAT/ACT policy is not established by the page.",
-        "ru": "Приём только на первый год. Нужны признанный школьный диплом либо квалификация доступа к естественно-научному вузу, углублённая математика и хотя бы один углублённый естественно-научный предмет. Отбор: документы, мотивация, CV, два рекомендателя и интервью на английском для прошедших предварительный отбор. Политика SAT/ACT на странице не установлена."
-      },
-      "essay": {
-        "en": "Year-one admission only. A recognised school-leaving or scientific university-entry qualification, advanced mathematics and at least one advanced science are required. Selection uses records, personal statement, CV, two referees and an English interview for shortlisted applicants. SAT/ACT policy is not established by the page.",
-        "ru": "Приём только на первый год. Нужны признанный школьный диплом либо квалификация доступа к естественно-научному вузу, углублённая математика и хотя бы один углублённый естественно-научный предмет. Отбор: документы, мотивация, CV, два рекомендателя и интервью на английском для прошедших предварительный отбор. Политика SAT/ACT на странице не установлена."
-      },
-      "recommendations": {
-        "en": "Year-one admission only. A recognised school-leaving or scientific university-entry qualification, advanced mathematics and at least one advanced science are required. Selection uses records, personal statement, CV, two referees and an English interview for shortlisted applicants. SAT/ACT policy is not established by the page.",
-        "ru": "Приём только на первый год. Нужны признанный школьный диплом либо квалификация доступа к естественно-научному вузу, углублённая математика и хотя бы один углублённый естественно-научный предмет. Отбор: документы, мотивация, CV, два рекомендателя и интервью на английском для прошедших предварительный отбор. Политика SAT/ACT на странице не установлена."
-      },
+      "interview": null,
+      "essay": null,
+      "recommendations": null,
       "sources": [
         {
           "label": {
@@ -389,12 +359,7 @@
           "ru": "Маршрут иностранного школьного диплома, только английский трек в Cergy. Нужны оценки за последние три года, диплом/справка об окончании, английский и CV; отобранные кандидаты проходят интервью на английском. SAT прямо назван необязательным дополнительным документом; ACT не уточнён. В списке рекомендации необязательны, а FAQ просит две: уточните в приёмной комиссии."
         }
       ],
-      "notes": [
-        {
-          "en": "International high-school diploma route, English track at Cergy only. Submit the last three school years, graduation/enrolment certificate, English proof and CV; shortlisted applicants interview in English. SAT is explicitly an optional supporting document; ACT is not clarified. The checklist calls references optional while the FAQ asks for two: confirm with admissions.",
-          "ru": "Маршрут иностранного школьного диплома, только английский трек в Cergy. Нужны оценки за последние три года, диплом/справка об окончании, английский и CV; отобранные кандидаты проходят интервью на английском. SAT прямо назван необязательным дополнительным документом; ACT не уточнён. В списке рекомендации необязательны, а FAQ просит две: уточните в приёмной комиссии."
-        }
-      ],
+      "notes": [],
       "links": {
         "website": "https://www.essec.edu/",
         "programs": "https://essec.edu/en/program/global-bba-international/",
@@ -412,10 +377,7 @@
         "ielts": {
           "min": 6.5,
           "recommended": null,
-          "note": {
-            "en": "Cergy English track: IELTS Academic 6.5, TOEFL iBT 90 or 4.5/6, TOEIC850 or Cambridge175. Section thresholds are not stated. English proof can be waived with official evidence that the last two academic years were entirely in English. Duolingo and French-track tests on this page concern Rabat and are not transferred to Cergy.",
-            "ru": "Английский трек Cergy: IELTS Academic6,5, TOEFL iBT90 либо4,5/6, TOEIC850 или Cambridge175. Пороги секций не указаны. Возможна отмена языкового теста при официальном подтверждении двух последних полностью англоязычных учебных лет. Duolingo и тесты французского трека на этой странице относятся к Rabat и не переносятся на Cergy."
-          }
+          "note": null
         },
         "toefl": {
           "min": 90,
@@ -430,15 +392,9 @@
               "min": 4.5
             }
           ],
-          "note": {
-            "en": "Cergy English track: IELTS Academic 6.5, TOEFL iBT 90 or 4.5/6, TOEIC850 or Cambridge175. Section thresholds are not stated. English proof can be waived with official evidence that the last two academic years were entirely in English. Duolingo and French-track tests on this page concern Rabat and are not transferred to Cergy.",
-            "ru": "Английский трек Cergy: IELTS Academic6,5, TOEFL iBT90 либо4,5/6, TOEIC850 или Cambridge175. Пороги секций не указаны. Возможна отмена языкового теста при официальном подтверждении двух последних полностью англоязычных учебных лет. Duolingo и тесты французского трека на этой странице относятся к Rabat и не переносятся на Cergy."
-          }
+          "note": null
         },
-        "waiver": {
-          "en": "Cergy English track: IELTS Academic 6.5, TOEFL iBT 90 or 4.5/6, TOEIC850 or Cambridge175. Section thresholds are not stated. English proof can be waived with official evidence that the last two academic years were entirely in English. Duolingo and French-track tests on this page concern Rabat and are not transferred to Cergy.",
-          "ru": "Английский трек Cergy: IELTS Academic6,5, TOEFL iBT90 либо4,5/6, TOEIC850 или Cambridge175. Пороги секций не указаны. Возможна отмена языкового теста при официальном подтверждении двух последних полностью англоязычных учебных лет. Duolingo и тесты французского трека на этой странице относятся к Rabat и не переносятся на Cergy."
-        },
+        "waiver": null,
         "note": {
           "en": "Cergy English track: IELTS Academic 6.5, TOEFL iBT 90 or 4.5/6, TOEIC850 or Cambridge175. Section thresholds are not stated. English proof can be waived with official evidence that the last two academic years were entirely in English. Duolingo and French-track tests on this page concern Rabat and are not transferred to Cergy.",
           "ru": "Английский трек Cergy: IELTS Academic6,5, TOEFL iBT90 либо4,5/6, TOEIC850 или Cambridge175. Пороги секций не указаны. Возможна отмена языкового теста при официальном подтверждении двух последних полностью англоязычных учебных лет. Duolingo и тесты французского трека на этой странице относятся к Rabat и не переносятся на Cergy."
@@ -448,26 +404,14 @@
       "academic": {
         "sat": {
           "policy": null,
-          "note": {
-            "en": "International high-school diploma route, English track at Cergy only. Submit the last three school years, graduation/enrolment certificate, English proof and CV; shortlisted applicants interview in English. SAT is explicitly an optional supporting document; ACT is not clarified. The checklist calls references optional while the FAQ asks for two: confirm with admissions.",
-            "ru": "Маршрут иностранного школьного диплома, только английский трек в Cergy. Нужны оценки за последние три года, диплом/справка об окончании, английский и CV; отобранные кандидаты проходят интервью на английском. SAT прямо назван необязательным дополнительным документом; ACT не уточнён. В списке рекомендации необязательны, а FAQ просит две: уточните в приёмной комиссии."
-          }
+          "note": null
         },
         "act": {
           "policy": null,
-          "note": {
-            "en": "International high-school diploma route, English track at Cergy only. Submit the last three school years, graduation/enrolment certificate, English proof and CV; shortlisted applicants interview in English. SAT is explicitly an optional supporting document; ACT is not clarified. The checklist calls references optional while the FAQ asks for two: confirm with admissions.",
-            "ru": "Маршрут иностранного школьного диплома, только английский трек в Cergy. Нужны оценки за последние три года, диплом/справка об окончании, английский и CV; отобранные кандидаты проходят интервью на английском. SAT прямо назван необязательным дополнительным документом; ACT не уточнён. В списке рекомендации необязательны, а FAQ просит две: уточните в приёмной комиссии."
-          }
+          "note": null
         },
-        "otherTests": {
-          "en": "International high-school diploma route, English track at Cergy only. Submit the last three school years, graduation/enrolment certificate, English proof and CV; shortlisted applicants interview in English. SAT is explicitly an optional supporting document; ACT is not clarified. The checklist calls references optional while the FAQ asks for two: confirm with admissions.",
-          "ru": "Маршрут иностранного школьного диплома, только английский трек в Cergy. Нужны оценки за последние три года, диплом/справка об окончании, английский и CV; отобранные кандидаты проходят интервью на английском. SAT прямо назван необязательным дополнительным документом; ACT не уточнён. В списке рекомендации необязательны, а FAQ просит две: уточните в приёмной комиссии."
-        },
-        "internationalQualifications": {
-          "en": "International high-school diploma route, English track at Cergy only. Submit the last three school years, graduation/enrolment certificate, English proof and CV; shortlisted applicants interview in English. SAT is explicitly an optional supporting document; ACT is not clarified. The checklist calls references optional while the FAQ asks for two: confirm with admissions.",
-          "ru": "Маршрут иностранного школьного диплома, только английский трек в Cergy. Нужны оценки за последние три года, диплом/справка об окончании, английский и CV; отобранные кандидаты проходят интервью на английском. SAT прямо назван необязательным дополнительным документом; ACT не уточнён. В списке рекомендации необязательны, а FAQ просит две: уточните в приёмной комиссии."
-        }
+        "otherTests": null,
+        "internationalQualifications": null
       },
       "costs": {
         "currency": "EUR",
@@ -668,12 +612,7 @@
           "ru": "Могут подаваться иностранные кандидаты со школьным дипломом и сильной подготовкой по математике и естественным наукам. Нужны оценки, диплом, паспорт, CV, две рекомендации и мотивация, далее онлайн-тест математики и интервью. Указанный срок31июля2026 относится к прошлому циклу; дедлайн сентября2027 не подтверждён. Политика SAT/ACT не указана."
         }
       ],
-      "notes": [
-        {
-          "en": "IELTS6.0, TOEFL iBT80 on the stated legacy scale, or TOEIC800 if neither native language nor school instruction was English. Section minima and the new TOEFL scale are not established. No French is required for admission, but B2 French must be obtained to graduate; this is not an admission B2 requirement.",
-          "ru": "IELTS6,0, TOEFL iBT80 по указанной прежней шкале либо TOEIC800, если родной язык и школьное обучение не были английскими. Секции и новая шкала TOEFL не установлены. Французский для приёма не требуется, но для выпуска нужен французскийB2; это не вступительное требованиеB2."
-        }
-      ],
+      "notes": [],
       "links": {
         "website": "https://www.epita.fr/en/",
         "programs": "https://www.epita.fr/en/bsc-computer-science-program-overview/",
@@ -691,10 +630,7 @@
         "ielts": {
           "min": 6,
           "recommended": null,
-          "note": {
-            "en": "IELTS6.0, TOEFL iBT80 on the stated legacy scale, or TOEIC800 if neither native language nor school instruction was English. Section minima and the new TOEFL scale are not established. No French is required for admission, but B2 French must be obtained to graduate; this is not an admission B2 requirement.",
-            "ru": "IELTS6,0, TOEFL iBT80 по указанной прежней шкале либо TOEIC800, если родной язык и школьное обучение не были английскими. Секции и новая шкала TOEFL не установлены. Французский для приёма не требуется, но для выпуска нужен французскийB2; это не вступительное требованиеB2."
-          }
+          "note": null
         },
         "toefl": {
           "min": 80,
@@ -705,15 +641,9 @@
               "min": 80
             }
           ],
-          "note": {
-            "en": "IELTS6.0, TOEFL iBT80 on the stated legacy scale, or TOEIC800 if neither native language nor school instruction was English. Section minima and the new TOEFL scale are not established. No French is required for admission, but B2 French must be obtained to graduate; this is not an admission B2 requirement.",
-            "ru": "IELTS6,0, TOEFL iBT80 по указанной прежней шкале либо TOEIC800, если родной язык и школьное обучение не были английскими. Секции и новая шкала TOEFL не установлены. Французский для приёма не требуется, но для выпуска нужен французскийB2; это не вступительное требованиеB2."
-          }
+          "note": null
         },
-        "waiver": {
-          "en": "IELTS6.0, TOEFL iBT80 on the stated legacy scale, or TOEIC800 if neither native language nor school instruction was English. Section minima and the new TOEFL scale are not established. No French is required for admission, but B2 French must be obtained to graduate; this is not an admission B2 requirement.",
-          "ru": "IELTS6,0, TOEFL iBT80 по указанной прежней шкале либо TOEIC800, если родной язык и школьное обучение не были английскими. Секции и новая шкала TOEFL не установлены. Французский для приёма не требуется, но для выпуска нужен французскийB2; это не вступительное требованиеB2."
-        },
+        "waiver": null,
         "note": {
           "en": "IELTS6.0, TOEFL iBT80 on the stated legacy scale, or TOEIC800 if neither native language nor school instruction was English. Section minima and the new TOEFL scale are not established. No French is required for admission, but B2 French must be obtained to graduate; this is not an admission B2 requirement.",
           "ru": "IELTS6,0, TOEFL iBT80 по указанной прежней шкале либо TOEIC800, если родной язык и школьное обучение не были английскими. Секции и новая шкала TOEFL не установлены. Французский для приёма не требуется, но для выпуска нужен французскийB2; это не вступительное требованиеB2."
@@ -722,26 +652,14 @@
       "academic": {
         "sat": {
           "policy": null,
-          "note": {
-            "en": "International applicants with a high-school diploma and strong mathematics/science may apply. The programme asks for transcripts, diploma, passport, CV, two recommendations and statement of purpose, then an online mathematics test and interview. The displayed 31 July 2026 application date is historical; a September 2027 deadline is not confirmed. SAT/ACT policy is not stated.",
-            "ru": "Могут подаваться иностранные кандидаты со школьным дипломом и сильной подготовкой по математике и естественным наукам. Нужны оценки, диплом, паспорт, CV, две рекомендации и мотивация, далее онлайн-тест математики и интервью. Указанный срок31июля2026 относится к прошлому циклу; дедлайн сентября2027 не подтверждён. Политика SAT/ACT не указана."
-          }
+          "note": null
         },
         "act": {
           "policy": null,
-          "note": {
-            "en": "International applicants with a high-school diploma and strong mathematics/science may apply. The programme asks for transcripts, diploma, passport, CV, two recommendations and statement of purpose, then an online mathematics test and interview. The displayed 31 July 2026 application date is historical; a September 2027 deadline is not confirmed. SAT/ACT policy is not stated.",
-            "ru": "Могут подаваться иностранные кандидаты со школьным дипломом и сильной подготовкой по математике и естественным наукам. Нужны оценки, диплом, паспорт, CV, две рекомендации и мотивация, далее онлайн-тест математики и интервью. Указанный срок31июля2026 относится к прошлому циклу; дедлайн сентября2027 не подтверждён. Политика SAT/ACT не указана."
-          }
+          "note": null
         },
-        "otherTests": {
-          "en": "International applicants with a high-school diploma and strong mathematics/science may apply. The programme asks for transcripts, diploma, passport, CV, two recommendations and statement of purpose, then an online mathematics test and interview. The displayed 31 July 2026 application date is historical; a September 2027 deadline is not confirmed. SAT/ACT policy is not stated.",
-          "ru": "Могут подаваться иностранные кандидаты со школьным дипломом и сильной подготовкой по математике и естественным наукам. Нужны оценки, диплом, паспорт, CV, две рекомендации и мотивация, далее онлайн-тест математики и интервью. Указанный срок31июля2026 относится к прошлому циклу; дедлайн сентября2027 не подтверждён. Политика SAT/ACT не указана."
-        },
-        "internationalQualifications": {
-          "en": "International applicants with a high-school diploma and strong mathematics/science may apply. The programme asks for transcripts, diploma, passport, CV, two recommendations and statement of purpose, then an online mathematics test and interview. The displayed 31 July 2026 application date is historical; a September 2027 deadline is not confirmed. SAT/ACT policy is not stated.",
-          "ru": "Могут подаваться иностранные кандидаты со школьным дипломом и сильной подготовкой по математике и естественным наукам. Нужны оценки, диплом, паспорт, CV, две рекомендации и мотивация, далее онлайн-тест математики и интервью. Указанный срок31июля2026 относится к прошлому циклу; дедлайн сентября2027 не подтверждён. Политика SAT/ACT не указана."
-        }
+        "otherTests": null,
+        "internationalQualifications": null
       },
       "costs": {
         "currency": "EUR",
@@ -774,18 +692,9 @@
         "source": "https://www.epita.fr/en/fees-and-funding/",
         "verified": "2026-11-22"
       },
-      "interview": {
-        "en": "International applicants with a high-school diploma and strong mathematics/science may apply. The programme asks for transcripts, diploma, passport, CV, two recommendations and statement of purpose, then an online mathematics test and interview. The displayed 31 July 2026 application date is historical; a September 2027 deadline is not confirmed. SAT/ACT policy is not stated.",
-        "ru": "Могут подаваться иностранные кандидаты со школьным дипломом и сильной подготовкой по математике и естественным наукам. Нужны оценки, диплом, паспорт, CV, две рекомендации и мотивация, далее онлайн-тест математики и интервью. Указанный срок31июля2026 относится к прошлому циклу; дедлайн сентября2027 не подтверждён. Политика SAT/ACT не указана."
-      },
-      "recommendations": {
-        "en": "International applicants with a high-school diploma and strong mathematics/science may apply. The programme asks for transcripts, diploma, passport, CV, two recommendations and statement of purpose, then an online mathematics test and interview. The displayed 31 July 2026 application date is historical; a September 2027 deadline is not confirmed. SAT/ACT policy is not stated.",
-        "ru": "Могут подаваться иностранные кандидаты со школьным дипломом и сильной подготовкой по математике и естественным наукам. Нужны оценки, диплом, паспорт, CV, две рекомендации и мотивация, далее онлайн-тест математики и интервью. Указанный срок31июля2026 относится к прошлому циклу; дедлайн сентября2027 не подтверждён. Политика SAT/ACT не указана."
-      },
-      "essay": {
-        "en": "International applicants with a high-school diploma and strong mathematics/science may apply. The programme asks for transcripts, diploma, passport, CV, two recommendations and statement of purpose, then an online mathematics test and interview. The displayed 31 July 2026 application date is historical; a September 2027 deadline is not confirmed. SAT/ACT policy is not stated.",
-        "ru": "Могут подаваться иностранные кандидаты со школьным дипломом и сильной подготовкой по математике и естественным наукам. Нужны оценки, диплом, паспорт, CV, две рекомендации и мотивация, далее онлайн-тест математики и интервью. Указанный срок31июля2026 относится к прошлому циклу; дедлайн сентября2027 не подтверждён. Политика SAT/ACT не указана."
-      },
+      "interview": null,
+      "recommendations": null,
+      "essay": null,
       "sources": [
         {
           "label": {

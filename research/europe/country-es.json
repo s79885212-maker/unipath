@@ -92,42 +92,20 @@
           "ru": "Маршрут зависит от школьной квалификации. Для опубликованного общего порядка из систем вне ЕС без соглашения UC3M требует аккредитацию UNEDasiss с направлением Bachillerato и результатами PCE для основного конкурса; важны признание квалификации и веса предметов. Июльский дополнительный конкурс и ранний приём имеют другие условия. Замена на SAT/ACT и календарь 2027 не подтверждены."
         }
       ],
-      "notes": [
-        {
-          "en": "Foreign qualifications follow different routes. For the published general route from non-EU systems without an agreement, UC3M requires UNEDasiss accreditation with the Bachillerato modality and PCE results for the ordinary call; qualification recognition and subject weightings matter. The exceptional July route and early admission have different conditions. SAT/ACT replacement is not established, and the 2027 application calendar is not confirmed.",
-          "ru": "Маршрут зависит от школьной квалификации. Для опубликованного общего порядка из систем вне ЕС без соглашения UC3M требует аккредитацию UNEDasiss с направлением Bachillerato и результатами PCE для основного конкурса; важны признание квалификации и веса предметов. Июльский дополнительный конкурс и ранний приём имеют другие условия. Замена на SAT/ACT и календарь 2027 не подтверждены."
-        },
-        {
-          "en": "The English degree describes B2 competence. The university language page requires proof during the FIRST YEAR: IELTS Academic 5.5 (not General Training), TOEFL 72 on the legacy scale or 4.0 on the new scale, other certificates or qualifying English-medium schooling. Completing 36 ECTS in English in year one can support continuation. These are first-year certification/progression rules, not a verified IELTS 5.5 entry minimum for this degree. Programme-specific entry proof, sections and exemptions for admission remain unconfirmed.",
-          "ru": "Программа на английском описывает уровень B2. Языковая страница требует подтверждение В ТЕЧЕНИЕ ПЕРВОГО КУРСА: IELTS Academic 5,5 (не General Training), TOEFL 72 по прежней шкале либо 4,0 по новой, другие сертификаты или подходящее англоязычное школьное образование. 36 ECTS на английском за первый год могут позволить продолжить обучение. Это правила подтверждения языка и перехода дальше, а не установленный вступительный минимум IELTS 5,5 для этой программы. Отдельные вступительные доказательства, секции и освобождения остаются неподтверждёнными."
-        },
-        {
-          "en": "2026/27 non-EU students without Spanish resident status: €7,714.20 tuition for the published 60-credit first enrolment (€128.57/credit). Administrative services €6.11, opening the record €27.54 and insurance are additional. A student stay permit does not establish resident pricing. This is not a Fall2027 full annual budget.",
-          "ru": "2026/27, студенты вне ЕС без испанского статуса резидента: €7 714,20 за опубликованную первую запись на 60 кредитов (€128,57/кредит). Административные услуги €6,11, открытие дела €27,54 и страховка отдельно. Разрешение на пребывание для учёбы не даёт тариф резидента. Это не полный годовой бюджет Fall2027."
-        }
-      ],
+      "notes": [],
       "platforms": [],
       "english": {
         "ielts": {
           "min": null,
           "recommended": null,
-          "note": {
-            "en": "The English degree describes B2 competence. The university language page requires proof during the FIRST YEAR: IELTS Academic 5.5 (not General Training), TOEFL 72 on the legacy scale or 4.0 on the new scale, other certificates or qualifying English-medium schooling. Completing 36 ECTS in English in year one can support continuation. These are first-year certification/progression rules, not a verified IELTS 5.5 entry minimum for this degree. Programme-specific entry proof, sections and exemptions for admission remain unconfirmed.",
-            "ru": "Программа на английском описывает уровень B2. Языковая страница требует подтверждение В ТЕЧЕНИЕ ПЕРВОГО КУРСА: IELTS Academic 5,5 (не General Training), TOEFL 72 по прежней шкале либо 4,0 по новой, другие сертификаты или подходящее англоязычное школьное образование. 36 ECTS на английском за первый год могут позволить продолжить обучение. Это правила подтверждения языка и перехода дальше, а не установленный вступительный минимум IELTS 5,5 для этой программы. Отдельные вступительные доказательства, секции и освобождения остаются неподтверждёнными."
-          }
+          "note": null
         },
         "toefl": {
           "min": null,
           "recommended": null,
-          "note": {
-            "en": "The English degree describes B2 competence. The university language page requires proof during the FIRST YEAR: IELTS Academic 5.5 (not General Training), TOEFL 72 on the legacy scale or 4.0 on the new scale, other certificates or qualifying English-medium schooling. Completing 36 ECTS in English in year one can support continuation. These are first-year certification/progression rules, not a verified IELTS 5.5 entry minimum for this degree. Programme-specific entry proof, sections and exemptions for admission remain unconfirmed.",
-            "ru": "Программа на английском описывает уровень B2. Языковая страница требует подтверждение В ТЕЧЕНИЕ ПЕРВОГО КУРСА: IELTS Academic 5,5 (не General Training), TOEFL 72 по прежней шкале либо 4,0 по новой, другие сертификаты или подходящее англоязычное школьное образование. 36 ECTS на английском за первый год могут позволить продолжить обучение. Это правила подтверждения языка и перехода дальше, а не установленный вступительный минимум IELTS 5,5 для этой программы. Отдельные вступительные доказательства, секции и освобождения остаются неподтверждёнными."
-          }
+          "note": null
         },
-        "waiver": {
-          "en": "The English degree describes B2 competence. The university language page requires proof during the FIRST YEAR: IELTS Academic 5.5 (not General Training), TOEFL 72 on the legacy scale or 4.0 on the new scale, other certificates or qualifying English-medium schooling. Completing 36 ECTS in English in year one can support continuation. These are first-year certification/progression rules, not a verified IELTS 5.5 entry minimum for this degree. Programme-specific entry proof, sections and exemptions for admission remain unconfirmed.",
-          "ru": "Программа на английском описывает уровень B2. Языковая страница требует подтверждение В ТЕЧЕНИЕ ПЕРВОГО КУРСА: IELTS Academic 5,5 (не General Training), TOEFL 72 по прежней шкале либо 4,0 по новой, другие сертификаты или подходящее англоязычное школьное образование. 36 ECTS на английском за первый год могут позволить продолжить обучение. Это правила подтверждения языка и перехода дальше, а не установленный вступительный минимум IELTS 5,5 для этой программы. Отдельные вступительные доказательства, секции и освобождения остаются неподтверждёнными."
-        },
+        "waiver": null,
         "note": {
           "en": "The English degree describes B2 competence. The university language page requires proof during the FIRST YEAR: IELTS Academic 5.5 (not General Training), TOEFL 72 on the legacy scale or 4.0 on the new scale, other certificates or qualifying English-medium schooling. Completing 36 ECTS in English in year one can support continuation. These are first-year certification/progression rules, not a verified IELTS 5.5 entry minimum for this degree. Programme-specific entry proof, sections and exemptions for admission remain unconfirmed.",
           "ru": "Программа на английском описывает уровень B2. Языковая страница требует подтверждение В ТЕЧЕНИЕ ПЕРВОГО КУРСА: IELTS Academic 5,5 (не General Training), TOEFL 72 по прежней шкале либо 4,0 по новой, другие сертификаты или подходящее англоязычное школьное образование. 36 ECTS на английском за первый год могут позволить продолжить обучение. Это правила подтверждения языка и перехода дальше, а не установленный вступительный минимум IELTS 5,5 для этой программы. Отдельные вступительные доказательства, секции и освобождения остаются неподтверждёнными."
@@ -136,26 +114,14 @@
       "academic": {
         "sat": {
           "policy": null,
-          "note": {
-            "en": "Foreign qualifications follow different routes. For the published general route from non-EU systems without an agreement, UC3M requires UNEDasiss accreditation with the Bachillerato modality and PCE results for the ordinary call; qualification recognition and subject weightings matter. The exceptional July route and early admission have different conditions. SAT/ACT replacement is not established, and the 2027 application calendar is not confirmed.",
-            "ru": "Маршрут зависит от школьной квалификации. Для опубликованного общего порядка из систем вне ЕС без соглашения UC3M требует аккредитацию UNEDasiss с направлением Bachillerato и результатами PCE для основного конкурса; важны признание квалификации и веса предметов. Июльский дополнительный конкурс и ранний приём имеют другие условия. Замена на SAT/ACT и календарь 2027 не подтверждены."
-          }
+          "note": null
         },
         "act": {
           "policy": null,
-          "note": {
-            "en": "Foreign qualifications follow different routes. For the published general route from non-EU systems without an agreement, UC3M requires UNEDasiss accreditation with the Bachillerato modality and PCE results for the ordinary call; qualification recognition and subject weightings matter. The exceptional July route and early admission have different conditions. SAT/ACT replacement is not established, and the 2027 application calendar is not confirmed.",
-            "ru": "Маршрут зависит от школьной квалификации. Для опубликованного общего порядка из систем вне ЕС без соглашения UC3M требует аккредитацию UNEDasiss с направлением Bachillerato и результатами PCE для основного конкурса; важны признание квалификации и веса предметов. Июльский дополнительный конкурс и ранний приём имеют другие условия. Замена на SAT/ACT и календарь 2027 не подтверждены."
-          }
+          "note": null
         },
-        "otherTests": {
-          "en": "Foreign qualifications follow different routes. For the published general route from non-EU systems without an agreement, UC3M requires UNEDasiss accreditation with the Bachillerato modality and PCE results for the ordinary call; qualification recognition and subject weightings matter. The exceptional July route and early admission have different conditions. SAT/ACT replacement is not established, and the 2027 application calendar is not confirmed.",
-          "ru": "Маршрут зависит от школьной квалификации. Для опубликованного общего порядка из систем вне ЕС без соглашения UC3M требует аккредитацию UNEDasiss с направлением Bachillerato и результатами PCE для основного конкурса; важны признание квалификации и веса предметов. Июльский дополнительный конкурс и ранний приём имеют другие условия. Замена на SAT/ACT и календарь 2027 не подтверждены."
-        },
-        "internationalQualifications": {
-          "en": "Foreign qualifications follow different routes. For the published general route from non-EU systems without an agreement, UC3M requires UNEDasiss accreditation with the Bachillerato modality and PCE results for the ordinary call; qualification recognition and subject weightings matter. The exceptional July route and early admission have different conditions. SAT/ACT replacement is not established, and the 2027 application calendar is not confirmed.",
-          "ru": "Маршрут зависит от школьной квалификации. Для опубликованного общего порядка из систем вне ЕС без соглашения UC3M требует аккредитацию UNEDasiss с направлением Bachillerato и результатами PCE для основного конкурса; важны признание квалификации и веса предметов. Июльский дополнительный конкурс и ранний приём имеют другие условия. Замена на SAT/ACT и календарь 2027 не подтверждены."
-        }
+        "otherTests": null,
+        "internationalQualifications": null
       },
       "costs": {
         "currency": "EUR",
@@ -364,37 +330,18 @@
           "ru": "Иностранным первокурсникам нужна действительная школьная квалификация и применимое признание права поступления в Испании. Для отбора принимаются тест IE, SAT 1300 либо ACT 28; страница первокурсников также перечисляет OMPT-B/OMPT-D для Science and Technology. Тестовая страница ожидает SAT Math 700/800 для Science and Technology; юридический LNAT не относится к этой CS-программе. Документы и интервью остаются частью отбора. Успешный тест не гарантирует зачисления."
         }
       ],
-      "notes": [
-        {
-          "en": "International freshmen must provide a valid secondary qualification and complete the relevant Spanish university-access recognition procedure. IE admission assessment accepts the IE test, SAT 1300 or ACT 28; the freshman page also lists OMPT-B/OMPT-D for Science and Technology. The testing page expects SAT Math 700/800 for Science and Technology; law-only LNAT is not transferred to this CS programme. Interview and documents remain part of selection. Passing a test does not guarantee admission.",
-          "ru": "Иностранным первокурсникам нужна действительная школьная квалификация и применимое признание права поступления в Испании. Для отбора принимаются тест IE, SAT 1300 либо ACT 28; страница первокурсников также перечисляет OMPT-B/OMPT-D для Science and Technology. Тестовая страница ожидает SAT Math 700/800 для Science and Technology; юридический LNAT не относится к этой CS-программе. Документы и интервью остаются частью отбора. Успешный тест не гарантирует зачисления."
-        },
-        {
-          "en": "IELTS minimum 7.0; 7.5 is RECOMMENDED, not the minimum. TOEFL minimum 100 on the legacy scale, recommended 105; the role of the page’s new-scale 5.0 is not unambiguous and is not used as a new minimum. DET 130 or Cambridge C1/C2 are alternatives. Section minima are not stated. Non-native applicants may qualify for exemption through more than two years in an English-speaking country or the specified English-medium schooling; the committee may still request proof. Certificates are valid for two years.",
-          "ru": "Минимум IELTS 7,0; 7,5 — РЕКОМЕНДАЦИЯ, не минимум. TOEFL минимум 100 по прежней шкале, рекомендация 105; роль указанного на странице нового балла 5,0 неоднозначна, поэтому он не используется как новый минимум. Альтернативы: DET 130 либо Cambridge C1/C2. Пороги секций не указаны. Возможны освобождения после более двух лет в англоязычной стране либо указанного англоязычного школьного образования; комиссия вправе запросить доказательство. Сертификаты действуют два года."
-        },
-        {
-          "en": "2027/28 first-year tuition: €27,300. Subsequent years may be revised. Housing, meals, insurance and other charges are not included in a confirmed full annual budget.",
-          "ru": "Обучение первого года 2027/28: €27 300. Цены следующих лет могут пересматриваться. Жильё, питание, страховка и другие расходы не включены в подтверждённый полный годовой бюджет."
-        }
-      ],
+      "notes": [],
       "platforms": [],
       "english": {
         "ielts": {
           "min": 7,
           "recommended": 7.5,
-          "note": {
-            "en": "IELTS minimum 7.0; 7.5 is RECOMMENDED, not the minimum. TOEFL minimum 100 on the legacy scale, recommended 105; the role of the page’s new-scale 5.0 is not unambiguous and is not used as a new minimum. DET 130 or Cambridge C1/C2 are alternatives. Section minima are not stated. Non-native applicants may qualify for exemption through more than two years in an English-speaking country or the specified English-medium schooling; the committee may still request proof. Certificates are valid for two years.",
-            "ru": "Минимум IELTS 7,0; 7,5 — РЕКОМЕНДАЦИЯ, не минимум. TOEFL минимум 100 по прежней шкале, рекомендация 105; роль указанного на странице нового балла 5,0 неоднозначна, поэтому он не используется как новый минимум. Альтернативы: DET 130 либо Cambridge C1/C2. Пороги секций не указаны. Возможны освобождения после более двух лет в англоязычной стране либо указанного англоязычного школьного образования; комиссия вправе запросить доказательство. Сертификаты действуют два года."
-          }
+          "note": null
         },
         "toefl": {
           "min": 100,
           "recommended": 105,
-          "note": {
-            "en": "IELTS minimum 7.0; 7.5 is RECOMMENDED, not the minimum. TOEFL minimum 100 on the legacy scale, recommended 105; the role of the page’s new-scale 5.0 is not unambiguous and is not used as a new minimum. DET 130 or Cambridge C1/C2 are alternatives. Section minima are not stated. Non-native applicants may qualify for exemption through more than two years in an English-speaking country or the specified English-medium schooling; the committee may still request proof. Certificates are valid for two years.",
-            "ru": "Минимум IELTS 7,0; 7,5 — РЕКОМЕНДАЦИЯ, не минимум. TOEFL минимум 100 по прежней шкале, рекомендация 105; роль указанного на странице нового балла 5,0 неоднозначна, поэтому он не используется как новый минимум. Альтернативы: DET 130 либо Cambridge C1/C2. Пороги секций не указаны. Возможны освобождения после более двух лет в англоязычной стране либо указанного англоязычного школьного образования; комиссия вправе запросить доказательство. Сертификаты действуют два года."
-          },
+          "note": null,
           "scales": [
             {
               "period": "pre2026",
@@ -403,10 +350,7 @@
             }
           ]
         },
-        "waiver": {
-          "en": "IELTS minimum 7.0; 7.5 is RECOMMENDED, not the minimum. TOEFL minimum 100 on the legacy scale, recommended 105; the role of the page’s new-scale 5.0 is not unambiguous and is not used as a new minimum. DET 130 or Cambridge C1/C2 are alternatives. Section minima are not stated. Non-native applicants may qualify for exemption through more than two years in an English-speaking country or the specified English-medium schooling; the committee may still request proof. Certificates are valid for two years.",
-          "ru": "Минимум IELTS 7,0; 7,5 — РЕКОМЕНДАЦИЯ, не минимум. TOEFL минимум 100 по прежней шкале, рекомендация 105; роль указанного на странице нового балла 5,0 неоднозначна, поэтому он не используется как новый минимум. Альтернативы: DET 130 либо Cambridge C1/C2. Пороги секций не указаны. Возможны освобождения после более двух лет в англоязычной стране либо указанного англоязычного школьного образования; комиссия вправе запросить доказательство. Сертификаты действуют два года."
-        },
+        "waiver": null,
         "note": {
           "en": "IELTS minimum 7.0; 7.5 is RECOMMENDED, not the minimum. TOEFL minimum 100 on the legacy scale, recommended 105; the role of the page’s new-scale 5.0 is not unambiguous and is not used as a new minimum. DET 130 or Cambridge C1/C2 are alternatives. Section minima are not stated. Non-native applicants may qualify for exemption through more than two years in an English-speaking country or the specified English-medium schooling; the committee may still request proof. Certificates are valid for two years.",
           "ru": "Минимум IELTS 7,0; 7,5 — РЕКОМЕНДАЦИЯ, не минимум. TOEFL минимум 100 по прежней шкале, рекомендация 105; роль указанного на странице нового балла 5,0 неоднозначна, поэтому он не используется как новый минимум. Альтернативы: DET 130 либо Cambridge C1/C2. Пороги секций не указаны. Возможны освобождения после более двух лет в англоязычной стране либо указанного англоязычного школьного образования; комиссия вправе запросить доказательство. Сертификаты действуют два года."
@@ -415,26 +359,14 @@
       "academic": {
         "sat": {
           "policy": "required-alternatives",
-          "note": {
-            "en": "International freshmen must provide a valid secondary qualification and complete the relevant Spanish university-access recognition procedure. IE admission assessment accepts the IE test, SAT 1300 or ACT 28; the freshman page also lists OMPT-B/OMPT-D for Science and Technology. The testing page expects SAT Math 700/800 for Science and Technology; law-only LNAT is not transferred to this CS programme. Interview and documents remain part of selection. Passing a test does not guarantee admission.",
-            "ru": "Иностранным первокурсникам нужна действительная школьная квалификация и применимое признание права поступления в Испании. Для отбора принимаются тест IE, SAT 1300 либо ACT 28; страница первокурсников также перечисляет OMPT-B/OMPT-D для Science and Technology. Тестовая страница ожидает SAT Math 700/800 для Science and Technology; юридический LNAT не относится к этой CS-программе. Документы и интервью остаются частью отбора. Успешный тест не гарантирует зачисления."
-          }
+          "note": null
         },
         "act": {
           "policy": "required-alternatives",
-          "note": {
-            "en": "International freshmen must provide a valid secondary qualification and complete the relevant Spanish university-access recognition procedure. IE admission assessment accepts the IE test, SAT 1300 or ACT 28; the freshman page also lists OMPT-B/OMPT-D for Science and Technology. The testing page expects SAT Math 700/800 for Science and Technology; law-only LNAT is not transferred to this CS programme. Interview and documents remain part of selection. Passing a test does not guarantee admission.",
-            "ru": "Иностранным первокурсникам нужна действительная школьная квалификация и применимое признание права поступления в Испании. Для отбора принимаются тест IE, SAT 1300 либо ACT 28; страница первокурсников также перечисляет OMPT-B/OMPT-D для Science and Technology. Тестовая страница ожидает SAT Math 700/800 для Science and Technology; юридический LNAT не относится к этой CS-программе. Документы и интервью остаются частью отбора. Успешный тест не гарантирует зачисления."
-          }
+          "note": null
         },
-        "otherTests": {
-          "en": "International freshmen must provide a valid secondary qualification and complete the relevant Spanish university-access recognition procedure. IE admission assessment accepts the IE test, SAT 1300 or ACT 28; the freshman page also lists OMPT-B/OMPT-D for Science and Technology. The testing page expects SAT Math 700/800 for Science and Technology; law-only LNAT is not transferred to this CS programme. Interview and documents remain part of selection. Passing a test does not guarantee admission.",
-          "ru": "Иностранным первокурсникам нужна действительная школьная квалификация и применимое признание права поступления в Испании. Для отбора принимаются тест IE, SAT 1300 либо ACT 28; страница первокурсников также перечисляет OMPT-B/OMPT-D для Science and Technology. Тестовая страница ожидает SAT Math 700/800 для Science and Technology; юридический LNAT не относится к этой CS-программе. Документы и интервью остаются частью отбора. Успешный тест не гарантирует зачисления."
-        },
-        "internationalQualifications": {
-          "en": "International freshmen must provide a valid secondary qualification and complete the relevant Spanish university-access recognition procedure. IE admission assessment accepts the IE test, SAT 1300 or ACT 28; the freshman page also lists OMPT-B/OMPT-D for Science and Technology. The testing page expects SAT Math 700/800 for Science and Technology; law-only LNAT is not transferred to this CS programme. Interview and documents remain part of selection. Passing a test does not guarantee admission.",
-          "ru": "Иностранным первокурсникам нужна действительная школьная квалификация и применимое признание права поступления в Испании. Для отбора принимаются тест IE, SAT 1300 либо ACT 28; страница первокурсников также перечисляет OMPT-B/OMPT-D для Science and Technology. Тестовая страница ожидает SAT Math 700/800 для Science and Technology; юридический LNAT не относится к этой CS-программе. Документы и интервью остаются частью отбора. Успешный тест не гарантирует зачисления."
-        }
+        "otherTests": null,
+        "internationalQualifications": null
       },
       "costs": {
         "currency": "EUR",
@@ -801,42 +733,20 @@
           "ru": "Каталонская служба приёма различает квалификации ЕС/соглашений, IB/European Baccalaureate и остальные школьные системы. Для обычного июньского конкурса с квалификацией вне ЕС без соглашения нужны признание диплома как испанского Bachillerato и PAU/EBAU либо установленная комбинация UNEDasiss PCE; подача через каталонский портал. Сентябрьские альтернативы имеют меньший приоритет распределения мест. Страница UAB «non-EU university students» также описывает зачёт университетского обучения: это не используемый здесь маршрут первокурсника. Замена на SAT/ACT и календарь 2027 не подтверждены."
         }
       ],
-      "notes": [
-        {
-          "en": "The Catalan admissions authority distinguishes EU/reciprocal-agreement and IB/European Baccalaureate qualifications from other foreign school systems. For the ordinary June route with a non-EU qualification outside an agreement, recognise the school diploma as Spanish Bachillerato and pass PAU/EBAU or the specified UNEDasiss PCE combination; use the Catalan pre-enrolment portal. September alternatives have lower allocation priority. UAB’s linked “non-EU university students” page also discusses university-study validation: that is not the freshman route used here. SAT/ACT substitution and the 2027 calendar are not confirmed.",
-          "ru": "Каталонская служба приёма различает квалификации ЕС/соглашений, IB/European Baccalaureate и остальные школьные системы. Для обычного июньского конкурса с квалификацией вне ЕС без соглашения нужны признание диплома как испанского Bachillerato и PAU/EBAU либо установленная комбинация UNEDasiss PCE; подача через каталонский портал. Сентябрьские альтернативы имеют меньший приоритет распределения мест. Страница UAB «non-EU university students» также описывает зачёт университетского обучения: это не используемый здесь маршрут первокурсника. Замена на SAT/ACT и календарь 2027 не подтверждены."
-        },
-        {
-          "en": "The Business Administration degree is taught in English at Bellaterra. A freshman IELTS/TOEFL minimum, section thresholds and exemption rules were not established by the inspected programme and regional admission sources. B2 language advice from exchange guides is not treated as a freshman requirement.",
-          "ru": "Business Administration преподаётся на английском в Bellaterra. Вступительные минимумы IELTS/TOEFL, секции и освобождения для первокурсников не установлены по проверенным страницам программы и регионального приёма. Рекомендации B2 из руководств обмена не считаются требованиями первокурсников."
-        },
-        {
-          "en": "The programme page displays €17.69 per credit without a fee year or a confirmed non-EU category. It is retained only as an undated per-credit reference, not multiplied into 2027/28 annual tuition or a full budget.",
-          "ru": "Страница программы показывает €17,69 за кредит без года и подтверждённой категории вне ЕС. Сумма сохранена только как справка за кредит без года, не умножается в годовую плату 2027/28 или полный бюджет."
-        }
-      ],
+      "notes": [],
       "platforms": [],
       "english": {
         "ielts": {
           "min": null,
           "recommended": null,
-          "note": {
-            "en": "The Business Administration degree is taught in English at Bellaterra. A freshman IELTS/TOEFL minimum, section thresholds and exemption rules were not established by the inspected programme and regional admission sources. B2 language advice from exchange guides is not treated as a freshman requirement.",
-            "ru": "Business Administration преподаётся на английском в Bellaterra. Вступительные минимумы IELTS/TOEFL, секции и освобождения для первокурсников не установлены по проверенным страницам программы и регионального приёма. Рекомендации B2 из руководств обмена не считаются требованиями первокурсников."
-          }
+          "note": null
         },
         "toefl": {
           "min": null,
           "recommended": null,
-          "note": {
-            "en": "The Business Administration degree is taught in English at Bellaterra. A freshman IELTS/TOEFL minimum, section thresholds and exemption rules were not established by the inspected programme and regional admission sources. B2 language advice from exchange guides is not treated as a freshman requirement.",
-            "ru": "Business Administration преподаётся на английском в Bellaterra. Вступительные минимумы IELTS/TOEFL, секции и освобождения для первокурсников не установлены по проверенным страницам программы и регионального приёма. Рекомендации B2 из руководств обмена не считаются требованиями первокурсников."
-          }
+          "note": null
         },
-        "waiver": {
-          "en": "The Business Administration degree is taught in English at Bellaterra. A freshman IELTS/TOEFL minimum, section thresholds and exemption rules were not established by the inspected programme and regional admission sources. B2 language advice from exchange guides is not treated as a freshman requirement.",
-          "ru": "Business Administration преподаётся на английском в Bellaterra. Вступительные минимумы IELTS/TOEFL, секции и освобождения для первокурсников не установлены по проверенным страницам программы и регионального приёма. Рекомендации B2 из руководств обмена не считаются требованиями первокурсников."
-        },
+        "waiver": null,
         "note": {
           "en": "The Business Administration degree is taught in English at Bellaterra. A freshman IELTS/TOEFL minimum, section thresholds and exemption rules were not established by the inspected programme and regional admission sources. B2 language advice from exchange guides is not treated as a freshman requirement.",
           "ru": "Business Administration преподаётся на английском в Bellaterra. Вступительные минимумы IELTS/TOEFL, секции и освобождения для первокурсников не установлены по проверенным страницам программы и регионального приёма. Рекомендации B2 из руководств обмена не считаются требованиями первокурсников."
@@ -845,26 +755,14 @@
       "academic": {
         "sat": {
           "policy": null,
-          "note": {
-            "en": "The Catalan admissions authority distinguishes EU/reciprocal-agreement and IB/European Baccalaureate qualifications from other foreign school systems. For the ordinary June route with a non-EU qualification outside an agreement, recognise the school diploma as Spanish Bachillerato and pass PAU/EBAU or the specified UNEDasiss PCE combination; use the Catalan pre-enrolment portal. September alternatives have lower allocation priority. UAB’s linked “non-EU university students” page also discusses university-study validation: that is not the freshman route used here. SAT/ACT substitution and the 2027 calendar are not confirmed.",
-            "ru": "Каталонская служба приёма различает квалификации ЕС/соглашений, IB/European Baccalaureate и остальные школьные системы. Для обычного июньского конкурса с квалификацией вне ЕС без соглашения нужны признание диплома как испанского Bachillerato и PAU/EBAU либо установленная комбинация UNEDasiss PCE; подача через каталонский портал. Сентябрьские альтернативы имеют меньший приоритет распределения мест. Страница UAB «non-EU university students» также описывает зачёт университетского обучения: это не используемый здесь маршрут первокурсника. Замена на SAT/ACT и календарь 2027 не подтверждены."
-          }
+          "note": null
         },
         "act": {
           "policy": null,
-          "note": {
-            "en": "The Catalan admissions authority distinguishes EU/reciprocal-agreement and IB/European Baccalaureate qualifications from other foreign school systems. For the ordinary June route with a non-EU qualification outside an agreement, recognise the school diploma as Spanish Bachillerato and pass PAU/EBAU or the specified UNEDasiss PCE combination; use the Catalan pre-enrolment portal. September alternatives have lower allocation priority. UAB’s linked “non-EU university students” page also discusses university-study validation: that is not the freshman route used here. SAT/ACT substitution and the 2027 calendar are not confirmed.",
-            "ru": "Каталонская служба приёма различает квалификации ЕС/соглашений, IB/European Baccalaureate и остальные школьные системы. Для обычного июньского конкурса с квалификацией вне ЕС без соглашения нужны признание диплома как испанского Bachillerato и PAU/EBAU либо установленная комбинация UNEDasiss PCE; подача через каталонский портал. Сентябрьские альтернативы имеют меньший приоритет распределения мест. Страница UAB «non-EU university students» также описывает зачёт университетского обучения: это не используемый здесь маршрут первокурсника. Замена на SAT/ACT и календарь 2027 не подтверждены."
-          }
+          "note": null
         },
-        "otherTests": {
-          "en": "The Catalan admissions authority distinguishes EU/reciprocal-agreement and IB/European Baccalaureate qualifications from other foreign school systems. For the ordinary June route with a non-EU qualification outside an agreement, recognise the school diploma as Spanish Bachillerato and pass PAU/EBAU or the specified UNEDasiss PCE combination; use the Catalan pre-enrolment portal. September alternatives have lower allocation priority. UAB’s linked “non-EU university students” page also discusses university-study validation: that is not the freshman route used here. SAT/ACT substitution and the 2027 calendar are not confirmed.",
-          "ru": "Каталонская служба приёма различает квалификации ЕС/соглашений, IB/European Baccalaureate и остальные школьные системы. Для обычного июньского конкурса с квалификацией вне ЕС без соглашения нужны признание диплома как испанского Bachillerato и PAU/EBAU либо установленная комбинация UNEDasiss PCE; подача через каталонский портал. Сентябрьские альтернативы имеют меньший приоритет распределения мест. Страница UAB «non-EU university students» также описывает зачёт университетского обучения: это не используемый здесь маршрут первокурсника. Замена на SAT/ACT и календарь 2027 не подтверждены."
-        },
-        "internationalQualifications": {
-          "en": "The Catalan admissions authority distinguishes EU/reciprocal-agreement and IB/European Baccalaureate qualifications from other foreign school systems. For the ordinary June route with a non-EU qualification outside an agreement, recognise the school diploma as Spanish Bachillerato and pass PAU/EBAU or the specified UNEDasiss PCE combination; use the Catalan pre-enrolment portal. September alternatives have lower allocation priority. UAB’s linked “non-EU university students” page also discusses university-study validation: that is not the freshman route used here. SAT/ACT substitution and the 2027 calendar are not confirmed.",
-          "ru": "Каталонская служба приёма различает квалификации ЕС/соглашений, IB/European Baccalaureate и остальные школьные системы. Для обычного июньского конкурса с квалификацией вне ЕС без соглашения нужны признание диплома как испанского Bachillerato и PAU/EBAU либо установленная комбинация UNEDasiss PCE; подача через каталонский портал. Сентябрьские альтернативы имеют меньший приоритет распределения мест. Страница UAB «non-EU university students» также описывает зачёт университетского обучения: это не используемый здесь маршрут первокурсника. Замена на SAT/ACT и календарь 2027 не подтверждены."
-        }
+        "otherTests": null,
+        "internationalQualifications": null
       },
       "costs": {
         "currency": "EUR",

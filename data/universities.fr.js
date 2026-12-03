@@ -56,9 +56,9 @@ window.UNIPATH.universities.push(
     "documents": [
       "Year-one admission only. A recognised school-leaving or scientific university-entry qualification, advanced mathematics and at least one advanced science are required. Selection uses records, personal statement, CV, two referees and an English interview for shortlisted applicants. SAT/ACT policy is not established by the page."
     ],
-    "recommendations": "Year-one admission only. A recognised school-leaving or scientific university-entry qualification, advanced mathematics and at least one advanced science are required. Selection uses records, personal statement, CV, two referees and an English interview for shortlisted applicants. SAT/ACT policy is not established by the page.",
-    "essay": "Year-one admission only. A recognised school-leaving or scientific university-entry qualification, advanced mathematics and at least one advanced science are required. Selection uses records, personal statement, CV, two referees and an English interview for shortlisted applicants. SAT/ACT policy is not established by the page.",
-    "interview": "Year-one admission only. A recognised school-leaving or scientific university-entry qualification, advanced mathematics and at least one advanced science are required. Selection uses records, personal statement, CV, two referees and an English interview for shortlisted applicants. SAT/ACT policy is not established by the page.",
+    "recommendations": null,
+    "essay": null,
+    "interview": null,
     "notes": [
       "The same admissions page labels the table as 2026 intakes but lists Round 2 on 6 January 2027 at 23:59 CET and Round 3 on 8 February 2027 at 14:00 CET. The intended intake must be clarified; these dates are not confirmed Fall 2027 calendar events."
     ]
@@ -67,12 +67,12 @@ window.UNIPATH.universities.push(
     "ielts": {
       "min": 6.5,
       "recommended": null,
-      "note": "The page describes C1 English and specifies IELTS 6.5 with every skill at least 6.0, TOEFL iBT 90 on the stated legacy scale, or Cambridge 176 with each skill 169. Certificates must be under two years old at entry. Native-speaker or two years of entirely English-medium education may support an exemption, subject to committee approval. A 2027 new-scale TOEFL minimum is not established."
+      "note": null
     },
     "toefl": {
       "min": 90,
       "recommended": null,
-      "note": "The page describes C1 English and specifies IELTS 6.5 with every skill at least 6.0, TOEFL iBT 90 on the stated legacy scale, or Cambridge 176 with each skill 169. Certificates must be under two years old at entry. Native-speaker or two years of entirely English-medium education may support an exemption, subject to committee approval. A 2027 new-scale TOEFL minimum is not established.",
+      "note": null,
       "scales": [
         {
           "period": "pre2026",
@@ -81,21 +81,21 @@ window.UNIPATH.universities.push(
       ]
     },
     "duolingo": null,
-    "waiver": "The page describes C1 English and specifies IELTS 6.5 with every skill at least 6.0, TOEFL iBT 90 on the stated legacy scale, or Cambridge 176 with each skill 169. Certificates must be under two years old at entry. Native-speaker or two years of entirely English-medium education may support an exemption, subject to committee approval. A 2027 new-scale TOEFL minimum is not established.",
+    "waiver": null,
     "note": "The page describes C1 English and specifies IELTS 6.5 with every skill at least 6.0, TOEFL iBT 90 on the stated legacy scale, or Cambridge 176 with each skill 169. Certificates must be under two years old at entry. Native-speaker or two years of entirely English-medium education may support an exemption, subject to committee approval. A 2027 new-scale TOEFL minimum is not established."
   },
   "academics": {
     "gpa": null,
     "sat": {
       "policy": null,
-      "note": "Year-one admission only. A recognised school-leaving or scientific university-entry qualification, advanced mathematics and at least one advanced science are required. Selection uses records, personal statement, CV, two referees and an English interview for shortlisted applicants. SAT/ACT policy is not established by the page."
+      "note": null
     },
     "act": {
       "policy": null,
-      "note": "Year-one admission only. A recognised school-leaving or scientific university-entry qualification, advanced mathematics and at least one advanced science are required. Selection uses records, personal statement, CV, two referees and an English interview for shortlisted applicants. SAT/ACT policy is not established by the page."
+      "note": null
     },
-    "otherTests": "Year-one admission only. A recognised school-leaving or scientific university-entry qualification, advanced mathematics and at least one advanced science are required. Selection uses records, personal statement, CV, two referees and an English interview for shortlisted applicants. SAT/ACT policy is not established by the page.",
-    "internationalQualifications": "Year-one admission only. A recognised school-leaving or scientific university-entry qualification, advanced mathematics and at least one advanced science are required. Selection uses records, personal statement, CV, two referees and an English interview for shortlisted applicants. SAT/ACT policy is not established by the page."
+    "otherTests": null,
+    "internationalQualifications": null
   },
   "costs": {
     "currency": "EUR",
@@ -314,15 +314,13 @@ window.UNIPATH.universities.push(
     "recommendations": null,
     "essay": null,
     "interview": null,
-    "notes": [
-      "International high-school diploma route, English track at Cergy only. Submit the last three school years, graduation/enrolment certificate, English proof and CV; shortlisted applicants interview in English. SAT is explicitly an optional supporting document; ACT is not clarified. The checklist calls references optional while the FAQ asks for two: confirm with admissions."
-    ]
+    "notes": []
   },
   "english": {
     "ielts": {
       "min": 6.5,
       "recommended": null,
-      "note": "Cergy English track: IELTS Academic 6.5, TOEFL iBT 90 or 4.5/6, TOEIC850 or Cambridge175. Section thresholds are not stated. English proof can be waived with official evidence that the last two academic years were entirely in English. Duolingo and French-track tests on this page concern Rabat and are not transferred to Cergy."
+      "note": null
     },
     "toefl": {
       "min": 90,
@@ -337,24 +335,24 @@ window.UNIPATH.universities.push(
           "min": 4.5
         }
       ],
-      "note": "Cergy English track: IELTS Academic 6.5, TOEFL iBT 90 or 4.5/6, TOEIC850 or Cambridge175. Section thresholds are not stated. English proof can be waived with official evidence that the last two academic years were entirely in English. Duolingo and French-track tests on this page concern Rabat and are not transferred to Cergy."
+      "note": null
     },
     "duolingo": null,
-    "waiver": "Cergy English track: IELTS Academic 6.5, TOEFL iBT 90 or 4.5/6, TOEIC850 or Cambridge175. Section thresholds are not stated. English proof can be waived with official evidence that the last two academic years were entirely in English. Duolingo and French-track tests on this page concern Rabat and are not transferred to Cergy.",
+    "waiver": null,
     "note": "Cergy English track: IELTS Academic 6.5, TOEFL iBT 90 or 4.5/6, TOEIC850 or Cambridge175. Section thresholds are not stated. English proof can be waived with official evidence that the last two academic years were entirely in English. Duolingo and French-track tests on this page concern Rabat and are not transferred to Cergy."
   },
   "academics": {
     "gpa": null,
     "sat": {
       "policy": null,
-      "note": "International high-school diploma route, English track at Cergy only. Submit the last three school years, graduation/enrolment certificate, English proof and CV; shortlisted applicants interview in English. SAT is explicitly an optional supporting document; ACT is not clarified. The checklist calls references optional while the FAQ asks for two: confirm with admissions."
+      "note": null
     },
     "act": {
       "policy": null,
-      "note": "International high-school diploma route, English track at Cergy only. Submit the last three school years, graduation/enrolment certificate, English proof and CV; shortlisted applicants interview in English. SAT is explicitly an optional supporting document; ACT is not clarified. The checklist calls references optional while the FAQ asks for two: confirm with admissions."
+      "note": null
     },
-    "otherTests": "International high-school diploma route, English track at Cergy only. Submit the last three school years, graduation/enrolment certificate, English proof and CV; shortlisted applicants interview in English. SAT is explicitly an optional supporting document; ACT is not clarified. The checklist calls references optional while the FAQ asks for two: confirm with admissions.",
-    "internationalQualifications": "International high-school diploma route, English track at Cergy only. Submit the last three school years, graduation/enrolment certificate, English proof and CV; shortlisted applicants interview in English. SAT is explicitly an optional supporting document; ACT is not clarified. The checklist calls references optional while the FAQ asks for two: confirm with admissions."
+    "otherTests": null,
+    "internationalQualifications": null
   },
   "costs": {
     "currency": "EUR",
@@ -562,18 +560,16 @@ window.UNIPATH.universities.push(
     "documents": [
       "International applicants with a high-school diploma and strong mathematics/science may apply. The programme asks for transcripts, diploma, passport, CV, two recommendations and statement of purpose, then an online mathematics test and interview. The displayed 31 July 2026 application date is historical; a September 2027 deadline is not confirmed. SAT/ACT policy is not stated."
     ],
-    "recommendations": "International applicants with a high-school diploma and strong mathematics/science may apply. The programme asks for transcripts, diploma, passport, CV, two recommendations and statement of purpose, then an online mathematics test and interview. The displayed 31 July 2026 application date is historical; a September 2027 deadline is not confirmed. SAT/ACT policy is not stated.",
-    "essay": "International applicants with a high-school diploma and strong mathematics/science may apply. The programme asks for transcripts, diploma, passport, CV, two recommendations and statement of purpose, then an online mathematics test and interview. The displayed 31 July 2026 application date is historical; a September 2027 deadline is not confirmed. SAT/ACT policy is not stated.",
-    "interview": "International applicants with a high-school diploma and strong mathematics/science may apply. The programme asks for transcripts, diploma, passport, CV, two recommendations and statement of purpose, then an online mathematics test and interview. The displayed 31 July 2026 application date is historical; a September 2027 deadline is not confirmed. SAT/ACT policy is not stated.",
-    "notes": [
-      "IELTS6.0, TOEFL iBT80 on the stated legacy scale, or TOEIC800 if neither native language nor school instruction was English. Section minima and the new TOEFL scale are not established. No French is required for admission, but B2 French must be obtained to graduate; this is not an admission B2 requirement."
-    ]
+    "recommendations": null,
+    "essay": null,
+    "interview": null,
+    "notes": []
   },
   "english": {
     "ielts": {
       "min": 6,
       "recommended": null,
-      "note": "IELTS6.0, TOEFL iBT80 on the stated legacy scale, or TOEIC800 if neither native language nor school instruction was English. Section minima and the new TOEFL scale are not established. No French is required for admission, but B2 French must be obtained to graduate; this is not an admission B2 requirement."
+      "note": null
     },
     "toefl": {
       "min": 80,
@@ -584,24 +580,24 @@ window.UNIPATH.universities.push(
           "min": 80
         }
       ],
-      "note": "IELTS6.0, TOEFL iBT80 on the stated legacy scale, or TOEIC800 if neither native language nor school instruction was English. Section minima and the new TOEFL scale are not established. No French is required for admission, but B2 French must be obtained to graduate; this is not an admission B2 requirement."
+      "note": null
     },
     "duolingo": null,
-    "waiver": "IELTS6.0, TOEFL iBT80 on the stated legacy scale, or TOEIC800 if neither native language nor school instruction was English. Section minima and the new TOEFL scale are not established. No French is required for admission, but B2 French must be obtained to graduate; this is not an admission B2 requirement.",
+    "waiver": null,
     "note": "IELTS6.0, TOEFL iBT80 on the stated legacy scale, or TOEIC800 if neither native language nor school instruction was English. Section minima and the new TOEFL scale are not established. No French is required for admission, but B2 French must be obtained to graduate; this is not an admission B2 requirement."
   },
   "academics": {
     "gpa": null,
     "sat": {
       "policy": null,
-      "note": "International applicants with a high-school diploma and strong mathematics/science may apply. The programme asks for transcripts, diploma, passport, CV, two recommendations and statement of purpose, then an online mathematics test and interview. The displayed 31 July 2026 application date is historical; a September 2027 deadline is not confirmed. SAT/ACT policy is not stated."
+      "note": null
     },
     "act": {
       "policy": null,
-      "note": "International applicants with a high-school diploma and strong mathematics/science may apply. The programme asks for transcripts, diploma, passport, CV, two recommendations and statement of purpose, then an online mathematics test and interview. The displayed 31 July 2026 application date is historical; a September 2027 deadline is not confirmed. SAT/ACT policy is not stated."
+      "note": null
     },
-    "otherTests": "International applicants with a high-school diploma and strong mathematics/science may apply. The programme asks for transcripts, diploma, passport, CV, two recommendations and statement of purpose, then an online mathematics test and interview. The displayed 31 July 2026 application date is historical; a September 2027 deadline is not confirmed. SAT/ACT policy is not stated.",
-    "internationalQualifications": "International applicants with a high-school diploma and strong mathematics/science may apply. The programme asks for transcripts, diploma, passport, CV, two recommendations and statement of purpose, then an online mathematics test and interview. The displayed 31 July 2026 application date is historical; a September 2027 deadline is not confirmed. SAT/ACT policy is not stated."
+    "otherTests": null,
+    "internationalQualifications": null
   },
   "costs": {
     "currency": "EUR",

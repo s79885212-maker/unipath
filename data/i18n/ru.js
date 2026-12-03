@@ -21142,4 +21142,9 @@ window.UNIPATH_I18N.ru = {
   "3 June 2027, 12:00 CET": "3 июня 2027, 12:00 по центральноевропейскому времени",
   "Universidad Europea admission advisers": "Консультанты по приёму Universidad Europea",
   "Valencian pre-enrolment": "Предрегистрация в вузы Валенсии",
+  "Economics and Finance (CLEF) — a three-year first-cycle degree taught in English in Bologna, with restricted admission.": "Economics and Finance (CLEF) — трёхлетний бакалавриат на английском в Болонье с конкурсным приёмом.",
+  "A foreign school qualification obtained after at least twelve years of schooling.": "Иностранный школьный документ, полученный после не менее 12 лет обучения.",
+  "Application on Studenti Online and an entrance examination; applicants who need a visa also complete the separate Universitaly steps.": "Заявка в Studenti Online и вступительный экзамен; кандидатам, которым нужна виза, — ещё отдельные шаги Universitaly.",
+  "The enrolment page read describes the 2026/27 route; the exact 2027/28 call and its test rules are not established.": "Прочитанная страница зачисления описывает маршрут 2026/27; точный конкурс 2027/28 и правила теста не установлены.",
+  "Language-score thresholds for this English-taught degree are not established on the page read.": "Минимальные языковые баллы для этой англоязычной программы на прочитанной странице не установлены.",
 };

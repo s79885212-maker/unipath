@@ -78,10 +78,6 @@
         {
           "en": "A qualifying secondary-school diploma is required and its country-specific validity must be checked. Non-Italian applicants living abroad must be at least 17 on 1 September 2027; those aged 17 need a legal guardian resident in Italy. Selection combines one accepted test (Bocconi online test, SAT or ACT) and grades from the third-last and second-last school years. No score here guarantees admission.",
           "ru": "Нужен подходящий школьный диплом; его допустимость проверяется по стране выдачи. Иностранным кандидатам, проживающим за пределами Италии, должно быть не менее 17 лет на 1 сентября 2027; в 17 лет нужен законный опекун в Италии. Отбор учитывает один из допустимых экзаменов (Bocconi online test, SAT или ACT) и оценки за третий и предпоследний школьные годы. Балл не гарантирует зачисление."
-        },
-        {
-          "en": "English-track enrolment: IELTS Academic/Online/UKVI 6.5 overall, every section 6.0; One Skill Retake accepted. TOEFL iBT/Home Edition 4.5 on the new scale (88 on the former scale), Duolingo 110 and listed Cambridge qualifications are alternatives. The general certificate page is undated; its use is linked from the 2027/28 enrolment page. Approved English-medium diplomas/native-speaker categories may satisfy the requirement; SAT is not a universal English-test waiver for this track.",
-          "ru": "Для зачисления на английский трек: IELTS Academic/Online/UKVI 6,5 overall, каждая секция 6,0; One Skill Retake принимается. Альтернативы: TOEFL iBT/Home Edition 4,5 по новой шкале (88 по прежней), Duolingo 110 и указанные сертификаты Cambridge. Общая таблица сертификатов не датирована, но на неё ссылается страница зачисления 2027/28. Подходящие англоязычные дипломы и категории носителей могут выполнить требование; SAT не является универсальным освобождением от языкового экзамена на этом треке."
         }
       ],
       "platforms": [
@@ -140,10 +136,7 @@
         "ielts": {
           "min": 6.5,
           "recommended": null,
-          "note": {
-            "en": "English-track enrolment: IELTS Academic/Online/UKVI 6.5 overall, every section 6.0; One Skill Retake accepted. TOEFL iBT/Home Edition 4.5 on the new scale (88 on the former scale), Duolingo 110 and listed Cambridge qualifications are alternatives. The general certificate page is undated; its use is linked from the 2027/28 enrolment page. Approved English-medium diplomas/native-speaker categories may satisfy the requirement; SAT is not a universal English-test waiver for this track.",
-            "ru": "Для зачисления на английский трек: IELTS Academic/Online/UKVI 6,5 overall, каждая секция 6,0; One Skill Retake принимается. Альтернативы: TOEFL iBT/Home Edition 4,5 по новой шкале (88 по прежней), Duolingo 110 и указанные сертификаты Cambridge. Общая таблица сертификатов не датирована, но на неё ссылается страница зачисления 2027/28. Подходящие англоязычные дипломы и категории носителей могут выполнить требование; SAT не является универсальным освобождением от языкового экзамена на этом треке."
-          }
+          "note": null
         },
         "toefl": {
           "min": 88,
@@ -158,23 +151,14 @@
               "min": 4.5
             }
           ],
-          "note": {
-            "en": "English-track enrolment: IELTS Academic/Online/UKVI 6.5 overall, every section 6.0; One Skill Retake accepted. TOEFL iBT/Home Edition 4.5 on the new scale (88 on the former scale), Duolingo 110 and listed Cambridge qualifications are alternatives. The general certificate page is undated; its use is linked from the 2027/28 enrolment page. Approved English-medium diplomas/native-speaker categories may satisfy the requirement; SAT is not a universal English-test waiver for this track.",
-            "ru": "Для зачисления на английский трек: IELTS Academic/Online/UKVI 6,5 overall, каждая секция 6,0; One Skill Retake принимается. Альтернативы: TOEFL iBT/Home Edition 4,5 по новой шкале (88 по прежней), Duolingo 110 и указанные сертификаты Cambridge. Общая таблица сертификатов не датирована, но на неё ссылается страница зачисления 2027/28. Подходящие англоязычные дипломы и категории носителей могут выполнить требование; SAT не является универсальным освобождением от языкового экзамена на этом треке."
-          }
+          "note": null
         },
         "duolingo": {
           "min": 110,
           "recommended": null,
-          "note": {
-            "en": "English-track enrolment: IELTS Academic/Online/UKVI 6.5 overall, every section 6.0; One Skill Retake accepted. TOEFL iBT/Home Edition 4.5 on the new scale (88 on the former scale), Duolingo 110 and listed Cambridge qualifications are alternatives. The general certificate page is undated; its use is linked from the 2027/28 enrolment page. Approved English-medium diplomas/native-speaker categories may satisfy the requirement; SAT is not a universal English-test waiver for this track.",
-            "ru": "Для зачисления на английский трек: IELTS Academic/Online/UKVI 6,5 overall, каждая секция 6,0; One Skill Retake принимается. Альтернативы: TOEFL iBT/Home Edition 4,5 по новой шкале (88 по прежней), Duolingo 110 и указанные сертификаты Cambridge. Общая таблица сертификатов не датирована, но на неё ссылается страница зачисления 2027/28. Подходящие англоязычные дипломы и категории носителей могут выполнить требование; SAT не является универсальным освобождением от языкового экзамена на этом треке."
-          }
+          "note": null
         },
-        "waiver": {
-          "en": "English-track enrolment: IELTS Academic/Online/UKVI 6.5 overall, every section 6.0; One Skill Retake accepted. TOEFL iBT/Home Edition 4.5 on the new scale (88 on the former scale), Duolingo 110 and listed Cambridge qualifications are alternatives. The general certificate page is undated; its use is linked from the 2027/28 enrolment page. Approved English-medium diplomas/native-speaker categories may satisfy the requirement; SAT is not a universal English-test waiver for this track.",
-          "ru": "Для зачисления на английский трек: IELTS Academic/Online/UKVI 6,5 overall, каждая секция 6,0; One Skill Retake принимается. Альтернативы: TOEFL iBT/Home Edition 4,5 по новой шкале (88 по прежней), Duolingo 110 и указанные сертификаты Cambridge. Общая таблица сертификатов не датирована, но на неё ссылается страница зачисления 2027/28. Подходящие англоязычные дипломы и категории носителей могут выполнить требование; SAT не является универсальным освобождением от языкового экзамена на этом треке."
-        },
+        "waiver": null,
         "note": {
           "en": "English-track enrolment: IELTS Academic/Online/UKVI 6.5 overall, every section 6.0; One Skill Retake accepted. TOEFL iBT/Home Edition 4.5 on the new scale (88 on the former scale), Duolingo 110 and listed Cambridge qualifications are alternatives. The general certificate page is undated; its use is linked from the 2027/28 enrolment page. Approved English-medium diplomas/native-speaker categories may satisfy the requirement; SAT is not a universal English-test waiver for this track.",
           "ru": "Для зачисления на английский трек: IELTS Academic/Online/UKVI 6,5 overall, каждая секция 6,0; One Skill Retake принимается. Альтернативы: TOEFL iBT/Home Edition 4,5 по новой шкале (88 по прежней), Duolingo 110 и указанные сертификаты Cambridge. Общая таблица сертификатов не датирована, но на неё ссылается страница зачисления 2027/28. Подходящие англоязычные дипломы и категории носителей могут выполнить требование; SAT не является универсальным освобождением от языкового экзамена на этом треке."
@@ -183,31 +167,19 @@
       "academic": {
         "sat": {
           "policy": "required-alternatives",
-          "note": {
-            "en": "A qualifying secondary-school diploma is required and its country-specific validity must be checked. Non-Italian applicants living abroad must be at least 17 on 1 September 2027; those aged 17 need a legal guardian resident in Italy. Selection combines one accepted test (Bocconi online test, SAT or ACT) and grades from the third-last and second-last school years. No score here guarantees admission.",
-            "ru": "Нужен подходящий школьный диплом; его допустимость проверяется по стране выдачи. Иностранным кандидатам, проживающим за пределами Италии, должно быть не менее 17 лет на 1 сентября 2027; в 17 лет нужен законный опекун в Италии. Отбор учитывает один из допустимых экзаменов (Bocconi online test, SAT или ACT) и оценки за третий и предпоследний школьные годы. Балл не гарантирует зачисление."
-          },
+          "note": null,
           "source": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
           "verified": "2026-11-22",
           "cycle": "2027/28"
         },
         "act": {
           "policy": "required-alternatives",
-          "note": {
-            "en": "A qualifying secondary-school diploma is required and its country-specific validity must be checked. Non-Italian applicants living abroad must be at least 17 on 1 September 2027; those aged 17 need a legal guardian resident in Italy. Selection combines one accepted test (Bocconi online test, SAT or ACT) and grades from the third-last and second-last school years. No score here guarantees admission.",
-            "ru": "Нужен подходящий школьный диплом; его допустимость проверяется по стране выдачи. Иностранным кандидатам, проживающим за пределами Италии, должно быть не менее 17 лет на 1 сентября 2027; в 17 лет нужен законный опекун в Италии. Отбор учитывает один из допустимых экзаменов (Bocconi online test, SAT или ACT) и оценки за третий и предпоследний школьные годы. Балл не гарантирует зачисление."
-          },
+          "note": null,
           "source": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
           "verified": "2026-11-22"
         },
-        "otherTests": {
-          "en": "A qualifying secondary-school diploma is required and its country-specific validity must be checked. Non-Italian applicants living abroad must be at least 17 on 1 September 2027; those aged 17 need a legal guardian resident in Italy. Selection combines one accepted test (Bocconi online test, SAT or ACT) and grades from the third-last and second-last school years. No score here guarantees admission.",
-          "ru": "Нужен подходящий школьный диплом; его допустимость проверяется по стране выдачи. Иностранным кандидатам, проживающим за пределами Италии, должно быть не менее 17 лет на 1 сентября 2027; в 17 лет нужен законный опекун в Италии. Отбор учитывает один из допустимых экзаменов (Bocconi online test, SAT или ACT) и оценки за третий и предпоследний школьные годы. Балл не гарантирует зачисление."
-        },
-        "internationalQualifications": {
-          "en": "A qualifying secondary-school diploma is required and its country-specific validity must be checked. Non-Italian applicants living abroad must be at least 17 on 1 September 2027; those aged 17 need a legal guardian resident in Italy. Selection combines one accepted test (Bocconi online test, SAT or ACT) and grades from the third-last and second-last school years. No score here guarantees admission.",
-          "ru": "Нужен подходящий школьный диплом; его допустимость проверяется по стране выдачи. Иностранным кандидатам, проживающим за пределами Италии, должно быть не менее 17 лет на 1 сентября 2027; в 17 лет нужен законный опекун в Италии. Отбор учитывает один из допустимых экзаменов (Bocconi online test, SAT или ACT) и оценки за третий и предпоследний школьные годы. Балл не гарантирует зачисление."
-        }
+        "otherTests": null,
+        "internationalQualifications": null
       },
       "costs": {
         "currency": "EUR",
@@ -415,20 +387,24 @@
         "ru": "Государственный университет"
       },
       "description": {
-        "en": "Economics and Finance (CLEF) is a three-year English-taught first-cycle degree at Bologna. Restricted admission. The inspected enrolment page describes the 2026/27 route, a foreign qualification after at least twelve years of schooling, an entrance examination, Studenti Online and separate Universitaly steps for visa applicants. The exact 2027/28 call, test rules and language-score thresholds are not established.",
-        "ru": "Economics and Finance (CLEF) — трёхлетний англоязычный бакалавриат в Болонье с конкурсным приёмом. Прочитанная страница зачисления описывает маршрут 2026/27: иностранный диплом после не менее 12 лет школы, вступительный экзамен, Studenti Online и отдельные шаги Universitaly для визовых кандидатов. Точный конкурс 2027/28, правила теста и языковые минимумы не установлены."
+        "en": "Economics and Finance (CLEF) — a three-year first-cycle degree taught in English in Bologna, with restricted admission.",
+        "ru": "Economics and Finance (CLEF) — трёхлетний бакалавриат на английском в Болонье с конкурсным приёмом."
       },
       "fields": [
         "economics"
       ],
       "programme": {
-        "en": "Economics and Finance (CLEF) is a three-year English-taught first-cycle degree at Bologna. Restricted admission. The inspected enrolment page describes the 2026/27 route, a foreign qualification after at least twelve years of schooling, an entrance examination, Studenti Online and separate Universitaly steps for visa applicants. The exact 2027/28 call, test rules and language-score thresholds are not established.",
-        "ru": "Economics and Finance (CLEF) — трёхлетний англоязычный бакалавриат в Болонье с конкурсным приёмом. Прочитанная страница зачисления описывает маршрут 2026/27: иностранный диплом после не менее 12 лет школы, вступительный экзамен, Studenti Online и отдельные шаги Universitaly для визовых кандидатов. Точный конкурс 2027/28, правила теста и языковые минимумы не установлены."
+        "en": "Economics and Finance (CLEF) — a three-year first-cycle degree taught in English in Bologna, with restricted admission.",
+        "ru": "Economics and Finance (CLEF) — трёхлетний бакалавриат на английском в Болонье с конкурсным приёмом."
       },
       "documents": [
         {
-          "en": "Economics and Finance (CLEF) is a three-year English-taught first-cycle degree at Bologna. Restricted admission. The inspected enrolment page describes the 2026/27 route, a foreign qualification after at least twelve years of schooling, an entrance examination, Studenti Online and separate Universitaly steps for visa applicants. The exact 2027/28 call, test rules and language-score thresholds are not established.",
-          "ru": "Economics and Finance (CLEF) — трёхлетний англоязычный бакалавриат в Болонье с конкурсным приёмом. Прочитанная страница зачисления описывает маршрут 2026/27: иностранный диплом после не менее 12 лет школы, вступительный экзамен, Studenti Online и отдельные шаги Universitaly для визовых кандидатов. Точный конкурс 2027/28, правила теста и языковые минимумы не установлены."
+          "en": "A foreign school qualification obtained after at least twelve years of schooling.",
+          "ru": "Иностранный школьный документ, полученный после не менее 12 лет обучения."
+        },
+        {
+          "en": "Application on Studenti Online and an entrance examination; applicants who need a visa also complete the separate Universitaly steps.",
+          "ru": "Заявка в Studenti Online и вступительный экзамен; кандидатам, которым нужна виза, — ещё отдельные шаги Universitaly."
         }
       ],
       "platforms": [
@@ -437,8 +413,8 @@
       ],
       "notes": [
         {
-          "en": "Economics and Finance (CLEF) is a three-year English-taught first-cycle degree at Bologna. Restricted admission. The inspected enrolment page describes the 2026/27 route, a foreign qualification after at least twelve years of schooling, an entrance examination, Studenti Online and separate Universitaly steps for visa applicants. The exact 2027/28 call, test rules and language-score thresholds are not established.",
-          "ru": "Economics and Finance (CLEF) — трёхлетний англоязычный бакалавриат в Болонье с конкурсным приёмом. Прочитанная страница зачисления описывает маршрут 2026/27: иностранный диплом после не менее 12 лет школы, вступительный экзамен, Studenti Online и отдельные шаги Universitaly для визовых кандидатов. Точный конкурс 2027/28, правила теста и языковые минимумы не установлены."
+          "en": "The enrolment page read describes the 2026/27 route; the exact 2027/28 call and its test rules are not established.",
+          "ru": "Прочитанная страница зачисления описывает маршрут 2026/27; точный конкурс 2027/28 и правила теста не установлены."
         }
       ],
       "links": {
@@ -453,47 +429,29 @@
         "ielts": {
           "min": null,
           "recommended": null,
-          "note": {
-            "en": "Economics and Finance (CLEF) is a three-year English-taught first-cycle degree at Bologna. Restricted admission. The inspected enrolment page describes the 2026/27 route, a foreign qualification after at least twelve years of schooling, an entrance examination, Studenti Online and separate Universitaly steps for visa applicants. The exact 2027/28 call, test rules and language-score thresholds are not established.",
-            "ru": "Economics and Finance (CLEF) — трёхлетний англоязычный бакалавриат в Болонье с конкурсным приёмом. Прочитанная страница зачисления описывает маршрут 2026/27: иностранный диплом после не менее 12 лет школы, вступительный экзамен, Studenti Online и отдельные шаги Universitaly для визовых кандидатов. Точный конкурс 2027/28, правила теста и языковые минимумы не установлены."
-          }
+          "note": null
         },
         "toefl": {
           "min": null,
           "recommended": null,
-          "note": {
-            "en": "Economics and Finance (CLEF) is a three-year English-taught first-cycle degree at Bologna. Restricted admission. The inspected enrolment page describes the 2026/27 route, a foreign qualification after at least twelve years of schooling, an entrance examination, Studenti Online and separate Universitaly steps for visa applicants. The exact 2027/28 call, test rules and language-score thresholds are not established.",
-            "ru": "Economics and Finance (CLEF) — трёхлетний англоязычный бакалавриат в Болонье с конкурсным приёмом. Прочитанная страница зачисления описывает маршрут 2026/27: иностранный диплом после не менее 12 лет школы, вступительный экзамен, Studenti Online и отдельные шаги Universitaly для визовых кандидатов. Точный конкурс 2027/28, правила теста и языковые минимумы не установлены."
-          }
+          "note": null
         },
         "note": {
-          "en": "Economics and Finance (CLEF) is a three-year English-taught first-cycle degree at Bologna. Restricted admission. The inspected enrolment page describes the 2026/27 route, a foreign qualification after at least twelve years of schooling, an entrance examination, Studenti Online and separate Universitaly steps for visa applicants. The exact 2027/28 call, test rules and language-score thresholds are not established.",
-          "ru": "Economics and Finance (CLEF) — трёхлетний англоязычный бакалавриат в Болонье с конкурсным приёмом. Прочитанная страница зачисления описывает маршрут 2026/27: иностранный диплом после не менее 12 лет школы, вступительный экзамен, Studenti Online и отдельные шаги Universitaly для визовых кандидатов. Точный конкурс 2027/28, правила теста и языковые минимумы не установлены."
+          "en": "Language-score thresholds for this English-taught degree are not established on the page read.",
+          "ru": "Минимальные языковые баллы для этой англоязычной программы на прочитанной странице не установлены."
         }
       },
       "academic": {
         "sat": {
           "policy": null,
-          "note": {
-            "en": "Economics and Finance (CLEF) is a three-year English-taught first-cycle degree at Bologna. Restricted admission. The inspected enrolment page describes the 2026/27 route, a foreign qualification after at least twelve years of schooling, an entrance examination, Studenti Online and separate Universitaly steps for visa applicants. The exact 2027/28 call, test rules and language-score thresholds are not established.",
-            "ru": "Economics and Finance (CLEF) — трёхлетний англоязычный бакалавриат в Болонье с конкурсным приёмом. Прочитанная страница зачисления описывает маршрут 2026/27: иностранный диплом после не менее 12 лет школы, вступительный экзамен, Studenti Online и отдельные шаги Universitaly для визовых кандидатов. Точный конкурс 2027/28, правила теста и языковые минимумы не установлены."
-          }
+          "note": null
         },
         "act": {
           "policy": null,
-          "note": {
-            "en": "Economics and Finance (CLEF) is a three-year English-taught first-cycle degree at Bologna. Restricted admission. The inspected enrolment page describes the 2026/27 route, a foreign qualification after at least twelve years of schooling, an entrance examination, Studenti Online and separate Universitaly steps for visa applicants. The exact 2027/28 call, test rules and language-score thresholds are not established.",
-            "ru": "Economics and Finance (CLEF) — трёхлетний англоязычный бакалавриат в Болонье с конкурсным приёмом. Прочитанная страница зачисления описывает маршрут 2026/27: иностранный диплом после не менее 12 лет школы, вступительный экзамен, Studenti Online и отдельные шаги Universitaly для визовых кандидатов. Точный конкурс 2027/28, правила теста и языковые минимумы не установлены."
-          }
+          "note": null
         },
-        "otherTests": {
-          "en": "Economics and Finance (CLEF) is a three-year English-taught first-cycle degree at Bologna. Restricted admission. The inspected enrolment page describes the 2026/27 route, a foreign qualification after at least twelve years of schooling, an entrance examination, Studenti Online and separate Universitaly steps for visa applicants. The exact 2027/28 call, test rules and language-score thresholds are not established.",
-          "ru": "Economics and Finance (CLEF) — трёхлетний англоязычный бакалавриат в Болонье с конкурсным приёмом. Прочитанная страница зачисления описывает маршрут 2026/27: иностранный диплом после не менее 12 лет школы, вступительный экзамен, Studenti Online и отдельные шаги Universitaly для визовых кандидатов. Точный конкурс 2027/28, правила теста и языковые минимумы не установлены."
-        },
-        "internationalQualifications": {
-          "en": "Economics and Finance (CLEF) is a three-year English-taught first-cycle degree at Bologna. Restricted admission. The inspected enrolment page describes the 2026/27 route, a foreign qualification after at least twelve years of schooling, an entrance examination, Studenti Online and separate Universitaly steps for visa applicants. The exact 2027/28 call, test rules and language-score thresholds are not established.",
-          "ru": "Economics and Finance (CLEF) — трёхлетний англоязычный бакалавриат в Болонье с конкурсным приёмом. Прочитанная страница зачисления описывает маршрут 2026/27: иностранный диплом после не менее 12 лет школы, вступительный экзамен, Studenti Online и отдельные шаги Universitaly для визовых кандидатов. Точный конкурс 2027/28, правила теста и языковые минимумы не установлены."
-        }
+        "otherTests": null,
+        "internationalQualifications": null
       },
       "costs": {
         "currency": "EUR",
@@ -554,27 +512,28 @@
         },
         "english": {
           "requirement": "unknown",
-          "alternatives": {
-            "en": "Economics and Finance (CLEF) is a three-year English-taught first-cycle degree at Bologna. Restricted admission. The inspected enrolment page describes the 2026/27 route, a foreign qualification after at least twelve years of schooling, an entrance examination, Studenti Online and separate Universitaly steps for visa applicants. The exact 2027/28 call, test rules and language-score thresholds are not established.",
-            "ru": "Economics and Finance (CLEF) — трёхлетний англоязычный бакалавриат в Болонье с конкурсным приёмом. Прочитанная страница зачисления описывает маршрут 2026/27: иностранный диплом после не менее 12 лет школы, вступительный экзамен, Studenti Online и отдельные шаги Universitaly для визовых кандидатов. Точный конкурс 2027/28, правила теста и языковые минимумы не установлены."
-          }
+          "alternatives": null
         },
         "academic": {
           "satPolicy": null,
           "entryRequirements": {
-            "en": "Economics and Finance (CLEF) is a three-year English-taught first-cycle degree at Bologna. Restricted admission. The inspected enrolment page describes the 2026/27 route, a foreign qualification after at least twelve years of schooling, an entrance examination, Studenti Online and separate Universitaly steps for visa applicants. The exact 2027/28 call, test rules and language-score thresholds are not established.",
-            "ru": "Economics and Finance (CLEF) — трёхлетний англоязычный бакалавриат в Болонье с конкурсным приёмом. Прочитанная страница зачисления описывает маршрут 2026/27: иностранный диплом после не менее 12 лет школы, вступительный экзамен, Studenti Online и отдельные шаги Universitaly для визовых кандидатов. Точный конкурс 2027/28, правила теста и языковые минимумы не установлены."
+            "en": "A foreign school qualification obtained after at least twelve years of schooling.",
+            "ru": "Иностранный школьный документ, полученный после не менее 12 лет обучения."
           },
           "note": {
-            "en": "Economics and Finance (CLEF) is a three-year English-taught first-cycle degree at Bologna. Restricted admission. The inspected enrolment page describes the 2026/27 route, a foreign qualification after at least twelve years of schooling, an entrance examination, Studenti Online and separate Universitaly steps for visa applicants. The exact 2027/28 call, test rules and language-score thresholds are not established.",
-            "ru": "Economics and Finance (CLEF) — трёхлетний англоязычный бакалавриат в Болонье с конкурсным приёмом. Прочитанная страница зачисления описывает маршрут 2026/27: иностранный диплом после не менее 12 лет школы, вступительный экзамен, Studenti Online и отдельные шаги Universitaly для визовых кандидатов. Точный конкурс 2027/28, правила теста и языковые минимумы не установлены."
+            "en": "Application on Studenti Online and an entrance examination; applicants who need a visa also complete the separate Universitaly steps.",
+            "ru": "Заявка в Studenti Online и вступительный экзамен; кандидатам, которым нужна виза, — ещё отдельные шаги Universitaly."
           }
         },
         "localLanguage": [],
         "documents": [
           {
-            "en": "Economics and Finance (CLEF) is a three-year English-taught first-cycle degree at Bologna. Restricted admission. The inspected enrolment page describes the 2026/27 route, a foreign qualification after at least twelve years of schooling, an entrance examination, Studenti Online and separate Universitaly steps for visa applicants. The exact 2027/28 call, test rules and language-score thresholds are not established.",
-            "ru": "Economics and Finance (CLEF) — трёхлетний англоязычный бакалавриат в Болонье с конкурсным приёмом. Прочитанная страница зачисления описывает маршрут 2026/27: иностранный диплом после не менее 12 лет школы, вступительный экзамен, Studenti Online и отдельные шаги Universitaly для визовых кандидатов. Точный конкурс 2027/28, правила теста и языковые минимумы не установлены."
+            "en": "A foreign school qualification obtained after at least twelve years of schooling.",
+            "ru": "Иностранный школьный документ, полученный после не менее 12 лет обучения."
+          },
+          {
+            "en": "Application on Studenti Online and an entrance examination; applicants who need a visa also complete the separate Universitaly steps.",
+            "ru": "Заявка в Studenti Online и вступительный экзамен; кандидатам, которым нужна виза, — ещё отдельные шаги Universitaly."
           }
         ],
         "sources": [
@@ -629,8 +588,8 @@
           "ru": "Полные годовые расходы на проживание, страховку и другие статьи не установлены. Стипендии не вычитаются."
         },
         {
-          "en": "Economics and Finance (CLEF) is a three-year English-taught first-cycle degree at Bologna. Restricted admission. The inspected enrolment page describes the 2026/27 route, a foreign qualification after at least twelve years of schooling, an entrance examination, Studenti Online and separate Universitaly steps for visa applicants. The exact 2027/28 call, test rules and language-score thresholds are not established.",
-          "ru": "Economics and Finance (CLEF) — трёхлетний англоязычный бакалавриат в Болонье с конкурсным приёмом. Прочитанная страница зачисления описывает маршрут 2026/27: иностранный диплом после не менее 12 лет школы, вступительный экзамен, Studenti Online и отдельные шаги Universitaly для визовых кандидатов. Точный конкурс 2027/28, правила теста и языковые минимумы не установлены."
+          "en": "The enrolment page read describes the 2026/27 route; the exact 2027/28 call and its test rules are not established.",
+          "ru": "Прочитанная страница зачисления описывает маршрут 2026/27; точный конкурс 2027/28 и правила теста не установлены."
         }
       ]
     },
