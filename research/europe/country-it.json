@@ -283,18 +283,10 @@
             "en": "A qualifying secondary-school diploma is required and its country-specific validity must be checked. Non-Italian applicants living abroad must be at least 17 on 1 September 2027; those aged 17 need a legal guardian resident in Italy. Selection combines one accepted test (Bocconi online test, SAT or ACT) and grades from the third-last and second-last school years. No score here guarantees admission.",
             "ru": "Нужен подходящий школьный диплом; его допустимость проверяется по стране выдачи. Иностранным кандидатам, проживающим за пределами Италии, должно быть не менее 17 лет на 1 сентября 2027; в 17 лет нужен законный опекун в Италии. Отбор учитывает один из допустимых экзаменов (Bocconi online test, SAT или ACT) и оценки за третий и предпоследний школьные годы. Балл не гарантирует зачисление."
           },
-          "note": {
-            "en": "A qualifying secondary-school diploma is required and its country-specific validity must be checked. Non-Italian applicants living abroad must be at least 17 on 1 September 2027; those aged 17 need a legal guardian resident in Italy. Selection combines one accepted test (Bocconi online test, SAT or ACT) and grades from the third-last and second-last school years. No score here guarantees admission.",
-            "ru": "Нужен подходящий школьный диплом; его допустимость проверяется по стране выдачи. Иностранным кандидатам, проживающим за пределами Италии, должно быть не менее 17 лет на 1 сентября 2027; в 17 лет нужен законный опекун в Италии. Отбор учитывает один из допустимых экзаменов (Bocconi online test, SAT или ACT) и оценки за третий и предпоследний школьные годы. Балл не гарантирует зачисление."
-          }
+          "note": null
         },
         "localLanguage": [],
-        "documents": [
-          {
-            "en": "A qualifying secondary-school diploma is required and its country-specific validity must be checked. Non-Italian applicants living abroad must be at least 17 on 1 September 2027; those aged 17 need a legal guardian resident in Italy. Selection combines one accepted test (Bocconi online test, SAT or ACT) and grades from the third-last and second-last school years. No score here guarantees admission.",
-            "ru": "Нужен подходящий школьный диплом; его допустимость проверяется по стране выдачи. Иностранным кандидатам, проживающим за пределами Италии, должно быть не менее 17 лет на 1 сентября 2027; в 17 лет нужен законный опекун в Италии. Отбор учитывает один из допустимых экзаменов (Bocconi online test, SAT или ACT) и оценки за третий и предпоследний школьные годы. Балл не гарантирует зачисление."
-          }
-        ],
+        "documents": [],
         "sources": [
           {
             "label": {
@@ -527,10 +519,6 @@
         },
         "localLanguage": [],
         "documents": [
-          {
-            "en": "A foreign school qualification obtained after at least twelve years of schooling.",
-            "ru": "Иностранный школьный документ, полученный после не менее 12 лет обучения."
-          },
           {
             "en": "Application on Studenti Online and an entrance examination; applicants who need a visa also complete the separate Universitaly steps.",
             "ru": "Заявка в Studenti Online и вступительный экзамен; кандидатам, которым нужна виза, — ещё отдельные шаги Universitaly."

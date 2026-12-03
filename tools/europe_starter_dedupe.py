@@ -91,6 +91,16 @@ def dedupe(u):
     for k in ('interview', 'recommendations', 'essay'):
         if u.get(k) is not None and en(u[k]) in (quals, eng_note, en(u.get('documents', [None])[0]) if u.get('documents') else None):
             u[k] = None
+    # Requirement route block: keep the entry-rules paragraph once.
+    r = u.get('route') or {}
+    ra = r.get('academic') or {}
+    if ra.get('note') is not None and en(ra.get('note')) == en(ra.get('entryRequirements')):
+        ra['note'] = None
+    if r.get('documents'):
+        r['documents'] = [d for d in r['documents'] if en(d) != en(ra.get('entryRequirements'))]
+    re_ = r.get('english') or {}
+    if re_.get('waiver') is not None and en(re_.get('waiver')) == en(re_.get('note')):
+        re_['waiver'] = None
     # Documents: drop the English paragraph (it has its own section).
     u['documents'] = [d for d in u.get('documents', []) if en(d) != eng_note]
     # Notes: drop texts shown elsewhere on the profile.

@@ -282,12 +282,10 @@ window.UNIPATH.universities.push(
       "academic": {
         "satPolicy": "required-alternatives",
         "entryRequirements": "A qualifying secondary-school diploma is required and its country-specific validity must be checked. Non-Italian applicants living abroad must be at least 17 on 1 September 2027; those aged 17 need a legal guardian resident in Italy. Selection combines one accepted test (Bocconi online test, SAT or ACT) and grades from the third-last and second-last school years. No score here guarantees admission.",
-        "note": "A qualifying secondary-school diploma is required and its country-specific validity must be checked. Non-Italian applicants living abroad must be at least 17 on 1 September 2027; those aged 17 need a legal guardian resident in Italy. Selection combines one accepted test (Bocconi online test, SAT or ACT) and grades from the third-last and second-last school years. No score here guarantees admission."
+        "note": null
       },
       "localLanguage": [],
-      "documents": [
-        "A qualifying secondary-school diploma is required and its country-specific validity must be checked. Non-Italian applicants living abroad must be at least 17 on 1 September 2027; those aged 17 need a legal guardian resident in Italy. Selection combines one accepted test (Bocconi online test, SAT or ACT) and grades from the third-last and second-last school years. No score here guarantees admission."
-      ],
+      "documents": [],
       "sources": [
         {
           "label": "Management programme",
@@ -513,7 +511,6 @@ window.UNIPATH.universities.push(
       },
       "localLanguage": [],
       "documents": [
-        "A foreign school qualification obtained after at least twelve years of schooling.",
         "Application on Studenti Online and an entrance examination; applicants who need a visa also complete the separate Universitaly steps."
       ],
       "sources": [
