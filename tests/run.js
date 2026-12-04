@@ -1145,7 +1145,12 @@ ok(/All rights reserved/.test(fs.readFileSync(path.join(ROOT, 'LICENSE'), 'utf8'
     'Site icon is served as 48x48 PNG, SVG and /favicon.ico; the home page names the site UniAtlas');
 })();
 
+/* Amounts with cents keep two decimals (December 2026: Granada €757.20). */
+ok(U.money(757.2, 'EUR') === '€757.20' && U.money(19250.4, 'EUR') === '€19,250.40' && U.money(157.04, 'EUR') === '€157.04' &&
+   U.money(1300, 'EUR') === '€1,300', 'money keeps two decimals for amounts with cents and none for whole amounts');
+
 console.log('\n' + passed + ' passed, ' + failed + ' failed');
 
 /* Exit with a status only when run directly; tests/links.js loads this file for the data. */
 if (require.main === module) process.exit(failed ? 1 : 0);
+

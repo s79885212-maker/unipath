@@ -115,7 +115,9 @@
   function money(amount, currency) {
     if (!has(amount)) return UNKNOWN;
     var sym = CURRENCY_SYMBOL[currency] || '';
-    return sym + Number(amount).toLocaleString('en-US');
+    var n = Number(amount);
+    /* Amounts with cents keep two decimals: €757.20, not €757.2. */
+    return sym + (n % 1 ? n.toLocaleString('en-US', { minimumFractionDigits: 2 }) : n.toLocaleString('en-US'));
   }
 
   function el(tag, cls, html) {
