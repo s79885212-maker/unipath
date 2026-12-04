@@ -21264,4 +21264,5 @@ window.UNIPATH_I18N.ru = {
   "Pre-accepted students then had to register on Universitaly by 30 June 2026. The 2027/28 pre-selection dates are not published yet.": "Предварительно принятые затем регистрировались на Universitaly до 30 июня 2026. Даты предотбора 2027/28 ещё не опубликованы.",
   "Pre-selection application fee for each application (at most two per candidate per intake); no waiver.": "Сбор за каждую заявку на предотбор (не больше двух на кандидата за набор); освобождения нет.",
   "Degree in Economics": "Degree in Economics",
+  "Spanish and Valencian": "Испанский и валенсийский",
 };

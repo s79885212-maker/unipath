@@ -114,7 +114,7 @@ def uni(code, uid, name, short, city, region, kind, typ, programme, fields, link
 PLAN = {}
 COUNTRY = {}
 # Shown strings that are built by the site from record fields (date + time + zone, teaching language).
-SHOWN = [T('English and Italian', 'Английский и итальянский'), T('German, Italian and English', 'Немецкий, итальянский и английский'),
+SHOWN = [T('English and Italian', 'Английский и итальянский'), T('Spanish and Valencian', 'Испанский и валенсийский'), T('German, Italian and English', 'Немецкий, итальянский и английский'),
          T('7 March 2027, 23:59 CET', '7 марта 2027, 23:59 по центральноевропейскому времени'),
          T('28 April 2027, 12:00 CET', '28 апреля 2027, 12:00 по центральноевропейскому времени'),
          T('1 March 2027, 23:59 CET', '1 марта 2027, 23:59 по центральноевропейскому времени'), T('English and French', 'Английский и французский'),
