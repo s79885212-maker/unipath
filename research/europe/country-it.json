@@ -1463,7 +1463,7 @@
         "international": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/applicants-with-a-non-italian-qualification",
         "portal": "https://didattica.polito.it/inte/en/home",
         "programs": "https://www.polito.it/en/education/bachelor-s-degree-programmes/computer-engineering",
-        "cost": null
+        "cost": "https://www.polito.it/sites/default/files/2026-10/ENG_Regolamento%20L%20imma%2025_26%20+%20LM_LS.pdf"
       },
       "documents": [
         {
@@ -1533,19 +1533,34 @@
       },
       "costs": {
         "currency": "EUR",
-        "academicYear": null,
-        "status": "not-checked",
-        "breakdown": null,
-        "headline": null,
-        "items": [],
+        "academicYear": "2026–2027",
+        "status": "previous-cycle",
+        "breakdown": {
+          "tuition": 761,
+          "period": "year"
+        },
+        "headline": {
+          "en": "2026/27: €761 a year for citizens of Uzbekistan whose family income and assets are abroad (Annex 2 of the tuition fee regulations).",
+          "ru": "2026/27: €761 в год для граждан Узбекистана, чей семейный доход и имущество за рубежом (приложение 2 к положению об оплате)."
+        },
+        "items": [
+          {
+            "label": {
+              "en": "Annex 2 amount for Uzbekistan, 2026/27",
+              "ru": "Сумма для Узбекистана по приложению 2, 2026/27"
+            },
+            "amount": 761,
+            "group": "tuition"
+          }
+        ],
         "billedSubtotal": null,
         "totalText": null,
         "note": {
-          "en": "Fees for non-EU students are set per country of citizenship in the university’s tuition regulations, published as PDF documents that were not read here.",
-          "ru": "Плата для студентов вне ЕС зависит от страны гражданства и указана в положении об оплате в PDF-документах, которые здесь не читались."
+          "en": "Tuition Fee Regulations A.Y. 2026/2027, PDF pages 7 and 31: for non-EU students with family income abroad the contribution is set by country of citizenship (between €600 and €3,600 before the separate charges); Annex 2 lists Uzbekistan at €761. The regulations also list a €140 regional tax, €16 stamp duty and €5 insurance. Students beyond the standard duration plus one year pay 25% more. 2027/28 amounts are not published yet; living costs are separate.",
+          "ru": "Положение об оплате 2026/2027, стр. 7 и 31 PDF: для студентов вне ЕС с доходом семьи за рубежом взнос зависит от страны гражданства (от €600 до €3 600 без отдельных сборов); в приложении 2 для Узбекистана указано €761. Положение также называет региональный налог €140, гербовый сбор €16 и страховку €5. Сверх нормативного срока плюс один год — на 25% больше. Суммы 2027/28 ещё не опубликованы; проживание отдельно."
         },
-        "source": null,
-        "verified": "2026-12-02"
+        "source": "https://www.polito.it/sites/default/files/2026-10/ENG_Regolamento%20L%20imma%2025_26%20+%20LM_LS.pdf",
+        "verified": "2026-12-04"
       },
       "fundingNote": null,
       "sources": [
@@ -1562,12 +1577,19 @@
             "ru": "Кандидаты с иностранной квалификацией (2026/27)"
           },
           "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/applicants-with-a-non-italian-qualification"
+        },
+        {
+          "label": {
+            "en": "Tuition Fee Regulations A.Y. 2026/2027 (PDF)",
+            "ru": "Положение об оплате 2026/2027 (PDF)"
+          },
+          "url": "https://www.polito.it/sites/default/files/2026-10/ENG_Regolamento%20L%20imma%2025_26%20+%20LM_LS.pdf"
         }
       ],
       "gaps": [
         {
-          "en": "Tuition for students from Uzbekistan and other countries; 2027/28 call, TIL calendar and places; which courses of the programme are taught in English.",
-          "ru": "Стоимость для студентов из Узбекистана и других стран; конкурс 2027/28, календарь TIL и число мест; какие предметы программы преподаются на английском."
+          "en": "2027/28 tuition amounts; 2027/28 call, TIL calendar and places; which courses of the programme are taught in English.",
+          "ru": "Суммы оплаты на 2027/28; конкурс 2027/28, календарь TIL и число мест; какие предметы программы преподаются на английском."
         }
       ],
       "route": {
@@ -1643,7 +1665,7 @@
               "ru": "Программа Computer Engineering"
             },
             "url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/computer-engineering",
-            "verified": "2026-12-02"
+            "verified": "2026-12-04"
           },
           {
             "label": {
@@ -1651,7 +1673,15 @@
               "ru": "Кандидаты с иностранной квалификацией (2026/27)"
             },
             "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/applicants-with-a-non-italian-qualification",
-            "verified": "2026-12-02"
+            "verified": "2026-12-04"
+          },
+          {
+            "label": {
+              "en": "Tuition Fee Regulations A.Y. 2026/2027 (PDF)",
+              "ru": "Положение об оплате 2026/2027 (PDF)"
+            },
+            "url": "https://www.polito.it/sites/default/files/2026-10/ENG_Regolamento%20L%20imma%2025_26%20+%20LM_LS.pdf",
+            "verified": "2026-12-04"
           }
         ]
       },
@@ -1683,7 +1713,7 @@
         }
       ],
       "languageOfInstruction": "English and Italian",
-      "verified": "2026-12-02"
+      "verified": "2026-12-04"
     },
     {
       "id": "luiss-university",
@@ -2406,12 +2436,12 @@
         "ru": "Государственный университет"
       },
       "description": {
-        "en": "Economics and Business — a bachelor’s degree taught in English in Venice, open to non-EU visa applicants in the second and third 2027/28 admission rounds.",
-        "ru": "Economics and Business — бакалавриат на английском в Венеции; для визовых кандидатов вне ЕС открыт во втором и третьем раундах 2027/28."
+        "en": "Economics and Business — a three-year bachelor’s degree (180 ECTS) taught in English in Venice with limited admission (SAT or CISIA entry test); open to non-EU visa applicants in the second and third 2027/28 admission rounds.",
+        "ru": "Economics and Business — трёхлетний бакалавриат (180 ECTS) на английском в Венеции с ограниченным приёмом (SAT или тест CISIA); для визовых кандидатов вне ЕС открыт во втором и третьем раундах 2027/28."
       },
       "programme": {
-        "en": "Economics and Business — a bachelor’s degree taught in English in Venice, open to non-EU visa applicants in the second and third 2027/28 admission rounds.",
-        "ru": "Economics and Business — бакалавриат на английском в Венеции; для визовых кандидатов вне ЕС открыт во втором и третьем раундах 2027/28."
+        "en": "Economics and Business — a three-year bachelor’s degree (180 ECTS) taught in English in Venice with limited admission (SAT or CISIA entry test); open to non-EU visa applicants in the second and third 2027/28 admission rounds.",
+        "ru": "Economics and Business — трёхлетний бакалавриат (180 ECTS) на английском в Венеции с ограниченным приёмом (SAT или тест CISIA); для визовых кандидатов вне ЕС открыт во втором и третьем раундах 2027/28."
       },
       "fields": [
         "economics",
@@ -2422,8 +2452,8 @@
         "admissions": "https://apply.unive.it/news/new/140-apply-admission---citizenship-group-1",
         "international": "https://apply.unive.it/news/new/140-apply-admission---citizenship-group-1",
         "portal": "https://apply.unive.it/",
-        "programs": "https://apply.unive.it/news/new/140-apply-admission---citizenship-group-1",
-        "cost": null
+        "programs": "https://apply.unive.it/courses/course/270-ba-economics-and-business",
+        "cost": "https://apply.unive.it/courses/course/270-ba-economics-and-business"
       },
       "documents": [
         {
@@ -2446,40 +2476,40 @@
       ],
       "english": {
         "ielts": {
-          "min": null,
+          "min": 5.5,
           "recommended": null,
           "note": {
-            "en": "The English requirement for this programme was not read on the pages used here.",
-            "ru": "Требование к английскому для этой программы на использованных страницах не прочитано."
+            "en": "English at B2 is mandatory for enrolment. You may apply before obtaining the certificate but must provide it to enrol; the university runs no English test of its own. The 2027/2028 brochure gives IELTS 5.5 and TOEFL iBT 72 as B2 minimums for most programmes.",
+            "ru": "Английский B2 обязателен для зачисления. Подать заявку можно до получения сертификата, но для зачисления он нужен; собственного теста английского у вуза нет. В брошюре 2027/2028 минимумы B2 для большинства программ: IELTS 5.5 и TOEFL iBT 72."
           }
         },
         "toefl": {
-          "min": null,
+          "min": 72,
           "recommended": null,
           "note": {
-            "en": "The English requirement for this programme was not read on the pages used here.",
-            "ru": "Требование к английскому для этой программы на использованных страницах не прочитано."
+            "en": "English at B2 is mandatory for enrolment. You may apply before obtaining the certificate but must provide it to enrol; the university runs no English test of its own. The 2027/2028 brochure gives IELTS 5.5 and TOEFL iBT 72 as B2 minimums for most programmes.",
+            "ru": "Английский B2 обязателен для зачисления. Подать заявку можно до получения сертификата, но для зачисления он нужен; собственного теста английского у вуза нет. В брошюре 2027/2028 минимумы B2 для большинства программ: IELTS 5.5 и TOEFL iBT 72."
           }
         },
         "waiver": null,
         "note": {
-          "en": "The English requirement for this programme was not read on the pages used here.",
-          "ru": "Требование к английскому для этой программы на использованных страницах не прочитано."
+          "en": "English at B2 is mandatory for enrolment. You may apply before obtaining the certificate but must provide it to enrol; the university runs no English test of its own. The 2027/2028 brochure gives IELTS 5.5 and TOEFL iBT 72 as B2 minimums for most programmes.",
+          "ru": "Английский B2 обязателен для зачисления. Подать заявку можно до получения сертификата, но для зачисления он нужен; собственного теста английского у вуза нет. В брошюре 2027/2028 минимумы B2 для большинства программ: IELTS 5.5 и TOEFL iBT 72."
         }
       },
       "academic": {
         "sat": {
-          "policy": null,
+          "policy": "required-alternatives",
           "note": {
-            "en": "Some bachelor’s degrees use the CISIA CEnT-S or a Selexi entry test; whether this programme does was not confirmed.",
-            "ru": "Часть программ бакалавриата использует тест CISIA CEnT-S или Selexi; применяется ли он к этой программе, не подтверждено."
+            "en": "Limited-admission programme with a written test of mathematics and reasoning: SAT, CISIA CEnT-S (English) or TOLC-E (Italian) results are accepted. Non-EU applicants needing a visa must already have the official result when they submit; CEnT-S candidates may also be asked to an oral interview.",
+            "ru": "Программа с ограниченным приёмом и письменным тестом по математике и логике: принимаются SAT, CISIA CEnT-S (на английском) или TOLC-E (на итальянском). Кандидаты вне ЕС с визой должны иметь официальный результат уже при подаче; с CEnT-S могут пригласить на устное собеседование."
           }
         },
         "act": {
-          "policy": null,
+          "policy": "required-alternatives",
           "note": {
-            "en": "Some bachelor’s degrees use the CISIA CEnT-S or a Selexi entry test; whether this programme does was not confirmed.",
-            "ru": "Часть программ бакалавриата использует тест CISIA CEnT-S или Selexi; применяется ли он к этой программе, не подтверждено."
+            "en": "Limited-admission programme with a written test of mathematics and reasoning: SAT, CISIA CEnT-S (English) or TOLC-E (Italian) results are accepted. Non-EU applicants needing a visa must already have the official result when they submit; CEnT-S candidates may also be asked to an oral interview.",
+            "ru": "Программа с ограниченным приёмом и письменным тестом по математике и логике: принимаются SAT, CISIA CEnT-S (на английском) или TOLC-E (на итальянском). Кандидаты вне ЕС с визой должны иметь официальный результат уже при подаче; с CEnT-S могут пригласить на устное собеседование."
           }
         },
         "otherTests": null,
@@ -2490,22 +2520,51 @@
       },
       "costs": {
         "currency": "EUR",
-        "academicYear": null,
-        "status": "not-checked",
-        "breakdown": null,
-        "headline": null,
-        "items": [],
+        "academicYear": "2027–2028",
+        "status": "confirmed",
+        "breakdown": {
+          "tuition": 1300,
+          "period": "year"
+        },
+        "headline": {
+          "en": "2027/28: €1,300 a year, shown on the programme page with Uzbekistan as the citizenship.",
+          "ru": "2027/28: €1 300 в год — так указано на странице программы при гражданстве Узбекистан."
+        },
+        "items": [
+          {
+            "label": {
+              "en": "Annual tuition fee 2027/28",
+              "ru": "Годовая плата 2027/28"
+            },
+            "amount": 1300,
+            "group": "tuition"
+          }
+        ],
         "billedSubtotal": null,
         "totalText": null,
         "note": {
-          "en": "Tuition for non-EU students is given in a PDF brochure that was not read here.",
-          "ru": "Стоимость для студентов вне ЕС указана в PDF-брошюре, которая здесь не читалась."
+          "en": "The 2027/2028 English-programmes brochure (PDF page 5) sets bachelor’s tuition at €2,385 for Italy/EU, €2,100 for non-EU OECD countries, €700 for listed developing countries and €1,300 for all other countries. Tuition only; living costs are separate.",
+          "ru": "В брошюре программ на английском 2027/2028 (стр. 5 PDF) плата бакалавриата: €2 385 для Италии/ЕС, €2 100 для стран ОЭСР вне ЕС, €700 для стран из списка развивающихся и €1 300 для всех остальных. Только обучение; проживание отдельно."
         },
-        "source": null,
-        "verified": "2026-12-02"
+        "source": "https://apply.unive.it/courses/course/270-ba-economics-and-business",
+        "verified": "2026-12-04"
       },
       "fundingNote": null,
       "sources": [
+        {
+          "label": {
+            "en": "Economics and Business on the application portal (2027/28)",
+            "ru": "Economics and Business на портале подачи (2027/28)"
+          },
+          "url": "https://apply.unive.it/courses/course/270-ba-economics-and-business"
+        },
+        {
+          "label": {
+            "en": "Degree programmes taught in English 2027/2028 (PDF brochure)",
+            "ru": "Программы на английском 2027/2028 (PDF-брошюра)"
+          },
+          "url": "https://www.unive.it/pag/fileadmin/user_upload/inglese/international/doc/degree-seeking/CaFoscari_EnglishDegreeProgrammes.pdf"
+        },
         {
           "label": {
             "en": "Admission rounds 2027/28, Citizenship Group 1 (linked from the application portal)",
@@ -2530,15 +2589,15 @@
       ],
       "gaps": [
         {
-          "en": "English requirement and accepted certificates; entry test for the programme; tuition for non-EU students; programme duration and credits.",
-          "ru": "Требование к английскому и сертификаты; вступительный тест программы; стоимость для студентов вне ЕС; длительность и кредиты программы."
+          "en": "Full list of accepted English certificates and exemptions (linked from the programme page); minimum SAT or CISIA score; number of places for non-EU applicants.",
+          "ru": "Полный список сертификатов английского и освобождений (ссылка со страницы программы); минимальный балл SAT или CISIA; число мест для кандидатов вне ЕС."
         }
       ],
       "route": {
         "id": "ca-foscari-university-of-venice-programme",
         "label": {
-          "en": "Economics and Business — a bachelor’s degree taught in English in Venice, open to non-EU visa applicants in the second and third 2027/28 admission rounds.",
-          "ru": "Economics and Business — бакалавриат на английском в Венеции; для визовых кандидатов вне ЕС открыт во втором и третьем раундах 2027/28."
+          "en": "Economics and Business — a three-year bachelor’s degree (180 ECTS) taught in English in Venice with limited admission (SAT or CISIA entry test); open to non-EU visa applicants in the second and third 2027/28 admission rounds.",
+          "ru": "Economics and Business — трёхлетний бакалавриат (180 ECTS) на английском в Венеции с ограниченным приёмом (SAT или тест CISIA); для визовых кандидатов вне ЕС открыт во втором и третьем раундах 2027/28."
         },
         "language": "en",
         "kind": "direct",
@@ -2557,29 +2616,29 @@
           "status": "year-not-stated"
         },
         "english": {
-          "requirement": "unknown",
+          "requirement": "required-unless-exempt",
           "note": {
-            "en": "The English requirement for this programme was not read on the pages used here.",
-            "ru": "Требование к английскому для этой программы на использованных страницах не прочитано."
+            "en": "English at B2 is mandatory for enrolment. You may apply before obtaining the certificate but must provide it to enrol; the university runs no English test of its own. The 2027/2028 brochure gives IELTS 5.5 and TOEFL iBT 72 as B2 minimums for most programmes.",
+            "ru": "Английский B2 обязателен для зачисления. Подать заявку можно до получения сертификата, но для зачисления он нужен; собственного теста английского у вуза нет. В брошюре 2027/2028 минимумы B2 для большинства программ: IELTS 5.5 и TOEFL iBT 72."
           },
           "waiver": null,
           "ielts": {
-            "accepted": null,
+            "accepted": true,
             "variant": "IELTS; variant not stated in this source",
-            "min": null,
+            "min": 5.5,
             "sections": {},
             "role": "admission"
           }
         },
         "academic": {
-          "satPolicy": null,
+          "satPolicy": "required-alternatives",
           "entryRequirements": {
             "en": "Applicants with an international entrance qualification apply on apply.unive.it. At enrolment bachelor’s students upload the study visa, the school diploma and transcript (officially translated into Italian or English if needed) and a CIMEA statement or Declaration of Value.",
             "ru": "Кандидаты с иностранным образованием подают через apply.unive.it. При зачислении нужны учебная виза, школьный аттестат и оценки (с официальным переводом на итальянский или английский при необходимости) и справка CIMEA или Declaration of Value."
           },
           "note": {
-            "en": "Some bachelor’s degrees use the CISIA CEnT-S or a Selexi entry test; whether this programme does was not confirmed.",
-            "ru": "Часть программ бакалавриата использует тест CISIA CEnT-S или Selexi; применяется ли он к этой программе, не подтверждено."
+            "en": "Limited-admission programme with a written test of mathematics and reasoning: SAT, CISIA CEnT-S (English) or TOLC-E (Italian) results are accepted. Non-EU applicants needing a visa must already have the official result when they submit; CEnT-S candidates may also be asked to an oral interview.",
+            "ru": "Программа с ограниченным приёмом и письменным тестом по математике и логике: принимаются SAT, CISIA CEnT-S (на английском) или TOLC-E (на итальянском). Кандидаты вне ЕС с визой должны иметь официальный результат уже при подаче; с CEnT-S могут пригласить на устное собеседование."
           }
         },
         "localLanguage": [],
@@ -2600,11 +2659,27 @@
         "sources": [
           {
             "label": {
+              "en": "Economics and Business on the application portal (2027/28)",
+              "ru": "Economics and Business на портале подачи (2027/28)"
+            },
+            "url": "https://apply.unive.it/courses/course/270-ba-economics-and-business",
+            "verified": "2026-12-04"
+          },
+          {
+            "label": {
+              "en": "Degree programmes taught in English 2027/2028 (PDF brochure)",
+              "ru": "Программы на английском 2027/2028 (PDF-брошюра)"
+            },
+            "url": "https://www.unive.it/pag/fileadmin/user_upload/inglese/international/doc/degree-seeking/CaFoscari_EnglishDegreeProgrammes.pdf",
+            "verified": "2026-12-04"
+          },
+          {
+            "label": {
               "en": "Admission rounds 2027/28, Citizenship Group 1 (linked from the application portal)",
               "ru": "Раунды приёма 2027/28, группа 1 (ссылка с портала подачи)"
             },
             "url": "https://drive.google.com/file/d/1_Hs_vHiFQ_K3d26kD84_tQBz8pC7gX37/view",
-            "verified": "2026-12-02"
+            "verified": "2026-12-04"
           },
           {
             "label": {
@@ -2612,7 +2687,7 @@
               "ru": "Когда подавать — группа гражданства 1"
             },
             "url": "https://apply.unive.it/news/new/140-apply-admission---citizenship-group-1",
-            "verified": "2026-12-02"
+            "verified": "2026-12-04"
           },
           {
             "label": {
@@ -2620,7 +2695,7 @@
               "ru": "Зачисление студентов вне ЕС с визой"
             },
             "url": "https://www.unive.it/pag/40976/",
-            "verified": "2026-12-02"
+            "verified": "2026-12-04"
           }
         ]
       },
@@ -2691,7 +2766,16 @@
         }
       ],
       "languageOfInstruction": "English",
-      "verified": "2026-12-02"
+      "verified": "2026-12-04",
+      "fee": {
+        "amount": 30,
+        "note": {
+          "en": "Application fee, non-refundable; covers up to two programmes.",
+          "ru": "Сбор за заявку, не возвращается; покрывает до двух программ."
+        },
+        "source": "https://apply.unive.it/courses/course/270-ba-economics-and-business",
+        "verified": "2026-12-04"
+      }
     },
     {
       "id": "university-of-pavia",
@@ -3249,88 +3333,125 @@
         "ru": "Государственный университет"
       },
       "description": {
-        "en": "Economics and Finance — a three-year bachelor’s degree (class L-33) in Rome with an Italian track and an English track.",
-        "ru": "Economics and Finance — трёхлетний бакалавриат (класс L-33) в Риме с итальянским и английским треками."
+        "en": "Economics and Finance — a three-year bachelor’s degree (class L-33) in Rome; one of its four tracks is taught in English. Applicants from abroad first pass an online pre-selection on MoveIn.",
+        "ru": "Economics and Finance — трёхлетний бакалавриат (класс L-33) в Риме; один из четырёх треков преподаётся на английском. Кандидаты из-за рубежа сначала проходят онлайн-предотбор на MoveIn."
       },
       "programme": {
-        "en": "Economics and Finance — a three-year bachelor’s degree (class L-33) in Rome with an Italian track and an English track.",
-        "ru": "Economics and Finance — трёхлетний бакалавриат (класс L-33) в Риме с итальянским и английским треками."
+        "en": "Economics and Finance — a three-year bachelor’s degree (class L-33) in Rome; one of its four tracks is taught in English. Applicants from abroad first pass an online pre-selection on MoveIn.",
+        "ru": "Economics and Finance — трёхлетний бакалавриат (класс L-33) в Риме; один из четырёх треков преподаётся на английском. Кандидаты из-за рубежа сначала проходят онлайн-предотбор на MoveIn."
       },
       "fields": [
         "economics"
       ],
       "links": {
         "website": "https://www.uniroma1.it/en",
-        "admissions": null,
-        "international": null,
-        "portal": null,
+        "admissions": "https://www.uniroma1.it/en/admissions",
+        "international": "https://www.uniroma1.it/en/admissions",
+        "portal": "https://sapienza.gomovein.com/",
         "programs": "https://corsidilaurea.uniroma1.it/en/course/34177",
-        "cost": null
+        "cost": "https://www.uniroma1.it/en/content/standard-registration-fee-amounts"
       },
-      "documents": [],
+      "documents": [
+        {
+          "en": "Passport.",
+          "ru": "Паспорт."
+        },
+        {
+          "en": "High-school diploma and transcript.",
+          "ru": "Школьный аттестат и оценки."
+        },
+        {
+          "en": "English certificate (unless waived).",
+          "ru": "Сертификат английского (если нет освобождения)."
+        },
+        {
+          "en": "Official SAT or CEnT-S result as a PDF showing the candidate’s data and score; a screenshot or booking confirmation is not enough.",
+          "ru": "Официальный результат SAT или CEnT-S в PDF с данными кандидата и баллом; скриншот или подтверждение записи не подходят."
+        }
+      ],
       "notes": [],
       "platforms": [
+        "MoveIn",
+        "Infostud",
         "Universitaly"
       ],
       "english": {
         "ielts": {
-          "min": null,
+          "min": 5.5,
           "recommended": null,
           "note": {
-            "en": "Not read: the university’s international admission pages returned server errors (HTTP 500) when checked on 2 December 2026.",
-            "ru": "Не прочитано: страницы международного приёма вуза при проверке 2 декабря 2026 выдавали ошибку сервера (HTTP 500)."
+            "en": "2026/27 requirements: English at B2 — IELTS 5.5, TOEFL iBT 80, Cambridge B2 First or Trinity ISE II or higher. Waived for native speakers, holders of an English-taught diploma from the EU/EEA/Schengen, Australia, Canada, New Zealand, the UK or the US, and IB or GCSE holders. 2027/28 requirements are not published yet.",
+            "ru": "Требования 2026/27: английский B2 — IELTS 5.5, TOEFL iBT 80, Cambridge B2 First или Trinity ISE II и выше. Не нужен носителям языка, выпускникам школ с обучением на английском в ЕС/ЕЭЗ/Шенгене, Австралии, Канаде, Новой Зеландии, Великобритании или США, а также при IB или GCSE. Требования 2027/28 ещё не опубликованы."
           }
         },
         "toefl": {
-          "min": null,
+          "min": 80,
           "recommended": null,
           "note": {
-            "en": "Not read: the university’s international admission pages returned server errors (HTTP 500) when checked on 2 December 2026.",
-            "ru": "Не прочитано: страницы международного приёма вуза при проверке 2 декабря 2026 выдавали ошибку сервера (HTTP 500)."
+            "en": "2026/27 requirements: English at B2 — IELTS 5.5, TOEFL iBT 80, Cambridge B2 First or Trinity ISE II or higher. Waived for native speakers, holders of an English-taught diploma from the EU/EEA/Schengen, Australia, Canada, New Zealand, the UK or the US, and IB or GCSE holders. 2027/28 requirements are not published yet.",
+            "ru": "Требования 2026/27: английский B2 — IELTS 5.5, TOEFL iBT 80, Cambridge B2 First или Trinity ISE II и выше. Не нужен носителям языка, выпускникам школ с обучением на английском в ЕС/ЕЭЗ/Шенгене, Австралии, Канаде, Новой Зеландии, Великобритании или США, а также при IB или GCSE. Требования 2027/28 ещё не опубликованы."
           }
         },
-        "waiver": null,
+        "waiver": {
+          "en": "Native speakers; English-taught diploma from the EU/EEA/Schengen, Australia, Canada, New Zealand, the UK or the US; IB, GCSE or comparable.",
+          "ru": "Носители языка; аттестат с обучением на английском из ЕС/ЕЭЗ/Шенгена, Австралии, Канады, Новой Зеландии, Великобритании или США; IB, GCSE или аналог."
+        },
         "note": {
-          "en": "Not read: the university’s international admission pages returned server errors (HTTP 500) when checked on 2 December 2026.",
-          "ru": "Не прочитано: страницы международного приёма вуза при проверке 2 декабря 2026 выдавали ошибку сервера (HTTP 500)."
+          "en": "2026/27 requirements: English at B2 — IELTS 5.5, TOEFL iBT 80, Cambridge B2 First or Trinity ISE II or higher. Waived for native speakers, holders of an English-taught diploma from the EU/EEA/Schengen, Australia, Canada, New Zealand, the UK or the US, and IB or GCSE holders. 2027/28 requirements are not published yet.",
+          "ru": "Требования 2026/27: английский B2 — IELTS 5.5, TOEFL iBT 80, Cambridge B2 First или Trinity ISE II и выше. Не нужен носителям языка, выпускникам школ с обучением на английском в ЕС/ЕЭЗ/Шенгене, Австралии, Канаде, Новой Зеландии, Великобритании или США, а также при IB или GCSE. Требования 2027/28 ещё не опубликованы."
         }
       },
       "academic": {
         "sat": {
-          "policy": null,
+          "policy": "required-alternatives",
           "note": {
-            "en": "Not read for the same reason; the admission route for non-EU applicants (online pre-selection and Universitaly) is not recorded.",
-            "ru": "По той же причине не прочитано; маршрут приёма для кандидатов вне ЕС (онлайн-предотбор и Universitaly) не записан."
+            "en": "2026/27 pre-selection: one entry test is mandatory — SAT 960 or higher (taken from 1 January 2024) or CISIA CEnT-S with a converted score above zero; the English TOLC is no longer accepted. Minimum school GPA 80/100.",
+            "ru": "Предотбор 2026/27: обязателен один тест — SAT от 960 (сдан с 1 января 2024) или CISIA CEnT-S с пересчитанным баллом выше нуля; английский TOLC больше не принимается. Минимальный средний балл аттестата — 80/100."
           }
         },
         "act": {
-          "policy": null,
+          "policy": "required-alternatives",
           "note": {
-            "en": "Not read for the same reason; the admission route for non-EU applicants (online pre-selection and Universitaly) is not recorded.",
-            "ru": "По той же причине не прочитано; маршрут приёма для кандидатов вне ЕС (онлайн-предотбор и Universitaly) не записан."
+            "en": "2026/27 pre-selection: one entry test is mandatory — SAT 960 or higher (taken from 1 January 2024) or CISIA CEnT-S with a converted score above zero; the English TOLC is no longer accepted. Minimum school GPA 80/100.",
+            "ru": "Предотбор 2026/27: обязателен один тест — SAT от 960 (сдан с 1 января 2024) или CISIA CEnT-S с пересчитанным баллом выше нуля; английский TOLC больше не принимается. Минимальный средний балл аттестата — 80/100."
           }
         },
         "otherTests": null,
         "internationalQualifications": {
-          "en": "Not read.",
-          "ru": "Не прочитано."
+          "en": "A high-school diploma after at least 12 years of schooling (or 11 years plus a Foundation Year or one year of higher education). A solid mathematics background is strongly required; scientific or quantitative school studies are preferred. The university publishes a list of accepted qualifications by country.",
+          "ru": "Школьный аттестат после не менее 12 лет обучения (или 11 лет плюс Foundation Year либо год в вузе). Нужна сильная математика; предпочтение — выпускникам естественно-научных и математических профилей. Вуз публикует список признаваемых документов по странам."
         }
       },
       "costs": {
         "currency": "EUR",
-        "academicYear": null,
-        "status": "not-checked",
-        "breakdown": null,
-        "headline": null,
-        "items": [],
+        "academicYear": "2026–2027",
+        "status": "previous-cycle",
+        "breakdown": {
+          "tuition": 300,
+          "period": "year"
+        },
+        "headline": {
+          "en": "2026/27: €300 a year for students with income in Uzbekistan (Band A of the fixed contributions for foreign income), paid in three instalments of €90, €105 and €105.",
+          "ru": "2026/27: €300 в год для студентов с доходом в Узбекистане (группа A фиксированных взносов для иностранного дохода), тремя взносами €90, €105 и €105."
+        },
+        "items": [
+          {
+            "label": {
+              "en": "Band A fixed contribution, 2026/27",
+              "ru": "Фиксированный взнос группы A, 2026/27"
+            },
+            "amount": 300,
+            "group": "tuition"
+          }
+        ],
         "billedSubtotal": null,
         "totalText": null,
         "note": {
-          "en": "Tuition was not read: the university’s international pages returned server errors.",
-          "ru": "Стоимость не прочитана: международные страницы вуза выдавали ошибку сервера."
+          "en": "Students whose income is abroad and who cannot submit an Italian ISEE pay a fixed contribution by country: Band A €300, Band B €700, Band C €1,500; Uzbekistan is listed in Band A. The page does not say whether the €140 regional tax and €16 stamp duty are added. 2027/28 amounts are not published yet; living costs are separate.",
+          "ru": "Студенты с доходом за рубежом без итальянского ISEE платят фиксированный взнос по стране: группа A — €300, B — €700, C — €1 500; Узбекистан в группе A. Добавляются ли региональный налог €140 и гербовый сбор €16, страница не говорит. Суммы 2027/28 ещё не опубликованы; проживание отдельно."
         },
-        "source": null,
-        "verified": "2026-12-02"
+        "source": "https://www.uniroma1.it/en/content/standard-registration-fee-amounts",
+        "verified": "2026-12-04"
       },
       "fundingNote": null,
       "sources": [
@@ -3340,19 +3461,47 @@
             "ru": "Economics and Finance — страница программы"
           },
           "url": "https://corsidilaurea.uniroma1.it/en/course/34177"
+        },
+        {
+          "label": {
+            "en": "International admissions and pre-selection (2026/27)",
+            "ru": "Международный приём и предотбор (2026/27)"
+          },
+          "url": "https://www.uniroma1.it/en/admissions"
+        },
+        {
+          "label": {
+            "en": "Admission requirements 2026/2027 (PDF, pages 13–14)",
+            "ru": "Требования к приёму 2026/2027 (PDF, стр. 13–14)"
+          },
+          "url": "https://www.uniroma1.it/sites/default/files/field_file_allegati/academic_requirements_movein_2026-2027_web_20260608.pdf"
+        },
+        {
+          "label": {
+            "en": "English language requirements (PDF)",
+            "ru": "Требования к английскому (PDF)"
+          },
+          "url": "https://www.uniroma1.it/sites/default/files/field_file_allegati/language_requirements_sapienza_2026.pdf"
+        },
+        {
+          "label": {
+            "en": "Standard fee amounts, art. 38 (fixed contributions for foreign income)",
+            "ru": "Стандартные суммы оплаты, ст. 38 (фиксированные взносы для иностранного дохода)"
+          },
+          "url": "https://www.uniroma1.it/en/content/standard-registration-fee-amounts"
         }
       ],
       "gaps": [
         {
-          "en": "Everything about admission for 2027/28: pre-selection, English requirement, entry test, deadlines and tuition. Only the programme page could be read.",
-          "ru": "Всё о приёме на 2027/28: предотбор, требования к английскому, вступительный тест, сроки и стоимость. Удалось прочитать только страницу программы."
+          "en": "2027/28 pre-selection dates, requirements and fees; whether the regional tax and stamp duty are added to the Band A amount; number of places for non-EU applicants.",
+          "ru": "Даты, требования и суммы предотбора 2027/28; добавляются ли региональный налог и гербовый сбор к сумме группы A; число мест для кандидатов вне ЕС."
         }
       ],
       "route": {
         "id": "sapienza-university-of-rome-programme",
         "label": {
-          "en": "Economics and Finance — a three-year bachelor’s degree (class L-33) in Rome with an Italian track and an English track.",
-          "ru": "Economics and Finance — трёхлетний бакалавриат (класс L-33) в Риме с итальянским и английским треками."
+          "en": "Economics and Finance — a three-year bachelor’s degree (class L-33) in Rome; one of its four tracks is taught in English. Applicants from abroad first pass an online pre-selection on MoveIn.",
+          "ru": "Economics and Finance — трёхлетний бакалавриат (класс L-33) в Риме; один из четырёх треков преподаётся на английском. Кандидаты из-за рубежа сначала проходят онлайн-предотбор на MoveIn."
         },
         "language": "en",
         "kind": "direct",
@@ -3370,33 +3519,53 @@
           "status": "year-not-stated"
         },
         "english": {
-          "requirement": "unknown",
+          "requirement": "required-unless-exempt",
           "note": {
-            "en": "Not read: the university’s international admission pages returned server errors (HTTP 500) when checked on 2 December 2026.",
-            "ru": "Не прочитано: страницы международного приёма вуза при проверке 2 декабря 2026 выдавали ошибку сервера (HTTP 500)."
+            "en": "2026/27 requirements: English at B2 — IELTS 5.5, TOEFL iBT 80, Cambridge B2 First or Trinity ISE II or higher. Waived for native speakers, holders of an English-taught diploma from the EU/EEA/Schengen, Australia, Canada, New Zealand, the UK or the US, and IB or GCSE holders. 2027/28 requirements are not published yet.",
+            "ru": "Требования 2026/27: английский B2 — IELTS 5.5, TOEFL iBT 80, Cambridge B2 First или Trinity ISE II и выше. Не нужен носителям языка, выпускникам школ с обучением на английском в ЕС/ЕЭЗ/Шенгене, Австралии, Канаде, Новой Зеландии, Великобритании или США, а также при IB или GCSE. Требования 2027/28 ещё не опубликованы."
           },
-          "waiver": null,
+          "waiver": {
+            "en": "Native speakers; English-taught diploma from the EU/EEA/Schengen, Australia, Canada, New Zealand, the UK or the US; IB, GCSE or comparable.",
+            "ru": "Носители языка; аттестат с обучением на английском из ЕС/ЕЭЗ/Шенгена, Австралии, Канады, Новой Зеландии, Великобритании или США; IB, GCSE или аналог."
+          },
           "ielts": {
-            "accepted": null,
+            "accepted": true,
             "variant": "IELTS; variant not stated in this source",
-            "min": null,
+            "min": 5.5,
             "sections": {},
             "role": "admission"
           }
         },
         "academic": {
-          "satPolicy": null,
+          "satPolicy": "required-alternatives",
           "entryRequirements": {
-            "en": "Not read.",
-            "ru": "Не прочитано."
+            "en": "A high-school diploma after at least 12 years of schooling (or 11 years plus a Foundation Year or one year of higher education). A solid mathematics background is strongly required; scientific or quantitative school studies are preferred. The university publishes a list of accepted qualifications by country.",
+            "ru": "Школьный аттестат после не менее 12 лет обучения (или 11 лет плюс Foundation Year либо год в вузе). Нужна сильная математика; предпочтение — выпускникам естественно-научных и математических профилей. Вуз публикует список признаваемых документов по странам."
           },
           "note": {
-            "en": "Not read for the same reason; the admission route for non-EU applicants (online pre-selection and Universitaly) is not recorded.",
-            "ru": "По той же причине не прочитано; маршрут приёма для кандидатов вне ЕС (онлайн-предотбор и Universitaly) не записан."
+            "en": "2026/27 pre-selection: one entry test is mandatory — SAT 960 or higher (taken from 1 January 2024) or CISIA CEnT-S with a converted score above zero; the English TOLC is no longer accepted. Minimum school GPA 80/100.",
+            "ru": "Предотбор 2026/27: обязателен один тест — SAT от 960 (сдан с 1 января 2024) или CISIA CEnT-S с пересчитанным баллом выше нуля; английский TOLC больше не принимается. Минимальный средний балл аттестата — 80/100."
           }
         },
         "localLanguage": [],
-        "documents": [],
+        "documents": [
+          {
+            "en": "Passport.",
+            "ru": "Паспорт."
+          },
+          {
+            "en": "High-school diploma and transcript.",
+            "ru": "Школьный аттестат и оценки."
+          },
+          {
+            "en": "English certificate (unless waived).",
+            "ru": "Сертификат английского (если нет освобождения)."
+          },
+          {
+            "en": "Official SAT or CEnT-S result as a PDF showing the candidate’s data and score; a screenshot or booking confirmation is not enough.",
+            "ru": "Официальный результат SAT или CEnT-S в PDF с данными кандидата и баллом; скриншот или подтверждение записи не подходят."
+          }
+        ],
         "sources": [
           {
             "label": {
@@ -3404,13 +3573,80 @@
               "ru": "Economics and Finance — страница программы"
             },
             "url": "https://corsidilaurea.uniroma1.it/en/course/34177",
-            "verified": "2026-12-02"
+            "verified": "2026-12-04"
+          },
+          {
+            "label": {
+              "en": "International admissions and pre-selection (2026/27)",
+              "ru": "Международный приём и предотбор (2026/27)"
+            },
+            "url": "https://www.uniroma1.it/en/admissions",
+            "verified": "2026-12-04"
+          },
+          {
+            "label": {
+              "en": "Admission requirements 2026/2027 (PDF, pages 13–14)",
+              "ru": "Требования к приёму 2026/2027 (PDF, стр. 13–14)"
+            },
+            "url": "https://www.uniroma1.it/sites/default/files/field_file_allegati/academic_requirements_movein_2026-2027_web_20260608.pdf",
+            "verified": "2026-12-04"
+          },
+          {
+            "label": {
+              "en": "English language requirements (PDF)",
+              "ru": "Требования к английскому (PDF)"
+            },
+            "url": "https://www.uniroma1.it/sites/default/files/field_file_allegati/language_requirements_sapienza_2026.pdf",
+            "verified": "2026-12-04"
+          },
+          {
+            "label": {
+              "en": "Standard fee amounts, art. 38 (fixed contributions for foreign income)",
+              "ru": "Стандартные суммы оплаты, ст. 38 (фиксированные взносы для иностранного дохода)"
+            },
+            "url": "https://www.uniroma1.it/en/content/standard-registration-fee-amounts",
+            "verified": "2026-12-04"
           }
         ]
       },
-      "deadlines": [],
+      "deadlines": [
+        {
+          "name": {
+            "en": "MoveIn pre-selection (2026/27, non-EU visa applicants)",
+            "ru": "Предотбор MoveIn (2026/27, кандидаты вне ЕС с визой)"
+          },
+          "kind": "admission",
+          "entryTerm": "Autumn",
+          "entryYear": "2026",
+          "dateISO": "2026-05-15",
+          "date": "15 May 2026",
+          "status": "previous-cycle",
+          "binding": null,
+          "appliesTo": {
+            "en": "Non-EU candidates residing abroad and requiring a visa",
+            "ru": "Кандидаты вне ЕС, живущие за границей и нуждающиеся в визе"
+          },
+          "conditions": null,
+          "source": "https://www.uniroma1.it/en/admissions",
+          "verified": "2026-12-04",
+          "note": {
+            "en": "Pre-accepted students then had to register on Universitaly by 30 June 2026. The 2027/28 pre-selection dates are not published yet.",
+            "ru": "Предварительно принятые затем регистрировались на Universitaly до 30 июня 2026. Даты предотбора 2027/28 ещё не опубликованы."
+          },
+          "quote": "December 22, 2025 - May 15, 2026: pre-selection procedure on MoveIn platform"
+        }
+      ],
       "languageOfInstruction": "English and Italian",
-      "verified": "2026-12-02"
+      "verified": "2026-12-04",
+      "fee": {
+        "amount": 30,
+        "note": {
+          "en": "Pre-selection application fee for each application (at most two per candidate per intake); no waiver.",
+          "ru": "Сбор за каждую заявку на предотбор (не больше двух на кандидата за набор); освобождения нет."
+        },
+        "source": "https://www.uniroma1.it/en/admissions",
+        "verified": "2026-12-04"
+      }
     },
     {
       "id": "university-of-rome-tor-vergata",

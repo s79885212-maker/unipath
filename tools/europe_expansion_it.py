@@ -2,6 +2,7 @@
 # Italy readings for tools/europe_expansion.py (executed inside it).
 
 D = '2026-12-02'
+D2 = '2026-12-04'
 
 # ---------------------------------------------------------------- Politecnico di Milano
 pm_prog = 'https://www.polimi.it/en/prospective-students/politecnico-programmes/new-undergraduate-programmes'
@@ -129,14 +130,15 @@ uni('it', 'university-of-milan', 'University of Milan', 'UniMi', T('Milan', 'М�
 # ---------------------------------------------------------------- Politecnico di Torino
 pt_prog = 'https://www.polito.it/en/education/bachelor-s-degree-programmes/computer-engineering'
 pt_route = 'https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/applicants-with-a-non-italian-qualification'
+pt_fee = 'https://www.polito.it/sites/default/files/2026-10/ENG_Regolamento%20L%20imma%2025_26%20+%20LM_LS.pdf'
 uni('it', 'politecnico-di-torino', 'Politecnico di Torino', 'PoliTo', T('Turin', 'Турин'), T('Piedmont', 'Пьемонт'),
     'public', T('Public technical university', 'Государственный технический университет'),
     T('Computer Engineering — a bachelor’s degree taught in Italian and in English at the Turin main campus, with a capped number of places and a compulsory admission test.',
       'Computer Engineering — бакалавриат на итальянском и английском в главном кампусе Турина; число мест ограничено, вступительный тест обязателен.'),
     ['engineering', 'computer-science'],
     {'website': 'https://www.polito.it/en', 'admissions': pt_route, 'international': pt_route,
-     'portal': 'https://didattica.polito.it/inte/en/home', 'programs': pt_prog, 'cost': None},
-    day=D, language='English and Italian',
+     'portal': 'https://didattica.polito.it/inte/en/home', 'programs': pt_prog, 'cost': pt_fee},
+    day=D2, language='English and Italian',
     english={'requirement': 'required-unless-exempt',
              'note': T('English-taught programmes require English at B2 or above, entered in the “Language skills” section of Apply@polito. In 2026/27 the deadline for non-EU applicants needing a visa was 22 May 2026; missing it cancels the enrolment.',
                        'Для программ на английском нужен английский от B2, сведения вносятся в раздел «Language skills» на Apply@polito. В 2026/27 срок для кандидатов вне ЕС с визой был 22 мая 2026; пропуск срока отменяет зачисление.'),
@@ -150,16 +152,20 @@ uni('it', 'politecnico-di-torino', 'Politecnico di Torino', 'PoliTo', T('Turin',
                T('English certificate at B2 or above, or an exemption statement.', 'Сертификат английского от B2 или документ об освобождении.'),
                T('Declaration of Value or CIMEA statement, which some embassies ask for at the visa stage.', 'Declaration of Value или справка CIMEA — некоторые посольства просят их для визы.')],
     platforms=['Apply@polito', 'Universitaly'],
-    costs=cost(None, 'not-checked', None, D, None,
-               T('Fees for non-EU students are set per country of citizenship in the university’s tuition regulations, published as PDF documents that were not read here.',
-                 'Плата для студентов вне ЕС зависит от страны гражданства и указана в положении об оплате в PDF-документах, которые здесь не читались.')),
+    costs=cost('2026–2027', 'previous-cycle', pt_fee, D2,
+               T('2026/27: €761 a year for citizens of Uzbekistan whose family income and assets are abroad (Annex 2 of the tuition fee regulations).',
+                 '2026/27: €761 в год для граждан Узбекистана, чей семейный доход и имущество за рубежом (приложение 2 к положению об оплате).'),
+               T('Tuition Fee Regulations A.Y. 2026/2027, PDF pages 7 and 31: for non-EU students with family income abroad the contribution is set by country of citizenship (between €600 and €3,600 before the separate charges); Annex 2 lists Uzbekistan at €761. The regulations also list a €140 regional tax, €16 stamp duty and €5 insurance. Students beyond the standard duration plus one year pay 25% more. 2027/28 amounts are not published yet; living costs are separate.',
+                 'Положение об оплате 2026/2027, стр. 7 и 31 PDF: для студентов вне ЕС с доходом семьи за рубежом взнос зависит от страны гражданства (от €600 до €3 600 без отдельных сборов); в приложении 2 для Узбекистана указано €761. Положение также называет региональный налог €140, гербовый сбор €16 и страховку €5. Сверх нормативного срока плюс один год — на 25% больше. Суммы 2027/28 ещё не опубликованы; проживание отдельно.'),
+               tuition=761, items=[(T('Annex 2 amount for Uzbekistan, 2026/27', 'Сумма для Узбекистана по приложению 2, 2026/27'), 761)]),
     deadlines=[P(D, T('Universitaly pre-enrolment (2026/27, indicative)', 'Предварительная регистрация Universitaly (2026/27, ориентир)'), 'admission', '2026-06-30', pt_route,
                  'STUDY VISA APPLICATION FOR NON-EU APPLICANTS NOT LIVING IN ITALY … You must submit your application by 30th June 2026.',
                  applies=NONEU, note=T('The page describes 2026/27; the 2027/28 admission calls and test calendar were not published on it.', 'Страница описывает 2026/27; конкурсы и календарь тестов 2027/28 на ней не опубликованы.'))],
     sources=[(T('Computer Engineering programme', 'Программа Computer Engineering'), pt_prog),
-             (T('Applicants with a non-Italian qualification (2026/27)', 'Кандидаты с иностранной квалификацией (2026/27)'), pt_route)],
-    gaps=[T('Tuition for students from Uzbekistan and other countries; 2027/28 call, TIL calendar and places; which courses of the programme are taught in English.',
-            'Стоимость для студентов из Узбекистана и других стран; конкурс 2027/28, календарь TIL и число мест; какие предметы программы преподаются на английском.')])
+             (T('Applicants with a non-Italian qualification (2026/27)', 'Кандидаты с иностранной квалификацией (2026/27)'), pt_route),
+             (T('Tuition Fee Regulations A.Y. 2026/2027 (PDF)', 'Положение об оплате 2026/2027 (PDF)'), pt_fee)],
+    gaps=[T('2027/28 tuition amounts; 2027/28 call, TIL calendar and places; which courses of the programme are taught in English.',
+            'Суммы оплаты на 2027/28; конкурс 2027/28, календарь TIL и число мест; какие предметы программы преподаются на английском.')])
 
 # ---------------------------------------------------------------- LUISS Guido Carli
 lu_test = 'https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students'
@@ -261,28 +267,36 @@ uni('it', 'universita-cattolica-del-sacro-cuore', 'Università Cattolica del Sac
 cf_rounds = 'https://drive.google.com/file/d/1_Hs_vHiFQ_K3d26kD84_tQBz8pC7gX37/view'
 cf_news = 'https://apply.unive.it/news/new/140-apply-admission---citizenship-group-1'
 cf_visa = 'https://www.unive.it/pag/40976/'
+cf_prog = 'https://apply.unive.it/courses/course/270-ba-economics-and-business'
+cf_pdf = 'https://www.unive.it/pag/fileadmin/user_upload/inglese/international/doc/degree-seeking/CaFoscari_EnglishDegreeProgrammes.pdf'
 G1 = T('Non-EU applicants needing a visa, Citizenship Group 1 (includes Uzbekistan)', 'Кандидаты вне ЕС с визой, группа гражданства 1 (включая Узбекистан)')
 cfq = 'BACHELOR’S AND MASTER’S DEGREE ADMISSION ROUNDS FOR 2027/2028 FOR NON-EU APPLICANTS REQUIRING A VISA - CITIZENSHIP GROUP 1 … '
 uni('it', 'ca-foscari-university-of-venice', "Ca' Foscari University of Venice", "Ca' Foscari", T('Venice', 'Венеция'), T('Veneto', 'Венето'),
     'public', T('Public university', 'Государственный университет'),
-    T('Economics and Business — a bachelor’s degree taught in English in Venice, open to non-EU visa applicants in the second and third 2027/28 admission rounds.',
-      'Economics and Business — бакалавриат на английском в Венеции; для визовых кандидатов вне ЕС открыт во втором и третьем раундах 2027/28.'),
+    T('Economics and Business — a three-year bachelor’s degree (180 ECTS) taught in English in Venice with limited admission (SAT or CISIA entry test); open to non-EU visa applicants in the second and third 2027/28 admission rounds.',
+      'Economics and Business — трёхлетний бакалавриат (180 ECTS) на английском в Венеции с ограниченным приёмом (SAT или тест CISIA); для визовых кандидатов вне ЕС открыт во втором и третьем раундах 2027/28.'),
     ['economics', 'business'],
     {'website': 'https://www.unive.it/', 'admissions': cf_news, 'international': cf_news,
-     'portal': 'https://apply.unive.it/', 'programs': cf_news, 'cost': None},
-    day=D,
-    english={'requirement': 'unknown',
-             'note': T('The English requirement for this programme was not read on the pages used here.', 'Требование к английскому для этой программы на использованных страницах не прочитано.')},
-    academic={'sat': None,
-              'note': T('Some bachelor’s degrees use the CISIA CEnT-S or a Selexi entry test; whether this programme does was not confirmed.', 'Часть программ бакалавриата использует тест CISIA CEnT-S или Selexi; применяется ли он к этой программе, не подтверждено.'),
+     'portal': 'https://apply.unive.it/', 'programs': cf_prog, 'cost': cf_prog},
+    day=D2,
+    english={'ielts': 5.5, 'toefl': 72, 'requirement': 'required-unless-exempt',
+             'note': T('English at B2 is mandatory for enrolment. You may apply before obtaining the certificate but must provide it to enrol; the university runs no English test of its own. The 2027/2028 brochure gives IELTS 5.5 and TOEFL iBT 72 as B2 minimums for most programmes.',
+                       'Английский B2 обязателен для зачисления. Подать заявку можно до получения сертификата, но для зачисления он нужен; собственного теста английского у вуза нет. В брошюре 2027/2028 минимумы B2 для большинства программ: IELTS 5.5 и TOEFL iBT 72.')},
+    academic={'sat': 'required-alternatives',
+              'note': T('Limited-admission programme with a written test of mathematics and reasoning: SAT, CISIA CEnT-S (English) or TOLC-E (Italian) results are accepted. Non-EU applicants needing a visa must already have the official result when they submit; CEnT-S candidates may also be asked to an oral interview.',
+                        'Программа с ограниченным приёмом и письменным тестом по математике и логике: принимаются SAT, CISIA CEnT-S (на английском) или TOLC-E (на итальянском). Кандидаты вне ЕС с визой должны иметь официальный результат уже при подаче; с CEnT-S могут пригласить на устное собеседование.'),
               'quals': T('Applicants with an international entrance qualification apply on apply.unive.it. At enrolment bachelor’s students upload the study visa, the school diploma and transcript (officially translated into Italian or English if needed) and a CIMEA statement or Declaration of Value.',
                          'Кандидаты с иностранным образованием подают через apply.unive.it. При зачислении нужны учебная виза, школьный аттестат и оценки (с официальным переводом на итальянский или английский при необходимости) и справка CIMEA или Declaration of Value.')},
     documents=[T('School diploma and transcript, officially translated into Italian or English if needed.', 'Школьный аттестат и оценки, при необходимости с официальным переводом на итальянский или английский.'),
                T('CIMEA statement of comparability, Declaration of Value or ARDI statement.', 'Справка CIMEA о сопоставимости, Declaration of Value или справка ARDI.'),
                T('Italian study visa (after Universitaly pre-enrolment).', 'Итальянская учебная виза (после предварительной регистрации Universitaly).')],
     platforms=['apply.unive.it (DreamApply)', 'Universitaly'],
-    costs=cost(None, 'not-checked', None, D, None,
-               T('Tuition for non-EU students is given in a PDF brochure that was not read here.', 'Стоимость для студентов вне ЕС указана в PDF-брошюре, которая здесь не читалась.')),
+    fee={'amount': 30, 'note': T('Application fee, non-refundable; covers up to two programmes.', 'Сбор за заявку, не возвращается; покрывает до двух программ.'), 'source': cf_prog, 'verified': D2},
+    costs=cost('2027–2028', 'confirmed', cf_prog, D2,
+               T('2027/28: €1,300 a year, shown on the programme page with Uzbekistan as the citizenship.', '2027/28: €1 300 в год — так указано на странице программы при гражданстве Узбекистан.'),
+               T('The 2027/2028 English-programmes brochure (PDF page 5) sets bachelor’s tuition at €2,385 for Italy/EU, €2,100 for non-EU OECD countries, €700 for listed developing countries and €1,300 for all other countries. Tuition only; living costs are separate.',
+                 'В брошюре программ на английском 2027/2028 (стр. 5 PDF) плата бакалавриата: €2 385 для Италии/ЕС, €2 100 для стран ОЭСР вне ЕС, €700 для стран из списка развивающихся и €1 300 для всех остальных. Только обучение; проживание отдельно.'),
+               tuition=1300, items=[(T('Annual tuition fee 2027/28', 'Годовая плата 2027/28'), 1300)]),
     deadlines=[
         C(D, T('Admission round 2 (all English-taught bachelor’s degrees)', 'Раунд приёма 2 (все бакалавриаты на английском)'), 'admission', '2027-03-04', cf_rounds,
           cfq + 'Admission round 2 4 Feb. - 4 Mar. 2027 … Bachelor’s degrees taught in English: All available', 'explicit-date', G1, None,
@@ -292,11 +306,13 @@ uni('it', 'ca-foscari-university-of-venice', "Ca' Foscari University of Venice",
           cfq + 'Admission round 3 25 March - 15 April 2027 … Economics and Business', 'explicit-date', G1, None,
           T('Open 25 March – 15 April 2027 only for Business Administration and Management, Digital Management, Economics and Business, Hospitality Innovation and E-tourism, Computer Science (Data Science) and Philosophy International and Economic Studies. Round 4 is not available for English-taught bachelor’s degrees.',
             'Открыт 25 марта – 15 апреля 2027 только для Business Administration and Management, Digital Management, Economics and Business, Hospitality Innovation and E-tourism, Computer Science (Data Science) и Philosophy International and Economic Studies. Раунд 4 для бакалавриатов на английском недоступен.'))],
-    sources=[(T('Admission rounds 2027/28, Citizenship Group 1 (linked from the application portal)', 'Раунды приёма 2027/28, группа 1 (ссылка с портала подачи)'), cf_rounds),
+    sources=[(T('Economics and Business on the application portal (2027/28)', 'Economics and Business на портале подачи (2027/28)'), cf_prog),
+             (T('Degree programmes taught in English 2027/2028 (PDF brochure)', 'Программы на английском 2027/2028 (PDF-брошюра)'), cf_pdf),
+             (T('Admission rounds 2027/28, Citizenship Group 1 (linked from the application portal)', 'Раунды приёма 2027/28, группа 1 (ссылка с портала подачи)'), cf_rounds),
              (T('When to apply — Citizenship Group 1', 'Когда подавать — группа гражданства 1'), cf_news),
              (T('Enrolment for non-EU students who require a visa', 'Зачисление студентов вне ЕС с визой'), cf_visa)],
-    gaps=[T('English requirement and accepted certificates; entry test for the programme; tuition for non-EU students; programme duration and credits.',
-            'Требование к английскому и сертификаты; вступительный тест программы; стоимость для студентов вне ЕС; длительность и кредиты программы.')])
+    gaps=[T('Full list of accepted English certificates and exemptions (linked from the programme page); minimum SAT or CISIA score; number of places for non-EU applicants.',
+            'Полный список сертификатов английского и освобождений (ссылка со страницы программы); минимальный балл SAT или CISIA; число мест для кандидатов вне ЕС.')])
 
 # ---------------------------------------------------------------- University of Pavia
 pv_prog = 'https://apply.unipv.eu/en_GB/courses/course/203-bachelors-degree-social-sciences-global-challenges'
@@ -371,26 +387,51 @@ uni('it', 'university-of-turin', 'University of Turin', 'UniTo', T('Turin', 'Т�
 
 # ---------------------------------------------------------------- Sapienza University of Rome
 sa_prog = 'https://corsidilaurea.uniroma1.it/en/course/34177'
+sa_adm = 'https://www.uniroma1.it/en/admissions'
+sa_fee = 'https://www.uniroma1.it/en/content/standard-registration-fee-amounts'
+sa_req = 'https://www.uniroma1.it/sites/default/files/field_file_allegati/academic_requirements_movein_2026-2027_web_20260608.pdf'
+sa_lang = 'https://www.uniroma1.it/sites/default/files/field_file_allegati/language_requirements_sapienza_2026.pdf'
+SAVISA = T('Non-EU candidates residing abroad and requiring a visa', 'Кандидаты вне ЕС, живущие за границей и нуждающиеся в визе')
 uni('it', 'sapienza-university-of-rome', 'Sapienza University of Rome', 'Sapienza', T('Rome', 'Рим'), T('Lazio', 'Лацио'),
     'public', T('Public university', 'Государственный университет'),
-    T('Economics and Finance — a three-year bachelor’s degree (class L-33) in Rome with an Italian track and an English track.',
-      'Economics and Finance — трёхлетний бакалавриат (класс L-33) в Риме с итальянским и английским треками.'),
+    T('Economics and Finance — a three-year bachelor’s degree (class L-33) in Rome; one of its four tracks is taught in English. Applicants from abroad first pass an online pre-selection on MoveIn.',
+      'Economics and Finance — трёхлетний бакалавриат (класс L-33) в Риме; один из четырёх треков преподаётся на английском. Кандидаты из-за рубежа сначала проходят онлайн-предотбор на MoveIn.'),
     ['economics'],
-    {'website': 'https://www.uniroma1.it/en', 'admissions': None, 'international': None,
-     'portal': None, 'programs': sa_prog, 'cost': None},
-    day=D, language='English and Italian',
-    english={'requirement': 'unknown',
-             'note': T('Not read: the university’s international admission pages returned server errors (HTTP 500) when checked on 2 December 2026.', 'Не прочитано: страницы международного приёма вуза при проверке 2 декабря 2026 выдавали ошибку сервера (HTTP 500).')},
-    academic={'sat': None,
-              'note': T('Not read for the same reason; the admission route for non-EU applicants (online pre-selection and Universitaly) is not recorded.', 'По той же причине не прочитано; маршрут приёма для кандидатов вне ЕС (онлайн-предотбор и Universitaly) не записан.'),
-              'quals': T('Not read.', 'Не прочитано.')},
-    documents=[],
-    platforms=['Universitaly'],
-    costs=cost(None, 'not-checked', None, D, None,
-               T('Tuition was not read: the university’s international pages returned server errors.', 'Стоимость не прочитана: международные страницы вуза выдавали ошибку сервера.')),
-    sources=[(T('Economics and Finance — programme page', 'Economics and Finance — страница программы'), sa_prog)],
-    gaps=[T('Everything about admission for 2027/28: pre-selection, English requirement, entry test, deadlines and tuition. Only the programme page could be read.',
-            'Всё о приёме на 2027/28: предотбор, требования к английскому, вступительный тест, сроки и стоимость. Удалось прочитать только страницу программы.')])
+    {'website': 'https://www.uniroma1.it/en', 'admissions': sa_adm, 'international': sa_adm,
+     'portal': 'https://sapienza.gomovein.com/', 'programs': sa_prog, 'cost': sa_fee},
+    day=D2, language='English and Italian',
+    english={'ielts': 5.5, 'toefl': 80, 'requirement': 'required-unless-exempt',
+             'note': T('2026/27 requirements: English at B2 — IELTS 5.5, TOEFL iBT 80, Cambridge B2 First or Trinity ISE II or higher. Waived for native speakers, holders of an English-taught diploma from the EU/EEA/Schengen, Australia, Canada, New Zealand, the UK or the US, and IB or GCSE holders. 2027/28 requirements are not published yet.',
+                       'Требования 2026/27: английский B2 — IELTS 5.5, TOEFL iBT 80, Cambridge B2 First или Trinity ISE II и выше. Не нужен носителям языка, выпускникам школ с обучением на английском в ЕС/ЕЭЗ/Шенгене, Австралии, Канаде, Новой Зеландии, Великобритании или США, а также при IB или GCSE. Требования 2027/28 ещё не опубликованы.'),
+             'waiver': T('Native speakers; English-taught diploma from the EU/EEA/Schengen, Australia, Canada, New Zealand, the UK or the US; IB, GCSE or comparable.',
+                         'Носители языка; аттестат с обучением на английском из ЕС/ЕЭЗ/Шенгена, Австралии, Канады, Новой Зеландии, Великобритании или США; IB, GCSE или аналог.')},
+    academic={'sat': 'required-alternatives',
+              'note': T('2026/27 pre-selection: one entry test is mandatory — SAT 960 or higher (taken from 1 January 2024) or CISIA CEnT-S with a converted score above zero; the English TOLC is no longer accepted. Minimum school GPA 80/100.',
+                        'Предотбор 2026/27: обязателен один тест — SAT от 960 (сдан с 1 января 2024) или CISIA CEnT-S с пересчитанным баллом выше нуля; английский TOLC больше не принимается. Минимальный средний балл аттестата — 80/100.'),
+              'quals': T('A high-school diploma after at least 12 years of schooling (or 11 years plus a Foundation Year or one year of higher education). A solid mathematics background is strongly required; scientific or quantitative school studies are preferred. The university publishes a list of accepted qualifications by country.',
+                         'Школьный аттестат после не менее 12 лет обучения (или 11 лет плюс Foundation Year либо год в вузе). Нужна сильная математика; предпочтение — выпускникам естественно-научных и математических профилей. Вуз публикует список признаваемых документов по странам.')},
+    documents=[T('Passport.', 'Паспорт.'), T('High-school diploma and transcript.', 'Школьный аттестат и оценки.'),
+               T('English certificate (unless waived).', 'Сертификат английского (если нет освобождения).'),
+               T('Official SAT or CEnT-S result as a PDF showing the candidate’s data and score; a screenshot or booking confirmation is not enough.', 'Официальный результат SAT или CEnT-S в PDF с данными кандидата и баллом; скриншот или подтверждение записи не подходят.')],
+    platforms=['MoveIn', 'Infostud', 'Universitaly'],
+    fee={'amount': 30, 'note': T('Pre-selection application fee for each application (at most two per candidate per intake); no waiver.', 'Сбор за каждую заявку на предотбор (не больше двух на кандидата за набор); освобождения нет.'), 'source': sa_adm, 'verified': D2},
+    costs=cost('2026–2027', 'previous-cycle', sa_fee, D2,
+               T('2026/27: €300 a year for students with income in Uzbekistan (Band A of the fixed contributions for foreign income), paid in three instalments of €90, €105 and €105.',
+                 '2026/27: €300 в год для студентов с доходом в Узбекистане (группа A фиксированных взносов для иностранного дохода), тремя взносами €90, €105 и €105.'),
+               T('Students whose income is abroad and who cannot submit an Italian ISEE pay a fixed contribution by country: Band A €300, Band B €700, Band C €1,500; Uzbekistan is listed in Band A. The page does not say whether the €140 regional tax and €16 stamp duty are added. 2027/28 amounts are not published yet; living costs are separate.',
+                 'Студенты с доходом за рубежом без итальянского ISEE платят фиксированный взнос по стране: группа A — €300, B — €700, C — €1 500; Узбекистан в группе A. Добавляются ли региональный налог €140 и гербовый сбор €16, страница не говорит. Суммы 2027/28 ещё не опубликованы; проживание отдельно.'),
+               tuition=300, items=[(T('Band A fixed contribution, 2026/27', 'Фиксированный взнос группы A, 2026/27'), 300)]),
+    deadlines=[P(D2, T('MoveIn pre-selection (2026/27, non-EU visa applicants)', 'Предотбор MoveIn (2026/27, кандидаты вне ЕС с визой)'), 'admission', '2026-05-15', sa_adm,
+                 'December 22, 2025 - May 15, 2026: pre-selection procedure on MoveIn platform', applies=SAVISA,
+                 note=T('Pre-accepted students then had to register on Universitaly by 30 June 2026. The 2027/28 pre-selection dates are not published yet.',
+                        'Предварительно принятые затем регистрировались на Universitaly до 30 июня 2026. Даты предотбора 2027/28 ещё не опубликованы.'))],
+    sources=[(T('Economics and Finance — programme page', 'Economics and Finance — страница программы'), sa_prog),
+             (T('International admissions and pre-selection (2026/27)', 'Международный приём и предотбор (2026/27)'), sa_adm),
+             (T('Admission requirements 2026/2027 (PDF, pages 13–14)', 'Требования к приёму 2026/2027 (PDF, стр. 13–14)'), sa_req),
+             (T('English language requirements (PDF)', 'Требования к английскому (PDF)'), sa_lang),
+             (T('Standard fee amounts, art. 38 (fixed contributions for foreign income)', 'Стандартные суммы оплаты, ст. 38 (фиксированные взносы для иностранного дохода)'), sa_fee)],
+    gaps=[T('2027/28 pre-selection dates, requirements and fees; whether the regional tax and stamp duty are added to the Band A amount; number of places for non-EU applicants.',
+            'Даты, требования и суммы предотбора 2027/28; добавляются ли региональный налог и гербовый сбор к сумме группы A; число мест для кандидатов вне ЕС.')])
 
 # ---------------------------------------------------------------- University of Rome Tor Vergata (replaces Pisa: no English-taught bachelor route found)
 tv = 'https://economia.uniroma2.it/ba/globalgovernance/'

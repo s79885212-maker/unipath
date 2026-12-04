@@ -1,0 +1,30 @@
+{
+  "read": "2026-12-04",
+  "permission": "Owner message of 2026-12-04 («продолжи все это сделай и заливай») for the PoliTo and Ca' Foscari PDFs; AGENTS.md permission of 2 November 2026 for official admission and cost PDFs.",
+  "documents": [
+    {"university": "politecnico-di-torino", "access": "pdf-read",
+     "url": "https://www.polito.it/sites/default/files/2026-10/ENG_Regolamento%20L%20imma%2025_26%20+%20LM_LS.pdf",
+     "title": "Tuition Fee Regulations A.Y. 2026/2027",
+     "facts": [{"page": 7, "quote": "cannot be lower than €600.00 (Tmin); cannot exceed €3.600.00 (Tmax)"},
+               {"page": 31, "quote": "Uzbekistan 761 €"}]},
+    {"university": "ca-foscari-university-of-venice", "access": "pdf-read",
+     "url": "https://www.unive.it/pag/fileadmin/user_upload/inglese/international/doc/degree-seeking/CaFoscari_EnglishDegreeProgrammes.pdf",
+     "title": "Degree programmes taught in English 2027/2028",
+     "facts": [{"page": 5, "quote": "Students from all other countries € 1,300 € 1,300"},
+               {"page": 6, "quote": "B2-level knowledge of English (e.g., IELTS, minimum 5.5; TOEFL IBT, minimum 72)"}]},
+    {"university": "sapienza-university-of-rome", "access": "pdf-read",
+     "url": "https://www.uniroma1.it/sites/default/files/field_file_allegati/academic_requirements_movein_2026-2027_web_20260608.pdf",
+     "title": "Admission requirements 2026/2027 (MoveIn pre-selection)",
+     "facts": [{"page": 13, "quote": "SAT (College Board): 960 or higher (acquired from the 1st of January 2024)"},
+               {"page": 14, "quote": "MINIMUM GPA: 80/100 … IELTS 5.5 or higher … TOEFL iBT 80 or higher"}]},
+    {"university": "sapienza-university-of-rome", "access": "pdf-read",
+     "url": "https://www.uniroma1.it/sites/default/files/field_file_allegati/language_requirements_sapienza_2026.pdf",
+     "title": "English language requirements",
+     "facts": [{"page": 1, "quote": "Upper Intermediate - Common European Framework of Reference for Languages (CEFR) Level B2"}]},
+    {"university": "universidad-europea-de-madrid", "access": "pdf-read",
+     "url": "https://universidadeuropea.com/resources/media/documents/TARIFARIOS_GRADO_2026_2027.pdf",
+     "title": "Academic Fees, Undergraduate Programs, Academic Year 2026/2027 (Madrid)",
+     "facts": [{"page": 3, "quote": "La realización de pruebas de admisión, para titulaciones presenciales, tiene un coste de 150€."},
+               {"page": 5, "quote": "Global Bachelor's Degree in International Business 1.600 € 293 € 60 17.580,0 € … 19.180,0 €"}]}
+  ]
+}

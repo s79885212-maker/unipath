@@ -1655,7 +1655,7 @@ window.UNIPATH.universities.push(
     "scholarships": null,
     "financialAid": null,
     "programs": "https://universidadeuropea.com/en/degree-international-business-madrid/",
-    "cost": null
+    "cost": "https://universidadeuropea.com/en/study-ue/financial-information/"
   },
   "admissions": {
     "platforms": [
@@ -1663,10 +1663,13 @@ window.UNIPATH.universities.push(
     ],
     "deadlines": [],
     "applicationFee": {
-      "amount": null,
+      "amount": 150,
       "currency": "EUR",
       "waiverAvailableToInternational": null,
-      "waiver": null
+      "waiver": null,
+      "note": "Admission tests for on-campus degrees (2026/27 fee table).",
+      "source": "https://universidadeuropea.com/resources/media/documents/TARIFARIOS_GRADO_2026_2027.pdf",
+      "verified": "2026-12-04"
     },
     "documents": [
       "Recognised secondary qualification.",
@@ -1707,16 +1710,30 @@ window.UNIPATH.universities.push(
   },
   "costs": {
     "currency": "EUR",
-    "academicYear": null,
-    "status": "not-checked",
-    "breakdown": null,
-    "headline": null,
-    "items": [],
+    "academicYear": "2026–2027",
+    "status": "previous-cycle",
+    "breakdown": {
+      "tuition": 17580,
+      "period": "year"
+    },
+    "headline": "2026/27, first full year of the Global Bachelor’s Degree in International Business: €17,580 tuition (60 ECTS at €293) plus a €1,600 place reservation — €19,180 in the university’s table.",
+    "items": [
+      {
+        "label": "Tuition, first year 2026/27 (60 ECTS × €293)",
+        "amount": 17580,
+        "group": "tuition"
+      },
+      {
+        "label": "Place reservation 2026/27",
+        "amount": 1600,
+        "group": "tuition"
+      }
+    ],
     "billedSubtotal": null,
     "totalText": null,
-    "note": "Tuition is not published on the programme page.",
-    "source": null,
-    "verified": "2026-12-02"
+    "note": "Academic fee table 2026/2027 for first-time students at Universidad Europea de Madrid (PDF page 5). Tuition can be paid in 10 monthly payments of €1,758 or 12 of €1,465. 2027/28 prices are not published yet; living costs are separate.",
+    "source": "https://universidadeuropea.com/resources/media/documents/TARIFARIOS_GRADO_2026_2027.pdf",
+    "verified": "2026-12-04"
   },
   "scholarships": {
     "fullRide": {
@@ -1754,7 +1771,17 @@ window.UNIPATH.universities.push(
     {
       "label": "Bachelor of International Business",
       "url": "https://universidadeuropea.com/en/degree-international-business-madrid/",
-      "verified": "2026-12-02"
+      "verified": "2026-12-04"
+    },
+    {
+      "label": "Financial information",
+      "url": "https://universidadeuropea.com/en/study-ue/financial-information/",
+      "verified": "2026-12-04"
+    },
+    {
+      "label": "Academic fees for undergraduate degrees 2026/2027, Madrid (PDF)",
+      "url": "https://universidadeuropea.com/resources/media/documents/TARIFARIOS_GRADO_2026_2027.pdf",
+      "verified": "2026-12-04"
     }
   ],
   "verification": {
@@ -1763,10 +1790,10 @@ window.UNIPATH.universities.push(
       "Named programme, campus, teaching language and international entry route."
     ],
     "unconfirmed": [
-      "Tuition; application deadlines; accepted English certificates."
+      "2027/28 tuition; application deadlines; accepted English certificates."
     ]
   },
-  "lastVerified": "2026-12-02",
+  "lastVerified": "2026-12-04",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -1814,7 +1841,17 @@ window.UNIPATH.universities.push(
         {
           "label": "Bachelor of International Business",
           "url": "https://universidadeuropea.com/en/degree-international-business-madrid/",
-          "verified": "2026-12-02"
+          "verified": "2026-12-04"
+        },
+        {
+          "label": "Financial information",
+          "url": "https://universidadeuropea.com/en/study-ue/financial-information/",
+          "verified": "2026-12-04"
+        },
+        {
+          "label": "Academic fees for undergraduate degrees 2026/2027, Madrid (PDF)",
+          "url": "https://universidadeuropea.com/resources/media/documents/TARIFARIOS_GRADO_2026_2027.pdf",
+          "verified": "2026-12-04"
         }
       ]
     }
@@ -3308,13 +3345,13 @@ window.UNIPATH.universities.push(
   "programNote": "Official undergraduate degrees, taught mainly in Spanish; applicants with a school qualification from a non-EU system without an agreement enter after homologation, either with the PAU or through the “foreign students” phase.",
   "links": {
     "website": "https://www.ugr.es/en",
-    "admissions": "https://saap.ugr.es/grados/estudiantes-extranjeros/preuniversitarios-homologables",
-    "internationalAdmissions": "https://saap.ugr.es/grados/estudiantes-extranjeros/preuniversitarios-homologables",
+    "admissions": "https://www.ugr.es/info/perfiles/futuros-estudiantes/grado-acceso-admision/fuera-union-europea-paises-sin-convenio",
+    "internationalAdmissions": "https://www.ugr.es/info/perfiles/futuros-estudiantes/grado-acceso-admision/fuera-union-europea-paises-sin-convenio",
     "applicationPortal": "https://saap.ugr.es/grados/estudiantes-extranjeros/preuniversitarios-homologables",
     "scholarships": null,
     "financialAid": null,
     "programs": null,
-    "cost": null
+    "cost": "https://www.ugr.es/info/perfiles/futuros-estudiantes/grado-acceso-admision/fuera-union-europea-paises-sin-convenio"
   },
   "admissions": {
     "platforms": [
@@ -3341,16 +3378,16 @@ window.UNIPATH.universities.push(
     "ielts": {
       "min": null,
       "recommended": null,
-      "note": "Teaching is mainly in Spanish; the Spanish-language requirement was not read."
+      "note": "No language certificate is required for access and admission (2026/27 information). All degrees are taught mainly in Spanish, except language degrees and the bilingual degrees in Economics and in Primary Education; the university recommends at least B2 Spanish."
     },
     "toefl": {
       "min": null,
       "recommended": null,
-      "note": "Teaching is mainly in Spanish; the Spanish-language requirement was not read."
+      "note": "No language certificate is required for access and admission (2026/27 information). All degrees are taught mainly in Spanish, except language degrees and the bilingual degrees in Economics and in Primary Education; the university recommends at least B2 Spanish."
     },
     "duolingo": null,
     "waiver": null,
-    "note": "Teaching is mainly in Spanish; the Spanish-language requirement was not read."
+    "note": "No language certificate is required for access and admission (2026/27 information). All degrees are taught mainly in Spanish, except language degrees and the bilingual degrees in Economics and in Primary Education; the university recommends at least B2 Spanish."
   },
   "academics": {
     "gpa": null,
@@ -3367,16 +3404,25 @@ window.UNIPATH.universities.push(
   },
   "costs": {
     "currency": "EUR",
-    "academicYear": null,
-    "status": "not-checked",
-    "breakdown": null,
-    "headline": null,
-    "items": [],
+    "academicYear": "2026–2027",
+    "status": "previous-cycle",
+    "breakdown": {
+      "tuition": 757.2,
+      "period": "year"
+    },
+    "headline": "2026/27: €12.62 per ECTS credit at first enrolment — €757.20 for a usual 60-credit first year, the same for Spanish and international students.",
+    "items": [
+      {
+        "label": "60 ECTS at €12.62, first enrolment 2026/27",
+        "amount": 757.2,
+        "group": "tuition"
+      }
+    ],
     "billedSubtotal": null,
     "totalText": null,
-    "note": "Fees were not read.",
-    "source": null,
-    "verified": "2026-12-02"
+    "note": "Prices are set each year by the regional government of Andalusia, usually in July. Repeated credits cost more (€25.25 the second time). An administrative fee of about €64.80 is charged in the first year. Payment in two instalments is possible. Living costs are separate.",
+    "source": "https://www.ugr.es/info/perfiles/futuros-estudiantes/grado-acceso-admision/fuera-union-europea-paises-sin-convenio",
+    "verified": "2026-12-04"
   },
   "scholarships": {
     "fullRide": {
@@ -3412,9 +3458,14 @@ window.UNIPATH.universities.push(
   },
   "sources": [
     {
+      "label": "Admission from countries outside the EU without agreements (2026/27)",
+      "url": "https://www.ugr.es/info/perfiles/futuros-estudiantes/grado-acceso-admision/fuera-union-europea-paises-sin-convenio",
+      "verified": "2026-12-04"
+    },
+    {
       "label": "Admission with homologable pre-university studies",
       "url": "https://saap.ugr.es/grados/estudiantes-extranjeros/preuniversitarios-homologables",
-      "verified": "2026-12-02"
+      "verified": "2026-12-04"
     }
   ],
   "verification": {
@@ -3423,10 +3474,10 @@ window.UNIPATH.universities.push(
       "Named programme, campus, teaching language and international entry route."
     ],
     "unconfirmed": [
-      "A named degree taught in English; 2027/2028 dates and places in the foreign-students phase; Spanish requirement; fees."
+      "A named degree taught in English; 2027/2028 dates and places in the foreign-students phase (published by the Andalusian single district); 2027/28 prices."
     ]
   },
-  "lastVerified": "2026-12-02",
+  "lastVerified": "2026-12-04",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -3451,8 +3502,8 @@ window.UNIPATH.universities.push(
         "status": "year-not-stated"
       },
       "english": {
-        "requirement": "unknown",
-        "note": "Teaching is mainly in Spanish; the Spanish-language requirement was not read.",
+        "requirement": "not-required",
+        "note": "No language certificate is required for access and admission (2026/27 information). All degrees are taught mainly in Spanish, except language degrees and the bilingual degrees in Economics and in Primary Education; the university recommends at least B2 Spanish.",
         "waiver": null,
         "ielts": {
           "accepted": null,
@@ -3474,9 +3525,14 @@ window.UNIPATH.universities.push(
       ],
       "sources": [
         {
+          "label": "Admission from countries outside the EU without agreements (2026/27)",
+          "url": "https://www.ugr.es/info/perfiles/futuros-estudiantes/grado-acceso-admision/fuera-union-europea-paises-sin-convenio",
+          "verified": "2026-12-04"
+        },
+        {
           "label": "Admission with homologable pre-university studies",
           "url": "https://saap.ugr.es/grados/estudiantes-extranjeros/preuniversitarios-homologables",
-          "verified": "2026-12-02"
+          "verified": "2026-12-04"
         }
       ]
     }
@@ -3500,20 +3556,16 @@ window.UNIPATH.universities.push(
     "c2": "#0f2a1f",
     "initials": "V"
   },
-  "description": "Official undergraduate degrees, taught mainly in Spanish (and Valencian); applicants with a non-EU school certificate enter through homologation, UNEDasiss accreditation and the joint pre-enrolment of the five Valencian public universities.",
+  "description": "Degree in Economics — four years, 240 ECTS, 210 places, taught in Spanish and Valencian at the Faculty of Economics (part of the degree can be studied in English); applicants with a non-EU school certificate enter through homologation, UNEDasiss accreditation and the joint pre-enrolment of the five Valencian public universities.",
   "englishTaught": true,
-  "languageOfInstruction": "Spanish",
+  "languageOfInstruction": "Spanish and Valencian",
   "programs": [
-    "social-sciences",
-    "economics",
-    "humanities"
+    "economics"
   ],
   "englishTaughtPrograms": [
-    "social-sciences",
-    "economics",
-    "humanities"
+    "economics"
   ],
-  "programNote": "Official undergraduate degrees, taught mainly in Spanish (and Valencian); applicants with a non-EU school certificate enter through homologation, UNEDasiss accreditation and the joint pre-enrolment of the five Valencian public universities.",
+  "programNote": "Degree in Economics — four years, 240 ECTS, 210 places, taught in Spanish and Valencian at the Faculty of Economics (part of the degree can be studied in English); applicants with a non-EU school certificate enter through homologation, UNEDasiss accreditation and the joint pre-enrolment of the five Valencian public universities.",
   "links": {
     "website": "https://www.uv.es/",
     "admissions": "https://www.uv.es/uvweb/college/en/undergraduate-studies/admission/non-eu-secondary-school-certificate-1285846510741.html",
@@ -3521,8 +3573,8 @@ window.UNIPATH.universities.push(
     "applicationPortal": "https://www.uv.es/uvweb/college/en/undergraduate-studies/admission/non-eu-secondary-school-certificate-1285846510741.html",
     "scholarships": null,
     "financialAid": null,
-    "programs": null,
-    "cost": null
+    "programs": "https://www.uv.es/uvweb/college/en/undergraduate-studies/undergraduate-studies-/degree-programmes-offered/degree-economics-1285846094474/Titulacio.html?id=1285847455792",
+    "cost": "https://www.uv.es/uvweb/college/en/undergraduate-studies/undergraduate-studies-/degree-programmes-offered/degree-economics-1285846094474/Titulacio.html?id=1285847455792"
   },
   "admissions": {
     "platforms": [
@@ -3576,15 +3628,15 @@ window.UNIPATH.universities.push(
   "costs": {
     "currency": "EUR",
     "academicYear": null,
-    "status": "not-checked",
+    "status": "not-published",
     "breakdown": null,
     "headline": null,
     "items": [],
     "billedSubtotal": null,
     "totalText": null,
-    "note": "Fees were not read; non-EU students are treated as non-resident by default.",
-    "source": null,
-    "verified": "2026-12-02"
+    "note": "The degree page lists a first-enrolment price of €12.79 per credit and €25.58 per credit for non-EU students from abroad, but does not say which academic year it applies to, so no yearly figure is shown. Prices are set each year by the Generalitat Valenciana (Decree 122/2026 amending Decree 101/2024); non-EU students are treated as non-resident until they prove residence in Spain.",
+    "source": "https://www.uv.es/uvweb/college/en/undergraduate-studies/undergraduate-studies-/degree-programmes-offered/degree-economics-1285846094474/Titulacio.html?id=1285847455792",
+    "verified": "2026-12-04"
   },
   "scholarships": {
     "fullRide": {
@@ -3620,9 +3672,19 @@ window.UNIPATH.universities.push(
   },
   "sources": [
     {
+      "label": "Degree in Economics",
+      "url": "https://www.uv.es/uvweb/college/en/undergraduate-studies/undergraduate-studies-/degree-programmes-offered/degree-economics-1285846094474/Titulacio.html?id=1285847455792",
+      "verified": "2026-12-04"
+    },
+    {
       "label": "Admission with a non-EU secondary school certificate",
       "url": "https://www.uv.es/uvweb/college/en/undergraduate-studies/admission/non-eu-secondary-school-certificate-1285846510741.html",
-      "verified": "2026-12-02"
+      "verified": "2026-12-04"
+    },
+    {
+      "label": "Fees and exemptions",
+      "url": "https://www.uv.es/uvweb/college/en/undergraduate-studies/enrolment/fees-exemptions-1285846107112.html",
+      "verified": "2026-12-04"
     }
   ],
   "verification": {
@@ -3631,10 +3693,10 @@ window.UNIPATH.universities.push(
       "Named programme, campus, teaching language and international entry route."
     ],
     "unconfirmed": [
-      "A named degree taught in English; 2027/2028 pre-enrolment dates; fees."
+      "The academic year of the per-credit prices; how much of the Economics degree is taught in English; 2027/2028 pre-enrolment dates."
     ]
   },
-  "lastVerified": "2026-12-02",
+  "lastVerified": "2026-12-04",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -3643,15 +3705,13 @@ window.UNIPATH.universities.push(
   "admissionRequirements": [
     {
       "id": "university-of-valencia-programme",
-      "label": "Official undergraduate degrees, taught mainly in Spanish (and Valencian); applicants with a non-EU school certificate enter through homologation, UNEDasiss accreditation and the joint pre-enrolment of the five Valencian public universities.",
+      "label": "Degree in Economics — four years, 240 ECTS, 210 places, taught in Spanish and Valencian at the Faculty of Economics (part of the degree can be studied in English); applicants with a non-EU school certificate enter through homologation, UNEDasiss accreditation and the joint pre-enrolment of the five Valencian public universities.",
       "language": "sp",
       "kind": "direct",
       "level": "bachelor",
       "applicant": "international-first-year",
       "programmeIds": [
-        "social-sciences",
-        "economics",
-        "humanities"
+        "economics"
       ],
       "applicability": {
         "label": "Current programme rules; intake year not stated unless explicitly identified below",
@@ -3682,9 +3742,19 @@ window.UNIPATH.universities.push(
       ],
       "sources": [
         {
+          "label": "Degree in Economics",
+          "url": "https://www.uv.es/uvweb/college/en/undergraduate-studies/undergraduate-studies-/degree-programmes-offered/degree-economics-1285846094474/Titulacio.html?id=1285847455792",
+          "verified": "2026-12-04"
+        },
+        {
           "label": "Admission with a non-EU secondary school certificate",
           "url": "https://www.uv.es/uvweb/college/en/undergraduate-studies/admission/non-eu-secondary-school-certificate-1285846510741.html",
-          "verified": "2026-12-02"
+          "verified": "2026-12-04"
+        },
+        {
+          "label": "Fees and exemptions",
+          "url": "https://www.uv.es/uvweb/college/en/undergraduate-studies/enrolment/fees-exemptions-1285846107112.html",
+          "verified": "2026-12-04"
         }
       ]
     }

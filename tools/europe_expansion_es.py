@@ -2,6 +2,7 @@
 # Spain readings for tools/europe_expansion.py (executed inside it).
 
 D = '2026-12-02'
+D2 = '2026-12-04'
 
 # ---------------------------------------------------------------- Esade (Universitat Ramon Llull)
 ea = 'https://www.esade.edu/bachelor/en/degrees/admissions'
@@ -95,23 +96,34 @@ uni('es', 'saint-louis-university-madrid', 'Saint Louis University – Madrid', 
 
 # ---------------------------------------------------------------- Universidad Europea de Madrid
 ue = 'https://universidadeuropea.com/en/degree-international-business-madrid/'
+ue_fee = 'https://universidadeuropea.com/resources/media/documents/TARIFARIOS_GRADO_2026_2027.pdf'
+ue_fin = 'https://universidadeuropea.com/en/study-ue/financial-information/'
 uni('es', 'universidad-europea-de-madrid', 'Universidad Europea de Madrid', 'UE Madrid', T('Villaviciosa de Odón (Madrid)', 'Вильявисиоса-де-Одон (Мадрид)'), T('Community of Madrid', 'Мадридское сообщество'),
     'private', T('Private university', 'Частный университет'),
     T('Bachelor of International Business — four years, 240 ECTS, taught in English at the Villaviciosa de Odón campus; start September 2027.',
       'Bachelor of International Business — четыре года, 240 ECTS, на английском в кампусе Вильявисиоса-де-Одон; начало — сентябрь 2027.'),
     ['business'],
-    {'website': 'https://universidadeuropea.com/en/', 'admissions': ue, 'international': ue, 'portal': ue, 'programs': ue, 'cost': None},
-    day=D,
+    {'website': 'https://universidadeuropea.com/en/', 'admissions': ue, 'international': ue, 'portal': ue, 'programs': ue, 'cost': ue_fin},
+    day=D2,
     english={'requirement': 'required', 'note': T('Minimum English level required: B2. Accepted certificates were not listed on the programme page.', 'Минимальный уровень английского — B2. Признаваемые сертификаты на странице программы не перечислены.')},
     academic={'sat': None,
               'note': T('The university’s own admission exams; after admission a reservation fee secures the place.', 'Собственные вступительные испытания вуза; после зачисления место закрепляется взносом.'),
               'quals': T('Students from countries without an international agreement with Spain must have their school qualification recognised and take the university test(s).', 'Студенты из стран без международного соглашения с Испанией должны признать свой школьный документ и сдать вузовские тесты.')},
     documents=[T('Recognised secondary qualification.', 'Признанный школьный документ.'), T('Proof of English at B2.', 'Подтверждение английского уровня B2.')],
     platforms=['Universidad Europea admission advisers'],
-    costs=cost(None, 'not-checked', None, D, None, T('Tuition is not published on the programme page.', 'Стоимость на странице программы не опубликована.')),
+    fee={'amount': 150, 'note': T('Admission tests for on-campus degrees (2026/27 fee table).', 'Вступительные испытания для очных программ (таблица оплаты 2026/27).'), 'source': ue_fee, 'verified': D2},
+    costs=cost('2026–2027', 'previous-cycle', ue_fee, D2,
+               T('2026/27, first full year of the Global Bachelor’s Degree in International Business: €17,580 tuition (60 ECTS at €293) plus a €1,600 place reservation — €19,180 in the university’s table.',
+                 '2026/27, первый полный год Global Bachelor’s Degree in International Business: €17 580 за обучение (60 ECTS по €293) плюс бронь места €1 600 — €19 180 по таблице вуза.'),
+               T('Academic fee table 2026/2027 for first-time students at Universidad Europea de Madrid (PDF page 5). Tuition can be paid in 10 monthly payments of €1,758 or 12 of €1,465. 2027/28 prices are not published yet; living costs are separate.',
+                 'Таблица оплаты 2026/2027 для впервые поступающих в Universidad Europea de Madrid (стр. 5 PDF). Обучение можно платить 10 взносами по €1 758 или 12 по €1 465. Цены 2027/28 ещё не опубликованы; проживание отдельно.'),
+               tuition=17580, items=[(T('Tuition, first year 2026/27 (60 ECTS × €293)', 'Обучение, первый курс 2026/27 (60 ECTS × €293)'), 17580),
+                                     (T('Place reservation 2026/27', 'Бронь места 2026/27'), 1600)]),
     deadlines=[],
-    sources=[(T('Bachelor of International Business', 'Bachelor of International Business'), ue)],
-    gaps=[T('Tuition; application deadlines; accepted English certificates.', 'Стоимость; сроки подачи; признаваемые сертификаты английского.')])
+    sources=[(T('Bachelor of International Business', 'Bachelor of International Business'), ue),
+             (T('Financial information', 'Финансовая информация'), ue_fin),
+             (T('Academic fees for undergraduate degrees 2026/2027, Madrid (PDF)', 'Оплата бакалавриата 2026/2027, Мадрид (PDF)'), ue_fee)],
+    gaps=[T('2027/28 tuition; application deadlines; accepted English certificates.', 'Плата 2027/28; сроки подачи; признаваемые сертификаты английского.')])
 
 # ---------------------------------------------------------------- Universidad Pontificia Comillas (ICADE)
 cm = 'https://www.comillas.edu/en/degrees/bachelors-degree-in-business-administration-and-management-ade-e-2-english/'
@@ -277,14 +289,16 @@ uni('es', 'autonomous-university-of-madrid', 'Autonomous University of Madrid', 
 
 # ---------------------------------------------------------------- University of Granada (route for non-EU school qualifications)
 gr = 'https://saap.ugr.es/grados/estudiantes-extranjeros/preuniversitarios-homologables'
+gr_info = 'https://www.ugr.es/info/perfiles/futuros-estudiantes/grado-acceso-admision/fuera-union-europea-paises-sin-convenio'
 uni('es', 'university-of-granada', 'University of Granada', 'UGR', T('Granada', 'Гранада'), T('Andalusia', 'Андалусия'),
     'public', T('Public university', 'Государственный университет'),
     T('Official undergraduate degrees, taught mainly in Spanish; applicants with a school qualification from a non-EU system without an agreement enter after homologation, either with the PAU or through the “foreign students” phase.',
       'Официальные программы бакалавриата, в основном на испанском; выпускники школ из стран вне ЕС без соглашения поступают после омологации — с экзаменом PAU или через «фазу для иностранцев».'),
     ['social-sciences', 'humanities', 'economics'],
-    {'website': 'https://www.ugr.es/en', 'admissions': gr, 'international': gr, 'portal': gr, 'programs': None, 'cost': None},
-    day=D, language='Spanish',
-    english={'requirement': 'unknown', 'note': T('Teaching is mainly in Spanish; the Spanish-language requirement was not read.', 'Обучение в основном на испанском; требование к испанскому не прочитано.')},
+    {'website': 'https://www.ugr.es/en', 'admissions': gr_info, 'international': gr_info, 'portal': gr, 'programs': None, 'cost': gr_info},
+    day=D2, language='Spanish',
+    english={'requirement': 'not-required', 'note': T('No language certificate is required for access and admission (2026/27 information). All degrees are taught mainly in Spanish, except language degrees and the bilingual degrees in Economics and in Primary Education; the university recommends at least B2 Spanish.',
+                                                      'Для поступления языковой сертификат не требуется (информация 2026/27). Все программы идут в основном на испанском, кроме языковых и двуязычных программ по экономике и начальному образованию; вуз рекомендует испанский не ниже B2.')},
     academic={'sat': None,
               'note': T('Two routes: with the PAU (through UNEDasiss, in Spain or abroad), which gives access to all places in the ordinary phase; or without the PAU through the “Fase de Extranjeros” (for those who finished school abroad after 1 January 2023 — the rule for 2026/2027, updated each year) and the extraordinary phase for vacant places.',
                         'Два пути: с PAU (через UNEDasiss, в Испании или за рубежом) — доступ ко всем местам в основной фазе; или без PAU через «Fase de Extranjeros» (для окончивших школу за рубежом после 1 января 2023 — правило 2026/2027, меняется ежегодно) и дополнительную фазу на свободные места.'),
@@ -292,20 +306,29 @@ uni('es', 'university-of-granada', 'University of Granada', 'UGR', T('Granada', 
                          'Омологация школьного документа обязательна; временное место можно получить по квитанции о подаче на омологацию, окончательный документ нужно представить в течение первого курса.')},
     documents=[T('Homologation of the school qualification (or the application receipt).', 'Омологация школьного документа (или квитанция о подаче).'), T('UNEDasiss accreditation if taking the PAU route.', 'Аккредитация UNEDasiss при пути через PAU.')],
     platforms=['UGR pre-enrolment', 'UNEDasiss'],
-    costs=cost(None, 'not-checked', None, D, None, T('Fees were not read.', 'Стоимость не прочитана.')),
+    costs=cost('2026–2027', 'previous-cycle', gr_info, D2,
+               T('2026/27: €12.62 per ECTS credit at first enrolment — €757.20 for a usual 60-credit first year, the same for Spanish and international students.',
+                 '2026/27: €12,62 за кредит ECTS при первом зачислении — €757,20 за обычный первый курс из 60 кредитов, одинаково для испанских и иностранных студентов.'),
+               T('Prices are set each year by the regional government of Andalusia, usually in July. Repeated credits cost more (€25.25 the second time). An administrative fee of about €64.80 is charged in the first year. Payment in two instalments is possible. Living costs are separate.',
+                 'Цены каждый год устанавливает правительство Андалусии, обычно в июле. Повторные кредиты дороже (€25,25 во второй раз). В первый год берётся административный сбор около €64,80. Можно платить в два взноса. Проживание отдельно.'),
+               tuition=757.2, items=[(T('60 ECTS at €12.62, first enrolment 2026/27', '60 ECTS по €12,62, первое зачисление 2026/27'), 757.2)]),
     deadlines=[],
-    sources=[(T('Admission with homologable pre-university studies', 'Приём с омологируемым школьным образованием'), gr)],
-    gaps=[T('A named degree taught in English; 2027/2028 dates and places in the foreign-students phase; Spanish requirement; fees.', 'Конкретная программа на английском; даты и места фазы для иностранцев 2027/2028; требование к испанскому; стоимость.')])
+    sources=[(T('Admission from countries outside the EU without agreements (2026/27)', 'Приём из стран вне ЕС без соглашений (2026/27)'), gr_info),
+             (T('Admission with homologable pre-university studies', 'Приём с омологируемым школьным образованием'), gr)],
+    gaps=[T('A named degree taught in English; 2027/2028 dates and places in the foreign-students phase (published by the Andalusian single district); 2027/28 prices.',
+            'Конкретная программа на английском; даты и места фазы для иностранцев 2027/2028 (публикует единый округ Андалусии); цены 2027/28.')])
 
 # ---------------------------------------------------------------- University of Valencia (replaces University of Barcelona: its site is behind an automated access check)
 vl = 'https://www.uv.es/uvweb/college/en/undergraduate-studies/admission/non-eu-secondary-school-certificate-1285846510741.html'
+vl_eco = 'https://www.uv.es/uvweb/college/en/undergraduate-studies/undergraduate-studies-/degree-programmes-offered/degree-economics-1285846094474/Titulacio.html?id=1285847455792'
+vl_fee = 'https://www.uv.es/uvweb/college/en/undergraduate-studies/enrolment/fees-exemptions-1285846107112.html'
 uni('es', 'university-of-valencia', 'University of Valencia', 'UV', T('Valencia', 'Валенсия'), T('Valencian Community', 'Валенсийское сообщество'),
     'public', T('Public university', 'Государственный университет'),
-    T('Official undergraduate degrees, taught mainly in Spanish (and Valencian); applicants with a non-EU school certificate enter through homologation, UNEDasiss accreditation and the joint pre-enrolment of the five Valencian public universities.',
-      'Официальные программы бакалавриата, в основном на испанском (и валенсийском); выпускники школ вне ЕС поступают через омологацию, аккредитацию UNEDasiss и общую предварительную регистрацию пяти государственных университетов Валенсии.'),
-    ['social-sciences', 'economics', 'humanities'],
-    {'website': 'https://www.uv.es/', 'admissions': vl, 'international': vl, 'portal': vl, 'programs': None, 'cost': None},
-    day=D, language='Spanish',
+    T('Degree in Economics — four years, 240 ECTS, 210 places, taught in Spanish and Valencian at the Faculty of Economics (part of the degree can be studied in English); applicants with a non-EU school certificate enter through homologation, UNEDasiss accreditation and the joint pre-enrolment of the five Valencian public universities.',
+      'Degree in Economics — четыре года, 240 ECTS, 210 мест, на испанском и валенсийском на экономическом факультете (часть программы можно пройти на английском); выпускники школ вне ЕС поступают через омологацию, аккредитацию UNEDasiss и общую предварительную регистрацию пяти государственных университетов Валенсии.'),
+    ['economics'],
+    {'website': 'https://www.uv.es/', 'admissions': vl, 'international': vl, 'portal': vl, 'programs': vl_eco, 'cost': vl_eco},
+    day=D2, language='Spanish and Valencian',
     english={'requirement': 'unknown', 'note': T('Language requirements are listed per degree in a separate document (“degrees with special conditions”) that was not read.', 'Языковые требования указаны для каждой программы в отдельном документе («программы с особыми условиями»), который не читался.')},
     academic={'sat': None,
               'note': T('UNEDasiss issues an access certificate with an entrance grade (5–6 points on its own); optional Specific Competence Tests (PCE, 4–6 subjects, usually registration in February and exams in May) can raise it to 14 points. Places are assigned by grade in the joint pre-enrolment; results usually in mid-July.',
@@ -313,10 +336,15 @@ uni('es', 'university-of-valencia', 'University of Valencia', 'UV', T('Valencia'
               'quals': T('Official recognition (homologation) requested first, then the UNEDasiss certification of completed pre-university studies.', 'Сначала запрос на омологацию, затем сертификат UNEDasiss об окончании школы.')},
     documents=[T('Homologation request and UNEDasiss access certificate.', 'Запрос на омологацию и сертификат доступа UNEDasiss.'), T('Apostilled or legalised documents with official translation.', 'Документы с апостилем или легализацией и официальным переводом.')],
     platforms=['Valencian pre-enrolment', 'UNEDasiss'],
-    costs=cost(None, 'not-checked', None, D, None, T('Fees were not read; non-EU students are treated as non-resident by default.', 'Стоимость не прочитана; студенты вне ЕС по умолчанию считаются нерезидентами.')),
+    costs=cost(None, 'not-published', vl_eco, D2, None,
+               T('The degree page lists a first-enrolment price of €12.79 per credit and €25.58 per credit for non-EU students from abroad, but does not say which academic year it applies to, so no yearly figure is shown. Prices are set each year by the Generalitat Valenciana (Decree 122/2026 amending Decree 101/2024); non-EU students are treated as non-resident until they prove residence in Spain.',
+                 'На странице программы указана цена первого зачисления €12,79 за кредит и €25,58 за кредит для студентов из стран вне ЕС, но не сказано, к какому учебному году она относится, поэтому годовая сумма не показана. Цены каждый год устанавливает Generalitat Valenciana (Decreto 122/2026, изменяющий Decreto 101/2024); студенты вне ЕС считаются нерезидентами, пока не подтвердят проживание в Испании.')),
     deadlines=[],
-    sources=[(T('Admission with a non-EU secondary school certificate', 'Приём с аттестатом из страны вне ЕС'), vl)],
-    gaps=[T('A named degree taught in English; 2027/2028 pre-enrolment dates; fees.', 'Конкретная программа на английском; даты предрегистрации 2027/2028; стоимость.')])
+    sources=[(T('Degree in Economics', 'Degree in Economics'), vl_eco),
+             (T('Admission with a non-EU secondary school certificate', 'Приём с аттестатом из страны вне ЕС'), vl),
+             (T('Fees and exemptions', 'Оплата и льготы'), vl_fee)],
+    gaps=[T('The academic year of the per-credit prices; how much of the Economics degree is taught in English; 2027/2028 pre-enrolment dates.',
+            'Учебный год цен за кредит; какая часть программы по экономике идёт на английском; даты предрегистрации 2027/2028.')])
 
 COUNTRY['es'] = {'overview': T('Fifteen universities, each described through one named bachelor’s route. Private universities often teach fully in English with their own tests; public universities teach mainly in Spanish and admit non-EU school leavers through homologation and UNEDasiss.',
                                'Пятнадцать университетов, у каждого описан один конкретный маршрут бакалавриата. Частные вузы часто учат полностью на английском и проводят свои тесты; государственные учат в основном на испанском и принимают выпускников школ вне ЕС через омологацию и UNEDasiss.')}

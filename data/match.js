@@ -539,6 +539,15 @@ Object.assign(window.UNIPATH.match.annualCost, {
     "source": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students",
     "verified": "2026-12-02"
   },
+  "ca-foscari-university-of-venice": {
+    "min": 1300,
+    "max": 1300,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://apply.unive.it/courses/course/270-ba-economics-and-business",
+    "verified": "2026-12-04"
+  },
   "john-cabot-university": {
     "min": 23700,
     "max": 23700,

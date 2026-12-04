@@ -1325,7 +1325,7 @@ window.UNIPATH.universities.push(
     "scholarships": null,
     "financialAid": null,
     "programs": "https://www.polito.it/en/education/bachelor-s-degree-programmes/computer-engineering",
-    "cost": null
+    "cost": "https://www.polito.it/sites/default/files/2026-10/ENG_Regolamento%20L%20imma%2025_26%20+%20LM_LS.pdf"
   },
   "admissions": {
     "platforms": [
@@ -1396,16 +1396,25 @@ window.UNIPATH.universities.push(
   },
   "costs": {
     "currency": "EUR",
-    "academicYear": null,
-    "status": "not-checked",
-    "breakdown": null,
-    "headline": null,
-    "items": [],
+    "academicYear": "2026–2027",
+    "status": "previous-cycle",
+    "breakdown": {
+      "tuition": 761,
+      "period": "year"
+    },
+    "headline": "2026/27: €761 a year for citizens of Uzbekistan whose family income and assets are abroad (Annex 2 of the tuition fee regulations).",
+    "items": [
+      {
+        "label": "Annex 2 amount for Uzbekistan, 2026/27",
+        "amount": 761,
+        "group": "tuition"
+      }
+    ],
     "billedSubtotal": null,
     "totalText": null,
-    "note": "Fees for non-EU students are set per country of citizenship in the university’s tuition regulations, published as PDF documents that were not read here.",
-    "source": null,
-    "verified": "2026-12-02"
+    "note": "Tuition Fee Regulations A.Y. 2026/2027, PDF pages 7 and 31: for non-EU students with family income abroad the contribution is set by country of citizenship (between €600 and €3,600 before the separate charges); Annex 2 lists Uzbekistan at €761. The regulations also list a €140 regional tax, €16 stamp duty and €5 insurance. Students beyond the standard duration plus one year pay 25% more. 2027/28 amounts are not published yet; living costs are separate.",
+    "source": "https://www.polito.it/sites/default/files/2026-10/ENG_Regolamento%20L%20imma%2025_26%20+%20LM_LS.pdf",
+    "verified": "2026-12-04"
   },
   "scholarships": {
     "fullRide": {
@@ -1443,12 +1452,17 @@ window.UNIPATH.universities.push(
     {
       "label": "Computer Engineering programme",
       "url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/computer-engineering",
-      "verified": "2026-12-02"
+      "verified": "2026-12-04"
     },
     {
       "label": "Applicants with a non-Italian qualification (2026/27)",
       "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/applicants-with-a-non-italian-qualification",
-      "verified": "2026-12-02"
+      "verified": "2026-12-04"
+    },
+    {
+      "label": "Tuition Fee Regulations A.Y. 2026/2027 (PDF)",
+      "url": "https://www.polito.it/sites/default/files/2026-10/ENG_Regolamento%20L%20imma%2025_26%20+%20LM_LS.pdf",
+      "verified": "2026-12-04"
     }
   ],
   "verification": {
@@ -1457,10 +1471,10 @@ window.UNIPATH.universities.push(
       "Named programme, campus, teaching language and international entry route."
     ],
     "unconfirmed": [
-      "Tuition for students from Uzbekistan and other countries; 2027/28 call, TIL calendar and places; which courses of the programme are taught in English."
+      "2027/28 tuition amounts; 2027/28 call, TIL calendar and places; which courses of the programme are taught in English."
     ]
   },
-  "lastVerified": "2026-12-02",
+  "lastVerified": "2026-12-04",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -1510,12 +1524,17 @@ window.UNIPATH.universities.push(
         {
           "label": "Computer Engineering programme",
           "url": "https://www.polito.it/en/education/bachelor-s-degree-programmes/computer-engineering",
-          "verified": "2026-12-02"
+          "verified": "2026-12-04"
         },
         {
           "label": "Applicants with a non-Italian qualification (2026/27)",
           "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/bachelor-s-degree-programmes/applicants-with-a-non-italian-qualification",
-          "verified": "2026-12-02"
+          "verified": "2026-12-04"
+        },
+        {
+          "label": "Tuition Fee Regulations A.Y. 2026/2027 (PDF)",
+          "url": "https://www.polito.it/sites/default/files/2026-10/ENG_Regolamento%20L%20imma%2025_26%20+%20LM_LS.pdf",
+          "verified": "2026-12-04"
         }
       ]
     }
@@ -2149,7 +2168,7 @@ window.UNIPATH.universities.push(
     "c2": "#3d1d09",
     "initials": "CFV"
   },
-  "description": "Economics and Business — a bachelor’s degree taught in English in Venice, open to non-EU visa applicants in the second and third 2027/28 admission rounds.",
+  "description": "Economics and Business — a three-year bachelor’s degree (180 ECTS) taught in English in Venice with limited admission (SAT or CISIA entry test); open to non-EU visa applicants in the second and third 2027/28 admission rounds.",
   "englishTaught": true,
   "languageOfInstruction": "English",
   "programs": [
@@ -2160,7 +2179,7 @@ window.UNIPATH.universities.push(
     "economics",
     "business"
   ],
-  "programNote": "Economics and Business — a bachelor’s degree taught in English in Venice, open to non-EU visa applicants in the second and third 2027/28 admission rounds.",
+  "programNote": "Economics and Business — a three-year bachelor’s degree (180 ECTS) taught in English in Venice with limited admission (SAT or CISIA entry test); open to non-EU visa applicants in the second and third 2027/28 admission rounds.",
   "links": {
     "website": "https://www.unive.it/",
     "admissions": "https://apply.unive.it/news/new/140-apply-admission---citizenship-group-1",
@@ -2168,8 +2187,8 @@ window.UNIPATH.universities.push(
     "applicationPortal": "https://apply.unive.it/",
     "scholarships": null,
     "financialAid": null,
-    "programs": "https://apply.unive.it/news/new/140-apply-admission---citizenship-group-1",
-    "cost": null
+    "programs": "https://apply.unive.it/courses/course/270-ba-economics-and-business",
+    "cost": "https://apply.unive.it/courses/course/270-ba-economics-and-business"
   },
   "admissions": {
     "platforms": [
@@ -2225,10 +2244,13 @@ window.UNIPATH.universities.push(
       }
     ],
     "applicationFee": {
-      "amount": null,
+      "amount": 30,
       "currency": "EUR",
       "waiverAvailableToInternational": null,
-      "waiver": null
+      "waiver": null,
+      "note": "Application fee, non-refundable; covers up to two programmes.",
+      "source": "https://apply.unive.it/courses/course/270-ba-economics-and-business",
+      "verified": "2026-12-04"
     },
     "documents": [
       "School diploma and transcript, officially translated into Italian or English if needed.",
@@ -2242,44 +2264,53 @@ window.UNIPATH.universities.push(
   },
   "english": {
     "ielts": {
-      "min": null,
+      "min": 5.5,
       "recommended": null,
-      "note": "The English requirement for this programme was not read on the pages used here."
+      "note": "English at B2 is mandatory for enrolment. You may apply before obtaining the certificate but must provide it to enrol; the university runs no English test of its own. The 2027/2028 brochure gives IELTS 5.5 and TOEFL iBT 72 as B2 minimums for most programmes."
     },
     "toefl": {
-      "min": null,
+      "min": 72,
       "recommended": null,
-      "note": "The English requirement for this programme was not read on the pages used here."
+      "note": "English at B2 is mandatory for enrolment. You may apply before obtaining the certificate but must provide it to enrol; the university runs no English test of its own. The 2027/2028 brochure gives IELTS 5.5 and TOEFL iBT 72 as B2 minimums for most programmes."
     },
     "duolingo": null,
     "waiver": null,
-    "note": "The English requirement for this programme was not read on the pages used here."
+    "note": "English at B2 is mandatory for enrolment. You may apply before obtaining the certificate but must provide it to enrol; the university runs no English test of its own. The 2027/2028 brochure gives IELTS 5.5 and TOEFL iBT 72 as B2 minimums for most programmes."
   },
   "academics": {
     "gpa": null,
     "sat": {
-      "policy": null,
-      "note": "Some bachelor’s degrees use the CISIA CEnT-S or a Selexi entry test; whether this programme does was not confirmed."
+      "policy": "required-alternatives",
+      "note": "Limited-admission programme with a written test of mathematics and reasoning: SAT, CISIA CEnT-S (English) or TOLC-E (Italian) results are accepted. Non-EU applicants needing a visa must already have the official result when they submit; CEnT-S candidates may also be asked to an oral interview."
     },
     "act": {
-      "policy": null,
-      "note": "Some bachelor’s degrees use the CISIA CEnT-S or a Selexi entry test; whether this programme does was not confirmed."
+      "policy": "required-alternatives",
+      "note": "Limited-admission programme with a written test of mathematics and reasoning: SAT, CISIA CEnT-S (English) or TOLC-E (Italian) results are accepted. Non-EU applicants needing a visa must already have the official result when they submit; CEnT-S candidates may also be asked to an oral interview."
     },
     "otherTests": null,
     "internationalQualifications": "Applicants with an international entrance qualification apply on apply.unive.it. At enrolment bachelor’s students upload the study visa, the school diploma and transcript (officially translated into Italian or English if needed) and a CIMEA statement or Declaration of Value."
   },
   "costs": {
     "currency": "EUR",
-    "academicYear": null,
-    "status": "not-checked",
-    "breakdown": null,
-    "headline": null,
-    "items": [],
+    "academicYear": "2027–2028",
+    "status": "confirmed",
+    "breakdown": {
+      "tuition": 1300,
+      "period": "year"
+    },
+    "headline": "2027/28: €1,300 a year, shown on the programme page with Uzbekistan as the citizenship.",
+    "items": [
+      {
+        "label": "Annual tuition fee 2027/28",
+        "amount": 1300,
+        "group": "tuition"
+      }
+    ],
     "billedSubtotal": null,
     "totalText": null,
-    "note": "Tuition for non-EU students is given in a PDF brochure that was not read here.",
-    "source": null,
-    "verified": "2026-12-02"
+    "note": "The 2027/2028 English-programmes brochure (PDF page 5) sets bachelor’s tuition at €2,385 for Italy/EU, €2,100 for non-EU OECD countries, €700 for listed developing countries and €1,300 for all other countries. Tuition only; living costs are separate.",
+    "source": "https://apply.unive.it/courses/course/270-ba-economics-and-business",
+    "verified": "2026-12-04"
   },
   "scholarships": {
     "fullRide": {
@@ -2315,19 +2346,29 @@ window.UNIPATH.universities.push(
   },
   "sources": [
     {
+      "label": "Economics and Business on the application portal (2027/28)",
+      "url": "https://apply.unive.it/courses/course/270-ba-economics-and-business",
+      "verified": "2026-12-04"
+    },
+    {
+      "label": "Degree programmes taught in English 2027/2028 (PDF brochure)",
+      "url": "https://www.unive.it/pag/fileadmin/user_upload/inglese/international/doc/degree-seeking/CaFoscari_EnglishDegreeProgrammes.pdf",
+      "verified": "2026-12-04"
+    },
+    {
       "label": "Admission rounds 2027/28, Citizenship Group 1 (linked from the application portal)",
       "url": "https://drive.google.com/file/d/1_Hs_vHiFQ_K3d26kD84_tQBz8pC7gX37/view",
-      "verified": "2026-12-02"
+      "verified": "2026-12-04"
     },
     {
       "label": "When to apply — Citizenship Group 1",
       "url": "https://apply.unive.it/news/new/140-apply-admission---citizenship-group-1",
-      "verified": "2026-12-02"
+      "verified": "2026-12-04"
     },
     {
       "label": "Enrolment for non-EU students who require a visa",
       "url": "https://www.unive.it/pag/40976/",
-      "verified": "2026-12-02"
+      "verified": "2026-12-04"
     }
   ],
   "verification": {
@@ -2336,10 +2377,10 @@ window.UNIPATH.universities.push(
       "Named programme, campus, teaching language and international entry route."
     ],
     "unconfirmed": [
-      "English requirement and accepted certificates; entry test for the programme; tuition for non-EU students; programme duration and credits."
+      "Full list of accepted English certificates and exemptions (linked from the programme page); minimum SAT or CISIA score; number of places for non-EU applicants."
     ]
   },
-  "lastVerified": "2026-12-02",
+  "lastVerified": "2026-12-04",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -2348,7 +2389,7 @@ window.UNIPATH.universities.push(
   "admissionRequirements": [
     {
       "id": "ca-foscari-university-of-venice-programme",
-      "label": "Economics and Business — a bachelor’s degree taught in English in Venice, open to non-EU visa applicants in the second and third 2027/28 admission rounds.",
+      "label": "Economics and Business — a three-year bachelor’s degree (180 ECTS) taught in English in Venice with limited admission (SAT or CISIA entry test); open to non-EU visa applicants in the second and third 2027/28 admission rounds.",
       "language": "en",
       "kind": "direct",
       "level": "bachelor",
@@ -2363,21 +2404,21 @@ window.UNIPATH.universities.push(
         "status": "year-not-stated"
       },
       "english": {
-        "requirement": "unknown",
-        "note": "The English requirement for this programme was not read on the pages used here.",
+        "requirement": "required-unless-exempt",
+        "note": "English at B2 is mandatory for enrolment. You may apply before obtaining the certificate but must provide it to enrol; the university runs no English test of its own. The 2027/2028 brochure gives IELTS 5.5 and TOEFL iBT 72 as B2 minimums for most programmes.",
         "waiver": null,
         "ielts": {
-          "accepted": null,
+          "accepted": true,
           "variant": "IELTS; variant not stated in this source",
-          "min": null,
+          "min": 5.5,
           "sections": {},
           "role": "admission"
         }
       },
       "academic": {
-        "satPolicy": null,
+        "satPolicy": "required-alternatives",
         "entryRequirements": "Applicants with an international entrance qualification apply on apply.unive.it. At enrolment bachelor’s students upload the study visa, the school diploma and transcript (officially translated into Italian or English if needed) and a CIMEA statement or Declaration of Value.",
-        "note": "Some bachelor’s degrees use the CISIA CEnT-S or a Selexi entry test; whether this programme does was not confirmed."
+        "note": "Limited-admission programme with a written test of mathematics and reasoning: SAT, CISIA CEnT-S (English) or TOLC-E (Italian) results are accepted. Non-EU applicants needing a visa must already have the official result when they submit; CEnT-S candidates may also be asked to an oral interview."
       },
       "localLanguage": [],
       "documents": [
@@ -2387,19 +2428,29 @@ window.UNIPATH.universities.push(
       ],
       "sources": [
         {
+          "label": "Economics and Business on the application portal (2027/28)",
+          "url": "https://apply.unive.it/courses/course/270-ba-economics-and-business",
+          "verified": "2026-12-04"
+        },
+        {
+          "label": "Degree programmes taught in English 2027/2028 (PDF brochure)",
+          "url": "https://www.unive.it/pag/fileadmin/user_upload/inglese/international/doc/degree-seeking/CaFoscari_EnglishDegreeProgrammes.pdf",
+          "verified": "2026-12-04"
+        },
+        {
           "label": "Admission rounds 2027/28, Citizenship Group 1 (linked from the application portal)",
           "url": "https://drive.google.com/file/d/1_Hs_vHiFQ_K3d26kD84_tQBz8pC7gX37/view",
-          "verified": "2026-12-02"
+          "verified": "2026-12-04"
         },
         {
           "label": "When to apply — Citizenship Group 1",
           "url": "https://apply.unive.it/news/new/140-apply-admission---citizenship-group-1",
-          "verified": "2026-12-02"
+          "verified": "2026-12-04"
         },
         {
           "label": "Enrolment for non-EU students who require a visa",
           "url": "https://www.unive.it/pag/40976/",
-          "verified": "2026-12-02"
+          "verified": "2026-12-04"
         }
       ]
     }
@@ -2911,7 +2962,7 @@ window.UNIPATH.universities.push(
     "c2": "#0f2a1f",
     "initials": "SR"
   },
-  "description": "Economics and Finance — a three-year bachelor’s degree (class L-33) in Rome with an Italian track and an English track.",
+  "description": "Economics and Finance — a three-year bachelor’s degree (class L-33) in Rome; one of its four tracks is taught in English. Applicants from abroad first pass an online pre-selection on MoveIn.",
   "englishTaught": true,
   "languageOfInstruction": "English and Italian",
   "programs": [
@@ -2920,29 +2971,56 @@ window.UNIPATH.universities.push(
   "englishTaughtPrograms": [
     "economics"
   ],
-  "programNote": "Economics and Finance — a three-year bachelor’s degree (class L-33) in Rome with an Italian track and an English track.",
+  "programNote": "Economics and Finance — a three-year bachelor’s degree (class L-33) in Rome; one of its four tracks is taught in English. Applicants from abroad first pass an online pre-selection on MoveIn.",
   "links": {
     "website": "https://www.uniroma1.it/en",
-    "admissions": null,
-    "internationalAdmissions": null,
-    "applicationPortal": null,
+    "admissions": "https://www.uniroma1.it/en/admissions",
+    "internationalAdmissions": "https://www.uniroma1.it/en/admissions",
+    "applicationPortal": "https://sapienza.gomovein.com/",
     "scholarships": null,
     "financialAid": null,
     "programs": "https://corsidilaurea.uniroma1.it/en/course/34177",
-    "cost": null
+    "cost": "https://www.uniroma1.it/en/content/standard-registration-fee-amounts"
   },
   "admissions": {
     "platforms": [
+      "MoveIn",
+      "Infostud",
       "Universitaly"
     ],
-    "deadlines": [],
+    "deadlines": [
+      {
+        "name": "MoveIn pre-selection (2026/27, non-EU visa applicants)",
+        "kind": "admission",
+        "entryTerm": "Autumn",
+        "entryYear": "2026",
+        "dateISO": "2026-05-15",
+        "date": "15 May 2026",
+        "status": "previous-cycle",
+        "binding": null,
+        "appliesTo": "Non-EU candidates residing abroad and requiring a visa",
+        "conditions": null,
+        "source": "https://www.uniroma1.it/en/admissions",
+        "verified": "2026-12-04",
+        "note": "Pre-accepted students then had to register on Universitaly by 30 June 2026. The 2027/28 pre-selection dates are not published yet.",
+        "quote": "December 22, 2025 - May 15, 2026: pre-selection procedure on MoveIn platform"
+      }
+    ],
     "applicationFee": {
-      "amount": null,
+      "amount": 30,
       "currency": "EUR",
       "waiverAvailableToInternational": null,
-      "waiver": null
+      "waiver": null,
+      "note": "Pre-selection application fee for each application (at most two per candidate per intake); no waiver.",
+      "source": "https://www.uniroma1.it/en/admissions",
+      "verified": "2026-12-04"
     },
-    "documents": [],
+    "documents": [
+      "Passport.",
+      "High-school diploma and transcript.",
+      "English certificate (unless waived).",
+      "Official SAT or CEnT-S result as a PDF showing the candidate’s data and score; a screenshot or booking confirmation is not enough."
+    ],
     "recommendations": null,
     "essay": null,
     "interview": null,
@@ -2950,44 +3028,53 @@ window.UNIPATH.universities.push(
   },
   "english": {
     "ielts": {
-      "min": null,
+      "min": 5.5,
       "recommended": null,
-      "note": "Not read: the university’s international admission pages returned server errors (HTTP 500) when checked on 2 December 2026."
+      "note": "2026/27 requirements: English at B2 — IELTS 5.5, TOEFL iBT 80, Cambridge B2 First or Trinity ISE II or higher. Waived for native speakers, holders of an English-taught diploma from the EU/EEA/Schengen, Australia, Canada, New Zealand, the UK or the US, and IB or GCSE holders. 2027/28 requirements are not published yet."
     },
     "toefl": {
-      "min": null,
+      "min": 80,
       "recommended": null,
-      "note": "Not read: the university’s international admission pages returned server errors (HTTP 500) when checked on 2 December 2026."
+      "note": "2026/27 requirements: English at B2 — IELTS 5.5, TOEFL iBT 80, Cambridge B2 First or Trinity ISE II or higher. Waived for native speakers, holders of an English-taught diploma from the EU/EEA/Schengen, Australia, Canada, New Zealand, the UK or the US, and IB or GCSE holders. 2027/28 requirements are not published yet."
     },
     "duolingo": null,
-    "waiver": null,
-    "note": "Not read: the university’s international admission pages returned server errors (HTTP 500) when checked on 2 December 2026."
+    "waiver": "Native speakers; English-taught diploma from the EU/EEA/Schengen, Australia, Canada, New Zealand, the UK or the US; IB, GCSE or comparable.",
+    "note": "2026/27 requirements: English at B2 — IELTS 5.5, TOEFL iBT 80, Cambridge B2 First or Trinity ISE II or higher. Waived for native speakers, holders of an English-taught diploma from the EU/EEA/Schengen, Australia, Canada, New Zealand, the UK or the US, and IB or GCSE holders. 2027/28 requirements are not published yet."
   },
   "academics": {
     "gpa": null,
     "sat": {
-      "policy": null,
-      "note": "Not read for the same reason; the admission route for non-EU applicants (online pre-selection and Universitaly) is not recorded."
+      "policy": "required-alternatives",
+      "note": "2026/27 pre-selection: one entry test is mandatory — SAT 960 or higher (taken from 1 January 2024) or CISIA CEnT-S with a converted score above zero; the English TOLC is no longer accepted. Minimum school GPA 80/100."
     },
     "act": {
-      "policy": null,
-      "note": "Not read for the same reason; the admission route for non-EU applicants (online pre-selection and Universitaly) is not recorded."
+      "policy": "required-alternatives",
+      "note": "2026/27 pre-selection: one entry test is mandatory — SAT 960 or higher (taken from 1 January 2024) or CISIA CEnT-S with a converted score above zero; the English TOLC is no longer accepted. Minimum school GPA 80/100."
     },
     "otherTests": null,
-    "internationalQualifications": "Not read."
+    "internationalQualifications": "A high-school diploma after at least 12 years of schooling (or 11 years plus a Foundation Year or one year of higher education). A solid mathematics background is strongly required; scientific or quantitative school studies are preferred. The university publishes a list of accepted qualifications by country."
   },
   "costs": {
     "currency": "EUR",
-    "academicYear": null,
-    "status": "not-checked",
-    "breakdown": null,
-    "headline": null,
-    "items": [],
+    "academicYear": "2026–2027",
+    "status": "previous-cycle",
+    "breakdown": {
+      "tuition": 300,
+      "period": "year"
+    },
+    "headline": "2026/27: €300 a year for students with income in Uzbekistan (Band A of the fixed contributions for foreign income), paid in three instalments of €90, €105 and €105.",
+    "items": [
+      {
+        "label": "Band A fixed contribution, 2026/27",
+        "amount": 300,
+        "group": "tuition"
+      }
+    ],
     "billedSubtotal": null,
     "totalText": null,
-    "note": "Tuition was not read: the university’s international pages returned server errors.",
-    "source": null,
-    "verified": "2026-12-02"
+    "note": "Students whose income is abroad and who cannot submit an Italian ISEE pay a fixed contribution by country: Band A €300, Band B €700, Band C €1,500; Uzbekistan is listed in Band A. The page does not say whether the €140 regional tax and €16 stamp duty are added. 2027/28 amounts are not published yet; living costs are separate.",
+    "source": "https://www.uniroma1.it/en/content/standard-registration-fee-amounts",
+    "verified": "2026-12-04"
   },
   "scholarships": {
     "fullRide": {
@@ -3025,7 +3112,27 @@ window.UNIPATH.universities.push(
     {
       "label": "Economics and Finance — programme page",
       "url": "https://corsidilaurea.uniroma1.it/en/course/34177",
-      "verified": "2026-12-02"
+      "verified": "2026-12-04"
+    },
+    {
+      "label": "International admissions and pre-selection (2026/27)",
+      "url": "https://www.uniroma1.it/en/admissions",
+      "verified": "2026-12-04"
+    },
+    {
+      "label": "Admission requirements 2026/2027 (PDF, pages 13–14)",
+      "url": "https://www.uniroma1.it/sites/default/files/field_file_allegati/academic_requirements_movein_2026-2027_web_20260608.pdf",
+      "verified": "2026-12-04"
+    },
+    {
+      "label": "English language requirements (PDF)",
+      "url": "https://www.uniroma1.it/sites/default/files/field_file_allegati/language_requirements_sapienza_2026.pdf",
+      "verified": "2026-12-04"
+    },
+    {
+      "label": "Standard fee amounts, art. 38 (fixed contributions for foreign income)",
+      "url": "https://www.uniroma1.it/en/content/standard-registration-fee-amounts",
+      "verified": "2026-12-04"
     }
   ],
   "verification": {
@@ -3034,10 +3141,10 @@ window.UNIPATH.universities.push(
       "Named programme, campus, teaching language and international entry route."
     ],
     "unconfirmed": [
-      "Everything about admission for 2027/28: pre-selection, English requirement, entry test, deadlines and tuition. Only the programme page could be read."
+      "2027/28 pre-selection dates, requirements and fees; whether the regional tax and stamp duty are added to the Band A amount; number of places for non-EU applicants."
     ]
   },
-  "lastVerified": "2026-12-02",
+  "lastVerified": "2026-12-04",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -3046,7 +3153,7 @@ window.UNIPATH.universities.push(
   "admissionRequirements": [
     {
       "id": "sapienza-university-of-rome-programme",
-      "label": "Economics and Finance — a three-year bachelor’s degree (class L-33) in Rome with an Italian track and an English track.",
+      "label": "Economics and Finance — a three-year bachelor’s degree (class L-33) in Rome; one of its four tracks is taught in English. Applicants from abroad first pass an online pre-selection on MoveIn.",
       "language": "en",
       "kind": "direct",
       "level": "bachelor",
@@ -3060,29 +3167,54 @@ window.UNIPATH.universities.push(
         "status": "year-not-stated"
       },
       "english": {
-        "requirement": "unknown",
-        "note": "Not read: the university’s international admission pages returned server errors (HTTP 500) when checked on 2 December 2026.",
-        "waiver": null,
+        "requirement": "required-unless-exempt",
+        "note": "2026/27 requirements: English at B2 — IELTS 5.5, TOEFL iBT 80, Cambridge B2 First or Trinity ISE II or higher. Waived for native speakers, holders of an English-taught diploma from the EU/EEA/Schengen, Australia, Canada, New Zealand, the UK or the US, and IB or GCSE holders. 2027/28 requirements are not published yet.",
+        "waiver": "Native speakers; English-taught diploma from the EU/EEA/Schengen, Australia, Canada, New Zealand, the UK or the US; IB, GCSE or comparable.",
         "ielts": {
-          "accepted": null,
+          "accepted": true,
           "variant": "IELTS; variant not stated in this source",
-          "min": null,
+          "min": 5.5,
           "sections": {},
           "role": "admission"
         }
       },
       "academic": {
-        "satPolicy": null,
-        "entryRequirements": "Not read.",
-        "note": "Not read for the same reason; the admission route for non-EU applicants (online pre-selection and Universitaly) is not recorded."
+        "satPolicy": "required-alternatives",
+        "entryRequirements": "A high-school diploma after at least 12 years of schooling (or 11 years plus a Foundation Year or one year of higher education). A solid mathematics background is strongly required; scientific or quantitative school studies are preferred. The university publishes a list of accepted qualifications by country.",
+        "note": "2026/27 pre-selection: one entry test is mandatory — SAT 960 or higher (taken from 1 January 2024) or CISIA CEnT-S with a converted score above zero; the English TOLC is no longer accepted. Minimum school GPA 80/100."
       },
       "localLanguage": [],
-      "documents": [],
+      "documents": [
+        "Passport.",
+        "High-school diploma and transcript.",
+        "English certificate (unless waived).",
+        "Official SAT or CEnT-S result as a PDF showing the candidate’s data and score; a screenshot or booking confirmation is not enough."
+      ],
       "sources": [
         {
           "label": "Economics and Finance — programme page",
           "url": "https://corsidilaurea.uniroma1.it/en/course/34177",
-          "verified": "2026-12-02"
+          "verified": "2026-12-04"
+        },
+        {
+          "label": "International admissions and pre-selection (2026/27)",
+          "url": "https://www.uniroma1.it/en/admissions",
+          "verified": "2026-12-04"
+        },
+        {
+          "label": "Admission requirements 2026/2027 (PDF, pages 13–14)",
+          "url": "https://www.uniroma1.it/sites/default/files/field_file_allegati/academic_requirements_movein_2026-2027_web_20260608.pdf",
+          "verified": "2026-12-04"
+        },
+        {
+          "label": "English language requirements (PDF)",
+          "url": "https://www.uniroma1.it/sites/default/files/field_file_allegati/language_requirements_sapienza_2026.pdf",
+          "verified": "2026-12-04"
+        },
+        {
+          "label": "Standard fee amounts, art. 38 (fixed contributions for foreign income)",
+          "url": "https://www.uniroma1.it/en/content/standard-registration-fee-amounts",
+          "verified": "2026-12-04"
         }
       ]
     }
