@@ -5,7 +5,7 @@ window.UNIPATH.countries.push({
   "flag": "🇮🇹",
   "currency": "EUR",
   "tagline": "Programme-specific admission, English and Italian routes; tuition is separate from living costs.",
-  "overview": "This starter selection records named bachelor programmes and their campuses. Recognition of foreign school qualifications and any visa pre-enrolment are separate from selection by the university.",
+  "overview": "Fifteen universities, each with one named bachelor’s programme and campus. Recognition of foreign school qualifications and Universitaly visa pre-enrolment are separate from selection by the university.",
   "applicationInfo": "Use the programme call and the university portal. Non-EU applicants needing a visa may also need Universitaly pre-enrolment. Dates and school-document rules are programme-specific.",
   "fieldsPopular": [
     "business",

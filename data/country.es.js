@@ -5,7 +5,7 @@ window.UNIPATH.countries.push({
   "flag": "🇪🇸",
   "currency": "EUR",
   "tagline": "English bachelor programmes with qualification-specific international admission.",
-  "overview": "Three named bachelor routes are reviewed. Madrid-region and Catalan public admission systems differ, and IE uses a separate institutional selection process.",
+  "overview": "Fifteen universities, each described through one named bachelor’s route. Private universities often teach fully in English with their own tests; public universities teach mainly in Spanish and admit non-EU school leavers through homologation and UNEDasiss.",
   "applicationInfo": "Check the school qualification, legal recognition, programme and campus before choosing a route. An English-taught course does not remove academic entrance requirements.",
   "fieldsPopular": [
     "business",

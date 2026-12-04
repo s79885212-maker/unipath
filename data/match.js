@@ -440,6 +440,24 @@ Object.assign(window.UNIPATH.match.annualCost, {
     "source": "https://www.ie.edu/university/studies/academic-programs/bachelor-computer-science-artificial-intelligence/admissions-fees/",
     "verified": "2026-11-22"
   },
+  "esade": {
+    "min": 21300,
+    "max": 21300,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://www.esade.edu/bachelor/en/programmes/business-administration",
+    "verified": "2026-12-02"
+  },
+  "nebrija-university": {
+    "min": 10680,
+    "max": 10680,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://www.nebrija.com/en/admission/tuition-fees/",
+    "verified": "2026-12-02"
+  },
   "essec-business-school": {
     "min": 20900,
     "max": 20900,
@@ -458,6 +476,51 @@ Object.assign(window.UNIPATH.match.annualCost, {
     "source": "https://www.epita.fr/en/fees-and-funding/",
     "verified": "2026-11-22"
   },
+  "escp-business-school": {
+    "min": 23900,
+    "max": 23900,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://escp.eu/programmes/bachelor-in-management-BSc",
+    "verified": "2026-12-02"
+  },
+  "emlyon-business-school": {
+    "min": 15500,
+    "max": 15500,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://em-lyon.com/en/student/bachelor/global-bba",
+    "verified": "2026-12-02"
+  },
+  "edhec-business-school": {
+    "min": 24900,
+    "max": 24900,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+    "verified": "2026-12-02"
+  },
+  "ieseg-school-of-management": {
+    "min": 13500,
+    "max": 13500,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/",
+    "verified": "2026-12-02"
+  },
+  "essca-school-of-management": {
+    "min": 12500,
+    "max": 12500,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://www.essca.eu/en/programmes/all-programmes/bachelor-in-international-management/tuition-fees-and-financing/",
+    "verified": "2026-12-02"
+  },
   "bocconi-university": {
     "min": 17700,
     "max": 17700,
@@ -466,5 +529,32 @@ Object.assign(window.UNIPATH.match.annualCost, {
     "year": "2027–2028",
     "source": "https://www.unibocconi.it/sites/default/files/Tuition%20and%20fees%20undergraduate_1.pdf",
     "verified": "2026-11-22"
+  },
+  "luiss-university": {
+    "min": 15000,
+    "max": 15000,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/admission-bachelors-and-masters-degree-programs-law/extra-euextra-schengen-students/admission-test-bachelors-degree-programmes-and-single-cycle-masters-degree-programmes-law-extra-euextra-schengen-students",
+    "verified": "2026-12-02"
+  },
+  "ca-foscari-university-of-venice": {
+    "min": 1300,
+    "max": 1300,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://apply.unive.it/courses/course/270-ba-economics-and-business",
+    "verified": "2026-12-04"
+  },
+  "john-cabot-university": {
+    "min": 23700,
+    "max": 23700,
+    "currency": "EUR",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://www.johncabot.edu/admissions/tuition-and-fees/fall-2027-spring-2028-eur.aspx",
+    "verified": "2026-12-02"
   }
 });

@@ -2,15 +2,52 @@
   "es": [
     "carlos-iii-university-of-madrid",
     "ie-university",
-    "autonomous-university-of-barcelona"
+    "autonomous-university-of-barcelona",
+    "esade",
+    "university-of-navarra",
+    "saint-louis-university-madrid",
+    "universidad-europea-de-madrid",
+    "comillas-pontifical-university",
+    "university-of-deusto",
+    "nebrija-university",
+    "universidad-francisco-de-vitoria",
+    "complutense-university-of-madrid",
+    "autonomous-university-of-madrid",
+    "university-of-granada",
+    "university-of-valencia"
   ],
   "fr": [
     "ecole-polytechnique",
     "essec-business-school",
-    "epita"
+    "epita",
+    "sciences-po",
+    "escp-business-school",
+    "emlyon-business-school",
+    "edhec-business-school",
+    "ieseg-school-of-management",
+    "american-university-of-paris",
+    "neoma-business-school",
+    "kedge-business-school",
+    "audencia",
+    "rennes-school-of-business",
+    "grenoble-ecole-de-management",
+    "essca-school-of-management"
   ],
   "it": [
     "bocconi-university",
-    "university-of-bologna"
+    "university-of-bologna",
+    "politecnico-di-milano",
+    "university-of-padua",
+    "university-of-milan",
+    "politecnico-di-torino",
+    "luiss-university",
+    "universita-cattolica-del-sacro-cuore",
+    "ca-foscari-university-of-venice",
+    "university-of-pavia",
+    "university-of-turin",
+    "sapienza-university-of-rome",
+    "university-of-rome-tor-vergata",
+    "free-university-of-bozen-bolzano",
+    "john-cabot-university"
   ]
 }
