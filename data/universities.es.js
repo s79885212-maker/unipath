@@ -2851,18 +2851,14 @@ window.UNIPATH.universities.push(
     "initials": "CM"
   },
   "description": "Official undergraduate degrees, mostly taught in Spanish, open to international students through the specific Early Admission procedure for applicants from foreign education systems living outside Spain.",
-  "englishTaught": true,
+  "englishTaught": false,
   "languageOfInstruction": "Spanish",
   "programs": [
     "social-sciences",
     "economics",
     "humanities"
   ],
-  "englishTaughtPrograms": [
-    "social-sciences",
-    "economics",
-    "humanities"
-  ],
+  "englishTaughtPrograms": [],
   "programNote": "Official undergraduate degrees, mostly taught in Spanish, open to international students through the specific Early Admission procedure for applicants from foreign education systems living outside Spain.",
   "links": {
     "website": "https://www.ucm.es/english",
@@ -3073,14 +3069,12 @@ window.UNIPATH.universities.push(
     "initials": "AM"
   },
   "description": "Grado en Estudios Internacionales (International Studies) — four years, 240 ECTS, taught in Spanish with some subjects in English, Faculty of Philosophy and Letters; 63 places.",
-  "englishTaught": true,
+  "englishTaught": false,
   "languageOfInstruction": "Spanish",
   "programs": [
     "social-sciences"
   ],
-  "englishTaughtPrograms": [
-    "social-sciences"
-  ],
+  "englishTaughtPrograms": [],
   "programNote": "Grado en Estudios Internacionales (International Studies) — four years, 240 ECTS, taught in Spanish with some subjects in English, Faculty of Philosophy and Letters; 63 places.",
   "links": {
     "website": "https://www.uam.es/uam/en/inicio",
@@ -3330,18 +3324,14 @@ window.UNIPATH.universities.push(
     "initials": "G"
   },
   "description": "Official undergraduate degrees, taught mainly in Spanish; applicants with a school qualification from a non-EU system without an agreement enter after homologation, either with the PAU or through the “foreign students” phase.",
-  "englishTaught": true,
+  "englishTaught": false,
   "languageOfInstruction": "Spanish",
   "programs": [
     "social-sciences",
     "humanities",
     "economics"
   ],
-  "englishTaughtPrograms": [
-    "social-sciences",
-    "humanities",
-    "economics"
-  ],
+  "englishTaughtPrograms": [],
   "programNote": "Official undergraduate degrees, taught mainly in Spanish; applicants with a school qualification from a non-EU system without an agreement enter after homologation, either with the PAU or through the “foreign students” phase.",
   "links": {
     "website": "https://www.ugr.es/en",
@@ -3557,14 +3547,12 @@ window.UNIPATH.universities.push(
     "initials": "V"
   },
   "description": "Degree in Economics — four years, 240 ECTS, 210 places, taught in Spanish and Valencian at the Faculty of Economics (part of the degree can be studied in English); applicants with a non-EU school certificate enter through homologation, UNEDasiss accreditation and the joint pre-enrolment of the five Valencian public universities.",
-  "englishTaught": true,
+  "englishTaught": false,
   "languageOfInstruction": "Spanish and Valencian",
   "programs": [
     "economics"
   ],
-  "englishTaughtPrograms": [
-    "economics"
-  ],
+  "englishTaughtPrograms": [],
   "programNote": "Degree in Economics — four years, 240 ECTS, 210 places, taught in Spanish and Valencian at the Faculty of Economics (part of the degree can be studied in English); applicants with a non-EU school certificate enter through homologation, UNEDasiss accreditation and the joint pre-enrolment of the five Valencian public universities.",
   "links": {
     "website": "https://www.uv.es/",

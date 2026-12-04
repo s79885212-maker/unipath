@@ -1149,6 +1149,12 @@ ok(/All rights reserved/.test(fs.readFileSync(path.join(ROOT, 'LICENSE'), 'utf8'
 ok(U.money(757.2, 'EUR') === '€757.20' && U.money(19250.4, 'EUR') === '€19,250.40' && U.money(157.04, 'EUR') === '€157.04' &&
    U.money(1300, 'EUR') === '€1,300', 'money keeps two decimals for amounts with cents and none for whole amounts');
 
+/* A profile taught only in Spanish, Italian or French never claims English teaching (December 2026: Granada, Valencia, Complutense, UAM). */
+ok(DB.universities.filter(function (u) { return ['es', 'it', 'fr'].indexOf(u.country) > -1 && u.languageOfInstruction && !/English/.test(u.languageOfInstruction); })
+     .every(function (u) { return u.englishTaught === false && !(u.englishTaughtPrograms || []).length && U.englishLabel(u) === null; }) &&
+   U.uniById('university-of-granada').englishTaught === false,
+  'Europe profiles taught without English carry no English-taught badge or English-only field match');
+
 console.log('\n' + passed + ' passed, ' + failed + ' failed');
 
 /* Exit with a status only when run directly; tests/links.js loads this file for the data. */

@@ -17,7 +17,9 @@ for path in sorted((ROOT/'research/europe').glob('country-*.json')):
  for x in cfg['universities']:
   r=R(x['id'],x['name'],x.get('shortName',x['name']),x['city'],x.get('region'),x.get('institutionKind','public'),x['type'],x['description'],x['fields'],x['links'],verified=x.get('verified','2026-11-22'))
   r['programsStatus']='partial';r['country']=code;r['programNote']=x['programme'];r['programsBasis']={'status':'partial','note':L('Only the named bachelor programme was reviewed; other subject areas are not ruled out.','Проверена только указанная программа бакалавриата; отсутствие других направлений не установлено.')}
-  r['languageOfInstruction']=x.get('languageOfInstruction','English');r['admissions']['documents']=x['documents'];r['admissions']['notes']=x.get('notes',[]);r['admissions']['platforms']=x.get('platforms',[]);r['admissions']['deadlines']=x.get('deadlines',[])
+  r['languageOfInstruction']=x.get('languageOfInstruction','English');
+  if 'English' not in r['languageOfInstruction']: r['englishTaught']=False;r['englishTaughtPrograms']=[]  # taught in Spanish/Italian/French only: no English badge or English-only filter match
+  r['admissions']['documents']=x['documents'];r['admissions']['notes']=x.get('notes',[]);r['admissions']['platforms']=x.get('platforms',[]);r['admissions']['deadlines']=x.get('deadlines',[])
   r['admissions']['applicationFee']['currency']='EUR'
   if x.get('fee') is not None:r['admissions']['applicationFee'].update(x['fee'])
   r['english'].update(x['english']);r['academics'].update(x['academic']);r['costs']=x['costs'];r['scholarships']['needBased']['note']=x.get('fundingNote')
