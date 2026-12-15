@@ -21657,4 +21657,9 @@ window.UNIPATH_I18N.ru = {
   "Printed in the 2027 guide (online applications 5 November 2026 – 31 March 2027, 17:00 Beijing time; missing documents until 15 April 2027). The guide is served only over an unencrypted http connection, so UniAtlas does not mark the date as confirmed — check it on the RUC site.": "Указано в руководстве 2027 (онлайн-заявки с 5 ноября 2026 по 31 марта 2027, 17:00 по пекинскому времени; недостающие документы — до 15 апреля 2027). Руководство доступно только по незашифрованному http, поэтому UniAtlas не отмечает дату как подтверждённую — проверьте её на сайте RUC.",
   "2027 Chinese-taught bachelor guide (PDF, pages 2–6)": "Руководство 2027 по бакалавриату на китайском (PDF, с. 2–6)",
   "Chinese-taught majors: most ask for HSK level 5 with at least 180 points; some ask for a higher HSK 5 score or HSK 6 (up to 220 points). Exempt after Chinese-medium secondary school.": "Специальности на китайском: большинство требуют HSK 5 не ниже 180 баллов; некоторые — более высокий балл HSK 5 или HSK 6 (до 220 баллов). Освобождение после школы с обучением на китайском.",
+  "Universities & colleges in China": "Учебные заведения Китая",
+  "Studying in China": "Учёба в Китае",
+  "Official sources for China": "Официальные источники по Китаю",
+  "Autumn 2027 intake — the university’s 2027 guide": "Набор осени 2027 — руководство университета 2027 года",
+  "2026 guide — the 2027 rules are not published yet": "Руководство 2026 года — правила 2027 года ещё не опубликованы",
 };

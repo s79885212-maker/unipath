@@ -43,6 +43,7 @@ def hsk(requirement, note=None):
 
 def cn(uid, name, short, city, region, programme, fields, links, **k):
     k.setdefault('language', 'Chinese')
+    k.setdefault('entry', E27)
     k.setdefault('description', programme)
     uni('cn', uid, name, short, city, region, 'public', PUBLIC, programme, fields, links, day=D, **k)
     x = PLAN['cn'][-1]
@@ -53,9 +54,11 @@ def cn(uid, name, short, city, region, programme, fields, links, **k):
         return
     # The route is the Chinese-taught one: English minima belong to the English-taught programmes only.
     if x['route']['language'] == 'zh':
-        x['route']['english']['ielts'].update({'accepted': None, 'min': None})
+        x['route']['english']['ielts'] = None
 
 
+E27 = {'label': T('Autumn 2027 intake — the university’s 2027 guide', 'Набор осени 2027 — руководство университета 2027 года'), 'entryYears': [2027], 'intakes': ['fall-2027'], 'status': 'confirmed'}
+E26 = {'label': T('2026 guide — the 2027 rules are not published yet', 'Руководство 2026 года — правила 2027 года ещё не опубликованы'), 'entryYears': [2026], 'status': 'previous-cycle'}
 PUBLIC = T('Public research university', 'Государственный исследовательский университет')
 OPEN = T('Applications open', 'Начало приёма заявок')
 R1 = T('Round 1 — application deadline', 'Раунд 1 — срок подачи заявки')
@@ -330,6 +333,7 @@ cn('wuhan-university', 'Wuhan University', 'WHU', T('Wuhan', 'Ухань'), T('H
    costs=ccost('not-checked', wh, T('The fee schedule is a download protected by a CAPTCHA; it was not opened.', 'Таблица стоимости — файл за CAPTCHA; он не открывался.'), NO_LIVING),
    deadlines=[P(D, APP, 'regular', '2026-06-15', wh, '2026秋季学期申请时间：2025年10月1日至2026年6月15日。', note=T('Autumn 2026 window (1 October 2025 – 15 June 2026); the autumn 2027 dates are not published yet.', 'Окно осени 2026 (1 октября 2025 – 15 июня 2026); даты на осень 2027 ещё не опубликованы.'))],
    sources=[(T('2026 bachelor admissions guide for international applicants', 'Руководство 2026 по приёму иностранцев в бакалавриат'), wh)],
+   entry=E26,
    gaps=[T('The 2027 guide; tuition; the list of majors and which are taught in English.', 'Руководство 2027; стоимость обучения; список специальностей и какие из них на английском.')])
 
 # ---------------------------------------------------------------- Huazhong University of Science and Technology
@@ -379,6 +383,7 @@ cn('sun-yat-sen-university', 'Sun Yat-sen University', 'SYSU', T('Guangzhou', '�
    deadlines=[P(D, R2, 'round-2', '2026-04-30', sy, 'First Round: January 1-February 28, 2026 Second Round: March 1-April 30, 2026', note=T('2026 rounds; the 2027 guide is not published yet.', 'Раунды 2026 года; руководство 2027 ещё не опубликовано.'))],
    funding=T('Chinese Government Scholarship (Type A and Silk Road Type B, SYSU agency number 10558), Guangdong Government Outstanding International Student Scholarship (CN¥10,000 one-off) and the SYSU scholarship.', 'Стипендия правительства Китая (Type A и Silk Road Type B, код SYSU 10558), стипендия правительства Гуандуна для лучших иностранных студентов (CN¥10 000 единовременно) и стипендия SYSU.'),
    sources=[(T('2026 bachelor enrollment guidelines for international students', 'Правила приёма иностранцев в бакалавриат 2026'), sy)],
+   entry=E26,
    gaps=[T('The autumn 2027 guide, dates and fees; the list of majors (published as an attachment).', 'Руководство, даты и стоимость на осень 2027; список специальностей (приложение).')])
 
 # ---------------------------------------------------------------- Xi'an Jiaotong University
@@ -591,10 +596,13 @@ cn('sichuan-university', 'Sichuan University', 'SCU', T('Chengdu', 'Чэнду')
    costs=ccost('not-checked', sc, T('Tuition was not found on the pages that loaded.', 'Стоимость обучения на загрузившихся страницах не найдена.'), NO_LIVING),
    deadlines=[P(D, APP, 'regular', '2026-05-30', sc_g, 'January1,2026--May30,2026 (Undergraduate Program)', note=T('2026 window; the 2027 guide is not published yet.', 'Окно 2026 года; руководство 2027 ещё не опубликовано.'))],
    sources=[(T('Application requirements for undergraduates', 'Требования к поступающим в бакалавриат'), sc), (T('2026 admission guide', 'Руководство по приёму 2026'), sc_g)],
+   entry=E26,
    gaps=[T('The 2027 guide and dates; tuition; application fee; the list of majors.', 'Руководство и даты 2027; стоимость обучения; сбор за заявку; список специальностей.')])
 
 # Shown strings built by the site that need a Russian form.
-SHOWN_CN.extend([T('Chinese', 'Китайский'), T('Chinese and English', 'Китайский и английский')])
+SHOWN_CN.extend([T('Chinese', 'Китайский'), T('Chinese and English', 'Китайский и английский'),
+                 T('Universities & colleges in China', 'Учебные заведения Китая'), T('Studying in China', 'Учёба в Китае'),
+                 T('Official sources for China', 'Официальные источники по Китаю')])
 COUNTRY['cn'] = {
     'code': 'cn', 'name': T('China', 'Китай'), 'flag': '🇨🇳', 'currency': 'CNY',
     'tagline': T('University-run international admission: the CSCA test, HSK for Chinese-taught degrees, low tuition in yuan.', 'Приём иностранцев проводит сам университет: тест CSCA, HSK для обучения на китайском, невысокая стоимость в юанях.'),

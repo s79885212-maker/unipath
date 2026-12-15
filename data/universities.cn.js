@@ -279,21 +279,20 @@ window.UNIPATH.universities.push(
         "medicine"
       ],
       "applicability": {
-        "label": "Current programme rules; intake year not stated unless explicitly identified below",
-        "entryYears": [],
-        "status": "year-not-stated"
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
       },
       "english": {
         "requirement": "unknown",
         "note": "TOEFL or IELTS proof is required for English-taught programmes and English proof is also asked of Chinese-English programme applicants; the eligibility page sets no minimum score.",
         "waiver": null,
-        "ielts": {
-          "accepted": null,
-          "variant": "IELTS; variant not stated in this source",
-          "min": null,
-          "sections": {},
-          "role": "admission"
-        }
+        "ielts": null
       },
       "academic": {
         "satPolicy": "required-alternatives",
@@ -573,21 +572,20 @@ window.UNIPATH.universities.push(
         "medicine"
       ],
       "applicability": {
-        "label": "Current programme rules; intake year not stated unless explicitly identified below",
-        "entryYears": [],
-        "status": "year-not-stated"
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
       },
       "english": {
         "requirement": "unknown",
         "note": "This route is taught in Chinese; no English test is required for it.",
         "waiver": null,
-        "ielts": {
-          "accepted": null,
-          "variant": "IELTS; variant not stated in this source",
-          "min": null,
-          "sections": {},
-          "role": "admission"
-        }
+        "ielts": null
       },
       "academic": {
         "satPolicy": "required-alternatives",
@@ -886,21 +884,20 @@ window.UNIPATH.universities.push(
         "medicine"
       ],
       "applicability": {
-        "label": "Current programme rules; intake year not stated unless explicitly identified below",
-        "entryYears": [],
-        "status": "year-not-stated"
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
       },
       "english": {
         "requirement": "unknown",
         "note": "This route is taught in Chinese; no English test is required for it.",
         "waiver": null,
-        "ielts": {
-          "accepted": null,
-          "variant": "IELTS; variant not stated in this source",
-          "min": null,
-          "sections": {},
-          "role": "admission"
-        }
+        "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
@@ -1197,21 +1194,20 @@ window.UNIPATH.universities.push(
         "economics"
       ],
       "applicability": {
-        "label": "Current programme rules; intake year not stated unless explicitly identified below",
-        "entryYears": [],
-        "status": "year-not-stated"
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
       },
       "english": {
         "requirement": "unknown",
         "note": "This route is taught in Chinese. Applicants also submit English proof (TOEFL, IELTS, Duolingo or other); no minimum is stated.",
         "waiver": null,
-        "ielts": {
-          "accepted": null,
-          "variant": "IELTS; variant not stated in this source",
-          "min": null,
-          "sections": {},
-          "role": "admission"
-        }
+        "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
@@ -1469,21 +1465,20 @@ window.UNIPATH.universities.push(
         "arts"
       ],
       "applicability": {
-        "label": "Current programme rules; intake year not stated unless explicitly identified below",
-        "entryYears": [],
-        "status": "year-not-stated"
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
       },
       "english": {
         "requirement": "unknown",
         "note": "Chinese-taught majors need HSK; English-taught majors need TOEFL or IELTS from non-native speakers (minimum not read).",
         "waiver": null,
-        "ielts": {
-          "accepted": null,
-          "variant": "IELTS; variant not stated in this source",
-          "min": null,
-          "sections": {},
-          "role": "admission"
-        }
+        "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
@@ -1737,21 +1732,20 @@ window.UNIPATH.universities.push(
         "education"
       ],
       "applicability": {
-        "label": "Current programme rules; intake year not stated unless explicitly identified below",
-        "entryYears": [],
-        "status": "year-not-stated"
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
       },
       "english": {
         "requirement": "unknown",
         "note": "This route is taught in Chinese. The English major additionally asks for IELTS 5.5 or TOEFL 70.",
         "waiver": null,
-        "ielts": {
-          "accepted": null,
-          "variant": "IELTS; variant not stated in this source",
-          "min": null,
-          "sections": {},
-          "role": "admission"
-        }
+        "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
@@ -2203,21 +2197,20 @@ window.UNIPATH.universities.push(
         "arts"
       ],
       "applicability": {
-        "label": "Current programme rules; intake year not stated unless explicitly identified below",
-        "entryYears": [],
-        "status": "year-not-stated"
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
       },
       "english": {
         "requirement": "unknown",
         "note": "English-taught programmes exist (the Tongji Excellence Scholarship is for them); their English requirements were not read.",
         "waiver": null,
-        "ielts": {
-          "accepted": null,
-          "variant": "IELTS; variant not stated in this source",
-          "min": null,
-          "sections": {},
-          "role": "admission"
-        }
+        "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
@@ -2438,21 +2431,17 @@ window.UNIPATH.universities.push(
         "other"
       ],
       "applicability": {
-        "label": "Current programme rules; intake year not stated unless explicitly identified below",
-        "entryYears": [],
-        "status": "year-not-stated"
+        "label": "2026 guide — the 2027 rules are not published yet",
+        "entryYears": [
+          2026
+        ],
+        "status": "previous-cycle"
       },
       "english": {
         "requirement": "unknown",
         "note": "2026 guide: English-taught programmes need TOEFL 80, TOEFL Essential 8 or IELTS 6.0 (waived for native speakers or English-medium previous study).",
         "waiver": null,
-        "ielts": {
-          "accepted": null,
-          "variant": "IELTS; variant not stated in this source",
-          "min": null,
-          "sections": {},
-          "role": "admission"
-        }
+        "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
@@ -2754,21 +2743,20 @@ window.UNIPATH.universities.push(
         "arts"
       ],
       "applicability": {
-        "label": "Current programme rules; intake year not stated unless explicitly identified below",
-        "entryYears": [],
-        "status": "year-not-stated"
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
       },
       "english": {
         "requirement": "unknown",
         "note": "English-taught programmes: TOEFL 80, IELTS 5.5 or Duolingo 110, or another accepted certificate; no proof needed after English-medium previous education.",
         "waiver": null,
-        "ielts": {
-          "accepted": null,
-          "variant": "IELTS; variant not stated in this source",
-          "min": null,
-          "sections": {},
-          "role": "admission"
-        }
+        "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
@@ -3014,21 +3002,17 @@ window.UNIPATH.universities.push(
         "medicine"
       ],
       "applicability": {
-        "label": "Current programme rules; intake year not stated unless explicitly identified below",
-        "entryYears": [],
-        "status": "year-not-stated"
+        "label": "2026 guide — the 2027 rules are not published yet",
+        "entryYears": [
+          2026
+        ],
+        "status": "previous-cycle"
       },
       "english": {
         "requirement": "unknown",
         "note": "This route is taught in Chinese; no English test is required for it.",
         "waiver": null,
-        "ielts": {
-          "accepted": null,
-          "variant": "IELTS; variant not stated in this source",
-          "min": null,
-          "sections": {},
-          "role": "admission"
-        }
+        "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
@@ -3318,21 +3302,20 @@ window.UNIPATH.universities.push(
         "medicine"
       ],
       "applicability": {
-        "label": "Current programme rules; intake year not stated unless explicitly identified below",
-        "entryYears": [],
-        "status": "year-not-stated"
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
       },
       "english": {
         "requirement": "unknown",
         "note": "English-taught programmes: IELTS 6.0, TOEFL 80 or Duolingo 110.",
         "waiver": null,
-        "ielts": {
-          "accepted": null,
-          "variant": "IELTS; variant not stated in this source",
-          "min": null,
-          "sections": {},
-          "role": "admission"
-        }
+        "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
@@ -3604,21 +3587,20 @@ window.UNIPATH.universities.push(
         "engineering"
       ],
       "applicability": {
-        "label": "Current programme rules; intake year not stated unless explicitly identified below",
-        "entryYears": [],
-        "status": "year-not-stated"
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
       },
       "english": {
         "requirement": "unknown",
         "note": "English-taught programmes: IELTS 6.0 with no band below 5.5, or TOEFL 80. An English-taught programme runs only with at least 20 students.",
         "waiver": null,
-        "ielts": {
-          "accepted": null,
-          "variant": "IELTS; variant not stated in this source",
-          "min": null,
-          "sections": {},
-          "role": "admission"
-        }
+        "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
@@ -3884,21 +3866,20 @@ window.UNIPATH.universities.push(
         "arts"
       ],
       "applicability": {
-        "label": "Current programme rules; intake year not stated unless explicitly identified below",
-        "entryYears": [],
-        "status": "year-not-stated"
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
       },
       "english": {
         "requirement": "unknown",
         "note": "This route is taught in Chinese; no English test is required for it.",
         "waiver": null,
-        "ielts": {
-          "accepted": null,
-          "variant": "IELTS; variant not stated in this source",
-          "min": null,
-          "sections": {},
-          "role": "admission"
-        }
+        "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
@@ -4189,21 +4170,20 @@ window.UNIPATH.universities.push(
         "medicine"
       ],
       "applicability": {
-        "label": "Current programme rules; intake year not stated unless explicitly identified below",
-        "entryYears": [],
-        "status": "year-not-stated"
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
       },
       "english": {
         "requirement": "unknown",
         "note": "This route is taught in Chinese; no English test is required for it.",
         "waiver": null,
-        "ielts": {
-          "accepted": null,
-          "variant": "IELTS; variant not stated in this source",
-          "min": null,
-          "sections": {},
-          "role": "admission"
-        }
+        "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
@@ -4491,21 +4471,20 @@ window.UNIPATH.universities.push(
         "arts"
       ],
       "applicability": {
-        "label": "Current programme rules; intake year not stated unless explicitly identified below",
-        "entryYears": [],
-        "status": "year-not-stated"
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
       },
       "english": {
         "requirement": "unknown",
         "note": "English-taught programmes: IELTS 6.0 or TOEFL 90, or an English-medium secondary-school certificate.",
         "waiver": null,
-        "ielts": {
-          "accepted": null,
-          "variant": "IELTS; variant not stated in this source",
-          "min": null,
-          "sections": {},
-          "role": "admission"
-        }
+        "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
@@ -4775,21 +4754,20 @@ window.UNIPATH.universities.push(
         "computer-science"
       ],
       "applicability": {
-        "label": "Current programme rules; intake year not stated unless explicitly identified below",
-        "entryYears": [],
-        "status": "year-not-stated"
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
       },
       "english": {
         "requirement": "unknown",
         "note": "English-taught programmes: IELTS 6.0 or TOEFL 80.",
         "waiver": null,
-        "ielts": {
-          "accepted": null,
-          "variant": "IELTS; variant not stated in this source",
-          "min": null,
-          "sections": {},
-          "role": "admission"
-        }
+        "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
@@ -5066,21 +5044,20 @@ window.UNIPATH.universities.push(
         "arts"
       ],
       "applicability": {
-        "label": "Current programme rules; intake year not stated unless explicitly identified below",
-        "entryYears": [],
-        "status": "year-not-stated"
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
       },
       "english": {
         "requirement": "unknown",
         "note": "English-taught programmes: IELTS 6.0, TOEFL 85 or Duolingo 110.",
         "waiver": null,
-        "ielts": {
-          "accepted": null,
-          "variant": "IELTS; variant not stated in this source",
-          "min": null,
-          "sections": {},
-          "role": "admission"
-        }
+        "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
@@ -5399,21 +5376,20 @@ window.UNIPATH.universities.push(
         "arts"
       ],
       "applicability": {
-        "label": "Current programme rules; intake year not stated unless explicitly identified below",
-        "entryYears": [],
-        "status": "year-not-stated"
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
       },
       "english": {
         "requirement": "unknown",
         "note": "English-medium programmes: TOEFL iBT 80 or IELTS 6.0, or an English-medium-instruction certificate.",
         "waiver": null,
-        "ielts": {
-          "accepted": null,
-          "variant": "IELTS; variant not stated in this source",
-          "min": null,
-          "sections": {},
-          "role": "admission"
-        }
+        "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
@@ -5641,21 +5617,17 @@ window.UNIPATH.universities.push(
         "medicine"
       ],
       "applicability": {
-        "label": "Current programme rules; intake year not stated unless explicitly identified below",
-        "entryYears": [],
-        "status": "year-not-stated"
+        "label": "2026 guide — the 2027 rules are not published yet",
+        "entryYears": [
+          2026
+        ],
+        "status": "previous-cycle"
       },
       "english": {
         "requirement": "unknown",
         "note": "English-taught majors: TOEFL 80 or IELTS 6.0 (waived for native speakers and after English-medium study).",
         "waiver": null,
-        "ielts": {
-          "accepted": null,
-          "variant": "IELTS; variant not stated in this source",
-          "min": null,
-          "sections": {},
-          "role": "admission"
-        }
+        "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",

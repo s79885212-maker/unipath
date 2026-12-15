@@ -139,6 +139,7 @@
     if (!/[A-Za-z]{2}/.test(key)) return true;           // no words at all
     if (/^(https?:\/\/|www\.)\S+$/.test(key)) return true;
     if (/[Ѐ-ӿ]/.test(key)) return true;        // already Cyrillic
+    if (/^(CN¥[\d,.]+(–[\d,.]+)?|CNY)$/.test(key)) return true;  // yuan amounts and the currency code read the same in every language
     return false;
   }
 

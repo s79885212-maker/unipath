@@ -23,7 +23,7 @@ module.exports = function ({ U, DB, M, ok, manifest }) {
   ok(!ruc.admissionRequirements && U.roundStatus(ruc.admissions.deadlines[0]) === 'not-confirmed', 'Renmin: a guide served only over http is not presented as a confirmed date or reviewed route');
   ok(['wuhan-university', 'sun-yat-sen-university', 'sichuan-university'].every(id => U.uniById(id).admissions.deadlines.every(d => d.status === 'previous-cycle')),
     'Universities with only a 2026 guide keep previous-cycle dates');
-  ok(recs.filter(u => u.admissionRequirements).every(u => u.admissionRequirements[0].language === 'zh' && u.admissionRequirements[0].english.ielts.min === null),
+  ok(recs.filter(u => u.admissionRequirements).every(u => u.admissionRequirements[0].language === 'zh' && !u.admissionRequirements[0].english.ielts),
     'Chinese-taught routes carry no English minimum of the English-taught programmes');
   ok(recs.filter(u => u.languageOfInstruction === 'Chinese').every(u => !u.englishTaught), 'Chinese-only universities are not marked as English-taught');
 };

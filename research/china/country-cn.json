@@ -285,11 +285,16 @@
         ],
         "applicability": {
           "label": {
-            "en": "Current programme rules; intake year not stated unless explicitly identified below",
-            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+            "en": "Autumn 2027 intake — the university’s 2027 guide",
+            "ru": "Набор осени 2027 — руководство университета 2027 года"
           },
-          "entryYears": [],
-          "status": "year-not-stated"
+          "entryYears": [
+            2027
+          ],
+          "intakes": [
+            "fall-2027"
+          ],
+          "status": "confirmed"
         },
         "english": {
           "requirement": "unknown",
@@ -298,13 +303,7 @@
             "ru": "Для программ на английском нужен TOEFL или IELTS, подтверждение английского просят и у кандидатов на программы на китайском и английском; минимальный балл на странице требований не указан."
           },
           "waiver": null,
-          "ielts": {
-            "accepted": null,
-            "variant": "IELTS; variant not stated in this source",
-            "min": null,
-            "sections": {},
-            "role": "admission"
-          }
+          "ielts": null
         },
         "academic": {
           "satPolicy": "required-alternatives",
@@ -653,11 +652,16 @@
         ],
         "applicability": {
           "label": {
-            "en": "Current programme rules; intake year not stated unless explicitly identified below",
-            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+            "en": "Autumn 2027 intake — the university’s 2027 guide",
+            "ru": "Набор осени 2027 — руководство университета 2027 года"
           },
-          "entryYears": [],
-          "status": "year-not-stated"
+          "entryYears": [
+            2027
+          ],
+          "intakes": [
+            "fall-2027"
+          ],
+          "status": "confirmed"
         },
         "english": {
           "requirement": "unknown",
@@ -666,13 +670,7 @@
             "ru": "Этот маршрут — на китайском языке; английский экзамен для него не требуется."
           },
           "waiver": null,
-          "ielts": {
-            "accepted": null,
-            "variant": "IELTS; variant not stated in this source",
-            "min": null,
-            "sections": {},
-            "role": "admission"
-          }
+          "ielts": null
         },
         "academic": {
           "satPolicy": "required-alternatives",
@@ -1047,11 +1045,16 @@
         ],
         "applicability": {
           "label": {
-            "en": "Current programme rules; intake year not stated unless explicitly identified below",
-            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+            "en": "Autumn 2027 intake — the university’s 2027 guide",
+            "ru": "Набор осени 2027 — руководство университета 2027 года"
           },
-          "entryYears": [],
-          "status": "year-not-stated"
+          "entryYears": [
+            2027
+          ],
+          "intakes": [
+            "fall-2027"
+          ],
+          "status": "confirmed"
         },
         "english": {
           "requirement": "unknown",
@@ -1060,13 +1063,7 @@
             "ru": "Этот маршрут — на китайском языке; английский экзамен для него не требуется."
           },
           "waiver": null,
-          "ielts": {
-            "accepted": null,
-            "variant": "IELTS; variant not stated in this source",
-            "min": null,
-            "sections": {},
-            "role": "admission"
-          }
+          "ielts": null
         },
         "academic": {
           "satPolicy": "not-applicable",
@@ -1397,11 +1394,16 @@
         ],
         "applicability": {
           "label": {
-            "en": "Current programme rules; intake year not stated unless explicitly identified below",
-            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+            "en": "Autumn 2027 intake — the university’s 2027 guide",
+            "ru": "Набор осени 2027 — руководство университета 2027 года"
           },
-          "entryYears": [],
-          "status": "year-not-stated"
+          "entryYears": [
+            2027
+          ],
+          "intakes": [
+            "fall-2027"
+          ],
+          "status": "confirmed"
         },
         "english": {
           "requirement": "unknown",
@@ -1410,13 +1412,7 @@
             "ru": "Этот маршрут — на китайском языке. Абитуриенты также подают подтверждение английского (TOEFL, IELTS, Duolingo и др.); минимум не указан."
           },
           "waiver": null,
-          "ielts": {
-            "accepted": null,
-            "variant": "IELTS; variant not stated in this source",
-            "min": null,
-            "sections": {},
-            "role": "admission"
-          }
+          "ielts": null
         },
         "academic": {
           "satPolicy": "not-applicable",
@@ -1794,11 +1790,16 @@
         ],
         "applicability": {
           "label": {
-            "en": "Current programme rules; intake year not stated unless explicitly identified below",
-            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+            "en": "Autumn 2027 intake — the university’s 2027 guide",
+            "ru": "Набор осени 2027 — руководство университета 2027 года"
           },
-          "entryYears": [],
-          "status": "year-not-stated"
+          "entryYears": [
+            2027
+          ],
+          "intakes": [
+            "fall-2027"
+          ],
+          "status": "confirmed"
         },
         "english": {
           "requirement": "unknown",
@@ -1807,13 +1808,7 @@
             "ru": "Для специальностей на китайском нужен HSK; для специальностей на английском — TOEFL или IELTS для неносителей (минимум не прочитан)."
           },
           "waiver": null,
-          "ielts": {
-            "accepted": null,
-            "variant": "IELTS; variant not stated in this source",
-            "min": null,
-            "sections": {},
-            "role": "admission"
-          }
+          "ielts": null
         },
         "academic": {
           "satPolicy": "not-applicable",
@@ -2134,11 +2129,16 @@
         ],
         "applicability": {
           "label": {
-            "en": "Current programme rules; intake year not stated unless explicitly identified below",
-            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+            "en": "Autumn 2027 intake — the university’s 2027 guide",
+            "ru": "Набор осени 2027 — руководство университета 2027 года"
           },
-          "entryYears": [],
-          "status": "year-not-stated"
+          "entryYears": [
+            2027
+          ],
+          "intakes": [
+            "fall-2027"
+          ],
+          "status": "confirmed"
         },
         "english": {
           "requirement": "unknown",
@@ -2147,13 +2147,7 @@
             "ru": "Этот маршрут — на китайском языке. Для специальности «английский язык» дополнительно нужны IELTS 5.5 или TOEFL 70."
           },
           "waiver": null,
-          "ielts": {
-            "accepted": null,
-            "variant": "IELTS; variant not stated in this source",
-            "min": null,
-            "sections": {},
-            "role": "admission"
-          }
+          "ielts": null
         },
         "academic": {
           "satPolicy": "not-applicable",
@@ -2701,11 +2695,16 @@
         ],
         "applicability": {
           "label": {
-            "en": "Current programme rules; intake year not stated unless explicitly identified below",
-            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+            "en": "Autumn 2027 intake — the university’s 2027 guide",
+            "ru": "Набор осени 2027 — руководство университета 2027 года"
           },
-          "entryYears": [],
-          "status": "year-not-stated"
+          "entryYears": [
+            2027
+          ],
+          "intakes": [
+            "fall-2027"
+          ],
+          "status": "confirmed"
         },
         "english": {
           "requirement": "unknown",
@@ -2714,13 +2713,7 @@
             "ru": "Есть программы на английском (для них — Tongji Excellence Scholarship); их требования к английскому не прочитаны."
           },
           "waiver": null,
-          "ielts": {
-            "accepted": null,
-            "variant": "IELTS; variant not stated in this source",
-            "min": null,
-            "sections": {},
-            "role": "admission"
-          }
+          "ielts": null
         },
         "academic": {
           "satPolicy": "not-applicable",
@@ -2998,11 +2991,13 @@
         ],
         "applicability": {
           "label": {
-            "en": "Current programme rules; intake year not stated unless explicitly identified below",
-            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+            "en": "2026 guide — the 2027 rules are not published yet",
+            "ru": "Руководство 2026 года — правила 2027 года ещё не опубликованы"
           },
-          "entryYears": [],
-          "status": "year-not-stated"
+          "entryYears": [
+            2026
+          ],
+          "status": "previous-cycle"
         },
         "english": {
           "requirement": "unknown",
@@ -3011,13 +3006,7 @@
             "ru": "Руководство 2026: для программ на английском нужен TOEFL 80, TOEFL Essential 8 или IELTS 6.0 (освобождение для носителей или после обучения на английском)."
           },
           "waiver": null,
-          "ielts": {
-            "accepted": null,
-            "variant": "IELTS; variant not stated in this source",
-            "min": null,
-            "sections": {},
-            "role": "admission"
-          }
+          "ielts": null
         },
         "academic": {
           "satPolicy": "not-applicable",
@@ -3335,11 +3324,16 @@
         ],
         "applicability": {
           "label": {
-            "en": "Current programme rules; intake year not stated unless explicitly identified below",
-            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+            "en": "Autumn 2027 intake — the university’s 2027 guide",
+            "ru": "Набор осени 2027 — руководство университета 2027 года"
           },
-          "entryYears": [],
-          "status": "year-not-stated"
+          "entryYears": [
+            2027
+          ],
+          "intakes": [
+            "fall-2027"
+          ],
+          "status": "confirmed"
         },
         "english": {
           "requirement": "unknown",
@@ -3348,13 +3342,7 @@
             "ru": "Программы на английском: TOEFL 80, IELTS 5.5 или Duolingo 110 либо другой признанный сертификат; не нужно после обучения на английском."
           },
           "waiver": null,
-          "ielts": {
-            "accepted": null,
-            "variant": "IELTS; variant not stated in this source",
-            "min": null,
-            "sections": {},
-            "role": "admission"
-          }
+          "ielts": null
         },
         "academic": {
           "satPolicy": "not-applicable",
@@ -3700,11 +3688,13 @@
         ],
         "applicability": {
           "label": {
-            "en": "Current programme rules; intake year not stated unless explicitly identified below",
-            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+            "en": "2026 guide — the 2027 rules are not published yet",
+            "ru": "Руководство 2026 года — правила 2027 года ещё не опубликованы"
           },
-          "entryYears": [],
-          "status": "year-not-stated"
+          "entryYears": [
+            2026
+          ],
+          "status": "previous-cycle"
         },
         "english": {
           "requirement": "unknown",
@@ -3713,13 +3703,7 @@
             "ru": "Этот маршрут — на китайском языке; английский экзамен для него не требуется."
           },
           "waiver": null,
-          "ielts": {
-            "accepted": null,
-            "variant": "IELTS; variant not stated in this source",
-            "min": null,
-            "sections": {},
-            "role": "admission"
-          }
+          "ielts": null
         },
         "academic": {
           "satPolicy": "not-applicable",
@@ -4040,11 +4024,16 @@
         ],
         "applicability": {
           "label": {
-            "en": "Current programme rules; intake year not stated unless explicitly identified below",
-            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+            "en": "Autumn 2027 intake — the university’s 2027 guide",
+            "ru": "Набор осени 2027 — руководство университета 2027 года"
           },
-          "entryYears": [],
-          "status": "year-not-stated"
+          "entryYears": [
+            2027
+          ],
+          "intakes": [
+            "fall-2027"
+          ],
+          "status": "confirmed"
         },
         "english": {
           "requirement": "unknown",
@@ -4053,13 +4042,7 @@
             "ru": "Программы на английском: IELTS 6.0, TOEFL 80 или Duolingo 110."
           },
           "waiver": null,
-          "ielts": {
-            "accepted": null,
-            "variant": "IELTS; variant not stated in this source",
-            "min": null,
-            "sections": {},
-            "role": "admission"
-          }
+          "ielts": null
         },
         "academic": {
           "satPolicy": "not-applicable",
@@ -4414,11 +4397,16 @@
         ],
         "applicability": {
           "label": {
-            "en": "Current programme rules; intake year not stated unless explicitly identified below",
-            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+            "en": "Autumn 2027 intake — the university’s 2027 guide",
+            "ru": "Набор осени 2027 — руководство университета 2027 года"
           },
-          "entryYears": [],
-          "status": "year-not-stated"
+          "entryYears": [
+            2027
+          ],
+          "intakes": [
+            "fall-2027"
+          ],
+          "status": "confirmed"
         },
         "english": {
           "requirement": "unknown",
@@ -4427,13 +4415,7 @@
             "ru": "Программы на английском: IELTS 6.0 без секций ниже 5.5 или TOEFL 80. Программа на английском открывается только при наборе от 20 студентов."
           },
           "waiver": null,
-          "ielts": {
-            "accepted": null,
-            "variant": "IELTS; variant not stated in this source",
-            "min": null,
-            "sections": {},
-            "role": "admission"
-          }
+          "ielts": null
         },
         "academic": {
           "satPolicy": "not-applicable",
@@ -4761,11 +4743,16 @@
         ],
         "applicability": {
           "label": {
-            "en": "Current programme rules; intake year not stated unless explicitly identified below",
-            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+            "en": "Autumn 2027 intake — the university’s 2027 guide",
+            "ru": "Набор осени 2027 — руководство университета 2027 года"
           },
-          "entryYears": [],
-          "status": "year-not-stated"
+          "entryYears": [
+            2027
+          ],
+          "intakes": [
+            "fall-2027"
+          ],
+          "status": "confirmed"
         },
         "english": {
           "requirement": "unknown",
@@ -4774,13 +4761,7 @@
             "ru": "Этот маршрут — на китайском языке; английский экзамен для него не требуется."
           },
           "waiver": null,
-          "ielts": {
-            "accepted": null,
-            "variant": "IELTS; variant not stated in this source",
-            "min": null,
-            "sections": {},
-            "role": "admission"
-          }
+          "ielts": null
         },
         "academic": {
           "satPolicy": "not-applicable",
@@ -5143,11 +5124,16 @@
         ],
         "applicability": {
           "label": {
-            "en": "Current programme rules; intake year not stated unless explicitly identified below",
-            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+            "en": "Autumn 2027 intake — the university’s 2027 guide",
+            "ru": "Набор осени 2027 — руководство университета 2027 года"
           },
-          "entryYears": [],
-          "status": "year-not-stated"
+          "entryYears": [
+            2027
+          ],
+          "intakes": [
+            "fall-2027"
+          ],
+          "status": "confirmed"
         },
         "english": {
           "requirement": "unknown",
@@ -5156,13 +5142,7 @@
             "ru": "Этот маршрут — на китайском языке; английский экзамен для него не требуется."
           },
           "waiver": null,
-          "ielts": {
-            "accepted": null,
-            "variant": "IELTS; variant not stated in this source",
-            "min": null,
-            "sections": {},
-            "role": "admission"
-          }
+          "ielts": null
         },
         "academic": {
           "satPolicy": "not-applicable",
@@ -5533,11 +5513,16 @@
         ],
         "applicability": {
           "label": {
-            "en": "Current programme rules; intake year not stated unless explicitly identified below",
-            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+            "en": "Autumn 2027 intake — the university’s 2027 guide",
+            "ru": "Набор осени 2027 — руководство университета 2027 года"
           },
-          "entryYears": [],
-          "status": "year-not-stated"
+          "entryYears": [
+            2027
+          ],
+          "intakes": [
+            "fall-2027"
+          ],
+          "status": "confirmed"
         },
         "english": {
           "requirement": "unknown",
@@ -5546,13 +5531,7 @@
             "ru": "Программы на английском: IELTS 6.0 или TOEFL 90 либо справка о школе с обучением на английском."
           },
           "waiver": null,
-          "ielts": {
-            "accepted": null,
-            "variant": "IELTS; variant not stated in this source",
-            "min": null,
-            "sections": {},
-            "role": "admission"
-          }
+          "ielts": null
         },
         "academic": {
           "satPolicy": "not-applicable",
@@ -5896,11 +5875,16 @@
         ],
         "applicability": {
           "label": {
-            "en": "Current programme rules; intake year not stated unless explicitly identified below",
-            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+            "en": "Autumn 2027 intake — the university’s 2027 guide",
+            "ru": "Набор осени 2027 — руководство университета 2027 года"
           },
-          "entryYears": [],
-          "status": "year-not-stated"
+          "entryYears": [
+            2027
+          ],
+          "intakes": [
+            "fall-2027"
+          ],
+          "status": "confirmed"
         },
         "english": {
           "requirement": "unknown",
@@ -5909,13 +5893,7 @@
             "ru": "Программы на английском: IELTS 6.0 или TOEFL 80."
           },
           "waiver": null,
-          "ielts": {
-            "accepted": null,
-            "variant": "IELTS; variant not stated in this source",
-            "min": null,
-            "sections": {},
-            "role": "admission"
-          }
+          "ielts": null
         },
         "academic": {
           "satPolicy": "not-applicable",
@@ -6272,11 +6250,16 @@
         ],
         "applicability": {
           "label": {
-            "en": "Current programme rules; intake year not stated unless explicitly identified below",
-            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+            "en": "Autumn 2027 intake — the university’s 2027 guide",
+            "ru": "Набор осени 2027 — руководство университета 2027 года"
           },
-          "entryYears": [],
-          "status": "year-not-stated"
+          "entryYears": [
+            2027
+          ],
+          "intakes": [
+            "fall-2027"
+          ],
+          "status": "confirmed"
         },
         "english": {
           "requirement": "unknown",
@@ -6285,13 +6268,7 @@
             "ru": "Программы на английском: IELTS 6.0, TOEFL 85 или Duolingo 110."
           },
           "waiver": null,
-          "ielts": {
-            "accepted": null,
-            "variant": "IELTS; variant not stated in this source",
-            "min": null,
-            "sections": {},
-            "role": "admission"
-          }
+          "ielts": null
         },
         "academic": {
           "satPolicy": "not-applicable",
@@ -6665,11 +6642,16 @@
         ],
         "applicability": {
           "label": {
-            "en": "Current programme rules; intake year not stated unless explicitly identified below",
-            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+            "en": "Autumn 2027 intake — the university’s 2027 guide",
+            "ru": "Набор осени 2027 — руководство университета 2027 года"
           },
-          "entryYears": [],
-          "status": "year-not-stated"
+          "entryYears": [
+            2027
+          ],
+          "intakes": [
+            "fall-2027"
+          ],
+          "status": "confirmed"
         },
         "english": {
           "requirement": "unknown",
@@ -6678,13 +6660,7 @@
             "ru": "Программы на английском: TOEFL iBT 80 или IELTS 6.0 либо справка об обучении на английском."
           },
           "waiver": null,
-          "ielts": {
-            "accepted": null,
-            "variant": "IELTS; variant not stated in this source",
-            "min": null,
-            "sections": {},
-            "role": "admission"
-          }
+          "ielts": null
         },
         "academic": {
           "satPolicy": "not-applicable",
@@ -7043,11 +7019,13 @@
         ],
         "applicability": {
           "label": {
-            "en": "Current programme rules; intake year not stated unless explicitly identified below",
-            "ru": "Действующие правила программы; год набора не указан, если ниже не отмечено иное"
+            "en": "2026 guide — the 2027 rules are not published yet",
+            "ru": "Руководство 2026 года — правила 2027 года ещё не опубликованы"
           },
-          "entryYears": [],
-          "status": "year-not-stated"
+          "entryYears": [
+            2026
+          ],
+          "status": "previous-cycle"
         },
         "english": {
           "requirement": "unknown",
@@ -7056,13 +7034,7 @@
             "ru": "Специальности на английском: TOEFL 80 или IELTS 6.0 (освобождение для носителей и после обучения на английском)."
           },
           "waiver": null,
-          "ielts": {
-            "accepted": null,
-            "variant": "IELTS; variant not stated in this source",
-            "min": null,
-            "sections": {},
-            "role": "admission"
-          }
+          "ielts": null
         },
         "academic": {
           "satPolicy": "not-applicable",
