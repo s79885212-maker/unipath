@@ -11,7 +11,7 @@
     accepted: 'Academic test acceptance is scoped; obligation not established',
     conflict: 'Official SAT/ACT sources disagree', unknown: 'SAT/ACT policy not established'
   };
-  var LANG = {en:'English',de:'German',fr:'French',ja:'Japanese',ko:'Korean',multiple:'Multiple teaching languages',unknown:'Teaching language not confirmed'};
+  var LANG = {en:'English',de:'German',fr:'French',ja:'Japanese',ko:'Korean',zh:'Chinese',multiple:'Multiple teaching languages',unknown:'Teaching language not confirmed'};
   function routes(u) { return u.admissionRequirements || []; }
   function scope(c) { return c && c.label || 'Intake year not stated'; }
   function confirmed(c, input) {

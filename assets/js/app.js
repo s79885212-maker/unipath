@@ -111,7 +111,7 @@
     return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')) : null;
   }
 
-  var CURRENCY_SYMBOL = { USD: '$', CAD: 'C$', JPY: '¥', KRW: '₩', GBP: '£', EUR: '€' };
+  var CURRENCY_SYMBOL = { USD: '$', CAD: 'C$', JPY: '¥', KRW: '₩', GBP: '£', EUR: '€', CNY: 'CN¥' };
   function money(amount, currency) {
     if (!has(amount)) return UNKNOWN;
     var sym = CURRENCY_SYMBOL[currency] || '';
@@ -630,7 +630,7 @@
      that day has ended everywhere on Earth (UTC−12), so a date is never closed
      early on the strength of the device's own calendar. */
   /* British Columbia uses Pacific Time (PCT, UTC−7) year-round from 2026. */
-  var FIXED_ZONES = { 'PCT': -420, 'JST': 540, 'KST': 540, 'Japan time': 540, 'UTC': 0, 'GMT': 0, 'EST': -300, 'EDT': -240 };
+  var FIXED_ZONES = { 'PCT': -420, 'JST': 540, 'KST': 540, 'Japan time': 540, 'Beijing time': 480, 'UTC': 0, 'GMT': 0, 'EST': -300, 'EDT': -240 };
   var IANA_ZONES = { 'Italian time': 'Europe/Rome', 'UK time': 'Europe/London', 'CET': 'Europe/Berlin', 'CEST': 'Europe/Berlin', 'German time': 'Europe/Berlin',
     'ET': 'America/New_York', 'Eastern Time': 'America/New_York', 'CT': 'America/Chicago', 'Central Time': 'America/Chicago',
     'MT': 'America/Denver', 'PT': 'America/Los_Angeles', 'Pacific Time': 'America/Los_Angeles',
