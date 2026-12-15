@@ -117,7 +117,10 @@
       ],
       "notes": [],
       "platforms": [
-        "Tsinghua online application system"
+        {
+          "en": "Tsinghua online application system",
+          "ru": "Онлайн-система подачи Tsinghua"
+        }
       ],
       "english": {
         "ielts": {
@@ -536,7 +539,10 @@
       ],
       "notes": [],
       "platforms": [
-        "PKU international student application system"
+        {
+          "en": "PKU international student application system",
+          "ru": "Система подачи PKU для иностранцев"
+        }
       ],
       "english": {
         "ielts": {
@@ -2588,7 +2594,10 @@
       ],
       "notes": [],
       "platforms": [
-        "Tongji international student application system"
+        {
+          "en": "Tongji international student application system",
+          "ru": "Система подачи Tongji для иностранцев"
+        }
       ],
       "english": {
         "ielts": {
@@ -4632,7 +4641,10 @@
       ],
       "notes": [],
       "platforms": [
-        "BNU international student application system"
+        {
+          "en": "BNU international student application system",
+          "ru": "Система подачи BNU для иностранцев"
+        }
       ],
       "english": {
         "ielts": {
@@ -6914,7 +6926,10 @@
       ],
       "notes": [],
       "platforms": [
-        "SCU international student application system"
+        {
+          "en": "SCU international student application system",
+          "ru": "Система подачи SCU для иностранцев"
+        }
       ],
       "english": {
         "ielts": {

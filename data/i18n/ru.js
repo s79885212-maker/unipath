@@ -21662,4 +21662,9 @@ window.UNIPATH_I18N.ru = {
   "Official sources for China": "Официальные источники по Китаю",
   "Autumn 2027 intake — the university’s 2027 guide": "Набор осени 2027 — руководство университета 2027 года",
   "2026 guide — the 2027 rules are not published yet": "Руководство 2026 года — правила 2027 года ещё не опубликованы",
+  "Tsinghua online application system": "Онлайн-система подачи Tsinghua",
+  "PKU international student application system": "Система подачи PKU для иностранцев",
+  "Tongji international student application system": "Система подачи Tongji для иностранцев",
+  "BNU international student application system": "Система подачи BNU для иностранцев",
+  "SCU international student application system": "Система подачи SCU для иностранцев",
 };
