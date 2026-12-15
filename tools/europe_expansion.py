@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Europe expansion (December 2026): Italy, France and Spain to 15 profiles each.
+"""Europe expansion (December 2026): Italy, France and Spain to 15 profiles each;
+China (December 2026): 20 universities, research/china/country-cn.json.
 
 Each profile describes ONE named bachelor programme read on the university's own
 pages on the day given in `verified`. Facts the pages do not state stay null and are
@@ -67,8 +68,8 @@ def A(day, name, kind, text, src, quote, applies=FY, conditions=None, note=None)
                               'verified': day, 'quote': quote}}
 
 
-def cost(year, status, source, day, headline, note, tuition=None, items=(), period='year'):
-    c = {'currency': 'EUR', 'academicYear': year, 'status': status,
+def cost(year, status, source, day, headline, note, tuition=None, items=(), period='year', currency='EUR'):
+    c = {'currency': currency, 'academicYear': year, 'status': status,
          'breakdown': ({'tuition': tuition, 'period': period} if tuition is not None else None),
          'headline': headline, 'items': [dict(label=a, amount=b, group='tuition') for a, b in items],
          'billedSubtotal': None, 'totalText': None, 'note': note, 'source': source, 'verified': day}
@@ -77,7 +78,7 @@ def cost(year, status, source, day, headline, note, tuition=None, items=(), peri
 
 def uni(code, uid, name, short, city, region, kind, typ, programme, fields, links, *, day, english, academic,
         documents, costs, sources, gaps, deadlines=(), platforms=(), notes=(), fee=None, language='English',
-        description=None, funding=None, entry=None):
+        description=None, funding=None, entry=None, english_fields=None, local=(), founded=None, annual=None):
     """english: dict(ielts, toefl, note, waiver, requirement); academic: dict(sat, note, quals, entry)."""
     ie = english
     eng = {'ielts': {'min': ie.get('ielts'), 'recommended': None, 'note': ie['note']},
@@ -88,7 +89,7 @@ def uni(code, uid, name, short, city, region, kind, typ, programme, fields, link
            'otherTests': ac.get('other'), 'internationalQualifications': ac['quals']}
     srcs = [{'label': a, 'url': b} for a, b in sources]
     route = {
-        'id': uid + '-programme', 'label': programme, 'language': 'en' if language == 'English' else language[:2].lower(),
+        'id': uid + '-programme', 'label': programme, 'language': LANG_CODE.get(language, 'en' if language == 'English' else language[:2].lower()),
         'kind': 'direct', 'level': 'bachelor', 'applicant': 'international-first-year', 'programmeIds': list(fields),
         'applicability': entry or {'label': T('Current programme rules; intake year not stated unless explicitly identified below',
                                               'Действующие правила программы; год набора не указан, если ниже не отмечено иное'),
@@ -98,7 +99,7 @@ def uni(code, uid, name, short, city, region, kind, typ, programme, fields, link
                               'variant': ie.get('variant', 'IELTS; variant not stated in this source'),
                               'min': ie.get('ielts'), 'sections': {}, 'role': 'admission'}},
         'academic': {'satPolicy': ac.get('sat'), 'entryRequirements': ac['quals'], 'note': ac['note']},
-        'localLanguage': [], 'documents': list(documents),
+        'localLanguage': list(local), 'documents': list(documents),
         'sources': [{'label': a, 'url': b, 'verified': day} for a, b in sources]}
     x = {'id': uid, 'name': name, 'shortName': short, 'city': city, 'region': region, 'institutionKind': kind,
          'type': typ, 'description': description or programme, 'programme': programme, 'fields': list(fields),
@@ -108,10 +109,19 @@ def uni(code, uid, name, short, city, region, kind, typ, programme, fields, link
          'verified': day}
     if fee is not None:
         x['fee'] = fee
+    if english_fields is not None:  # only these fields have an English-taught degree; None keeps the language rule
+        x['englishTaughtPrograms'] = list(english_fields)
+    if founded:
+        x['founded'] = founded
+    if annual:  # published yearly tuition range (min, max) for the match page
+        x['annualCost'] = annual
     PLAN.setdefault(code, []).append(x)
 
 
 PLAN = {}
+LANG_CODE = {'Chinese': 'zh', 'Chinese and English': 'zh'}
+# Where each country's research file lives (default research/europe).
+RESEARCH_DIR = {'cn': 'research/china'}
 COUNTRY = {}
 # Shown strings that are built by the site from record fields (date + time + zone, teaching language).
 SHOWN = [T('English and Italian', 'Английский и итальянский'), T('Spanish and Valencian', 'Испанский и валенсийский'), T('German, Italian and English', 'Немецкий, итальянский и английский'),
@@ -126,17 +136,19 @@ SHOWN = [T('English and Italian', 'Английский и итальянски�
          T('Universidad Europea admission advisers', 'Консультанты по приёму Universidad Europea'),
          T('Valencian pre-enrolment', 'Предрегистрация в вузы Валенсии')]
 
+SHOWN_CN = []  # filled by china_expansion_cn.py
 here = os.path.dirname(os.path.abspath(__file__))
-for code in ('it', 'fr', 'es'):
-    f = os.path.join(here, 'europe_expansion_%s.py' % code)
+for name in ('europe_expansion_it', 'europe_expansion_fr', 'europe_expansion_es', 'china_expansion_cn'):
+    f = os.path.join(here, name + '.py')
     if os.path.exists(f):
         exec(open(f, encoding='utf-8').read())
 
 
 def main():
     for code, entries in PLAN.items():
-        p = ROOT / 'research/europe' / ('country-%s.json' % code)
-        d = json.loads(p.read_text(encoding='utf-8'))
+        p = ROOT / RESEARCH_DIR.get(code, 'research/europe') / ('country-%s.json' % code)
+        d = json.loads(p.read_text(encoding='utf-8')) if p.exists() else {'country': {'code': code}, 'universities': []}
+        p.parent.mkdir(parents=True, exist_ok=True)
         new_ids = [e['id'] for e in entries]
         assert len(new_ids) == len(set(new_ids)), code
         kept = [u for u in d['universities'] if u['id'] not in new_ids]
@@ -151,6 +163,9 @@ def main():
         print(code, len(out), 'profiles;', len(kept), 'kept unchanged')
     p = ROOT / 'research/europe/expansion-shown-strings.json'
     p.write_text(json.dumps(SHOWN, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    if SHOWN_CN:
+        p = ROOT / 'research/china/shown-strings.json'
+        p.write_text(json.dumps(SHOWN_CN, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
 
 if __name__ == '__main__':

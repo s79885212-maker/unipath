@@ -74,6 +74,8 @@ DATA_FILES = [
     "data/country.fr.js",
     "data/universities.it.js",
     "data/country.it.js",
+    "data/country.cn.js",
+    "data/universities.cn.js",
     "data/photos.js",
     "data/admission-profiles.js",
     "data/degrees.js",
@@ -201,7 +203,7 @@ def has(value) -> bool:
 
 
 def money(amount, currency):
-    sym = {"USD": "$", "CAD": "C$", "JPY": "¥", "KRW": "₩", "GBP": "£", "EUR": "€"}.get(currency, "")
+    sym = {"USD": "$", "CAD": "C$", "JPY": "¥", "KRW": "₩", "GBP": "£", "EUR": "€", "CNY": "CN¥"}.get(currency, "")
     if isinstance(amount, float) and not amount.is_integer():
         return f"{sym}{amount:,.2f}"
     return f"{sym}{int(amount):,}"
@@ -351,7 +353,7 @@ def head_tags(title, description, url, image=None, og_type="website"):
 
 
 
-CURRENCY_SYMBOL = {"USD": "$", "CAD": "C$", "JPY": "¥", "KRW": "₩", "GBP": "£", "EUR": "€"}
+CURRENCY_SYMBOL = {"USD": "$", "CAD": "C$", "JPY": "¥", "KRW": "₩", "GBP": "£", "EUR": "€", "CNY": "CN¥"}
 
 
 def money(amount, currency):

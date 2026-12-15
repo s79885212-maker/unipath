@@ -40,7 +40,7 @@ window.UNIPATH.match = {
     date: '2026-10-14',
     source: 'European Central Bank euro reference rates',
     url: 'https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html',
-    perEUR: { EUR: 1, USD: 1.1195, CAD: 1.5918, GBP: 0.84385, JPY: 177.39, KRW: 1496.54 }
+    perEUR: { EUR: 1, USD: 1.1195, CAD: 1.5918, GBP: 0.84385, JPY: 177.39, KRW: 1496.54, CNY: 7.4925 }
   },
   annualCost: {
     'knox-college': { currency: 'USD', basis: 'total', min: 78217, max: 78217 },
@@ -556,5 +556,136 @@ Object.assign(window.UNIPATH.match.annualCost, {
     "year": "2027–2028",
     "source": "https://www.johncabot.edu/admissions/tuition-and-fees/fall-2027-spring-2028-eur.aspx",
     "verified": "2026-12-02"
+  },
+  "tsinghua-university": {
+    "min": 26000,
+    "max": 100000,
+    "currency": "CNY",
+    "basis": "tuition",
+    "year": null,
+    "source": "https://international.join-tsinghua.edu.cn/Admission1/Fees.htm",
+    "verified": "2026-12-15",
+    "note": "Published yearly tuition bands; clinical medicine rises to CN¥70,000 in its clinical stage"
+  },
+  "fudan-university": {
+    "min": 23000,
+    "max": 42000,
+    "currency": "CNY",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://iso.fudan.edu.cn/_upload/article/files/5d/a1/df540f4e4a349f162e96aa8bf3e8/050090ab-7d76-45ab-bde6-91ac7906323c.pdf",
+    "verified": "2026-12-15"
+  },
+  "shanghai-jiao-tong-university": {
+    "min": 50000,
+    "max": 50000,
+    "currency": "CNY",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/387",
+    "verified": "2026-12-15"
+  },
+  "zhejiang-university": {
+    "min": 19800,
+    "max": 29800,
+    "currency": "CNY",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/50c3b8da-7f16-4719-893d-0d4478864f63.pdf",
+    "verified": "2026-12-15",
+    "note": "Chinese-taught majors only"
+  },
+  "nanjing-university": {
+    "min": 21000,
+    "max": 24000,
+    "currency": "CNY",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://hwxy.nju.edu.cn/lxnd/zsxx/bkxm/sbzn/index.html",
+    "verified": "2026-12-15"
+  },
+  "renmin-university-of-china": {
+    "min": 24000,
+    "max": 30000,
+    "currency": "CNY",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "http://iso.ruc.edu.cn/docs/2026-11/ca6db92a269b470bab017ef192a2fb06.pdf",
+    "verified": "2026-12-15"
+  },
+  "huazhong-university-of-science-and-technology": {
+    "min": 18000,
+    "max": 40000,
+    "currency": "CNY",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://iso.hust.edu.cn/info/1194/5144.htm",
+    "verified": "2026-12-15"
+  },
+  "xian-jiaotong-university": {
+    "min": 20000,
+    "max": 40000,
+    "currency": "CNY",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://sie.xjtu.edu.cn/info/1223/5671.htm",
+    "verified": "2026-12-15",
+    "note": "Chinese-taught majors only"
+  },
+  "harbin-institute-of-technology": {
+    "min": 20000,
+    "max": 26000,
+    "currency": "CNY",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://studyathit.hit.edu.cn/18337/list.htm",
+    "verified": "2026-12-15"
+  },
+  "nankai-university": {
+    "min": 20000,
+    "max": 35000,
+    "currency": "CNY",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://sie.nankai.edu.cn/2027niannankaidaxueguojibenkeshengzhaoshengzhuanyemulu.xlsx",
+    "verified": "2026-12-15"
+  },
+  "beihang-university": {
+    "min": 25000,
+    "max": 80000,
+    "currency": "CNY",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://is.buaa.edu.cn/lxsq/bks1.htm",
+    "verified": "2026-12-15",
+    "note": "CN¥80,000 applies only at one English-taught college"
+  },
+  "tianjin-university": {
+    "min": 20000,
+    "max": 26000,
+    "currency": "CNY",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://sie.tju.edu.cn/lxtd/bk/202609/t20260930_324728.html",
+    "verified": "2026-12-15",
+    "note": "Tianjin campus; the international colleges elsewhere charge more"
+  },
+  "beijing-institute-of-technology": {
+    "min": 23000,
+    "max": 57000,
+    "currency": "CNY",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://isc.bit.edu.cn/docs/2026-11/013d3159013a4ba28b2398ee055cd2e0.pdf",
+    "verified": "2026-12-15"
+  },
+  "xiamen-university": {
+    "min": 24000,
+    "max": 90000,
+    "currency": "CNY",
+    "basis": "tuition",
+    "year": "2027–2028",
+    "source": "https://admissions.xmu.edu.cn/info/1061/4620.htm",
+    "verified": "2026-12-15"
   }
 });

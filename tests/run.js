@@ -60,7 +60,10 @@ ok(byCountry.ca === CA_NOW && CA_NOW <= CA_TARGET, CA_NOW + ' Canadian records (
 var UK_NOW = 50;
 var euManifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'research/europe/manifest.json'), 'utf8'));
 var EU_NOW = Object.values(euManifest).reduce(function(n,ids){return n+ids.length;},0);
-ok(DB.universities.length === US_NOW + 90 + UK_NOW + CA_NOW + EU_NOW, (US_NOW + 90 + UK_NOW + CA_NOW + EU_NOW) + ' institutions in all', 'found ' + DB.universities.length);
+/* China (December 2026): 20 universities, research/china/manifest.json. */
+var CN_NOW = JSON.parse(fs.readFileSync(path.join(ROOT, 'research/china/manifest.json'), 'utf8')).cn.length;
+ok(CN_NOW === 20 && byCountry.cn === CN_NOW, CN_NOW + ' Chinese records', 'found ' + byCountry.cn);
+ok(DB.universities.length === US_NOW + 90 + UK_NOW + CA_NOW + EU_NOW + CN_NOW, (US_NOW + 90 + UK_NOW + CA_NOW + EU_NOW + CN_NOW) + ' institutions in all', 'found ' + DB.universities.length);
 ok(byCountry.uk === UK_NOW && byCountry.de === 30 && byCountry.jp === 30 && byCountry.kr === 30,
   UK_NOW + ' / 30 / 30 / 30 in the UK, Germany, Japan and Korea', JSON.stringify(byCountry));
 var ids = {}; var dup = [];
@@ -1075,6 +1078,8 @@ ok(auditedAwardKinds.every(([id,kind]) => {
   'Automatic tuition, selective full cost and demonstrated need stay distinct from a guaranteed budget reduction');
 
 require('./europe')({U:U,DB:DB,M:M,ok:ok,manifest:euManifest});
+group('China');
+require('./china')({U:U,DB:DB,M:M,ok:ok,manifest:JSON.parse(fs.readFileSync(path.join(ROOT,'research/china/manifest.json'),'utf8'))});
 
 require('./compare-mobile')({U:U, ok:ok, global:sandbox});
 

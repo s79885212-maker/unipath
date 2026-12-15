@@ -12,7 +12,7 @@ module.exports = function (ok) {
   var eager = tags.filter(function (t) { return !/type=/.test(t); }).map(file);
   var all = tags.map(file);
 
-  ok(eager.join() === 'data/registry.js,data/countries.js,data/country.es.js,data/country.fr.js,data/country.it.js' &&
+  ok(eager.join() === 'data/registry.js,data/countries.js,data/country.es.js,data/country.fr.js,data/country.it.js,data/country.cn.js' &&
      lazy.length === all.length - eager.length &&
      lazy.every(function (f) { return /^data\/(universities\.[a-z0-9]+|photos|admission-profiles|degrees|test-policy|english-details|requirements|award-details|news|match)\.js$/.test(f); }),
     'Only the registry and country descriptions load with the page; records and layers wait for data-loader', eager.join());

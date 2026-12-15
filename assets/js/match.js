@@ -634,7 +634,7 @@
     var fieldOpts = '<option value="">Any field</option>' + U.DB.fields.map(function (f) {
       return '<option value="' + esc(f.id) + '"' + (s.field === f.id ? ' selected' : '') + '>' + esc(f.label) + '</option>';
     }).join('');
-    var curOpts = ['USD', 'CAD', 'EUR', 'GBP', 'JPY', 'KRW'].map(function (c) {
+    var curOpts = ['USD', 'CAD', 'EUR', 'GBP', 'JPY', 'KRW', 'CNY'].map(function (c) {
       return '<option value="' + c + '"' + ((s.currency || 'USD') === c ? ' selected' : '') + '>' + c + '</option>';
     }).join('');
     var r = data().rates || {};
@@ -642,7 +642,7 @@
       return '<label class="match-field"><span>' + label + '</span><select id="' + id + '">' + values.map(function (v) {return '<option value="'+v[0]+'"'+(value === v[0] ? ' selected' : '')+'>'+v[1]+'</option>';}).join('')+'</select></label>';
     }
     var scopeFields=scopeSelect('m-route','Admission route',[['','Any reviewed route'],['direct','Direct admission'],['foundation','Foundation'],['international-year-one','International Year One'],['degree-with-esl','Degree with compulsory ESL'],['degree-with-conditions','Degree admission with stated conditions']],s.admissionRoute || '') +
-      scopeSelect('m-study-language','Teaching language',[['','Any teaching language'],['en','English'],['de','German'],['fr','French'],['ja','Japanese'],['ko','Korean']],s.studyLanguage || '');
+      scopeSelect('m-study-language','Teaching language',[['','Any teaching language'],['en','English'],['de','German'],['fr','French'],['ja','Japanese'],['ko','Korean'],['zh','Chinese']],s.studyLanguage || '');
     var sectionFields=['reading','writing','listening','speaking'].map(function (k) {return field('m-ielts-'+k,'IELTS '+k,'type="number" inputmode="decimal" min="0" max="9" step="0.5"', (s.ieltsSections || {})[k],null);}).join('');
 
     main.innerHTML =
