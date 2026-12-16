@@ -871,6 +871,8 @@ ok(/Farrukh Akhmedov/.test(require('fs').readFileSync(require('path').join(__dir
     'campus photos open in an in-page viewer, not in a new browser tab');
 })();
 group('release check regressions (November 2026)');
+group('prices in US dollars');
+require('./usd.js')({ DB: DB, ok: ok });
 require('./release-qa.js')(ok);
 require('./uk2027-expansion.js')({ U: U, DB: DB, M: M, ok: ok });
 

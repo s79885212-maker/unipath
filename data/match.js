@@ -32,16 +32,12 @@
    A university missing here has no published yearly figure; the page
    says so rather than guessing.
 
-   rates — European Central Bank euro reference rates (1 EUR = x),
-   used only to put different currencies side by side approximately.
+   rates — European Central Bank euro reference rates (1 EUR = x), defined in
+   data/countries.js; every price is shown in US dollars at these rates.
    ============================================================ */
 window.UNIPATH.match = {
-  rates: {
-    date: '2026-10-14',
-    source: 'European Central Bank euro reference rates',
-    url: 'https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html',
-    perEUR: { EUR: 1, USD: 1.1195, CAD: 1.5918, GBP: 0.84385, JPY: 177.39, KRW: 1496.54, CNY: 7.4925 }
-  },
+  /* The rates live in data/countries.js, which every page loads. */
+  rates: window.UNIPATH.rates,
   annualCost: {
     'knox-college': { currency: 'USD', basis: 'total', min: 78217, max: 78217 },
     'kalamazoo-college': { currency: 'USD', basis: 'billed', min: 80111, max: 80111 },

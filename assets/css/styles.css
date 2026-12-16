@@ -2316,6 +2316,12 @@ html.lightbox-open, html.lightbox-open body { overflow: hidden; }
   flex: 0 0 auto;
   width: auto;
 }
+.match-budget .match-cur {
+  flex: 0 0 auto;
+  align-self: center;
+  font-weight: 600;
+  color: var(--muted);
+}
 .match-check {
   display: flex;
   align-items: center;

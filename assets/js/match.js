@@ -634,9 +634,6 @@
     var fieldOpts = '<option value="">Any field</option>' + U.DB.fields.map(function (f) {
       return '<option value="' + esc(f.id) + '"' + (s.field === f.id ? ' selected' : '') + '>' + esc(f.label) + '</option>';
     }).join('');
-    var curOpts = ['USD', 'CAD', 'EUR', 'GBP', 'JPY', 'KRW', 'CNY'].map(function (c) {
-      return '<option value="' + c + '"' + ((s.currency || 'USD') === c ? ' selected' : '') + '>' + c + '</option>';
-    }).join('');
     var r = data().rates || {};
     function scopeSelect(id,label,values,value) {
       return '<label class="match-field"><span>' + label + '</span><select id="' + id + '">' + values.map(function (v) {return '<option value="'+v[0]+'"'+(value === v[0] ? ' selected' : '')+'>'+v[1]+'</option>';}).join('')+'</select></label>';
@@ -661,9 +658,9 @@
             field('m-act', 'ACT (composite)', 'type="number" inputmode="numeric" min="1" max="36" step="1" placeholder="optional"', s.act, null) +
             '<label class="match-field"><span>Budget per year</span><div class="match-budget">' +
               '<input id="m-budget" type="number" inputmode="numeric" min="0" step="100" placeholder="e.g. 30000" aria-describedby="m-budget-err" value="' + esc(has(s.budget) ? s.budget : '') + '">' +
-              '<select id="m-currency" aria-label="Currency">' + curOpts + '</select></div>' +
+              '<span class="match-cur" aria-label="US dollars">USD</span></div>' +
               '<small class="field-error" id="m-budget-err" role="alert" hidden></small>' +
-              '<small class="muted">Historical approximate conversion using ECB reference rates dated <span>' + esc(r.date || '') + '</span><span>. These are not current exchange rates.</span></small></label>' +
+              '<small class="muted"><span>Enter the budget in US dollars. Costs in other currencies are converted approximately at the ECB reference rates of</span> <span>' + esc(r.date || '') + '</span><span>; actual exchange rates change every day.</span></small></label>' +
             '<label class="match-field"><span id="m-country-l">Country</span><select id="m-country">' + countryOpts + '</select></label>' +
             '<label class="match-field"><span id="m-field-l">Field of study</span><select id="m-field">' + fieldOpts + '</select></label>' +
           '</div>' +
@@ -676,7 +673,6 @@
 
     dropdown(document.getElementById('m-country'), countryIcon, 'm-country-l');
     dropdown(document.getElementById('m-field'), fieldIcon, 'm-field-l');
-    dropdown(document.getElementById('m-currency'), function () { return ''; }, null, true);
     var form = document.getElementById('match-form');
     form.addEventListener('input', update);
     form.addEventListener('change', update);
@@ -687,7 +683,8 @@
     var val = function (id) { var el = document.getElementById(id); return el ? el.value : ''; };
     var input = {
       intake: U.intakeGet(),
-      currency: val('m-currency') || 'USD',
+      /* Every price on the site is in US dollars, and so is the budget. */
+      currency: 'USD',
       country: val('m-country'), field: val('m-field'),
       admissionRoute:val('m-route'),studyLanguage:val('m-study-language'),
       englishOnly: !!(document.getElementById('m-english') || {}).checked,
