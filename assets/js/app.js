@@ -120,6 +120,14 @@
     return sym + (n % 1 ? n.toLocaleString('en-US', { minimumFractionDigits: 2 }) : n.toLocaleString('en-US'));
   }
 
+  /* Every price is shown in US dollars (assets/js/i18n.js converts the
+     amounts on screen); this sentence says how. */
+  function usdNote() {
+    var r = DB.rates || {};
+    return '<span>Prices are shown in US dollars. Amounts marked ≈ are converted at the European Central Bank reference rates of</span> <span>' + esc(r.date || '') +
+      '</span><span>. The university charges in its own currency, so the amount you pay depends on the exchange rate on the day of payment.</span>';
+  }
+
   function el(tag, cls, html) {
     var n = document.createElement(tag);
     if (cls) n.className = cls;
@@ -1390,6 +1398,7 @@
             '</ul></div>' +
           '</div>' +
           '<div class="footer-disclaimer"><strong>Disclaimer.</strong> ' + esc(DISCLAIMER) + '</div>' +
+          '<div class="footer-disclaimer small">' + usdNote() + '</div>' +
           '<div class="footer-bottom">' +
             '<span>UniAtlas — independent research project. Not affiliated with any university.</span>' +
             '<span>' + totalCount() + ' universities &amp; colleges · ' + DB.countries.length + ' countries</span>' +
@@ -1923,7 +1932,7 @@
   }
 
   global.UP = { initMotion: initMotion, routeEnter: routeEnter, fieldCheck: fieldCheck, degreeValue: degreeValue, FIELD_NOTE_KIND: FIELD_NOTE_KIND,
-    DB: DB, esc: esc, has: has, or: or, orRaw: orRaw, qs: qs, money: money, el: el, UNKNOWN: UNKNOWN,
+    DB: DB, esc: esc, has: has, or: or, orRaw: orRaw, qs: qs, money: money, usdNote: usdNote, el: el, UNKNOWN: UNKNOWN,
     STATUS: STATUS, statusLabel: statusLabel, statusHtml: statusHtml, feeStatus: feeStatus, costStatus: costStatus, cardTuition: cardTuition, cardCost: cardCost, tuitionLabel: tuitionLabel,
     recBasis: recBasis, recInfo: recInfo, programsChecked: programsChecked, programsPartial: programsPartial, fieldUnverified: fieldUnverified, unverifiedFieldsHtml: unverifiedFieldsHtml, awardDates: awardDates, awardDeadlineHtml: awardDeadlineHtml, costAfterAid: costAfterAid, costExtras: costExtras, budgetRange: budgetRange, budgetWithExtras: budgetWithExtras, costArithmetic: costArithmetic, costItemsMismatch: costItemsMismatch, costConflict: costConflict,
     DISCLAIMER: DISCLAIMER,

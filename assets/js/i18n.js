@@ -152,6 +152,81 @@
     return r;
   }
 
+
+  /* ---- every price in US dollars ----
+     Records keep each amount exactly as the university publishes it (€, £,
+     C$, ¥, ₩, CN¥…). On screen, after translation, such an amount is
+     replaced by its approximate value in US dollars at the European Central
+     Bank reference rates in window.UNIPATH.rates (data/countries.js), shown
+     as "≈$3,900". Verbatim quotes (data-no-i18n) keep the original. The
+     English source of each converted node is remembered, so a dictionary
+     part that arrives later still finds its key. */
+  var SYM = { 'CN¥': 'CNY', 'C$': 'CAD', '€': 'EUR', '£': 'GBP', '¥': 'JPY', '₩': 'KRW' };
+  var CODE = { EUR: 'EUR', GBP: 'GBP', CAD: 'CAD', JPY: 'JPY', KRW: 'KRW', CNY: 'CNY', RMB: 'CNY',
+    euro: 'EUR', euros: 'EUR', yuan: 'CNY', yen: 'JPY',
+    'евро': 'EUR', 'юаней': 'CNY', 'юаня': 'CNY', 'юань': 'CNY', 'иен': 'JPY', 'иены': 'JPY', 'иена': 'JPY', 'вон': 'KRW', 'воны': 'KRW' };
+  var NUM = '(\\d{1,3}(?:[,\\u00a0\\u202f ]\\d{3})+(?!\\d)(?:\\.\\d+)?|\\d+(?:\\.\\d+)?)';
+  var MULT = '(?:\\s?(million|billion|bn|m|млн|млрд)(?![A-Za-zА-Яа-яЁё]))?';
+  var NOT_LETTER = '(?![A-Za-zА-Яа-яЁё])';
+  var RE_SYM = new RegExp('(CN¥|C\\$|€|£|¥|₩)' + NUM + MULT + '(?:(\\s?[–—-]\\s?|\\s(?:to|до)\\s)(?:CN¥|C\\$|€|£|¥|₩)?' + NUM + MULT + ')?', 'g');
+  var RE_CODE_BEFORE = new RegExp('\\b(EUR|GBP|CAD|JPY|KRW|CNY|RMB)\\s?' + NUM + MULT + '(?:(\\s?[–—-]\\s?|\\s(?:to|до)\\s)' + NUM + MULT + ')?', 'g');
+  var RE_CODE_AFTER = new RegExp('(?:' + NUM + MULT + '(\\s?[–—-]\\s?|\\s(?:to|до)\\s))?' + NUM + MULT + '\\s?(EUR|GBP|CAD|JPY|KRW|CNY|RMB|euros?|yuan|yen|евро|юаней|юаня|юань|иены|иена|иен|воны|вон)' + NOT_LETTER, 'g');
+  var HINT = /CN¥|C\$|[€£¥₩]|EUR|GBP|CAD|JPY|KRW|CNY|RMB|euro|yuan|yen|евро|юан|иен|вон/;
+
+  function rate(cur) {
+    var r = global.UNIPATH && global.UNIPATH.rates && global.UNIPATH.rates.perEUR;
+    return r && typeof r[cur] === 'number' && r[cur] > 0 && typeof r.USD === 'number' ? r.USD / r[cur] : null;
+  }
+  function amountOf(num, mult) {
+    var n = parseFloat(String(num).replace(/[,   ]/g, ''));
+    if (!isFinite(n)) return null;
+    if (mult === 'million' || mult === 'm' || mult === 'млн') n *= 1e6;
+    else if (mult === 'billion' || mult === 'bn' || mult === 'млрд') n *= 1e9;
+    return n;
+  }
+  /* Approximate, so rounded: $1–99 to the dollar, up to $9,999 to ten dollars, above that to a hundred. */
+  function dollars(x) {
+    var step = x < 100 ? 1 : x < 10000 ? 10 : 100;
+    return (Math.round(x / step) * step).toLocaleString('en-US');
+  }
+  function toUsd(cur, num, mult) {
+    var k = rate(cur), n = amountOf(num, mult);
+    if (k === null || n === null) return null;
+    return n === 0 ? '0' : dollars(n * k);
+  }
+  function usdText(s) {
+    if (!s || !HINT.test(s)) return s;
+    s = s.replace(RE_SYM, function (all, sym, a, ma, sep, b, mb) {
+      var cur = SYM[sym], x = toUsd(cur, a, ma);
+      if (x === null) return all;
+      if (b === undefined) return (x === '0' ? '$' : '≈$') + x;
+      var y = toUsd(cur, b, mb);
+      return y === null ? all : '≈$' + x + (/\s(to|до)\s/.test(sep) ? sep + '$' : '–') + y;
+    });
+    s = s.replace(RE_CODE_BEFORE, function (all, code, a, ma, sep, b, mb) {
+      var x = toUsd(CODE[code], a, ma);
+      if (x === null) return all;
+      if (b === undefined) return (x === '0' ? '$' : '≈$') + x;
+      var y = toUsd(CODE[code], b, mb);
+      return y === null ? all : '≈$' + x + '–' + y;
+    });
+    s = s.replace(RE_CODE_AFTER, function (all, a, ma, sep, b, mb, code) {
+      var y = toUsd(CODE[code], b, mb);
+      if (y === null) return all;
+      if (a === undefined) return (y === '0' ? '$' : '≈$') + y;
+      var x = toUsd(CODE[code], a, ma);
+      return x === null ? all : '≈$' + x + '–' + y;
+    });
+    return s;
+  }
+  /* The same for HTML: text between tags only, never inside a tag. */
+  function usdHtml(h) {
+    if (!h || !HINT.test(h)) return h;
+    return h.split(/(<[^>]*>)/).map(function (part) { return part.charAt(0) === '<' ? part : usdText(part); }).join('');
+  }
+  var shownText = new WeakMap();   // text node -> { src: English text, out: what is shown }
+  var shownHtml = new WeakMap();   // data-i18n-html element -> { src, out }
+
   var SKIP = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, TEXTAREA: 1, CODE: 1, PRE: 1 };
   var ATTRS = ['placeholder', 'aria-label', 'title'];
 
@@ -161,28 +236,32 @@
     var p = node.parentNode;
     if (!p || SKIP[p.nodeName] || (p.closest && p.closest('[data-no-i18n]'))) return;
     if (p.closest && p.closest('[data-i18n-html]')) return;
-    var r = lookup(v);
-    if (r == null) {
-      if (collect && !ignorable(norm(v))) missing.add(norm(v));
-      return;
+    var memo = shownText.get(node);
+    var src = memo && memo.out === v ? memo.src : v;
+    var r = lang === 'en' ? null : lookup(src);
+    if (r == null && collect && lang !== 'en' && !ignorable(norm(src))) missing.add(norm(src));
+    var next = src;
+    if (r != null) {
+      var lead = /^\s*/.exec(src)[0], trail = /\s*$/.exec(src)[0];
+      next = lead + r + trail;
     }
-    var lead = /^\s*/.exec(v)[0], trail = /\s*$/.exec(v)[0];
-    var next = lead + r + trail;
+    next = usdText(next);
     if (next !== v) node.nodeValue = next;
+    if (next !== src) shownText.set(node, { src: src, out: next });
   }
 
   /* Sentences with inline markup (<strong>, <em>, <a>) are marked with
      data-i18n-html and translated as one HTML string. */
   function translateHtml(el) {
     if (el.getAttribute('data-i18n-html') === 'done') return;
-    var key = el.innerHTML;
-    var r = lookup(key);
-    if (r == null) {
-      if (collect && !ignorable(norm(key))) missing.add(norm(key));
-      return;
-    }
-    el.setAttribute('data-i18n-html', 'done');
-    el.innerHTML = r;
+    var memo = shownHtml.get(el);
+    var key = memo && memo.out === el.innerHTML ? memo.src : el.innerHTML;
+    var r = lang === 'en' ? null : lookup(key);
+    if (r == null && collect && lang !== 'en' && !ignorable(norm(key))) missing.add(norm(key));
+    if (r != null) el.setAttribute('data-i18n-html', 'done');
+    var out = usdHtml(r != null ? r : key);
+    if (out !== el.innerHTML) el.innerHTML = out;
+    if (r == null && out !== key) shownHtml.set(el, { src: key, out: el.innerHTML });
   }
 
   function translateEl(el) {
@@ -191,6 +270,7 @@
     if (el.hasAttribute('data-i18n-html')) translateHtml(el);
     ATTRS.forEach(function (a) {
       if (!el.hasAttribute(a)) return;
+      if (lang === 'en') return;
       var r = lookup(el.getAttribute(a));
       if (r != null) el.setAttribute(a, r);
       else if (collect && !ignorable(norm(el.getAttribute(a)))) missing.add(norm(el.getAttribute(a)));
@@ -198,7 +278,7 @@
   }
 
   function translateTree(root) {
-    if (lang === 'en' || !root) return;
+    if (!root) return;
     if (root.nodeType === 3) { translateText(root); return; }
     if (root.nodeType !== 1) return;
     translateEl(root);
@@ -216,9 +296,9 @@
 
   function start() {
     doc.documentElement.setAttribute('lang', lang);
-    if (lang === 'en') return;
+    /* English is not translated, but its prices are still shown in dollars. */
     translateTree(doc.body);
-    translateTitle();
+    if (lang !== 'en') translateTitle();
     var obs = new MutationObserver(function (records) {
       records.forEach(function (rec) {
         if (rec.type === 'characterData') translateText(rec.target);
@@ -332,6 +412,7 @@
     lookup: lookup,
     setLang: setLang,
     translateTree: translateTree,
+    usdText: usdText,
     missing: missing,
     keyHash: keyHash,
     need: need,

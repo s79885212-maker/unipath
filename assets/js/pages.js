@@ -694,6 +694,7 @@
       costSummary +
       '<h3 style="margin-top:22px">Published breakdown</h3>' +
       costTable + partialHtml + extrasHtml + conflictHtml +
+      (U.costCurrency(u) !== 'USD' ? '<p class="small muted" style="margin-top:10px">' + U.usdNote() + '</p>' : '') +
       (has(costs.note) ? '<div class="notice" style="margin-top:14px"><span class="ico">💰</span><div>' + esc(costs.note) + '</div></div>' : '') +
       afterAidHtml +
       '<div class="notice notice-info" style="margin-top:12px"><span class="ico">↓</span><div>' +

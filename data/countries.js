@@ -130,3 +130,16 @@ window.UNIPATH.countries.push(
   ]
 }
 );
+
+/* European Central Bank euro reference rates (1 EUR = x). Every price on the
+   site is shown in US dollars at these rates (assets/js/i18n.js, usdText),
+   and the match page uses them to compare a budget with a published cost.
+   The records keep each amount in the currency the university publishes.
+   Source: https://data-api.ecb.europa.eu/service/data/EXR/D.USD+CAD+GBP+JPY+KRW+CNY.EUR.SP00.A
+   (read 2026-12-16; observation 2026-12-15). */
+window.UNIPATH.rates = {
+  date: '2026-12-15',
+  source: 'European Central Bank euro reference rates',
+  url: 'https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html',
+  perEUR: { EUR: 1, USD: 1.0733, CAD: 1.549, GBP: 0.83685, JPY: 173.92, KRW: 1439.89, CNY: 7.1896 }
+};
