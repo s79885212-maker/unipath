@@ -43,7 +43,7 @@ window.UNIPATH.universities.push(
     "admissions": "https://international.join-tsinghua.edu.cn/",
     "internationalAdmissions": "https://international.join-tsinghua.edu.cn/",
     "applicationPortal": "http://apply.join-tsinghua.edu.cn/international",
-    "scholarships": null,
+    "scholarships": "https://international.join-tsinghua.edu.cn/Admission1/Freshmen_Scholarships1.htm",
     "financialAid": null,
     "programs": "https://international.join-tsinghua.edu.cn/",
     "cost": "https://international.join-tsinghua.edu.cn/Admission1/Fees.htm"
@@ -128,7 +128,8 @@ window.UNIPATH.universities.push(
     "ielts": {
       "min": null,
       "recommended": null,
-      "note": "TOEFL or IELTS proof is required for English-taught programmes and English proof is also asked of Chinese-English programme applicants; the eligibility page sets no minimum score."
+      "note": "TOEFL or IELTS proof is required for English-taught programmes and English proof is also asked of Chinese-English programme applicants; the eligibility page sets no minimum score.",
+      "cardLabel": "IELTS or TOEFL required — no minimum on the page"
     },
     "toefl": {
       "min": null,
@@ -143,7 +144,9 @@ window.UNIPATH.universities.push(
     "gpa": null,
     "sat": {
       "policy": "required-alternatives",
-      "note": "Academic evidence may be the CSCA or another recognised result such as SAT, ACT, A-Level, AP or IB; documents are screened, then shortlisted applicants take a comprehensive assessment. Arts and architecture applicants submit a portfolio."
+      "note": "Academic evidence may be the CSCA or another recognised result such as SAT, ACT, A-Level, AP or IB; documents are screened, then shortlisted applicants take a comprehensive assessment. Arts and architecture applicants submit a portfolio.",
+      "label": "CSCA, SAT, ACT or another accepted result",
+      "cardLabel": "CSCA, SAT, ACT or another accepted result"
     },
     "act": {
       "policy": "required-alternatives",
@@ -192,29 +195,83 @@ window.UNIPATH.universities.push(
   },
   "scholarships": {
     "fullRide": {
-      "available": null,
-      "internationalEligible": null,
-      "basis": null,
+      "available": true,
+      "internationalEligible": true,
+      "basis": "merit",
       "covers": {
-        "tuition": null,
-        "housing": null,
-        "meals": null,
+        "tuition": true,
+        "housing": false,
+        "meals": false,
         "insurance": null,
-        "books": null
+        "books": null,
+        "stipend": null
       },
-      "renewable": null,
-      "competitiveness": null,
-      "howToApply": null,
-      "note": null
+      "renewable": false,
+      "renewalConditions": null,
+      "competitiveness": "About 45% of the 2026 international freshmen received one of the levels; the share with full tuition is not published.",
+      "howToApply": "Apply for it in the Tsinghua application system.",
+      "note": "The full-tuition level is for the first year only; later years are not promised.",
+      "tiers": "Full, half or partial first-year tuition.",
+      "testRequirement": "Awarded on the admission application: CSCA, SAT, ACT, A-Level, AP or IB results.",
+      "id": "thu-freshmen",
+      "category": "scholarship",
+      "entryTerm": "Autumn",
+      "entryYear": "2027",
+      "deadline": "With the admission application",
+      "source": "https://international.join-tsinghua.edu.cn/Admission1/Freshmen_Scholarships1.htm",
+      "detailsSource": "https://international.join-tsinghua.edu.cn/Admission1/Freshmen_Scholarships1.htm",
+      "detailsVerified": "2026-12-25",
+      "verified": "2026-12-25",
+      "deadlineScope": "as-stated"
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "thu-freshmen",
+        "category": "scholarship",
+        "name": "Tsinghua International Undergraduate Freshmen Scholarship",
+        "amount": "Full, half or partial tuition for the first year",
+        "eligibility": "Outstanding international freshmen; about 45% of the 2026 international freshmen received it",
+        "basis": "merit",
+        "deadline": "With the admission application",
+        "application": "Apply for it in the Tsinghua application system.",
+        "renewable": false,
+        "note": "Freshmen scholarships are mutually exclusive: only one can be held.",
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://international.join-tsinghua.edu.cn/Admission1/Freshmen_Scholarships1.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated"
+      },
+      {
+        "id": "thu-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Non-Chinese citizens put forward by the sending authority of their country",
+        "basis": "external",
+        "deadline": "Usually November 2026 – April 2027, depending on the country",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://international.join-tsinghua.edu.cn/Admission1/Freshmen_Scholarships1.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": "About 45% of the 2026 freshmen received the Tsinghua International Undergraduate Freshmen Scholarship (first year). The Chinese Government Scholarship (Type A) is applied for through the Chinese embassy."
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -242,6 +299,11 @@ window.UNIPATH.universities.push(
       "label": "Zijing College 2027 guide",
       "url": "https://international.join-tsinghua.edu.cn/info/1082/1185.htm",
       "verified": "2026-12-15"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://international.join-tsinghua.edu.cn/Admission1/Freshmen_Scholarships1.htm",
+      "verified": "2026-12-25"
     }
   ],
   "verification": {
@@ -253,7 +315,7 @@ window.UNIPATH.universities.push(
       "Minimum TOEFL/IELTS scores; the full list of majors per college; whether the fee table applies unchanged to 2027–28 outside the English-taught programmes."
     ]
   },
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -290,7 +352,7 @@ window.UNIPATH.universities.push(
       },
       "english": {
         "requirement": "unknown",
-        "note": "TOEFL or IELTS proof is required for English-taught programmes and English proof is also asked of Chinese-English programme applicants; the eligibility page sets no minimum score.",
+        "note": "This is the Chinese-taught route: it asks for HSK, not IELTS or TOEFL.",
         "waiver": null,
         "ielts": null
       },
@@ -334,6 +396,61 @@ window.UNIPATH.universities.push(
           "verified": "2026-12-15"
         }
       ]
+    },
+    {
+      "id": "tsinghua-university-english-taught",
+      "label": "English-taught programmes (Zijing College, Zhishan PES, Tsinghua–CUHK economics) — autumn 2027",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "engineering",
+        "social-sciences",
+        "economics"
+      ],
+      "applicability": {
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "Applicants whose native language is not English submit an official test result (TOEFL, IELTS or other). The eligibility page prints no minimum score.",
+        "waiver": "Native speakers of English are exempt.",
+        "alternatives": null,
+        "ielts": {
+          "accepted": true,
+          "variant": "IELTS; variant not stated in this source",
+          "min": null,
+          "sections": {},
+          "role": "admission"
+        },
+        "toefl": {
+          "accepted": true,
+          "scales": []
+        }
+      },
+      "academic": {
+        "satPolicy": "required-alternatives",
+        "entryRequirements": "Full-time secondary education completed in person; applicants must be at least 18 on 1 September 2027 (younger applicants submit a guardian statement).",
+        "note": "Submit CSCA results or another recognised test: SAT, ACT, A-Level, AP or IB."
+      },
+      "localLanguage": [],
+      "documents": [],
+      "sources": [
+        {
+          "label": "Eligibility",
+          "url": "https://international.join-tsinghua.edu.cn/Admission1/Eligibility.htm",
+          "verified": "2026-12-25"
+        }
+      ],
+      "note": null
     }
   ]
 },
@@ -371,7 +488,7 @@ window.UNIPATH.universities.push(
     "admissions": "https://www.isd.pku.edu.cn/cn/detail.php?id=891",
     "internationalAdmissions": "https://www.isd.pku.edu.cn/",
     "applicationPortal": "https://www.isd.pku.edu.cn/cn/detail.php?id=891",
-    "scholarships": null,
+    "scholarships": "https://www.isd.pku.edu.cn/cn/detail.php?id=891",
     "financialAid": null,
     "programs": "https://www.isd.pku.edu.cn/cn/detail.php?id=891",
     "cost": "https://www.isd.pku.edu.cn/cn/detail.php?id=891"
@@ -456,7 +573,8 @@ window.UNIPATH.universities.push(
     "ielts": {
       "min": null,
       "recommended": null,
-      "note": "This route is taught in Chinese; no English test is required for it."
+      "note": "This route is taught in Chinese; no English test is required for it.",
+      "cardLabel": "Not needed — taught in Chinese (HSK)"
     },
     "toefl": {
       "min": null,
@@ -471,7 +589,9 @@ window.UNIPATH.universities.push(
     "gpa": null,
     "sat": {
       "policy": "required-alternatives",
-      "note": "Without the written exam, PKU selects on CSCA scores (Chinese-language papers) or on international results: SAT 1400+ with three AP exams at 4+, IB 36+ (three HL subjects), A-Levels ABB, or ACT 30+ with writing. The entrance-exam route adds written tests in Chinese, English and mathematics in late March 2027 and an interview in mid-April."
+      "note": "Without the written exam, PKU selects on CSCA scores (Chinese-language papers) or on international results: SAT 1400+ with three AP exams at 4+, IB 36+ (three HL subjects), A-Levels ABB, or ACT 30+ with writing. The entrance-exam route adds written tests in Chinese, English and mathematics in late March 2027 and an interview in mid-April.",
+      "label": "CSCA, SAT, ACT or another accepted result",
+      "cardLabel": "CSCA, SAT, ACT or another accepted result"
     },
     "act": {
       "policy": "required-alternatives",
@@ -495,29 +615,104 @@ window.UNIPATH.universities.push(
   },
   "scholarships": {
     "fullRide": {
-      "available": null,
-      "internationalEligible": null,
-      "basis": null,
+      "available": true,
+      "internationalEligible": true,
+      "basis": "merit",
       "covers": {
-        "tuition": null,
-        "housing": null,
-        "meals": null,
-        "insurance": null,
-        "books": null
+        "tuition": true,
+        "housing": true,
+        "meals": false,
+        "insurance": true,
+        "books": null,
+        "stipend": true
       },
       "renewable": null,
-      "competitiveness": null,
-      "howToApply": null,
-      "note": null
+      "renewalConditions": null,
+      "competitiveness": "Awarded on merit after a comprehensive evaluation; the number of awards is not published.",
+      "howToApply": "No separate application: every admitted applicant is considered.",
+      "note": "The guide does not state the monthly amount, the number of places or the duration. Every scholarship holder takes part in a yearly review.",
+      "tiers": "Type A, Type B and Type C — only Type A includes the living allowance.",
+      "testRequirement": "The CSCA result required for admission. No other test is named for this award on the page read.",
+      "id": "pku-beijing",
+      "category": "scholarship",
+      "entryTerm": "Autumn",
+      "entryYear": "2027",
+      "deadline": null,
+      "source": "https://www.isd.pku.edu.cn/cn/detail.php?id=891",
+      "detailsSource": "https://www.isd.pku.edu.cn/cn/detail.php?id=891",
+      "detailsVerified": "2026-12-25",
+      "verified": "2026-12-25",
+      "quote": "A类：免除学费、提供住宿、提供医疗保险，并按月发放生活费。",
+      "quoteSource": "https://www.isd.pku.edu.cn/cn/detail.php?id=891",
+      "deadlineScope": "no-separate-application"
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "pku-beijing",
+        "category": "scholarship",
+        "name": "Beijing Government Scholarship for International Students",
+        "amount": "Type A: tuition, housing, medical insurance and a monthly living allowance; Type B: tuition, housing and insurance; Type C: tuition and insurance",
+        "eligibility": "International applicants admitted to a bachelor’s programme",
+        "basis": "merit",
+        "deadline": null,
+        "application": "No separate application: every admitted applicant is considered.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://www.isd.pku.edu.cn/cn/detail.php?id=891",
+        "verified": "2026-12-25",
+        "deadlineScope": "no-separate-application"
+      },
+      {
+        "id": "pku-freshman",
+        "category": "scholarship",
+        "name": "Peking University Freshman Scholarship",
+        "amount": "Full or partial tuition, medical insurance and a monthly living allowance",
+        "eligibility": "International applicants admitted to a bachelor’s programme",
+        "basis": "merit",
+        "deadline": null,
+        "application": "No separate application: every admitted applicant is considered.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://www.isd.pku.edu.cn/cn/detail.php?id=891",
+        "verified": "2026-12-25",
+        "deadlineScope": "no-separate-application"
+      },
+      {
+        "id": "pku-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Tuition, housing, medical insurance and a monthly living allowance",
+        "eligibility": "Applicants with a valid CSCA score who are put forward by the sending authority of their country",
+        "basis": "external",
+        "deadline": "Set by the sending authority in each country (usually between November and April)",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://www.isd.pku.edu.cn/cn/detail.php?id=891",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": "The Chinese Government Scholarship requires a CSCA score. Admitted students are considered automatically for the PKU freshman scholarship and the Beijing Government scholarship."
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -551,7 +746,7 @@ window.UNIPATH.universities.push(
       "2027–28 tuition (not yet approved); the list of majors open to international students."
     ]
   },
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -643,9 +838,9 @@ window.UNIPATH.universities.push(
     "c2": "#1f1f2e",
     "initials": "F"
   },
-  "description": "Chinese-taught bachelor’s degrees for international students, autumn 2027: 70 majors in humanities, social sciences, economics, law, sciences, computing, engineering and medicine.",
-  "englishTaught": false,
-  "languageOfInstruction": "Chinese",
+  "description": "Chinese-taught bachelor’s degrees for international students, autumn 2027: 70 majors in humanities, social sciences, economics, law, sciences, computing, engineering and medicine. Seven more degrees are taught in English: global governance, economics, international trade, fintech, data science, artificial intelligence and medicine (MBBS).",
+  "englishTaught": true,
+  "languageOfInstruction": "Chinese and English",
   "programs": [
     "humanities",
     "social-sciences",
@@ -655,16 +850,25 @@ window.UNIPATH.universities.push(
     "mathematics",
     "computer-science",
     "engineering",
+    "medicine",
+    "business",
+    "data-science"
+  ],
+  "englishTaughtPrograms": [
+    "economics",
+    "business",
+    "social-sciences",
+    "data-science",
+    "computer-science",
     "medicine"
   ],
-  "englishTaughtPrograms": [],
-  "programNote": "Chinese-taught bachelor’s degrees for international students, autumn 2027: 70 majors in humanities, social sciences, economics, law, sciences, computing, engineering and medicine.",
+  "programNote": "Chinese-taught bachelor’s degrees for international students, autumn 2027: 70 majors in humanities, social sciences, economics, law, sciences, computing, engineering and medicine. Seven more degrees are taught in English: global governance, economics, international trade, fintech, data science, artificial intelligence and medicine (MBBS).",
   "links": {
     "website": "https://www.fudan.edu.cn/",
     "admissions": "https://iso.fudan.edu.cn/2c/99/c51269a797849/page.htm",
     "internationalAdmissions": "https://iso.fudan.edu.cn/",
     "applicationPortal": "https://istudent.fudan.edu.cn/apply",
-    "scholarships": null,
+    "scholarships": "https://iso.fudan.edu.cn/33/8a/c52157a799626/page.htm",
     "financialAid": null,
     "programs": "https://iso.fudan.edu.cn/2b/cb/c51269a797643/page.htm",
     "cost": "https://iso.fudan.edu.cn/2b/cb/c51269a797643/page.htm"
@@ -719,6 +923,52 @@ window.UNIPATH.universities.push(
           "verified": "2026-12-15",
           "quote": "第二阶段：2027 年 4 月1 日 – 2027 年 4 月 15 日"
         }
+      },
+      {
+        "name": "English-taught programmes — round 1",
+        "kind": "round-1",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-02-26",
+        "date": "26 February 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": null,
+        "source": "https://iso.fudan.edu.cn/33/8a/c52157a799626/page.htm",
+        "verified": "2026-12-25",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://iso.fudan.edu.cn/33/8a/c52157a799626/page.htm",
+          "verified": "2026-12-25",
+          "quote": "Round 1: December 1, 2026 – February 26, 2027"
+        }
+      },
+      {
+        "name": "English-taught programmes — round 2",
+        "kind": "round-2",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-04-15",
+        "date": "15 April 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": null,
+        "source": "https://iso.fudan.edu.cn/33/8a/c52157a799626/page.htm",
+        "verified": "2026-12-25",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://iso.fudan.edu.cn/33/8a/c52157a799626/page.htm",
+          "verified": "2026-12-25",
+          "quote": "Round 2: April 1 – April 15, 2027"
+        }
       }
     ],
     "applicationFee": {
@@ -746,28 +996,31 @@ window.UNIPATH.universities.push(
   },
   "english": {
     "ielts": {
-      "min": null,
+      "min": 6.5,
       "recommended": null,
-      "note": "This route is taught in Chinese; no English test is required for it."
+      "note": "English-taught programmes: IELTS 6.5, TOEFL iBT 90 (4.5 on the scale used since 21 January 2026), Duolingo 110 or PTE Academic 61. Chinese-taught programmes ask for HSK instead.",
+      "cardLabel": "Min 6.5 — English-taught programmes"
     },
     "toefl": {
-      "min": null,
+      "min": 90,
       "recommended": null,
-      "note": "This route is taught in Chinese; no English test is required for it."
+      "note": "English-taught programmes: IELTS 6.5, TOEFL iBT 90 (4.5 on the scale used since 21 January 2026), Duolingo 110 or PTE Academic 61. Chinese-taught programmes ask for HSK instead."
     },
     "duolingo": null,
     "waiver": null,
-    "note": "This route is taught in Chinese; no English test is required for it."
+    "note": "English-taught programmes: IELTS 6.5, TOEFL iBT 90 (4.5 on the scale used since 21 January 2026), Duolingo 110 or PTE Academic 61. Chinese-taught programmes ask for HSK instead."
   },
   "academics": {
     "gpa": null,
     "sat": {
       "policy": "not-applicable",
-      "note": "The CSCA is compulsory (Chinese-language papers; subjects per major). One major per application; shortlisted applicants are interviewed on overall ability and Chinese."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is compulsory (Chinese-language papers; subjects per major). One major per application; shortlisted applicants are interviewed on overall ability and Chinese.",
+      "label": "CSCA test required — SAT/ACT not needed",
+      "cardLabel": "CSCA test required — SAT/ACT not needed"
     },
     "act": {
       "policy": "not-applicable",
-      "note": "The CSCA is compulsory (Chinese-language papers; subjects per major). One major per application; shortlisted applicants are interviewed on overall ability and Chinese."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is compulsory (Chinese-language papers; subjects per major). One major per application; shortlisted applicants are interviewed on overall ability and Chinese."
     },
     "otherTests": null,
     "internationalQualifications": "Secondary-school diploma or expected graduation."
@@ -778,10 +1031,10 @@ window.UNIPATH.universities.push(
     "status": "confirmed",
     "breakdown": {
       "tuition": null,
-      "tuitionText": "CN¥23,000–42,000 a year, by major",
+      "tuitionText": "CN¥23,000–42,000 a year in Chinese, CN¥75,000–140,000 in English",
       "period": "year"
     },
-    "headline": "2027 catalogue: CN¥23,000 a year (humanities, social sciences, economics, law, languages), CN¥26,000 (psychology, sciences, computing, engineering), CN¥42,000 (medicine, pharmacy, nursing, public health).",
+    "headline": "2027 catalogue: CN¥23,000 a year (humanities, social sciences, economics, law, languages), CN¥26,000 (psychology, sciences, computing, engineering), CN¥42,000 (medicine, pharmacy, nursing, public health). English-taught programmes 2027: CN¥100,000 a year (global governance, economics, international trade), CN¥108,000 (fintech), CN¥120,000 (data science), CN¥140,000 (artificial intelligence), CN¥75,000 (MBBS, six years).",
     "items": [
       {
         "label": "Humanities, social sciences, economics, law",
@@ -797,39 +1050,158 @@ window.UNIPATH.universities.push(
         "label": "Medicine",
         "amount": 42000,
         "group": "tuition"
+      },
+      {
+        "label": "English-taught: global governance, economics, international trade",
+        "amount": 100000,
+        "group": "tuition"
+      },
+      {
+        "label": "English-taught: fintech",
+        "amount": 108000,
+        "group": "tuition"
+      },
+      {
+        "label": "English-taught: data science",
+        "amount": 120000,
+        "group": "tuition"
+      },
+      {
+        "label": "English-taught: artificial intelligence",
+        "amount": 140000,
+        "group": "tuition"
+      },
+      {
+        "label": "English-taught: MBBS",
+        "amount": 75000,
+        "group": "tuition"
       }
     ],
     "billedSubtotal": null,
     "totalText": null,
-    "note": "The catalogue gives the fees for reference; the amount at enrolment is final. Housing, insurance and living costs are separate unless listed; no scholarship is deducted.",
+    "note": "The catalogue gives the fees for reference; the amount at enrolment is final. Housing, insurance and living costs are separate unless listed; no scholarship is deducted. The English-taught fees come from the university’s 2027 page about English-taught programmes, read on 25 December 2026 (see Sources).",
     "source": "https://iso.fudan.edu.cn/_upload/article/files/5d/a1/df540f4e4a349f162e96aa8bf3e8/050090ab-7d76-45ab-bde6-91ac7906323c.pdf",
     "verified": "2026-12-15"
   },
   "scholarships": {
     "fullRide": {
-      "available": null,
-      "internationalEligible": null,
-      "basis": null,
+      "available": true,
+      "internationalEligible": true,
+      "basis": "merit",
       "covers": {
-        "tuition": null,
-        "housing": null,
-        "meals": null,
-        "insurance": null,
-        "books": null
+        "tuition": true,
+        "housing": true,
+        "meals": false,
+        "insurance": true,
+        "books": null,
+        "stipend": true
       },
       "renewable": null,
-      "competitiveness": null,
-      "howToApply": null,
-      "note": null
+      "renewalConditions": null,
+      "competitiveness": "Merit-based: Fudan compares all admitted applicants.",
+      "howToApply": "No separate application: every admitted applicant is considered.",
+      "note": "Results are sent by email from July 2027. The number of awards and the renewal rules are not stated in the 2027 guide.",
+      "tiers": "Type A (with housing and CN¥2,500 a month) and Type B (tuition and insurance).",
+      "testRequirement": "The CSCA result required for admission. No other test is named for this award on the page read.",
+      "id": "fudan-shanghai",
+      "category": "scholarship",
+      "entryTerm": "Autumn",
+      "entryYear": "2027",
+      "deadline": null,
+      "source": "https://iso.fudan.edu.cn/33/8a/c52157a799626/page.htm",
+      "detailsSource": "https://iso.fudan.edu.cn/33/8a/c52157a799626/page.htm",
+      "detailsVerified": "2026-12-25",
+      "verified": "2026-12-25",
+      "quote": "Stipend: 2,500RMB/month",
+      "quoteSource": "https://iso.fudan.edu.cn/33/8a/c52157a799626/page.htm",
+      "deadlineScope": "no-separate-application"
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "fudan-shanghai",
+        "category": "scholarship",
+        "name": "Shanghai Government Scholarship",
+        "amount": "Type A: tuition, a free dormitory or housing subsidy, medical insurance and CN¥2,500 a month; Type B: tuition and medical insurance",
+        "eligibility": "Admitted applicants of Chinese-taught and English-taught programmes",
+        "basis": "merit",
+        "deadline": null,
+        "application": "No separate application: every admitted applicant is considered.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://iso.fudan.edu.cn/33/8a/c52157a799626/page.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "no-separate-application"
+      },
+      {
+        "id": "fudan-isa",
+        "category": "scholarship",
+        "name": "Fudan University International Students’ Scholarship",
+        "amount": "Tuition for the first year",
+        "eligibility": "Admitted applicants of Chinese-taught and English-taught programmes",
+        "basis": "merit",
+        "deadline": null,
+        "application": "No separate application: every admitted applicant is considered.",
+        "renewable": false,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://iso.fudan.edu.cn/33/8a/c52157a799626/page.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "no-separate-application"
+      },
+      {
+        "id": "fudan-dean",
+        "category": "scholarship",
+        "name": "Dean’s Scholarship, School of Economics",
+        "amount": "Up to half of the tuition paid",
+        "eligibility": "Current students of the English-taught economics (UIPE) and international trade (UIPI) programmes",
+        "basis": "merit",
+        "deadline": "End of each academic year",
+        "application": "Awarded at the end of each academic year, mainly on academic results.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": false,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://iso.fudan.edu.cn/33/84/c52157a799620/page.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated"
+      },
+      {
+        "id": "fudan-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Applicants to Chinese-taught programmes put forward by the sending authority of their country",
+        "basis": "external",
+        "deadline": "Set by the sending authority in each country (usually between November and April)",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://iso.fudan.edu.cn/2c/99/c51269a797849/page.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": "Shanghai Government Scholarship (A: tuition, housing, insurance and CN¥2,500 a month; B: tuition and insurance) and the Fudan International Freshman Scholarship (first-year tuition waiver) are considered automatically; the Chinese Government Scholarship goes through the embassy."
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -847,6 +1219,21 @@ window.UNIPATH.universities.push(
       "label": "2027 catalogue of majors and fees (PDF, pages 1–4)",
       "url": "https://iso.fudan.edu.cn/2b/cb/c51269a797643/page.htm",
       "verified": "2026-12-15"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://iso.fudan.edu.cn/33/8a/c52157a799626/page.htm",
+      "verified": "2026-12-25"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://iso.fudan.edu.cn/33/84/c52157a799620/page.htm",
+      "verified": "2026-12-25"
+    },
+    {
+      "label": "2027 English-taught programmes and fees",
+      "url": "https://iso.fudan.edu.cn/33/85/c52157a799621/page.htm",
+      "verified": "2026-12-25"
     }
   ],
   "verification": {
@@ -855,10 +1242,10 @@ window.UNIPATH.universities.push(
       "Named programme, campus, teaching language and international entry route."
     ],
     "unconfirmed": [
-      "English-taught bachelor routes were not reviewed."
+      "How many scholarships are awarded; the CSCA subjects of the artificial intelligence programme (the table cell is merged with data science)."
     ]
   },
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -895,14 +1282,14 @@ window.UNIPATH.universities.push(
       },
       "english": {
         "requirement": "unknown",
-        "note": "This route is taught in Chinese; no English test is required for it.",
+        "note": "This is the Chinese-taught route: it asks for HSK, not IELTS or TOEFL.",
         "waiver": null,
         "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
         "entryRequirements": "Secondary-school diploma or expected graduation.",
-        "note": "The CSCA is compulsory (Chinese-language papers; subjects per major). One major per application; shortlisted applicants are interviewed on overall ability and Chinese."
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is compulsory (Chinese-language papers; subjects per major). One major per application; shortlisted applicants are interviewed on overall ability and Chinese."
       },
       "localLanguage": [
         {
@@ -932,6 +1319,82 @@ window.UNIPATH.universities.push(
           "verified": "2026-12-15"
         }
       ]
+    },
+    {
+      "id": "fudan-university-english-taught",
+      "label": "English-taught bachelor’s programmes (7) — autumn 2027",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "economics",
+        "business",
+        "social-sciences",
+        "data-science",
+        "computer-science",
+        "medicine"
+      ],
+      "applicability": {
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "Test results are valid for two years.",
+        "waiver": "Native speakers of English and graduates of a high school taught fully in English are exempt.",
+        "alternatives": "Duolingo English Test 110 or PTE Academic 61 are accepted instead.",
+        "ielts": {
+          "accepted": true,
+          "variant": "IELTS; variant not stated in this source",
+          "min": 6.5,
+          "sections": {},
+          "role": "admission"
+        },
+        "toefl": {
+          "accepted": true,
+          "scales": [
+            {
+              "period": "pre2026",
+              "min": 90,
+              "sections": {}
+            },
+            {
+              "period": "post2026",
+              "min": 4.5,
+              "sections": {}
+            }
+          ]
+        }
+      },
+      "academic": {
+        "satPolicy": "not-applicable",
+        "entryRequirements": "Secondary-school diploma or expected graduation.",
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. English-taught programmes require its English version: mathematics for global governance, economics, trade and fintech; mathematics and physics for data science; mathematics, physics and chemistry for medicine. SAT, ACT, AP, IB or A-Level results may be uploaded as extra evidence. Shortlisted applicants are interviewed."
+      },
+      "localLanguage": [],
+      "documents": [
+        "Two recommendation letters."
+      ],
+      "sources": [
+        {
+          "label": "2027 English-taught admission guide",
+          "url": "https://iso.fudan.edu.cn/33/8a/c52157a799626/page.htm",
+          "verified": "2026-12-25"
+        },
+        {
+          "label": "2027 English-taught programmes and fees",
+          "url": "https://iso.fudan.edu.cn/33/85/c52157a799621/page.htm",
+          "verified": "2026-12-25"
+        }
+      ],
+      "note": null
     }
   ]
 },
@@ -953,23 +1416,33 @@ window.UNIPATH.universities.push(
     "c2": "#062b3b",
     "initials": "SJT"
   },
-  "description": "Chinese-taught bachelor’s programmes for international students, autumn 2027, at the main university (medicine is admitted separately by the SJTU School of Medicine).",
-  "englishTaught": false,
-  "languageOfInstruction": "Chinese",
+  "description": "Chinese-taught bachelor’s programmes for international students, autumn 2027, at the main university (medicine is admitted separately by the SJTU School of Medicine). SJTU also lists more than twenty bachelor’s programmes taught in English, from engineering, computer science and artificial intelligence to business, law and communication.",
+  "englishTaught": true,
+  "languageOfInstruction": "Chinese and English",
   "programs": [
     "engineering",
     "computer-science",
     "business",
-    "economics"
+    "economics",
+    "data-science",
+    "law",
+    "social-sciences"
   ],
-  "englishTaughtPrograms": [],
-  "programNote": "Chinese-taught bachelor’s programmes for international students, autumn 2027, at the main university (medicine is admitted separately by the SJTU School of Medicine).",
+  "englishTaughtPrograms": [
+    "engineering",
+    "computer-science",
+    "data-science",
+    "business",
+    "law",
+    "social-sciences"
+  ],
+  "programNote": "Chinese-taught bachelor’s programmes for international students, autumn 2027, at the main university (medicine is admitted separately by the SJTU School of Medicine). SJTU also lists more than twenty bachelor’s programmes taught in English, from engineering, computer science and artificial intelligence to business, law and communication.",
   "links": {
     "website": "https://www.sjtu.edu.cn/",
     "admissions": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/387",
     "internationalAdmissions": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/387",
     "applicationPortal": "https://apply.sjtu.edu.cn/",
-    "scholarships": null,
+    "scholarships": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/62",
     "financialAid": null,
     "programs": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/387",
     "cost": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/387"
@@ -1053,6 +1526,31 @@ window.UNIPATH.universities.push(
           "verified": "2026-12-15",
           "quote": "Round 3: 00:00, March 1, 2027 – 23:59, March 31, 2027 (Beijing Time)"
         }
+      },
+      {
+        "name": "English-taught programmes — application deadline (most programmes)",
+        "kind": "regular",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-05-31",
+        "date": "31 May 2027",
+        "time": "23:59",
+        "timezone": "Beijing time",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": null,
+        "source": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/863",
+        "verified": "2026-12-25",
+        "note": "Opens 8 January 2027. Some close earlier: materials science on 31 March, civil engineering and robotics on 30 April 2027 — check the programme page.",
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/863",
+          "verified": "2026-12-25",
+          "quote": "0:00, January 8 – 23:59, May 31, 2027 (Beijing Time, GMT+8)"
+        }
       }
     ],
     "applicationFee": {
@@ -1076,28 +1574,31 @@ window.UNIPATH.universities.push(
   },
   "english": {
     "ielts": {
-      "min": null,
+      "min": 6,
       "recommended": null,
-      "note": "This route is taught in Chinese. Applicants also submit English proof (TOEFL, IELTS, Duolingo or other); no minimum is stated."
+      "note": "English-taught programmes: IELTS 6.0 (artificial intelligence 6.5), TOEFL iBT 90 (4.5 on the scale used since 21 January 2026) or Duolingo 120. Chinese-taught applicants also send English proof, with no stated minimum.",
+      "cardLabel": "Min 6.0 — English-taught programmes"
     },
     "toefl": {
-      "min": null,
+      "min": 90,
       "recommended": null,
-      "note": "This route is taught in Chinese. Applicants also submit English proof (TOEFL, IELTS, Duolingo or other); no minimum is stated."
+      "note": "English-taught programmes: IELTS 6.0 (artificial intelligence 6.5), TOEFL iBT 90 (4.5 on the scale used since 21 January 2026) or Duolingo 120. Chinese-taught applicants also send English proof, with no stated minimum."
     },
     "duolingo": null,
     "waiver": null,
-    "note": "This route is taught in Chinese. Applicants also submit English proof (TOEFL, IELTS, Duolingo or other); no minimum is stated."
+    "note": "English-taught programmes: IELTS 6.0 (artificial intelligence 6.5), TOEFL iBT 90 (4.5 on the scale used since 21 January 2026) or Duolingo 120. Chinese-taught applicants also send English proof, with no stated minimum."
   },
   "academics": {
     "gpa": null,
     "sat": {
       "policy": "not-applicable",
-      "note": "The CSCA is required. Applicants who have not yet taken it may first apply with SAT, ACT, A-Level, IB, UEC or similar results for conditional pre-admission, and must then submit a CSCA score by 30 June 2027."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required. Applicants who have not yet taken it may first apply with SAT, ACT, A-Level, IB, UEC or similar results for conditional pre-admission, and must then submit a CSCA score by 30 June 2027.",
+      "label": "CSCA test required — SAT/ACT not needed",
+      "cardLabel": "CSCA test required — SAT/ACT not needed"
     },
     "act": {
       "policy": "not-applicable",
-      "note": "The CSCA is required. Applicants who have not yet taken it may first apply with SAT, ACT, A-Level, IB, UEC or similar results for conditional pre-admission, and must then submit a CSCA score by 30 June 2027."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required. Applicants who have not yet taken it may first apply with SAT, ACT, A-Level, IB, UEC or similar results for conditional pre-admission, and must then submit a CSCA score by 30 June 2027."
     },
     "otherTests": null,
     "internationalQualifications": "Secondary-school graduation; prospective graduates submit a pre-graduation certificate."
@@ -1108,48 +1609,143 @@ window.UNIPATH.universities.push(
     "status": "confirmed",
     "breakdown": {
       "tuition": null,
-      "tuitionText": "CN¥50,000 a year",
+      "tuitionText": "CN¥50,000 a year in Chinese, CN¥100,000–198,000 in English",
       "period": "year"
     },
-    "headline": "2027 guide: tuition CN¥50,000 a year; insurance CN¥800 a year; housing CN¥6,600–14,000 per semester.",
+    "headline": "2027 guide: tuition CN¥50,000 a year; insurance CN¥800 a year; housing CN¥6,600–14,000 per semester. English-taught programmes: CN¥100,000–198,000 a year on the programme pages read (computer science CN¥150,000, artificial intelligence CN¥198,000); the rates are still being filed with the authorities.",
     "items": [
       {
-        "label": "Tuition",
+        "label": "Chinese-taught programmes",
         "amount": 50000,
+        "group": "tuition"
+      },
+      {
+        "label": "English-taught: civil engineering, marine science",
+        "amount": 100000,
+        "group": "tuition"
+      },
+      {
+        "label": "English-taught: aerospace, communication",
+        "amount": 120000,
+        "group": "tuition"
+      },
+      {
+        "label": "English-taught: computer science, robotics, business, law and others",
+        "amount": 150000,
+        "group": "tuition"
+      },
+      {
+        "label": "English-taught: artificial intelligence",
+        "amount": 198000,
         "group": "tuition"
       }
     ],
     "billedSubtotal": null,
     "totalText": null,
-    "note": "Housing, insurance and living costs are separate unless listed; no scholarship is deducted.",
+    "note": "Housing, insurance and living costs are separate unless listed; no scholarship is deducted. The English-taught fees come from the university’s 2027 page about English-taught programmes, read on 25 December 2026 (see Sources).",
     "source": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/387",
     "verified": "2026-12-15"
   },
   "scholarships": {
     "fullRide": {
-      "available": null,
-      "internationalEligible": null,
-      "basis": null,
+      "available": true,
+      "internationalEligible": true,
+      "basis": "merit",
       "covers": {
-        "tuition": null,
-        "housing": null,
-        "meals": null,
-        "insurance": null,
-        "books": null
+        "tuition": true,
+        "housing": true,
+        "meals": false,
+        "insurance": true,
+        "books": null,
+        "stipend": true
       },
-      "renewable": null,
-      "competitiveness": null,
-      "howToApply": null,
-      "note": null
+      "renewable": true,
+      "renewalConditions": "Period: four years.",
+      "competitiveness": "Decided on a comprehensive ranking of academic and interview results; announced with admission.",
+      "howToApply": "No separate application: every admitted applicant is considered.",
+      "note": "Housing is paid as a subsidy of CN¥1,100 a month, which may not cover the whole rent.",
+      "tiers": "First, second and third class, for English-taught and for Chinese-taught programmes.",
+      "testRequirement": "The CSCA result required for admission. No other test is named for this award on the page read.",
+      "id": "sjtu-en",
+      "category": "scholarship",
+      "entryTerm": "Autumn",
+      "entryYear": "2027",
+      "deadline": null,
+      "source": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/62",
+      "detailsSource": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/62",
+      "detailsVerified": "2026-12-25",
+      "verified": "2026-12-25",
+      "quote": "Covers tuition, living allowance (2,500 CNY per month), accommodation subsidy (1,100 CNY per month), insurance",
+      "quoteSource": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/62",
+      "deadlineScope": "no-separate-application"
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "sjtu-en",
+        "category": "scholarship",
+        "name": "SJTU Scholarship — English-taught programmes",
+        "amount": "First class: tuition, CN¥2,500 a month for living, CN¥1,100 a month for housing and insurance; second class: 50% of tuition, CN¥1,100 a month for housing and insurance; third class: 25% of tuition and insurance",
+        "eligibility": "Applicants admitted to an English-taught programme who hold no other scholarship",
+        "basis": "merit",
+        "deadline": null,
+        "application": "No separate application: every admitted applicant is considered.",
+        "renewable": true,
+        "note": "Awarded for four years.",
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/62",
+        "verified": "2026-12-25",
+        "deadlineScope": "no-separate-application"
+      },
+      {
+        "id": "sjtu-zh",
+        "category": "scholarship",
+        "name": "SJTU Scholarship — Chinese-taught programmes",
+        "amount": "First class: tuition, CN¥2,500 a month for living, a housing subsidy and insurance; second class: tuition, CN¥1,100 a month for housing and insurance; third class: CN¥1,100 a month for housing and insurance",
+        "eligibility": "Applicants admitted to a Chinese-taught programme who hold no other scholarship",
+        "basis": "merit",
+        "deadline": "With the admission application",
+        "application": "Click “Apply for scholarship” in the online application form.",
+        "renewable": true,
+        "note": "The Shanghai Government Scholarship is part of this award; no separate application is needed.",
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/62",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated"
+      },
+      {
+        "id": "sjtu-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Non-Chinese citizens put forward by the sending authority of their country",
+        "basis": "external",
+        "deadline": "Set by the sending authority in each country (usually between November and April)",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/60",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": "Shanghai Government / SJTU scholarship by application: first class covers tuition, insurance, CN¥1,100 a month for housing and CN¥2,500 a month for living; second class tuition, insurance and housing; third class insurance and housing."
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -1162,6 +1758,31 @@ window.UNIPATH.universities.push(
       "label": "2027 guide for Chinese-taught bachelor programmes",
       "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/387",
       "verified": "2026-12-15"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/62",
+      "verified": "2026-12-25"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/60",
+      "verified": "2026-12-25"
+    },
+    {
+      "label": "English-taught programmes",
+      "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/856",
+      "verified": "2026-12-25"
+    },
+    {
+      "label": "Computer Science (2027 requirements)",
+      "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/863",
+      "verified": "2026-12-25"
+    },
+    {
+      "label": "Artificial Intelligence (2027 requirements)",
+      "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/914",
+      "verified": "2026-12-25"
     }
   ],
   "verification": {
@@ -1170,10 +1791,10 @@ window.UNIPATH.universities.push(
       "Named programme, campus, teaching language and international entry route."
     ],
     "unconfirmed": [
-      "The list of majors (published as a separate PDF) was not read; English-taught bachelor routes were not reviewed."
+      "The list of Chinese-taught majors (a separate PDF); the requirements of the Global College engineering programmes (a separate page)."
     ]
   },
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -1205,14 +1826,14 @@ window.UNIPATH.universities.push(
       },
       "english": {
         "requirement": "unknown",
-        "note": "This route is taught in Chinese. Applicants also submit English proof (TOEFL, IELTS, Duolingo or other); no minimum is stated.",
+        "note": "This is the Chinese-taught route: it asks for HSK, not IELTS or TOEFL.",
         "waiver": null,
         "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
         "entryRequirements": "Secondary-school graduation; prospective graduates submit a pre-graduation certificate.",
-        "note": "The CSCA is required. Applicants who have not yet taken it may first apply with SAT, ACT, A-Level, IB, UEC or similar results for conditional pre-admission, and must then submit a CSCA score by 30 June 2027."
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required. Applicants who have not yet taken it may first apply with SAT, ACT, A-Level, IB, UEC or similar results for conditional pre-admission, and must then submit a CSCA score by 30 June 2027."
       },
       "localLanguage": [
         {
@@ -1233,6 +1854,87 @@ window.UNIPATH.universities.push(
           "verified": "2026-12-15"
         }
       ]
+    },
+    {
+      "id": "shanghai-jiao-tong-university-english-taught",
+      "label": "English-taught bachelor’s programmes — autumn 2027",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "engineering",
+        "computer-science",
+        "data-science",
+        "business",
+        "law",
+        "social-sciences"
+      ],
+      "applicability": {
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "Artificial Intelligence asks for IELTS 6.5; the other programme pages read ask for 6.0.",
+        "waiver": "Most programme pages exempt applicants with SAT Reading and Writing 650+, ACT Reading and English 27+ each, or recent long study in a listed English-speaking country.",
+        "alternatives": "Duolingo English Test 120 is accepted instead.",
+        "ielts": {
+          "accepted": true,
+          "variant": "IELTS; variant not stated in this source",
+          "min": 6,
+          "sections": {},
+          "role": "admission"
+        },
+        "toefl": {
+          "accepted": true,
+          "scales": [
+            {
+              "period": "pre2026",
+              "min": 90,
+              "sections": {}
+            },
+            {
+              "period": "post2026",
+              "min": 4.5,
+              "sections": {}
+            }
+          ]
+        }
+      },
+      "academic": {
+        "satPolicy": "optional",
+        "entryRequirements": "Secondary-school graduation; prospective graduates submit a pre-graduation certificate.",
+        "note": "A CSCA score in mathematics is required and can arrive by 30 June 2027. SAT, ACT, A-Level or IB results may be sent first for review, but they do not replace the CSCA."
+      },
+      "localLanguage": [],
+      "documents": [
+        "Applications start in the Common Application; the SJTU portal follows after the first review."
+      ],
+      "sources": [
+        {
+          "label": "English-taught programmes",
+          "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/856",
+          "verified": "2026-12-25"
+        },
+        {
+          "label": "Computer Science (2027 requirements)",
+          "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/863",
+          "verified": "2026-12-25"
+        },
+        {
+          "label": "Artificial Intelligence (2027 requirements)",
+          "url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/914",
+          "verified": "2026-12-25"
+        }
+      ],
+      "note": null
     }
   ]
 },
@@ -1255,7 +1957,7 @@ window.UNIPATH.universities.push(
     "initials": "Z"
   },
   "description": "Bachelor’s degrees for international students, autumn 2027: Chinese-taught majors across 13 disciplines (four to six years) on the Zijingang and other Hangzhou campuses; some majors are taught in English.",
-  "englishTaught": false,
+  "englishTaught": true,
   "languageOfInstruction": "Chinese and English",
   "programs": [
     "humanities",
@@ -1263,19 +1965,28 @@ window.UNIPATH.universities.push(
     "business",
     "computer-science",
     "engineering",
+    "arts",
+    "medicine",
+    "biology",
+    "social-sciences"
+  ],
+  "englishTaughtPrograms": [
+    "medicine",
+    "engineering",
+    "biology",
+    "social-sciences",
     "arts"
   ],
-  "englishTaughtPrograms": [],
   "programNote": "Bachelor’s degrees for international students, autumn 2027: Chinese-taught majors across 13 disciplines (four to six years) on the Zijingang and other Hangzhou campuses; some majors are taught in English.",
   "links": {
     "website": "https://www.zju.edu.cn/",
     "admissions": "https://iczu.zju.edu.cn/admissionsen/95565/list.htm",
     "internationalAdmissions": "https://iczu.zju.edu.cn/admissionsen/95565/list.htm",
     "applicationPortal": "https://intlstudent.zju.edu.cn/",
-    "scholarships": null,
+    "scholarships": "https://iczu.zju.edu.cn/admissionsen/95568/list.htm",
     "financialAid": null,
-    "programs": "https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/50c3b8da-7f16-4719-893d-0d4478864f63.pdf",
-    "cost": "https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/50c3b8da-7f16-4719-893d-0d4478864f63.pdf"
+    "programs": "https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/3253b974-ae35-4349-b5ce-33327054e39c.pdf",
+    "cost": "https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/3253b974-ae35-4349-b5ce-33327054e39c.pdf"
   },
   "admissions": {
     "platforms": [
@@ -1303,6 +2014,54 @@ window.UNIPATH.universities.push(
           "source": "https://iczu.zju.edu.cn/admissionsen/95565/list.htm",
           "verified": "2026-12-15",
           "quote": "Applications are open from the date of publication until February 28, 2027."
+        }
+      },
+      {
+        "name": "Zhejiang Government Scholarship — application deadline",
+        "kind": "scholarship",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-02-28",
+        "date": "28 February 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "Applicants for a university or government scholarship",
+        "conditions": null,
+        "source": "https://iczu.zju.edu.cn/admissionsen/2026/1110/c95568a3225338/page.htm",
+        "verified": "2026-12-25",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://iczu.zju.edu.cn/admissionsen/2026/1110/c95568a3225338/page.htm",
+          "verified": "2026-12-25",
+          "quote": "申请期限 即日起至2027年2月28日。"
+        },
+        "awardId": "zju-gov",
+        "awardCategory": "scholarship"
+      },
+      {
+        "name": "English-taught programmes — last application deadline",
+        "kind": "regular",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-05-31",
+        "date": "31 May 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": null,
+        "source": "https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/291c6d13-dfab-41be-9d98-116e62a17387.pdf",
+        "verified": "2026-12-25",
+        "note": "Civil Engineering and Architecture also have a first round until 28 February 2027.",
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/291c6d13-dfab-41be-9d98-116e62a17387.pdf",
+          "verified": "2026-12-25",
+          "quote": "Application deadline: May 31, 2027"
         }
       }
     ],
@@ -1332,26 +2091,29 @@ window.UNIPATH.universities.push(
     "ielts": {
       "min": null,
       "recommended": null,
-      "note": "Chinese-taught majors need HSK; English-taught majors need TOEFL or IELTS from non-native speakers (minimum not read)."
+      "note": "English-taught programmes: IELTS 6.0 with at least 5.0 in each part or TOEFL iBT 75 (medicine, biomedical engineering, civil engineering, architecture); IELTS 6.5 or TOEFL 80 for Global Communication and Management. Chinese-taught programmes ask for HSK.",
+      "cardLabel": "Min 6.0 — English-taught programmes"
     },
     "toefl": {
       "min": null,
       "recommended": null,
-      "note": "Chinese-taught majors need HSK; English-taught majors need TOEFL or IELTS from non-native speakers (minimum not read)."
+      "note": "English-taught programmes: IELTS 6.0 with at least 5.0 in each part or TOEFL iBT 75 (medicine, biomedical engineering, civil engineering, architecture); IELTS 6.5 or TOEFL 80 for Global Communication and Management. Chinese-taught programmes ask for HSK."
     },
     "duolingo": null,
     "waiver": null,
-    "note": "Chinese-taught majors need HSK; English-taught majors need TOEFL or IELTS from non-native speakers (minimum not read)."
+    "note": "English-taught programmes: IELTS 6.0 with at least 5.0 in each part or TOEFL iBT 75 (medicine, biomedical engineering, civil engineering, architecture); IELTS 6.5 or TOEFL 80 for Global Communication and Management. Chinese-taught programmes ask for HSK."
   },
   "academics": {
     "gpa": null,
     "sat": {
       "policy": "not-applicable",
-      "note": "The CSCA is mandatory (Chinese-taught applicants sit it in Chinese). Selection includes a video interview; a pre-admitted applicant secures the place by paying the first year’s tuition, which is non-refundable."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is mandatory (Chinese-taught applicants sit it in Chinese). Selection includes a video interview; a pre-admitted applicant secures the place by paying the first year’s tuition, which is non-refundable.",
+      "label": "CSCA test required — SAT/ACT not needed",
+      "cardLabel": "CSCA test required — SAT/ACT not needed"
     },
     "act": {
       "policy": "not-applicable",
-      "note": "The CSCA is mandatory (Chinese-taught applicants sit it in Chinese). Selection includes a video interview; a pre-admitted applicant secures the place by paying the first year’s tuition, which is non-refundable."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is mandatory (Chinese-taught applicants sit it in Chinese). Selection includes a video interview; a pre-admitted applicant secures the place by paying the first year’s tuition, which is non-refundable."
     },
     "otherTests": null,
     "internationalQualifications": "Secondary-school graduate, aged 18–25 in principle."
@@ -1362,10 +2124,10 @@ window.UNIPATH.universities.push(
     "status": "confirmed",
     "breakdown": {
       "tuition": null,
-      "tuitionText": "CN¥19,800–29,800 a year, by major",
+      "tuitionText": "CN¥19,800–29,800 a year in Chinese, CN¥42,800–200,000 in English",
       "period": "year"
     },
-    "headline": "2027 catalogue of Chinese-taught majors: CN¥19,800, CN¥24,800 or CN¥29,800 a year by major (for example Computer Science CN¥24,800).",
+    "headline": "2027 catalogue of Chinese-taught majors: CN¥19,800, CN¥24,800 or CN¥29,800 a year by major (for example Computer Science CN¥24,800). English-taught 2027: MBBS CN¥68,000, Biomedical Engineering CN¥42,800, Global Communication CN¥65,000, Civil Engineering CN¥80,000, ZJU–Edinburgh dual degrees CN¥200,000 a year.",
     "items": [
       {
         "label": "Humanities and languages",
@@ -1381,39 +2143,174 @@ window.UNIPATH.universities.push(
         "label": "Some arts and five-year majors",
         "amount": 29800,
         "group": "tuition"
+      },
+      {
+        "label": "English-taught: Biomedical Engineering",
+        "amount": 42800,
+        "group": "tuition"
+      },
+      {
+        "label": "English-taught: Global Communication and Management",
+        "amount": 65000,
+        "group": "tuition"
+      },
+      {
+        "label": "English-taught: MBBS",
+        "amount": 68000,
+        "group": "tuition"
+      },
+      {
+        "label": "English-taught: Civil Engineering (Smart Cities)",
+        "amount": 80000,
+        "group": "tuition"
+      },
+      {
+        "label": "English-taught: ZJU–Edinburgh dual degrees",
+        "amount": 200000,
+        "group": "tuition"
       }
     ],
     "billedSubtotal": null,
     "totalText": null,
-    "note": "Housing, insurance and living costs are separate unless listed; no scholarship is deducted.",
-    "source": "https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/50c3b8da-7f16-4719-893d-0d4478864f63.pdf",
+    "note": "Housing, insurance and living costs are separate unless listed; no scholarship is deducted. The English-taught fees come from the university’s 2027 page about English-taught programmes, read on 25 December 2026 (see Sources).",
+    "source": "https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/3253b974-ae35-4349-b5ce-33327054e39c.pdf",
     "verified": "2026-12-15"
   },
   "scholarships": {
     "fullRide": {
-      "available": null,
-      "internationalEligible": null,
-      "basis": null,
+      "available": true,
+      "internationalEligible": true,
+      "basis": "merit",
       "covers": {
-        "tuition": null,
-        "housing": null,
-        "meals": null,
-        "insurance": null,
-        "books": null
+        "tuition": true,
+        "housing": false,
+        "meals": false,
+        "insurance": false,
+        "books": false,
+        "stipend": null
       },
-      "renewable": null,
-      "competitiveness": null,
-      "howToApply": null,
-      "note": null
+      "renewable": true,
+      "renewalConditions": "Kept for the whole period of study while the academic requirements are met.",
+      "competitiveness": "Ranked on school results, test scores, English and the interview.",
+      "howToApply": "No separate application: every admitted applicant is considered.",
+      "note": "Housing, insurance, textbooks and living costs are paid by the student.",
+      "tiers": "Full or half tuition.",
+      "testRequirement": "The CSCA result required for admission. No other test is named for this award on the page read.",
+      "id": "zju-ssc",
+      "category": "scholarship",
+      "entryTerm": "Autumn",
+      "entryYear": "2027",
+      "deadline": null,
+      "source": "https://iczu.zju.edu.cn/admissionsen/2026/1209/c95568a3237022/page.htm",
+      "detailsSource": "https://iczu.zju.edu.cn/admissionsen/2026/1209/c95568a3237022/page.htm",
+      "detailsVerified": "2026-12-25",
+      "verified": "2026-12-25",
+      "deadlineScope": "no-separate-application"
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "zju-ssc",
+        "category": "scholarship",
+        "name": "Sustainable and Smart Cities scholarship",
+        "amount": "First class: full tuition for the whole degree; second class: 50% of tuition for the whole degree",
+        "eligibility": "Students admitted to English-taught Civil Engineering or Architecture (Sustainable and Smart Cities)",
+        "basis": "merit",
+        "deadline": null,
+        "application": "No separate application: every admitted applicant is considered.",
+        "renewable": true,
+        "note": "Covers tuition only. The college says it aims to give a scholarship to every student of the programme.",
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://iczu.zju.edu.cn/admissionsen/2026/1209/c95568a3237022/page.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "no-separate-application"
+      },
+      {
+        "id": "zju-uoe",
+        "category": "scholarship",
+        "name": "ZJU–University of Edinburgh Institute undergraduate scholarship",
+        "amount": "Tuition waiver of CN¥200,000 (all tuition), 140,000, 80,000 or 40,000 a year for four years",
+        "eligibility": "Applicants to Integrative Biomedical Sciences or Biomedical Informatics (dual degree, in English)",
+        "basis": "merit",
+        "deadline": null,
+        "application": "No separate application: every admitted applicant is considered.",
+        "renewable": true,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://zje.zju.edu.cn/zje/FeesandScholarships/list.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "no-separate-application"
+      },
+      {
+        "id": "zju-lead",
+        "category": "scholarship",
+        "name": "Lead Scholarship, International School of Medicine",
+        "amount": "CN¥30,000 for MBBS or CN¥20,000 for Biomedical Engineering",
+        "eligibility": "About 15% of new MBBS students and about 5% of new students of English-taught Biomedical Engineering",
+        "basis": "merit",
+        "deadline": null,
+        "application": "No separate application: every admitted applicant is considered.",
+        "renewable": false,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://ism.zju.edu.cn/89761/list.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "no-separate-application"
+      },
+      {
+        "id": "zju-gov",
+        "category": "scholarship",
+        "name": "Zhejiang Government Scholarship",
+        "amount": "CN¥20,000 for one year",
+        "eligibility": "Applicants to Chinese-taught programmes who hold no other scholarship",
+        "basis": "merit",
+        "deadline": null,
+        "application": "Add the scholarship form to the ZJU online application.",
+        "renewable": null,
+        "note": "Strong students can apply again in later years.",
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://iczu.zju.edu.cn/admissionsen/2026/1110/c95568a3225338/page.htm",
+        "verified": "2026-12-25"
+      },
+      {
+        "id": "zju-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Applicants to Chinese-taught programmes only",
+        "basis": "external",
+        "deadline": "Pre-admission notice from ZJU: apply by 28 February 2027; the embassy sets its own date",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://iczu.zju.edu.cn/admissionsen/2022/0530/c95568a3225030/page.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": "Chinese Government Scholarship Type A (Chinese-taught only), Zhejiang Government Scholarship (Chinese-taught) and several scholarships for English-taught programmes."
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -1429,8 +2326,38 @@ window.UNIPATH.universities.push(
     },
     {
       "label": "2027 catalogue of Chinese-taught majors (PDF)",
-      "url": "https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/50c3b8da-7f16-4719-893d-0d4478864f63.pdf",
+      "url": "https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/3253b974-ae35-4349-b5ce-33327054e39c.pdf",
       "verified": "2026-12-15"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://iczu.zju.edu.cn/admissionsen/2026/1209/c95568a3237022/page.htm",
+      "verified": "2026-12-25"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://zje.zju.edu.cn/zje/FeesandScholarships/list.htm",
+      "verified": "2026-12-25"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://ism.zju.edu.cn/89761/list.htm",
+      "verified": "2026-12-25"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://iczu.zju.edu.cn/admissionsen/2026/1110/c95568a3225338/page.htm",
+      "verified": "2026-12-25"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://iczu.zju.edu.cn/admissionsen/2022/0530/c95568a3225030/page.htm",
+      "verified": "2026-12-25"
+    },
+    {
+      "label": "2027 English-taught catalogue (PDF, pages 1–2)",
+      "url": "https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/291c6d13-dfab-41be-9d98-116e62a17387.pdf",
+      "verified": "2026-12-25"
     }
   ],
   "verification": {
@@ -1439,10 +2366,10 @@ window.UNIPATH.universities.push(
       "Named programme, campus, teaching language and international entry route."
     ],
     "unconfirmed": [
-      "English-taught majors, their fees and English minimum scores were not read."
+      "English minimum of the ZJU–Edinburgh dual degrees (set on the institute’s own page)."
     ]
   },
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -1476,14 +2403,14 @@ window.UNIPATH.universities.push(
       },
       "english": {
         "requirement": "unknown",
-        "note": "Chinese-taught majors need HSK; English-taught majors need TOEFL or IELTS from non-native speakers (minimum not read).",
+        "note": "This is the Chinese-taught route: it asks for HSK, not IELTS or TOEFL.",
         "waiver": null,
         "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
         "entryRequirements": "Secondary-school graduate, aged 18–25 in principle.",
-        "note": "The CSCA is mandatory (Chinese-taught applicants sit it in Chinese). Selection includes a video interview; a pre-admitted applicant secures the place by paying the first year’s tuition, which is non-refundable."
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is mandatory (Chinese-taught applicants sit it in Chinese). Selection includes a video interview; a pre-admitted applicant secures the place by paying the first year’s tuition, which is non-refundable."
       },
       "localLanguage": [
         {
@@ -1508,10 +2435,140 @@ window.UNIPATH.universities.push(
         },
         {
           "label": "2027 catalogue of Chinese-taught majors (PDF)",
-          "url": "https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/50c3b8da-7f16-4719-893d-0d4478864f63.pdf",
+          "url": "https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/3253b974-ae35-4349-b5ce-33327054e39c.pdf",
           "verified": "2026-12-15"
         }
       ]
+    },
+    {
+      "id": "zhejiang-university-english-taught",
+      "label": "English-taught MBBS, Biomedical Engineering, Civil Engineering and Architecture — autumn 2027",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "medicine",
+        "engineering",
+        "arts"
+      ],
+      "applicability": {
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "Medicine and biomedical engineering also ask for school marks of at least 70% in mathematics, physics, chemistry and biology.",
+        "waiver": "For medicine and biomedical engineering, IB, A-Level or similar results, or a full high school in English, can replace the English certificate.",
+        "alternatives": "Cambridge C1 Advanced 170 or Duolingo 100 are accepted instead.",
+        "ielts": {
+          "accepted": true,
+          "variant": "IELTS Academic",
+          "min": 6,
+          "sections": {
+            "reading": 5,
+            "writing": 5,
+            "listening": 5,
+            "speaking": 5
+          },
+          "role": "admission"
+        },
+        "toefl": {
+          "accepted": true,
+          "scales": [
+            {
+              "period": "legacy",
+              "min": 75,
+              "sections": {
+                "reading": 15,
+                "writing": 15,
+                "listening": 15,
+                "speaking": 15
+              }
+            }
+          ]
+        }
+      },
+      "academic": {
+        "satPolicy": "not-applicable",
+        "entryRequirements": "Secondary-school graduate, aged 18–25 in principle.",
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. It is taken in English: mathematics and chemistry for medicine and biomedical engineering, mathematics and physics for civil engineering."
+      },
+      "localLanguage": [],
+      "documents": [],
+      "sources": [
+        {
+          "label": "2027 English-taught catalogue (PDF, pages 1–2)",
+          "url": "https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/291c6d13-dfab-41be-9d98-116e62a17387.pdf",
+          "verified": "2026-12-25"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "zhejiang-university-global-communication",
+      "label": "English-taught Global Communication and Management — autumn 2027",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "social-sciences"
+      ],
+      "applicability": {
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "Taught on the Haining International Campus.",
+        "waiver": null,
+        "alternatives": "Duolingo 120 is accepted instead.",
+        "ielts": {
+          "accepted": true,
+          "variant": "IELTS; variant not stated in this source",
+          "min": 6.5,
+          "sections": {},
+          "role": "admission"
+        },
+        "toefl": {
+          "accepted": true,
+          "scales": [
+            {
+              "period": "legacy",
+              "min": 80,
+              "sections": {}
+            }
+          ]
+        }
+      },
+      "academic": {
+        "satPolicy": "not-applicable",
+        "entryRequirements": "Secondary-school graduate, aged 18–25 in principle.",
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. It is taken in English: mathematics."
+      },
+      "localLanguage": [],
+      "documents": [],
+      "sources": [
+        {
+          "label": "2027 English-taught catalogue (PDF, pages 1–2)",
+          "url": "https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/291c6d13-dfab-41be-9d98-116e62a17387.pdf",
+          "verified": "2026-12-25"
+        }
+      ],
+      "note": null
     }
   ]
 },
@@ -1550,7 +2607,7 @@ window.UNIPATH.universities.push(
     "admissions": "https://hwxy.nju.edu.cn/lxnd/zsxx/bkxm/sbzn/index.html",
     "internationalAdmissions": "https://hwxy.nju.edu.cn/",
     "applicationPortal": "https://istudy.nju.edu.cn/",
-    "scholarships": null,
+    "scholarships": "https://hwxy.nju.edu.cn/lxnd/zsxx/bkxm/sbzn/index.html",
     "financialAid": null,
     "programs": "https://hwxy.nju.edu.cn/lxnd/zsxx/bkxm/sbzn/index.html",
     "cost": "https://hwxy.nju.edu.cn/lxnd/zsxx/bkxm/sbzn/index.html"
@@ -1610,7 +2667,8 @@ window.UNIPATH.universities.push(
     "ielts": {
       "min": null,
       "recommended": null,
-      "note": "This route is taught in Chinese. The English major additionally asks for IELTS 5.5 or TOEFL 70."
+      "note": "This route is taught in Chinese. The English major additionally asks for IELTS 5.5 or TOEFL 70.",
+      "cardLabel": "Not needed for most majors — taught in Chinese (HSK)"
     },
     "toefl": {
       "min": null,
@@ -1625,11 +2683,13 @@ window.UNIPATH.universities.push(
     "gpa": null,
     "sat": {
       "policy": "not-applicable",
-      "note": "The CSCA is mandatory; scores must reach NJU by 15 May. SAT, ACT, IB, A-Level or AP results (no older than two years) may be added. Mathematics, computer science, overseas education, foreign languages and business add a written test or interview."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is mandatory; scores must reach NJU by 15 May. SAT, ACT, IB, A-Level or AP results (no older than two years) may be added. Mathematics, computer science, overseas education, foreign languages and business add a written test or interview.",
+      "label": "CSCA test required — SAT/ACT not needed",
+      "cardLabel": "CSCA test required — SAT/ACT not needed"
     },
     "act": {
       "policy": "not-applicable",
-      "note": "The CSCA is mandatory; scores must reach NJU by 15 May. SAT, ACT, IB, A-Level or AP results (no older than two years) may be added. Mathematics, computer science, overseas education, foreign languages and business add a written test or interview."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is mandatory; scores must reach NJU by 15 May. SAT, ACT, IB, A-Level or AP results (no older than two years) may be added. Mathematics, computer science, overseas education, foreign languages and business add a written test or interview."
     },
     "otherTests": null,
     "internationalQualifications": "Three-year full-time secondary education; aged 18–30 (applicants under 18 in 2027 are not accepted)."
@@ -1677,16 +2737,60 @@ window.UNIPATH.universities.push(
       "renewable": null,
       "competitiveness": null,
       "howToApply": null,
-      "note": null
+      "status": "not-published",
+      "source": "https://hwxy.nju.edu.cn/lxnd/zsxx/bkxm/sbzn/index.html",
+      "verified": "2026-12-25",
+      "note": "The pages read do not itemise an award that covers all tuition for every nationality. The scholarships they name, including the Chinese government one, are listed below."
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "nju-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Non-Chinese citizens put forward by the sending authority of their country",
+        "basis": "external",
+        "deadline": "Set by the sending authority in each country (usually between November and April)",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://hwxy.nju.edu.cn/lxnd/zsxx/bkxm/sbzn/index.html",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      },
+      {
+        "id": "nju-city",
+        "category": "scholarship",
+        "name": "Nanjing Municipal Government Scholarship (2026 terms)",
+        "amount": "CN¥10,000 for bachelor’s students",
+        "eligibility": "Full-time NJU students, new and current; 20 bachelor’s places in 2026",
+        "basis": "merit",
+        "deadline": "2026: 24–28 August; the 2027 dates are not published",
+        "application": "Applied for after enrolment.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2026",
+        "source": "https://hwxy.nju.edu.cn/lxnd/zsxx/jxj/njszfjxj/index.html",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "status": "previous-cycle"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": "Chinese Government Scholarship, Nanjing Municipal Government Scholarship, International Chinese Language Teachers Scholarship and CI New Sinology."
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -1699,6 +2803,11 @@ window.UNIPATH.universities.push(
       "label": "Application guide for international bachelor applicants",
       "url": "https://hwxy.nju.edu.cn/lxnd/zsxx/bkxm/sbzn/index.html",
       "verified": "2026-12-15"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://hwxy.nju.edu.cn/lxnd/zsxx/jxj/njszfjxj/index.html",
+      "verified": "2026-12-25"
     }
   ],
   "verification": {
@@ -1710,7 +2819,7 @@ window.UNIPATH.universities.push(
       "The full list of majors."
     ]
   },
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -1750,7 +2859,7 @@ window.UNIPATH.universities.push(
       "academic": {
         "satPolicy": "not-applicable",
         "entryRequirements": "Three-year full-time secondary education; aged 18–30 (applicants under 18 in 2027 are not accepted).",
-        "note": "The CSCA is mandatory; scores must reach NJU by 15 May. SAT, ACT, IB, A-Level or AP results (no older than two years) may be added. Mathematics, computer science, overseas education, foreign languages and business add a written test or interview."
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is mandatory; scores must reach NJU by 15 May. SAT, ACT, IB, A-Level or AP results (no older than two years) may be added. Mathematics, computer science, overseas education, foreign languages and business add a written test or interview."
       },
       "localLanguage": [
         {
@@ -1814,7 +2923,7 @@ window.UNIPATH.universities.push(
     "admissions": "http://iso.ruc.edu.cn/ENGLISH/Apply/Undergraduateprogram/index.htm",
     "internationalAdmissions": "http://iso.ruc.edu.cn/",
     "applicationPortal": "https://international.ruc.edu.cn/application",
-    "scholarships": null,
+    "scholarships": "http://iso.ruc.edu.cn/docs/2026-11/3247e15003ed4afc9d0683c89686bfe3.pdf",
     "financialAid": null,
     "programs": "http://iso.ruc.edu.cn/docs/2026-11/ca6db92a269b470bab017ef192a2fb06.pdf",
     "cost": "http://iso.ruc.edu.cn/docs/2026-11/ca6db92a269b470bab017ef192a2fb06.pdf"
@@ -1873,7 +2982,8 @@ window.UNIPATH.universities.push(
     "ielts": {
       "min": null,
       "recommended": null,
-      "note": "This route is taught in Chinese; no English test is required for it."
+      "note": "This route is taught in Chinese; no English test is required for it.",
+      "cardLabel": "Not needed — taught in Chinese (HSK)"
     },
     "toefl": {
       "min": null,
@@ -1888,11 +2998,13 @@ window.UNIPATH.universities.push(
     "gpa": null,
     "sat": {
       "policy": "not-applicable",
-      "note": "The CSCA (taken in Chinese, valid two years) is required; applicants who pass the document review take a subject assessment in April–May 2027."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA (taken in Chinese, valid two years) is required; applicants who pass the document review take a subject assessment in April–May 2027.",
+      "label": "CSCA test required — SAT/ACT not needed",
+      "cardLabel": "CSCA test required — SAT/ACT not needed"
     },
     "act": {
       "policy": "not-applicable",
-      "note": "The CSCA (taken in Chinese, valid two years) is required; applicants who pass the document review take a subject assessment in April–May 2027."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA (taken in Chinese, valid two years) is required; applicants who pass the document review take a subject assessment in April–May 2027."
     },
     "otherTests": null,
     "internationalQualifications": "Full-time secondary-school graduation, with the diploma expected before 1 September 2027."
@@ -1945,16 +3057,78 @@ window.UNIPATH.universities.push(
       "renewable": null,
       "competitiveness": null,
       "howToApply": null,
-      "note": null
+      "status": "not-published",
+      "source": "http://iso.ruc.edu.cn/docs/2026-11/3247e15003ed4afc9d0683c89686bfe3.pdf",
+      "verified": "2026-12-25",
+      "note": "The pages read do not itemise an award that covers all tuition for every nationality. The scholarships they name, including the Chinese government one, are listed below."
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "ruc-beijing",
+        "category": "scholarship",
+        "name": "Beijing Government Scholarship for International Students",
+        "amount": "Not stated in the 2027 guide",
+        "eligibility": "International applicants admitted to a bachelor’s programme",
+        "basis": "merit",
+        "deadline": "To be announced by RUC",
+        "application": "Through RUC; the procedure will be announced separately.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "http://iso.ruc.edu.cn/docs/2026-11/3247e15003ed4afc9d0683c89686bfe3.pdf",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated"
+      },
+      {
+        "id": "ruc-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Non-Chinese citizens put forward by the sending authority of their country",
+        "basis": "external",
+        "deadline": "Set by the sending authority in each country (usually between November and April)",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "http://iso.ruc.edu.cn/docs/2026-11/3247e15003ed4afc9d0683c89686bfe3.pdf",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      },
+      {
+        "id": "ruc-silk",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship — Silk Road (Type B)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Applicants the China Scholarship Council approves for the Silk Road programme",
+        "basis": "external",
+        "deadline": "Not stated in the 2027 guide",
+        "application": "Through RUC in the CSC system (agency number 10002).",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "http://iso.ruc.edu.cn/docs/2026-11/3247e15003ed4afc9d0683c89686bfe3.pdf",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": "Chinese Government Scholarship Type A (through the embassy) and Silk Road Type B (RUC agency number 10002); Beijing Government Scholarship."
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -1988,7 +3162,7 @@ window.UNIPATH.universities.push(
       "English-taught bachelor programmes (listed separately) were not reviewed."
     ]
   },
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -2014,7 +3188,7 @@ window.UNIPATH.universities.push(
     "initials": "T"
   },
   "description": "Bachelor’s degrees for international students, autumn 2027, mostly taught in Chinese; known for architecture, civil engineering and design.",
-  "englishTaught": false,
+  "englishTaught": true,
   "languageOfInstruction": "Chinese and English",
   "programs": [
     "engineering",
@@ -2027,7 +3201,7 @@ window.UNIPATH.universities.push(
     "admissions": "https://study.tongji.edu.cn/info/1013/1183.htm",
     "internationalAdmissions": "https://study.tongji.edu.cn/",
     "applicationPortal": "https://study.tongji.edu.cn/info/1013/1183.htm",
-    "scholarships": null,
+    "scholarships": "https://study.tongji.edu.cn/en/info/1049/1001.htm",
     "financialAid": null,
     "programs": "https://study.tongji.edu.cn/info/1013/1183.htm",
     "cost": "https://study.tongji.edu.cn/info/1013/1183.htm"
@@ -2059,6 +3233,29 @@ window.UNIPATH.universities.push(
           "verified": "2026-12-15",
           "quote": "2026 年 12 月 10 日至 2027 年 3 月 31 日"
         }
+      },
+      {
+        "name": "English-taught programmes — application deadline",
+        "kind": "regular",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-03-31",
+        "date": "31 March 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "International first-year bachelor applicants",
+        "conditions": null,
+        "source": "https://study.tongji.edu.cn/info/1014/1622.htm",
+        "verified": "2026-12-25",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://study.tongji.edu.cn/info/1014/1622.htm",
+          "verified": "2026-12-25",
+          "quote": "December 10 ,2026 to March 31, 2027"
+        }
       }
     ],
     "applicationFee": {
@@ -2086,28 +3283,31 @@ window.UNIPATH.universities.push(
   },
   "english": {
     "ielts": {
-      "min": null,
+      "min": 6.5,
       "recommended": null,
-      "note": "English-taught programmes exist (the Tongji Excellence Scholarship is for them); their English requirements were not read."
+      "note": "English-taught programmes: IELTS 6.5 or TOEFL iBT 85. Chinese-taught programmes ask for HSK 5.",
+      "cardLabel": "Min 6.5 — English-taught programmes"
     },
     "toefl": {
-      "min": null,
+      "min": 85,
       "recommended": null,
-      "note": "English-taught programmes exist (the Tongji Excellence Scholarship is for them); their English requirements were not read."
+      "note": "English-taught programmes: IELTS 6.5 or TOEFL iBT 85. Chinese-taught programmes ask for HSK 5."
     },
     "duolingo": null,
     "waiver": null,
-    "note": "English-taught programmes exist (the Tongji Excellence Scholarship is for them); their English requirements were not read."
+    "note": "English-taught programmes: IELTS 6.5 or TOEFL iBT 85. Chinese-taught programmes ask for HSK 5."
   },
   "academics": {
     "gpa": null,
     "sat": {
       "policy": "not-applicable",
-      "note": "The CSCA must be taken before applying (maths, physics and chemistry papers in Chinese where required). Online interview; the first year is probationary."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA must be taken before applying (maths, physics and chemistry papers in Chinese where required). Online interview; the first year is probationary.",
+      "label": "CSCA test required — SAT/ACT not needed",
+      "cardLabel": "CSCA test required — SAT/ACT not needed"
     },
     "act": {
       "policy": "not-applicable",
-      "note": "The CSCA must be taken before applying (maths, physics and chemistry papers in Chinese where required). Online interview; the first year is probationary."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA must be taken before applying (maths, physics and chemistry papers in Chinese where required). Online interview; the first year is probationary."
     },
     "otherTests": null,
     "internationalQualifications": "Full-time secondary school (online or equivalency diplomas are not accepted). Age 17–35 for self-funded applicants, 17–25 for scholarship applicants."
@@ -2127,29 +3327,104 @@ window.UNIPATH.universities.push(
   },
   "scholarships": {
     "fullRide": {
-      "available": null,
-      "internationalEligible": null,
-      "basis": null,
+      "available": true,
+      "internationalEligible": true,
+      "basis": "merit",
       "covers": {
-        "tuition": null,
-        "housing": null,
-        "meals": null,
-        "insurance": null,
-        "books": null
+        "tuition": true,
+        "housing": true,
+        "meals": false,
+        "insurance": true,
+        "books": null,
+        "stipend": true
       },
-      "renewable": null,
-      "competitiveness": null,
-      "howToApply": null,
-      "note": null
+      "renewable": true,
+      "renewalConditions": "Reviewed every year.",
+      "competitiveness": "For applicants with top school marks and test results; the number of awards is not published.",
+      "howToApply": "Apply in the Tongji online application system.",
+      "note": "It cannot be combined with another Chinese government scholarship. If the dormitories are full, the student rents housing with the CN¥700 monthly subsidy.",
+      "tiers": null,
+      "testRequirement": "High CSCA results, plus SAT, IB, A-Level or similar.",
+      "id": "tongji-excellence",
+      "category": "scholarship",
+      "entryTerm": "Autumn",
+      "entryYear": "2027",
+      "deadline": "Between October and May; the exact date depends on the programme",
+      "source": "https://study.tongji.edu.cn/en/info/1049/1001.htm",
+      "detailsSource": "https://study.tongji.edu.cn/en/info/1049/1001.htm",
+      "detailsVerified": "2026-12-25",
+      "verified": "2026-12-25",
+      "quote": "Living allowance: 2,500 CNY/month",
+      "quoteSource": "https://study.tongji.edu.cn/en/info/1049/1001.htm",
+      "deadlineScope": "as-stated"
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "tongji-excellence",
+        "category": "scholarship",
+        "name": "Tongji International Student Excellence Scholarship",
+        "amount": "Full tuition, medical insurance, on-campus housing or CN¥700 a month, and CN¥2,500 a month for living",
+        "eligibility": "Applicants to English-taught bachelor’s programmes aged 18–25, with school marks of at least 85/100 (or 3.8/5) and high CSCA and SAT, IB or A-Level results",
+        "basis": "merit",
+        "deadline": "Between October and May; the exact date depends on the programme",
+        "application": "Apply in the Tongji online application system.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://study.tongji.edu.cn/en/info/1049/1001.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated"
+      },
+      {
+        "id": "tongji-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Applicants to Chinese-taught programmes",
+        "basis": "external",
+        "deadline": "Set by the sending authority in each country (usually between November and April)",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://study.tongji.edu.cn/__local/4/70/B5/1318D06EA8D752CA9DA933F5A1A_BA0BAF18_6DDA6.pdf",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      },
+      {
+        "id": "tongji-shanghai",
+        "category": "scholarship",
+        "name": "Shanghai Government Scholarship",
+        "amount": "Not stated on the pages read",
+        "eligibility": "Applicants to Chinese-taught programmes",
+        "basis": "merit",
+        "deadline": "Not stated on the pages read",
+        "application": "See the 2027 guide.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://study.tongji.edu.cn/__local/4/70/B5/1318D06EA8D752CA9DA933F5A1A_BA0BAF18_6DDA6.pdf",
+        "verified": "2026-12-15",
+        "deadlineScope": "as-stated"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": "Chinese Government Scholarship Type A and Shanghai Government Scholarship (Chinese-taught), Silk Road for some majors, Tongji Excellence Scholarship (English-taught)."
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -2167,6 +3442,16 @@ window.UNIPATH.universities.push(
       "label": "2027 guide (PDF, pages 1–8)",
       "url": "https://study.tongji.edu.cn/__local/4/70/B5/1318D06EA8D752CA9DA933F5A1A_BA0BAF18_6DDA6.pdf",
       "verified": "2026-12-15"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://study.tongji.edu.cn/en/info/1049/1001.htm",
+      "verified": "2026-12-25"
+    },
+    {
+      "label": "2027 English-taught admission guide",
+      "url": "https://study.tongji.edu.cn/info/1014/1622.htm",
+      "verified": "2026-12-25"
     }
   ],
   "verification": {
@@ -2175,10 +3460,10 @@ window.UNIPATH.universities.push(
       "Named programme, campus, teaching language and international entry route."
     ],
     "unconfirmed": [
-      "Tuition per major; English-taught programmes and their requirements."
+      "Tuition per major and the list of English-taught programmes (published as separate files)."
     ]
   },
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -2208,14 +3493,14 @@ window.UNIPATH.universities.push(
       },
       "english": {
         "requirement": "unknown",
-        "note": "English-taught programmes exist (the Tongji Excellence Scholarship is for them); their English requirements were not read.",
+        "note": "This is the Chinese-taught route: it asks for HSK, not IELTS or TOEFL.",
         "waiver": null,
         "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
         "entryRequirements": "Full-time secondary school (online or equivalency diplomas are not accepted). Age 17–35 for self-funded applicants, 17–25 for scholarship applicants.",
-        "note": "The CSCA must be taken before applying (maths, physics and chemistry papers in Chinese where required). Online interview; the first year is probationary."
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA must be taken before applying (maths, physics and chemistry papers in Chinese where required). Online interview; the first year is probationary."
       },
       "localLanguage": [
         {
@@ -2245,6 +3530,63 @@ window.UNIPATH.universities.push(
           "verified": "2026-12-15"
         }
       ]
+    },
+    {
+      "id": "tongji-university-english-taught",
+      "label": "English-taught bachelor’s programmes — autumn 2027",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [],
+      "applicability": {
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "The list of programmes was not read.",
+        "waiver": null,
+        "alternatives": null,
+        "ielts": {
+          "accepted": true,
+          "variant": "IELTS; variant not stated in this source",
+          "min": 6.5,
+          "sections": {},
+          "role": "admission"
+        },
+        "toefl": {
+          "accepted": true,
+          "scales": [
+            {
+              "period": "legacy",
+              "min": 85,
+              "sections": {}
+            }
+          ]
+        }
+      },
+      "academic": {
+        "satPolicy": "optional",
+        "entryRequirements": "Full-time secondary education; scholarship applicants must be 17–25.",
+        "note": "A CSCA report in English is required with the application. SAT, IB, A-Level or UEC results can be added as extra evidence, and the Excellence Scholarship looks at them."
+      },
+      "localLanguage": [],
+      "documents": [],
+      "sources": [
+        {
+          "label": "2027 English-taught admission guide",
+          "url": "https://study.tongji.edu.cn/info/1014/1622.htm",
+          "verified": "2026-12-25"
+        }
+      ],
+      "note": null
     }
   ]
 },
@@ -2267,7 +3609,7 @@ window.UNIPATH.universities.push(
     "initials": "W"
   },
   "description": "Bachelor’s degrees for international students taught in Chinese or English. Only the 2026 guide was available on 15 December 2026.",
-  "englishTaught": false,
+  "englishTaught": true,
   "languageOfInstruction": "Chinese and English",
   "programs": [
     "other"
@@ -2279,7 +3621,7 @@ window.UNIPATH.universities.push(
     "admissions": "https://sie.whu.edu.cn/info/1121/1061.htm",
     "internationalAdmissions": "https://sie.whu.edu.cn/",
     "applicationPortal": "https://admission.whu.edu.cn/",
-    "scholarships": null,
+    "scholarships": "https://sie.whu.edu.cn/info/1251/22031.htm",
     "financialAid": null,
     "programs": "https://sie.whu.edu.cn/info/1121/1061.htm",
     "cost": "https://sie.whu.edu.cn/info/1121/1061.htm"
@@ -2328,7 +3670,8 @@ window.UNIPATH.universities.push(
     "ielts": {
       "min": 6,
       "recommended": null,
-      "note": "2026 guide: English-taught programmes need TOEFL 80, TOEFL Essential 8 or IELTS 6.0 (waived for native speakers or English-medium previous study)."
+      "note": "2026 guide: English-taught programmes need TOEFL 80, TOEFL Essential 8 or IELTS 6.0 (waived for native speakers or English-medium previous study).",
+      "cardLabel": "Min 6.0 — English-taught programmes"
     },
     "toefl": {
       "min": 80,
@@ -2343,11 +3686,13 @@ window.UNIPATH.universities.push(
     "gpa": null,
     "sat": {
       "policy": "not-applicable",
-      "note": "2026 guide: CSCA results are required; applicants who pass the document review take an interview and a written exam (outstanding CSCA results may be exempted)."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. 2026 guide: CSCA results are required; applicants who pass the document review take an interview and a written exam (outstanding CSCA results may be exempted).",
+      "label": "CSCA test required — SAT/ACT not needed",
+      "cardLabel": "CSCA test required — SAT/ACT not needed"
     },
     "act": {
       "policy": "not-applicable",
-      "note": "2026 guide: CSCA results are required; applicants who pass the document review take an interview and a written exam (outstanding CSCA results may be exempted)."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. 2026 guide: CSCA results are required; applicants who pass the document review take an interview and a written exam (outstanding CSCA results may be exempted)."
     },
     "otherTests": null,
     "internationalQualifications": "2026 guide: secondary-school graduate aged 18–30."
@@ -2380,16 +3725,40 @@ window.UNIPATH.universities.push(
       "renewable": null,
       "competitiveness": null,
       "howToApply": null,
-      "note": null
+      "status": "not-published",
+      "source": "https://sie.whu.edu.cn/info/1251/22031.htm",
+      "verified": "2026-12-25",
+      "note": "The pages read do not itemise an award that covers all tuition for every nationality. The scholarships they name, including the Chinese government one, are listed below."
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "whu-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Applicants to Chinese-taught bachelor’s programmes",
+        "basis": "external",
+        "deadline": "Generally early December – end of March, depending on the country",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": "The 2027 notice covers the study period fixed at admission, including a Chinese preparatory year where needed.",
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://sie.whu.edu.cn/info/1251/22031.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": null
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -2402,6 +3771,11 @@ window.UNIPATH.universities.push(
       "label": "2026 bachelor admissions guide for international applicants",
       "url": "https://sie.whu.edu.cn/info/1121/1061.htm",
       "verified": "2026-12-15"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://sie.whu.edu.cn/info/1251/22031.htm",
+      "verified": "2026-12-25"
     }
   ],
   "verification": {
@@ -2413,7 +3787,7 @@ window.UNIPATH.universities.push(
       "The 2027 guide; tuition; the list of majors and which are taught in English."
     ]
   },
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -2439,14 +3813,14 @@ window.UNIPATH.universities.push(
       },
       "english": {
         "requirement": "unknown",
-        "note": "2026 guide: English-taught programmes need TOEFL 80, TOEFL Essential 8 or IELTS 6.0 (waived for native speakers or English-medium previous study).",
+        "note": "This is the Chinese-taught route: it asks for HSK, not IELTS or TOEFL.",
         "waiver": null,
         "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
         "entryRequirements": "2026 guide: secondary-school graduate aged 18–30.",
-        "note": "2026 guide: CSCA results are required; applicants who pass the document review take an interview and a written exam (outstanding CSCA results may be exempted)."
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. 2026 guide: CSCA results are required; applicants who pass the document review take an interview and a written exam (outstanding CSCA results may be exempted)."
       },
       "localLanguage": [
         {
@@ -2469,6 +3843,60 @@ window.UNIPATH.universities.push(
           "verified": "2026-12-15"
         }
       ]
+    },
+    {
+      "id": "wuhan-university-english-taught",
+      "label": "English-taught bachelor’s programmes — 2026 guide",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [],
+      "applicability": {
+        "label": "2026 guide — the 2027 rules are not published yet",
+        "entryYears": [
+          2026
+        ],
+        "status": "previous-cycle"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "TOEFL Essentials 8 is also accepted.",
+        "waiver": "Native speakers and applicants whose previous study was in English are exempt with the university’s approval.",
+        "alternatives": null,
+        "ielts": {
+          "accepted": true,
+          "variant": "IELTS; variant not stated in this source",
+          "min": 6,
+          "sections": {},
+          "role": "admission"
+        },
+        "toefl": {
+          "accepted": true,
+          "scales": [
+            {
+              "period": "legacy",
+              "min": 80,
+              "sections": {}
+            }
+          ]
+        }
+      },
+      "academic": {
+        "satPolicy": "not-applicable",
+        "entryRequirements": "2026 guide: secondary-school graduate aged 18–30.",
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants."
+      },
+      "localLanguage": [],
+      "documents": [],
+      "sources": [
+        {
+          "label": "2026 bachelor admissions guide for international applicants",
+          "url": "https://sie.whu.edu.cn/info/1121/1061.htm",
+          "verified": "2026-12-15"
+        }
+      ],
+      "note": null
     }
   ]
 },
@@ -2515,7 +3943,7 @@ window.UNIPATH.universities.push(
     "admissions": "https://iso.hust.edu.cn/info/1194/5144.htm",
     "internationalAdmissions": "https://iso.hust.edu.cn/",
     "applicationPortal": "http://admission.hust.edu.cn/",
-    "scholarships": null,
+    "scholarships": "https://iso.hust.edu.cn/info/1194/5153.htm",
     "financialAid": null,
     "programs": "https://iso.hust.edu.cn/info/1194/5144.htm",
     "cost": "https://iso.hust.edu.cn/info/1194/5144.htm"
@@ -2570,6 +3998,31 @@ window.UNIPATH.universities.push(
           "verified": "2026-12-15",
           "quote": "2nd Round Application Deadline: June 30, 2027"
         }
+      },
+      {
+        "name": "Silk Road scholarship (Type B) — application deadline",
+        "kind": "scholarship",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-04-30",
+        "date": "30 April 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "Applicants for a university or government scholarship",
+        "conditions": null,
+        "source": "https://iso.hust.edu.cn/info/1194/5153.htm",
+        "verified": "2026-12-25",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://iso.hust.edu.cn/info/1194/5153.htm",
+          "verified": "2026-12-25",
+          "quote": "Undergraduate Programs: April 30, 2027."
+        },
+        "awardId": "hust-silk",
+        "awardCategory": "scholarship"
       }
     ],
     "applicationFee": {
@@ -2597,26 +4050,29 @@ window.UNIPATH.universities.push(
     "ielts": {
       "min": 5.5,
       "recommended": null,
-      "note": "English-taught programmes: TOEFL 80, IELTS 5.5 or Duolingo 110, or another accepted certificate; no proof needed after English-medium previous education."
+      "note": "English-taught programmes: IELTS 5.5, TOEFL 80 or Duolingo 110. Chinese-taught programmes ask for HSK.",
+      "cardLabel": "Min 5.5 — English-taught programmes"
     },
     "toefl": {
       "min": 80,
       "recommended": null,
-      "note": "English-taught programmes: TOEFL 80, IELTS 5.5 or Duolingo 110, or another accepted certificate; no proof needed after English-medium previous education."
+      "note": "English-taught programmes: IELTS 5.5, TOEFL 80 or Duolingo 110. Chinese-taught programmes ask for HSK."
     },
     "duolingo": null,
     "waiver": null,
-    "note": "English-taught programmes: TOEFL 80, IELTS 5.5 or Duolingo 110, or another accepted certificate; no proof needed after English-medium previous education."
+    "note": "English-taught programmes: IELTS 5.5, TOEFL 80 or Duolingo 110. Chinese-taught programmes ask for HSK."
   },
   "academics": {
     "gpa": null,
     "sat": {
       "policy": "not-applicable",
-      "note": "The CSCA is required: Chinese and mathematics (plus physics, and chemistry for biomedicine) for Chinese-taught majors; mathematics with physics or chemistry for English-taught ones. Some schools hold an online interview."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required: Chinese and mathematics (plus physics, and chemistry for biomedicine) for Chinese-taught majors; mathematics with physics or chemistry for English-taught ones. Some schools hold an online interview.",
+      "label": "CSCA test required — SAT/ACT not needed",
+      "cardLabel": "CSCA test required — SAT/ACT not needed"
     },
     "act": {
       "policy": "not-applicable",
-      "note": "The CSCA is required: Chinese and mathematics (plus physics, and chemistry for biomedicine) for Chinese-taught majors; mathematics with physics or chemistry for English-taught ones. Some schools hold an online interview."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required: Chinese and mathematics (plus physics, and chemistry for biomedicine) for Chinese-taught majors; mathematics with physics or chemistry for English-taught ones. Some schools hold an online interview."
     },
     "otherTests": null,
     "internationalQualifications": "Secondary-school graduate (or final-year student)."
@@ -2684,16 +4140,58 @@ window.UNIPATH.universities.push(
       "renewable": null,
       "competitiveness": null,
       "howToApply": null,
-      "note": null
+      "status": "not-published",
+      "source": "https://iso.hust.edu.cn/info/1194/5153.htm",
+      "verified": "2026-12-25",
+      "note": "The pages read do not itemise an award that covers all tuition for every nationality. The scholarships they name, including the Chinese government one, are listed below."
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "hust-silk",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship — Silk Road (Type B) for bachelor’s students",
+        "amount": "Tuition, housing, a monthly stipend and medical insurance",
+        "eligibility": "Only citizens of Russia, Malaysia, Mongolia, Laos, Indonesia, Cambodia, Thailand, Bangladesh, Vietnam or Pakistan, under 25, for Architecture or Software Engineering in Chinese, with HSK 4 (180+) and CSCA",
+        "basis": "partnership",
+        "deadline": null,
+        "application": "Apply through HUST.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://iso.hust.edu.cn/info/1194/5153.htm",
+        "verified": "2026-12-25"
+      },
+      {
+        "id": "hust-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Applicants to Chinese-taught bachelor’s programmes",
+        "basis": "external",
+        "deadline": "Usually late November – early April, depending on the country",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://iso.hust.edu.cn/Scholarships/Scholarship_Information_and_Tips.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": null
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -2706,6 +4204,16 @@ window.UNIPATH.universities.push(
       "label": "2027 application guide for international undergraduate programs",
       "url": "https://iso.hust.edu.cn/info/1194/5144.htm",
       "verified": "2026-12-15"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://iso.hust.edu.cn/info/1194/5153.htm",
+      "verified": "2026-12-25"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://iso.hust.edu.cn/Scholarships/Scholarship_Information_and_Tips.htm",
+      "verified": "2026-12-25"
     }
   ],
   "verification": {
@@ -2714,10 +4222,10 @@ window.UNIPATH.universities.push(
       "Named programme, campus, teaching language and international entry route."
     ],
     "unconfirmed": [
-      "Scholarships for bachelor applicants (separate guides) were not reviewed."
+      "What the embassy-run Type A scholarship covers (not itemised on the HUST page)."
     ]
   },
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -2754,14 +4262,14 @@ window.UNIPATH.universities.push(
       },
       "english": {
         "requirement": "unknown",
-        "note": "English-taught programmes: TOEFL 80, IELTS 5.5 or Duolingo 110, or another accepted certificate; no proof needed after English-medium previous education.",
+        "note": "This is the Chinese-taught route: it asks for HSK, not IELTS or TOEFL.",
         "waiver": null,
         "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
         "entryRequirements": "Secondary-school graduate (or final-year student).",
-        "note": "The CSCA is required: Chinese and mathematics (plus physics, and chemistry for biomedicine) for Chinese-taught majors; mathematics with physics or chemistry for English-taught ones. Some schools hold an online interview."
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required: Chinese and mathematics (plus physics, and chemistry for biomedicine) for Chinese-taught majors; mathematics with physics or chemistry for English-taught ones. Some schools hold an online interview."
       },
       "localLanguage": [
         {
@@ -2784,6 +4292,67 @@ window.UNIPATH.universities.push(
           "verified": "2026-12-15"
         }
       ]
+    },
+    {
+      "id": "huazhong-university-of-science-and-technology-english-taught",
+      "label": "English-taught Telecommunications, Software and Biomedical Engineering, MBBS and Pharmacy — autumn 2027",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "engineering",
+        "computer-science",
+        "medicine"
+      ],
+      "applicability": {
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "Other recognised equivalent certificates are accepted.",
+        "waiver": "Applicants whose previous education was in English are exempt.",
+        "alternatives": "Duolingo English Test 110 is accepted instead.",
+        "ielts": {
+          "accepted": true,
+          "variant": "IELTS; variant not stated in this source",
+          "min": 5.5,
+          "sections": {},
+          "role": "admission"
+        },
+        "toefl": {
+          "accepted": true,
+          "scales": [
+            {
+              "period": "legacy",
+              "min": 80,
+              "sections": {}
+            }
+          ]
+        }
+      },
+      "academic": {
+        "satPolicy": "not-applicable",
+        "entryRequirements": "Secondary-school graduate (or final-year student).",
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. Mathematics and physics for telecommunications and software; mathematics and chemistry for biomedical engineering, medicine and pharmacy."
+      },
+      "localLanguage": [],
+      "documents": [],
+      "sources": [
+        {
+          "label": "2027 application guide for international undergraduate programs",
+          "url": "https://iso.hust.edu.cn/info/1194/5144.htm",
+          "verified": "2026-12-25"
+        }
+      ],
+      "note": null
     }
   ]
 },
@@ -2822,7 +4391,7 @@ window.UNIPATH.universities.push(
     "admissions": "https://iso.sysu.edu.cn/en/application/guide",
     "internationalAdmissions": "https://iso.sysu.edu.cn/",
     "applicationPortal": "http://apply.sysu.edu.cn/",
-    "scholarships": null,
+    "scholarships": "https://iso.sysu.edu.cn/cn/jxjxm/1420553.htm",
     "financialAid": null,
     "programs": "https://iso.sysu.edu.cn/en/application/guide/1420575.htm",
     "cost": "https://iso.sysu.edu.cn/en/application/guide/1420575.htm"
@@ -2875,7 +4444,8 @@ window.UNIPATH.universities.push(
     "ielts": {
       "min": null,
       "recommended": null,
-      "note": "This route is taught in Chinese; no English test is required for it."
+      "note": "This route is taught in Chinese; no English test is required for it.",
+      "cardLabel": "Not needed — taught in Chinese (HSK)"
     },
     "toefl": {
       "min": null,
@@ -2890,11 +4460,13 @@ window.UNIPATH.universities.push(
     "gpa": null,
     "sat": {
       "policy": "not-applicable",
-      "note": "2026 guide: the CSCA is mandatory; qualified applicants are interviewed on overall ability and language."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. 2026 guide: the CSCA is mandatory; qualified applicants are interviewed on overall ability and language.",
+      "label": "CSCA test required — SAT/ACT not needed",
+      "cardLabel": "CSCA test required — SAT/ACT not needed"
     },
     "act": {
       "policy": "not-applicable",
-      "note": "2026 guide: the CSCA is mandatory; qualified applicants are interviewed on overall ability and language."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. 2026 guide: the CSCA is mandatory; qualified applicants are interviewed on overall ability and language."
     },
     "otherTests": null,
     "internationalQualifications": "Completed senior high school; applicants under 18 need a guardian in Guangdong."
@@ -2934,29 +4506,85 @@ window.UNIPATH.universities.push(
   },
   "scholarships": {
     "fullRide": {
-      "available": null,
-      "internationalEligible": null,
-      "basis": null,
+      "available": true,
+      "internationalEligible": true,
+      "basis": "merit",
       "covers": {
-        "tuition": null,
+        "tuition": true,
         "housing": null,
-        "meals": null,
+        "meals": false,
         "insurance": null,
-        "books": null
+        "books": null,
+        "stipend": true
       },
       "renewable": null,
+      "renewalConditions": null,
       "competitiveness": null,
-      "howToApply": null,
-      "note": null
+      "howToApply": "Fill in the scholarship section of the SYSU application.",
+      "note": "These are the 2026 terms; the 2027 terms are not published yet.",
+      "tiers": "First, second and third class.",
+      "testRequirement": "The CSCA result required for admission. No other test is named for this award on the page read.",
+      "id": "sysu-uni",
+      "category": "scholarship",
+      "entryTerm": "Autumn",
+      "entryYear": "2026",
+      "deadline": "2026: 28 February and 30 April; the 2027 dates are not published",
+      "source": "https://iso.sysu.edu.cn/cn/jxjxm/1420553.htm",
+      "detailsSource": "https://iso.sysu.edu.cn/cn/jxjxm/1420553.htm",
+      "detailsVerified": "2026-12-25",
+      "verified": "2026-12-25",
+      "deadlineScope": "as-stated",
+      "status": "previous-cycle"
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "sysu-uni",
+        "category": "scholarship",
+        "name": "Sun Yat-sen University scholarship (2026 terms)",
+        "amount": "First class: tuition and CN¥30,000 a year for living; second class: tuition; third class: half of tuition",
+        "eligibility": "Applicants recommended by an SYSU-recognised organisation in their country, without another Chinese scholarship",
+        "basis": "merit",
+        "deadline": "2026: 28 February and 30 April; the 2027 dates are not published",
+        "application": "Fill in the scholarship section of the SYSU application.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2026",
+        "source": "https://iso.sysu.edu.cn/cn/jxjxm/1420553.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "status": "previous-cycle"
+      },
+      {
+        "id": "sysu-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Non-Chinese citizens put forward by the sending authority of their country",
+        "basis": "external",
+        "deadline": "Set by the sending authority in each country (usually between November and April)",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://iso.sysu.edu.cn/en/application/guide/1420575.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": "Chinese Government Scholarship (Type A and Silk Road Type B, SYSU agency number 10558), Guangdong Government Outstanding International Student Scholarship (CN¥10,000 one-off) and the SYSU scholarship."
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -2969,6 +4597,11 @@ window.UNIPATH.universities.push(
       "label": "2026 bachelor enrollment guidelines for international students",
       "url": "https://iso.sysu.edu.cn/en/application/guide/1420575.htm",
       "verified": "2026-12-15"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://iso.sysu.edu.cn/cn/jxjxm/1420553.htm",
+      "verified": "2026-12-25"
     }
   ],
   "verification": {
@@ -2980,7 +4613,7 @@ window.UNIPATH.universities.push(
       "The autumn 2027 guide, dates and fees; the list of majors (published as an attachment)."
     ]
   },
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -3017,7 +4650,7 @@ window.UNIPATH.universities.push(
       "academic": {
         "satPolicy": "not-applicable",
         "entryRequirements": "Completed senior high school; applicants under 18 need a guardian in Guangdong.",
-        "note": "2026 guide: the CSCA is mandatory; qualified applicants are interviewed on overall ability and language."
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. 2026 guide: the CSCA is mandatory; qualified applicants are interviewed on overall ability and language."
       },
       "localLanguage": [
         {
@@ -3084,7 +4717,7 @@ window.UNIPATH.universities.push(
     "admissions": "https://sie.xjtu.edu.cn/info/1223/5671.htm",
     "internationalAdmissions": "https://sie.xjtu.edu.cn/",
     "applicationPortal": "https://isso.xjtu.edu.cn/recruit/login",
-    "scholarships": null,
+    "scholarships": "https://sie.xjtu.edu.cn/info/1376/5723.htm",
     "financialAid": null,
     "programs": "https://sie.xjtu.edu.cn/js/csca.xlsx",
     "cost": "https://sie.xjtu.edu.cn/info/1223/5671.htm"
@@ -3168,26 +4801,29 @@ window.UNIPATH.universities.push(
     "ielts": {
       "min": 6,
       "recommended": null,
-      "note": "English-taught programmes: IELTS 6.0, TOEFL 80 or Duolingo 110."
+      "note": "English-taught programmes: IELTS 6.0, TOEFL 80 or Duolingo 110. Chinese-taught programmes ask for HSK 4.",
+      "cardLabel": "Min 6.0 — English-taught programmes"
     },
     "toefl": {
       "min": 80,
       "recommended": null,
-      "note": "English-taught programmes: IELTS 6.0, TOEFL 80 or Duolingo 110."
+      "note": "English-taught programmes: IELTS 6.0, TOEFL 80 or Duolingo 110. Chinese-taught programmes ask for HSK 4."
     },
     "duolingo": null,
     "waiver": null,
-    "note": "English-taught programmes: IELTS 6.0, TOEFL 80 or Duolingo 110."
+    "note": "English-taught programmes: IELTS 6.0, TOEFL 80 or Duolingo 110. Chinese-taught programmes ask for HSK 4."
   },
   "academics": {
     "gpa": null,
     "sat": {
       "policy": "not-applicable",
-      "note": "The CSCA is required (subjects per the catalogue); after the initial review and the fee, applicants are interviewed. National or international test results may be added."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required (subjects per the catalogue); after the initial review and the fee, applicants are interviewed. National or international test results may be added.",
+      "label": "CSCA test required — SAT/ACT not needed",
+      "cardLabel": "CSCA test required — SAT/ACT not needed"
     },
     "act": {
       "policy": "not-applicable",
-      "note": "The CSCA is required (subjects per the catalogue); after the initial review and the fee, applicants are interviewed. National or international test results may be added."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required (subjects per the catalogue); after the initial review and the fee, applicants are interviewed. National or international test results may be added."
     },
     "otherTests": null,
     "internationalQualifications": "Secondary-school graduate aged 25 or under."
@@ -3198,10 +4834,10 @@ window.UNIPATH.universities.push(
     "status": "confirmed",
     "breakdown": {
       "tuition": null,
-      "tuitionText": "CN¥20,000–40,000 a year (Chinese-taught), by field",
+      "tuitionText": "CN¥20,000–40,000 a year in Chinese, CN¥180,000 for engineering in English",
       "period": "year"
     },
-    "headline": "2027 guide, Chinese-taught tuition per year: CN¥20,000 humanities, economics and management; CN¥22,000 science and engineering; CN¥40,000 arts. Housing CN¥8,000–19,000 a year.",
+    "headline": "2027 guide, Chinese-taught tuition per year: CN¥20,000 humanities, economics and management; CN¥22,000 science and engineering; CN¥40,000 arts. Housing CN¥8,000–19,000 a year. English-taught engineering: CN¥180,000 a year.",
     "items": [
       {
         "label": "Humanities, economics, management",
@@ -3217,39 +4853,119 @@ window.UNIPATH.universities.push(
         "label": "Arts programmes",
         "amount": 40000,
         "group": "tuition"
+      },
+      {
+        "label": "English-taught engineering",
+        "amount": 180000,
+        "group": "tuition"
       }
     ],
     "billedSubtotal": null,
     "totalText": null,
-    "note": "Fees for the English-taught programmes were not established. Housing, insurance and living costs are separate unless listed; no scholarship is deducted.",
+    "note": "Fees for medicine in English were not established. Housing, insurance and living costs are separate unless listed; no scholarship is deducted. The English-taught fees come from the university’s 2027 page about English-taught programmes, read on 25 December 2026 (see Sources).",
     "source": "https://sie.xjtu.edu.cn/info/1223/5671.htm",
     "verified": "2026-12-15"
   },
   "scholarships": {
     "fullRide": {
-      "available": null,
-      "internationalEligible": null,
-      "basis": null,
+      "available": true,
+      "internationalEligible": true,
+      "basis": "merit",
       "covers": {
-        "tuition": null,
-        "housing": null,
-        "meals": null,
+        "tuition": true,
+        "housing": false,
+        "meals": false,
         "insurance": null,
-        "books": null
+        "books": null,
+        "stipend": null
       },
       "renewable": null,
+      "renewalConditions": "First year only; later years are assessed again.",
       "competitiveness": null,
-      "howToApply": null,
-      "note": null
+      "howToApply": "Apply directly in the XJTU international student system.",
+      "note": "For the English-taught engineering programmes XJTU adds that first-year awards can reach 100% of tuition plus a monthly living allowance.",
+      "tiers": "100%, 75%, 50%, 25% or 10% of tuition.",
+      "testRequirement": "The CSCA result required for admission. No other test is named for this award on the page read.",
+      "id": "xjtu-fresh",
+      "category": "scholarship",
+      "entryTerm": "Autumn",
+      "entryYear": "2027",
+      "deadline": "With the admission application",
+      "source": "https://sie.xjtu.edu.cn/info/1376/5723.htm",
+      "detailsSource": "https://sie.xjtu.edu.cn/info/1376/5723.htm",
+      "detailsVerified": "2026-12-25",
+      "verified": "2026-12-25",
+      "quote": "特等奖学金（免除100%学费）",
+      "quoteSource": "https://sie.xjtu.edu.cn/info/1376/5723.htm",
+      "deadlineScope": "as-stated"
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "xjtu-fresh",
+        "category": "scholarship",
+        "name": "XJTU freshman scholarship (non-medical programmes)",
+        "amount": "100%, 75%, 50%, 25% or 10% of tuition for the first year",
+        "eligibility": "International students admitted to a non-medical bachelor’s programme",
+        "basis": "merit",
+        "deadline": "With the admission application",
+        "application": "Apply directly in the XJTU international student system.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://sie.xjtu.edu.cn/info/1376/5723.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated"
+      },
+      {
+        "id": "xjtu-city",
+        "category": "scholarship",
+        "name": "Xi’an “Belt and Road” scholarship",
+        "amount": "CN¥15,000 for the first year",
+        "eligibility": "Bachelor’s students under 25 from Belt and Road countries",
+        "basis": "merit",
+        "deadline": null,
+        "application": "No separate application; follow the admission guide.",
+        "renewable": false,
+        "note": "The page is dated October 2022; the 2027 guide still lists the award without an amount.",
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://sie.xjtu.edu.cn/info/1268/2411.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "no-separate-application"
+      },
+      {
+        "id": "xjtu-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Non-Chinese citizens put forward by the sending authority of their country",
+        "basis": "external",
+        "deadline": "Set by the sending authority in each country (usually between November and April)",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://sie.xjtu.edu.cn/info/1223/5671.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": "Chinese Government Scholarship Type A, International Chinese Language Teachers “Chinese+” scholarship (Mechanical Engineering, Business Administration), XJTU freshman scholarship, Xi’an Belt and Road scholarship and the Shaanxi Sanqin scholarship."
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -3267,6 +4983,21 @@ window.UNIPATH.universities.push(
       "label": "2027 catalogue of majors (spreadsheet)",
       "url": "https://sie.xjtu.edu.cn/js/csca.xlsx",
       "verified": "2026-12-15"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://sie.xjtu.edu.cn/info/1376/5723.htm",
+      "verified": "2026-12-25"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://sie.xjtu.edu.cn/info/1268/2411.htm",
+      "verified": "2026-12-25"
+    },
+    {
+      "label": "2027 English-taught engineering programmes",
+      "url": "https://sie.xjtu.edu.cn/info/1223/5685.htm",
+      "verified": "2026-12-25"
     }
   ],
   "verification": {
@@ -3275,10 +5006,10 @@ window.UNIPATH.universities.push(
       "Named programme, campus, teaching language and international entry route."
     ],
     "unconfirmed": [
-      "Tuition of the English-taught programmes (the published table could not be read reliably)."
+      "Tuition of medicine and dentistry in English (the published table could not be read reliably)."
     ]
   },
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -3313,14 +5044,14 @@ window.UNIPATH.universities.push(
       },
       "english": {
         "requirement": "unknown",
-        "note": "English-taught programmes: IELTS 6.0, TOEFL 80 or Duolingo 110.",
+        "note": "This is the Chinese-taught route: it asks for HSK, not IELTS or TOEFL.",
         "waiver": null,
         "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
         "entryRequirements": "Secondary-school graduate aged 25 or under.",
-        "note": "The CSCA is required (subjects per the catalogue); after the initial review and the fee, applicants are interviewed. National or international test results may be added."
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required (subjects per the catalogue); after the initial review and the fee, applicants are interviewed. National or international test results may be added."
       },
       "localLanguage": [
         {
@@ -3350,6 +5081,71 @@ window.UNIPATH.universities.push(
           "verified": "2026-12-15"
         }
       ]
+    },
+    {
+      "id": "xian-jiaotong-university-english-taught",
+      "label": "English-taught engineering and medicine — autumn 2027",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "engineering",
+        "medicine"
+      ],
+      "applicability": {
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "Four engineering programmes: intelligent manufacturing, energy and power, electrical engineering and materials science.",
+        "waiver": "Native speakers of English are exempt.",
+        "alternatives": "Duolingo English Test 110 is accepted instead.",
+        "ielts": {
+          "accepted": true,
+          "variant": "IELTS; variant not stated in this source",
+          "min": 6,
+          "sections": {},
+          "role": "admission"
+        },
+        "toefl": {
+          "accepted": true,
+          "scales": [
+            {
+              "period": "legacy",
+              "min": 80,
+              "sections": {}
+            }
+          ]
+        }
+      },
+      "academic": {
+        "satPolicy": "not-applicable",
+        "entryRequirements": "Secondary-school graduate aged 25 or under.",
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. Mathematics and physics for most engineering programmes, mathematics and chemistry for materials science."
+      },
+      "localLanguage": [],
+      "documents": [],
+      "sources": [
+        {
+          "label": "2027 bachelor admissions guide for international students",
+          "url": "https://sie.xjtu.edu.cn/info/1223/5671.htm",
+          "verified": "2026-12-25"
+        },
+        {
+          "label": "2027 English-taught engineering programmes",
+          "url": "https://sie.xjtu.edu.cn/info/1223/5685.htm",
+          "verified": "2026-12-25"
+        }
+      ],
+      "note": null
     }
   ]
 },
@@ -3372,7 +5168,7 @@ window.UNIPATH.universities.push(
     "initials": "HIT"
   },
   "description": "Four- to five-year bachelor’s degrees for international students, autumn 2027, taught in Chinese or English.",
-  "englishTaught": false,
+  "englishTaught": true,
   "languageOfInstruction": "Chinese and English",
   "programs": [
     "engineering"
@@ -3384,7 +5180,7 @@ window.UNIPATH.universities.push(
     "admissions": "https://studyathit.hit.edu.cn/18337/list.htm",
     "internationalAdmissions": "https://studyathit.hit.edu.cn/",
     "applicationPortal": "https://apply.hit.edu.cn/",
-    "scholarships": null,
+    "scholarships": "https://studyathit.hit.edu.cn/18367/list.htm",
     "financialAid": null,
     "programs": "https://studyathit.hit.edu.cn/18337/list.htm",
     "cost": "https://studyathit.hit.edu.cn/18337/list.htm"
@@ -3438,7 +5234,9 @@ window.UNIPATH.universities.push(
           "source": "https://studyathit.hit.edu.cn/18337/list.htm",
           "verified": "2026-12-15",
           "quote": "HIT International Students Scholarship: November 1 st , 202 6 - April 20 th , 202 7"
-        }
+        },
+        "awardId": "hit-isa",
+        "awardCategory": "scholarship"
       }
     ],
     "applicationFee": {
@@ -3469,26 +5267,29 @@ window.UNIPATH.universities.push(
     "ielts": {
       "min": 6,
       "recommended": null,
-      "note": "English-taught programmes: IELTS 6.0 with no band below 5.5, or TOEFL 80. An English-taught programme runs only with at least 20 students."
+      "note": "English-taught programmes: IELTS 6.0 with no band below 5.5, or TOEFL iBT 80. Chinese-taught programmes ask for HSK 4.",
+      "cardLabel": "Min 6.0 — English-taught programmes"
     },
     "toefl": {
       "min": 80,
       "recommended": null,
-      "note": "English-taught programmes: IELTS 6.0 with no band below 5.5, or TOEFL 80. An English-taught programme runs only with at least 20 students."
+      "note": "English-taught programmes: IELTS 6.0 with no band below 5.5, or TOEFL iBT 80. Chinese-taught programmes ask for HSK 4."
     },
     "duolingo": null,
     "waiver": null,
-    "note": "English-taught programmes: IELTS 6.0 with no band below 5.5, or TOEFL 80. An English-taught programme runs only with at least 20 students."
+    "note": "English-taught programmes: IELTS 6.0 with no band below 5.5, or TOEFL iBT 80. Chinese-taught programmes ask for HSK 4."
   },
   "academics": {
     "gpa": null,
     "sat": {
       "policy": "not-applicable",
-      "note": "Step 1 is the CSCA; then the online application and fee, then an interview."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. Step 1 is the CSCA; then the online application and fee, then an interview.",
+      "label": "CSCA test required — SAT/ACT not needed",
+      "cardLabel": "CSCA test required — SAT/ACT not needed"
     },
     "act": {
       "policy": "not-applicable",
-      "note": "Step 1 is the CSCA; then the online application and fee, then an interview."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. Step 1 is the CSCA; then the online application and fee, then an interview."
     },
     "otherTests": null,
     "internationalQualifications": "Secondary-school graduate under 30 (under 25 for the HIT scholarship)."
@@ -3523,29 +5324,84 @@ window.UNIPATH.universities.push(
   },
   "scholarships": {
     "fullRide": {
-      "available": null,
-      "internationalEligible": null,
-      "basis": null,
+      "available": true,
+      "internationalEligible": true,
+      "basis": "external",
       "covers": {
-        "tuition": null,
-        "housing": null,
-        "meals": null,
-        "insurance": null,
-        "books": null
+        "tuition": true,
+        "housing": true,
+        "meals": false,
+        "insurance": true,
+        "books": null,
+        "stipend": true
       },
       "renewable": null,
+      "renewalConditions": null,
       "competitiveness": null,
-      "howToApply": null,
-      "note": null
+      "howToApply": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+      "note": "HIT’s own Elite level waives 100% of tuition for four years but pays no living allowance.",
+      "tiers": null,
+      "testRequirement": "The CSCA result required for admission. No other test is named for this award on the page read.",
+      "id": "hit-csc-a",
+      "category": "scholarship",
+      "entryTerm": "Autumn",
+      "entryYear": "2027",
+      "deadline": "Set by the sending authority in each country (usually between November and April)",
+      "source": "https://studyathit.hit.edu.cn/18337/list.htm",
+      "detailsSource": "https://studyathit.hit.edu.cn/18337/list.htm",
+      "detailsVerified": "2026-12-25",
+      "verified": "2026-12-25",
+      "quote": "Monthly living allowance: CNY 2,500",
+      "quoteSource": "https://studyathit.hit.edu.cn/18337/list.htm",
+      "deadlineScope": "as-stated"
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "hit-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Tuition, housing, comprehensive medical insurance and CN¥2,500 a month",
+        "eligibility": "Non-Chinese citizens put forward by the sending authority of their country",
+        "basis": "external",
+        "deadline": "Set by the sending authority in each country (usually between November and April)",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://studyathit.hit.edu.cn/18337/list.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      },
+      {
+        "id": "hit-isa",
+        "category": "scholarship",
+        "name": "HIT International Students Scholarship",
+        "amount": "100%, 50%, 30% or 20% of tuition for four years",
+        "eligibility": "Bachelor’s applicants under 25",
+        "basis": "merit",
+        "deadline": null,
+        "application": "Choose the scholarship in the online admission application.",
+        "renewable": true,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://studyathit.hit.edu.cn/18367/list.htm",
+        "verified": "2026-12-25"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": "Chinese Government Scholarship Type A (tuition, housing, insurance and CN¥2,500 a month); HIT International Students Scholarship: Elite (100% tuition), First (50%) and Second (30%) class."
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -3558,6 +5414,11 @@ window.UNIPATH.universities.push(
       "label": "Bachelor admissions (2027 intake)",
       "url": "https://studyathit.hit.edu.cn/18337/list.htm",
       "verified": "2026-12-15"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://studyathit.hit.edu.cn/18367/list.htm",
+      "verified": "2026-12-25"
     }
   ],
   "verification": {
@@ -3569,7 +5430,7 @@ window.UNIPATH.universities.push(
       "The list of majors and which are taught in English."
     ]
   },
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -3598,14 +5459,14 @@ window.UNIPATH.universities.push(
       },
       "english": {
         "requirement": "unknown",
-        "note": "English-taught programmes: IELTS 6.0 with no band below 5.5, or TOEFL 80. An English-taught programme runs only with at least 20 students.",
+        "note": "This is the Chinese-taught route: it asks for HSK, not IELTS or TOEFL.",
         "waiver": null,
         "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
         "entryRequirements": "Secondary-school graduate under 30 (under 25 for the HIT scholarship).",
-        "note": "Step 1 is the CSCA; then the online application and fee, then an interview."
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. Step 1 is the CSCA; then the online application and fee, then an interview."
       },
       "localLanguage": [
         {
@@ -3631,6 +5492,68 @@ window.UNIPATH.universities.push(
           "verified": "2026-12-15"
         }
       ]
+    },
+    {
+      "id": "harbin-institute-of-technology-english-taught",
+      "label": "English-taught bachelor’s programmes — autumn 2027",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [],
+      "applicability": {
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "A programme runs only with at least 20 students.",
+        "waiver": "Native speakers of English are exempt.",
+        "alternatives": null,
+        "ielts": {
+          "accepted": true,
+          "variant": "IELTS; variant not stated in this source",
+          "min": 6,
+          "sections": {
+            "reading": 5.5,
+            "writing": 5.5,
+            "listening": 5.5,
+            "speaking": 5.5
+          },
+          "role": "admission"
+        },
+        "toefl": {
+          "accepted": true,
+          "scales": [
+            {
+              "period": "legacy",
+              "min": 80,
+              "sections": {}
+            }
+          ]
+        }
+      },
+      "academic": {
+        "satPolicy": "not-applicable",
+        "entryRequirements": "Secondary-school graduate under 30 (under 25 for the HIT scholarship).",
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants."
+      },
+      "localLanguage": [],
+      "documents": [],
+      "sources": [
+        {
+          "label": "Bachelor admissions (2027 intake)",
+          "url": "https://studyathit.hit.edu.cn/18337/list.htm",
+          "verified": "2026-12-25"
+        }
+      ],
+      "note": null
     }
   ]
 },
@@ -3670,7 +5593,7 @@ window.UNIPATH.universities.push(
     "admissions": "https://admission-is.bnu.edu.cn/english/admissionprogram/bachelordegreeprogram/admissionbrochure/index.html",
     "internationalAdmissions": "https://admission-is.bnu.edu.cn/english/",
     "applicationPortal": "https://admission-is.bnu.edu.cn/english/admissionprogram/bachelordegreeprogram/admissionbrochure/index.html",
-    "scholarships": null,
+    "scholarships": "https://admission-is.bnu.edu.cn/english/international/beijinggovernmentscholarshipforinternational/index.html",
     "financialAid": null,
     "programs": "https://admission-is.bnu.edu.cn/english/admissionprogram/bachelordegreeprogram/admissionbrochure/index.html",
     "cost": "https://admission-is.bnu.edu.cn/english/admissionprogram/bachelordegreeprogram/admissionbrochure/index.html"
@@ -3753,7 +5676,8 @@ window.UNIPATH.universities.push(
     "ielts": {
       "min": null,
       "recommended": null,
-      "note": "This route is taught in Chinese; no English test is required for it."
+      "note": "This route is taught in Chinese; no English test is required for it.",
+      "cardLabel": "Not needed — taught in Chinese (HSK)"
     },
     "toefl": {
       "min": null,
@@ -3768,11 +5692,13 @@ window.UNIPATH.universities.push(
     "gpa": null,
     "sat": {
       "policy": "not-applicable",
-      "note": "The CSCA is required (subjects per the catalogue); every major holds an online interview as its entrance exam. Two majors may be chosen."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required (subjects per the catalogue); every major holds an online interview as its entrance exam. Two majors may be chosen.",
+      "label": "CSCA test required — SAT/ACT not needed",
+      "cardLabel": "CSCA test required — SAT/ACT not needed"
     },
     "act": {
       "policy": "not-applicable",
-      "note": "The CSCA is required (subjects per the catalogue); every major holds an online interview as its entrance exam. Two majors may be chosen."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required (subjects per the catalogue); every major holds an online interview as its entrance exam. Two majors may be chosen."
     },
     "otherTests": null,
     "internationalQualifications": "Secondary-school graduate born after 31 August 1987; applicants under 18 on 1 September 2027 need a guardian in China."
@@ -3792,29 +5718,85 @@ window.UNIPATH.universities.push(
   },
   "scholarships": {
     "fullRide": {
-      "available": null,
-      "internationalEligible": null,
-      "basis": null,
+      "available": true,
+      "internationalEligible": true,
+      "basis": "merit",
       "covers": {
-        "tuition": null,
-        "housing": null,
-        "meals": null,
-        "insurance": null,
-        "books": null
+        "tuition": true,
+        "housing": true,
+        "meals": false,
+        "insurance": true,
+        "books": null,
+        "stipend": true
       },
-      "renewable": null,
+      "renewable": true,
+      "renewalConditions": "For the standard length of the degree, with a yearly review.",
       "competitiveness": null,
-      "howToApply": null,
-      "note": null
+      "howToApply": "Choose the scholarship in the online admission application.",
+      "note": "The page does not state the monthly amount or the number of awards.",
+      "tiers": "Type A, Type B and Type C — only Type A includes the living allowance.",
+      "testRequirement": "The CSCA result required for admission. No other test is named for this award on the page read.",
+      "id": "bnu-beijing",
+      "category": "scholarship",
+      "entryTerm": "Autumn",
+      "entryYear": "2027",
+      "deadline": "With the admission application (closes 15 March 2027)",
+      "source": "https://admission-is.bnu.edu.cn/english/international/beijinggovernmentscholarshipforinternational/index.html",
+      "detailsSource": "https://admission-is.bnu.edu.cn/english/international/beijinggovernmentscholarshipforinternational/index.html",
+      "detailsVerified": "2026-12-25",
+      "verified": "2026-12-25",
+      "quote": "Type A: Covers tuition fees, accommodation fees (providing dormitories or accommodation subsidies), living allowances, and comprehensive medical insurance.",
+      "quoteSource": "https://admission-is.bnu.edu.cn/english/international/beijinggovernmentscholarshipforinternational/index.html",
+      "deadlineScope": "as-stated"
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "bnu-beijing",
+        "category": "scholarship",
+        "name": "Beijing Government Scholarship for International Students",
+        "amount": "Type A: tuition, housing, living allowance and medical insurance; Type B: tuition, housing and insurance; Type C: tuition and insurance",
+        "eligibility": "New international students admitted to BNU, under 25 for a bachelor’s degree, without another scholarship from a Chinese government body or a social organisation",
+        "basis": "merit",
+        "deadline": "With the admission application (closes 15 March 2027)",
+        "application": "Choose the scholarship in the online admission application.",
+        "renewable": true,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://admission-is.bnu.edu.cn/english/international/beijinggovernmentscholarshipforinternational/index.html",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated"
+      },
+      {
+        "id": "bnu-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Non-Chinese citizens put forward by the sending authority of their country",
+        "basis": "external",
+        "deadline": "Set by the sending authority in each country (usually between November and April)",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://admission-is.bnu.edu.cn/english/admissionprogram/bachelordegreeprogram/admissionbrochure/index.html",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": "BNU New International Students Scholarship, Silk Road Muduo Scholarship, Beijing Government Scholarship, Chinese Government Scholarship and International Chinese Language Teachers Scholarship."
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -3832,6 +5814,11 @@ window.UNIPATH.universities.push(
       "label": "Admissions notice, 18 November 2026",
       "url": "https://admission-is.bnu.edu.cn/english/noticennouncement/a7e612800d264c5180a641b43c98f3e6.html",
       "verified": "2026-12-15"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://admission-is.bnu.edu.cn/english/international/beijinggovernmentscholarshipforinternational/index.html",
+      "verified": "2026-12-25"
     }
   ],
   "verification": {
@@ -3843,7 +5830,7 @@ window.UNIPATH.universities.push(
       "The yearly tuition (the brochure’s per-semester and yearly figures disagree)."
     ]
   },
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -3884,7 +5871,7 @@ window.UNIPATH.universities.push(
       "academic": {
         "satPolicy": "not-applicable",
         "entryRequirements": "Secondary-school graduate born after 31 August 1987; applicants under 18 on 1 September 2027 need a guardian in China.",
-        "note": "The CSCA is required (subjects per the catalogue); every major holds an online interview as its entrance exam. Two majors may be chosen."
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required (subjects per the catalogue); every major holds an online interview as its entrance exam. Two majors may be chosen."
       },
       "localLanguage": [
         {
@@ -3953,7 +5940,7 @@ window.UNIPATH.universities.push(
     "admissions": "https://sie.nankai.edu.cn/info/1097/1162.htm",
     "internationalAdmissions": "https://sie.nankai.edu.cn/",
     "applicationPortal": "https://nankai.at0086.cn/",
-    "scholarships": null,
+    "scholarships": "https://sie.nankai.edu.cn/info/1045/1807.htm",
     "financialAid": null,
     "programs": "https://sie.nankai.edu.cn/2027niannankaidaxueguojibenkeshengzhaoshengzhuanyemulu.xlsx",
     "cost": "https://sie.nankai.edu.cn/2027niannankaidaxueguojibenkeshengzhaoshengzhuanyemulu.xlsx"
@@ -4007,7 +5994,9 @@ window.UNIPATH.universities.push(
           "source": "https://sie.nankai.edu.cn/info/1097/1162.htm",
           "verified": "2026-12-15",
           "quote": "奖学金名额有限，请申请奖学金的同学于2027年5月30日之前提交申请"
-        }
+        },
+        "awardId": "nankai-tianjin",
+        "awardCategory": "scholarship"
       }
     ],
     "applicationFee": {
@@ -4038,7 +6027,8 @@ window.UNIPATH.universities.push(
     "ielts": {
       "min": null,
       "recommended": null,
-      "note": "This route is taught in Chinese; no English test is required for it."
+      "note": "This route is taught in Chinese; no English test is required for it.",
+      "cardLabel": "Not needed — taught in Chinese (HSK)"
     },
     "toefl": {
       "min": null,
@@ -4053,11 +6043,13 @@ window.UNIPATH.universities.push(
     "gpa": null,
     "sat": {
       "policy": "not-applicable",
-      "note": "The CSCA is required (proof of registration is accepted at application). Review and interview on language and overall ability; two parallel choices of major."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required (proof of registration is accepted at application). Review and interview on language and overall ability; two parallel choices of major.",
+      "label": "CSCA test required — SAT/ACT not needed",
+      "cardLabel": "CSCA test required — SAT/ACT not needed"
     },
     "act": {
       "policy": "not-applicable",
-      "note": "The CSCA is required (proof of registration is accepted at application). Review and interview on language and overall ability; two parallel choices of major."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required (proof of registration is accepted at application). Review and interview on language and overall ability; two parallel choices of major."
     },
     "otherTests": null,
     "internationalQualifications": "Secondary-school graduate aged 18 (born before 1 September 2009) to 25 in principle."
@@ -4110,16 +6102,77 @@ window.UNIPATH.universities.push(
       "renewable": null,
       "competitiveness": null,
       "howToApply": null,
-      "note": null
+      "status": "not-published",
+      "source": "https://sie.nankai.edu.cn/info/1097/1162.htm",
+      "verified": "2026-12-25",
+      "note": "The pages read do not itemise an award that covers all tuition for every nationality. The scholarships they name, including the Chinese government one, are listed below."
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "nankai-tianjin",
+        "category": "scholarship",
+        "name": "Tianjin Government Scholarship / Study at Nankai Scholarship",
+        "amount": "Support for tuition, living costs and insurance; the levels and amounts are decided each year",
+        "eligibility": "Applicants pre-admitted to Nankai; the level depends on the interview and the application",
+        "basis": "merit",
+        "deadline": null,
+        "application": "Choose the scholarship in the online admission application.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://sie.nankai.edu.cn/info/1097/1162.htm",
+        "verified": "2026-12-25"
+      },
+      {
+        "id": "nankai-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Non-Chinese citizens put forward by the sending authority of their country",
+        "basis": "external",
+        "deadline": "Usually November – early February; the embassy sets the exact date",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://sie.nankai.edu.cn/info/1097/1162.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      },
+      {
+        "id": "nankai-silk",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship — Silk Road (Type B)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Limited to certain nationalities and majors, announced in April 2027",
+        "basis": "external",
+        "deadline": "Details in April 2027",
+        "application": "Pre-admitted applicants with top interview results are recommended by Nankai.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://sie.nankai.edu.cn/info/1097/1162.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": "Chinese Government Scholarship Type A (embassy) and Silk Road Type B, International Chinese Language Teachers Scholarship (TCSOL only), Tianjin Government and Study at Nankai scholarships (deadline 30 May 2027)."
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -4144,9 +6197,11 @@ window.UNIPATH.universities.push(
     "checked": [
       "Named programme, campus, teaching language and international entry route."
     ],
-    "unconfirmed": []
+    "unconfirmed": [
+      "The amounts of the Tianjin Government and Study at Nankai scholarships."
+    ]
   },
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -4188,7 +6243,7 @@ window.UNIPATH.universities.push(
       "academic": {
         "satPolicy": "not-applicable",
         "entryRequirements": "Secondary-school graduate aged 18 (born before 1 September 2009) to 25 in principle.",
-        "note": "The CSCA is required (proof of registration is accepted at application). Review and interview on language and overall ability; two parallel choices of major."
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required (proof of registration is accepted at application). Review and interview on language and overall ability; two parallel choices of major."
       },
       "localLanguage": [
         {
@@ -4241,7 +6296,7 @@ window.UNIPATH.universities.push(
     "initials": "B"
   },
   "description": "Four-year bachelor’s degrees for international students, autumn 2027, mostly taught in Chinese (science and engineering, economics and management, humanities and law, art), with English-taught options; campuses in Beijing and Hangzhou.",
-  "englishTaught": false,
+  "englishTaught": true,
   "languageOfInstruction": "Chinese and English",
   "programs": [
     "engineering",
@@ -4258,7 +6313,7 @@ window.UNIPATH.universities.push(
     "admissions": "https://is.buaa.edu.cn/lxsq/bks1.htm",
     "internationalAdmissions": "https://is.buaa.edu.cn/",
     "applicationPortal": "https://admission.buaa.edu.cn/",
-    "scholarships": null,
+    "scholarships": "https://is.buaa.edu.cn/lxsq/bks1.htm",
     "financialAid": null,
     "programs": "https://is.buaa.edu.cn/lxsq/bks1.htm",
     "cost": "https://is.buaa.edu.cn/lxsq/bks1.htm"
@@ -4312,7 +6367,9 @@ window.UNIPATH.universities.push(
           "source": "https://is.buaa.edu.cn/lxsq/bks1.htm",
           "verified": "2026-12-15",
           "quote": "申请截止日期：2027年4月30日"
-        }
+        },
+        "awardId": "buaa-excellence",
+        "awardCategory": "scholarship"
       }
     ],
     "applicationFee": {
@@ -4343,7 +6400,8 @@ window.UNIPATH.universities.push(
     "ielts": {
       "min": 6,
       "recommended": null,
-      "note": "English-taught programmes: IELTS 6.0 or TOEFL 90, or an English-medium secondary-school certificate."
+      "note": "English-taught programmes: IELTS 6.0 or TOEFL 90, or an English-medium secondary-school certificate.",
+      "cardLabel": "Min 6.0 — English-taught programmes"
     },
     "toefl": {
       "min": 90,
@@ -4358,11 +6416,13 @@ window.UNIPATH.universities.push(
     "gpa": null,
     "sat": {
       "policy": "not-applicable",
-      "note": "CSCA is compulsory for this route; SAT/ACT are not part of it."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants.",
+      "label": "CSCA test required — SAT/ACT not needed",
+      "cardLabel": "CSCA test required — SAT/ACT not needed"
     },
     "act": {
       "policy": "not-applicable",
-      "note": "CSCA is compulsory for this route; SAT/ACT are not part of it."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants."
     },
     "otherTests": null,
     "internationalQualifications": "Secondary-school graduate aged 18–22 in principle."
@@ -4402,29 +6462,100 @@ window.UNIPATH.universities.push(
   },
   "scholarships": {
     "fullRide": {
-      "available": null,
-      "internationalEligible": null,
-      "basis": null,
+      "available": true,
+      "internationalEligible": true,
+      "basis": "merit",
       "covers": {
-        "tuition": null,
-        "housing": null,
-        "meals": null,
+        "tuition": true,
+        "housing": true,
+        "meals": false,
         "insurance": null,
-        "books": null
+        "books": null,
+        "stipend": true
       },
       "renewable": null,
+      "renewalConditions": null,
       "competitiveness": null,
-      "howToApply": null,
-      "note": null
+      "howToApply": "Choose the scholarship in the online admission application.",
+      "note": "The amount of the living allowance and the renewal rules were not recorded.",
+      "tiers": null,
+      "testRequirement": "The CSCA result required for admission. No other test is named for this award on the page read.",
+      "id": "buaa-excellence",
+      "category": "scholarship",
+      "entryTerm": "Autumn",
+      "entryYear": "2027",
+      "deadline": null,
+      "source": "https://is.buaa.edu.cn/lxsq/bks1.htm",
+      "detailsSource": "https://is.buaa.edu.cn/lxsq/bks1.htm",
+      "detailsVerified": "2026-12-15",
+      "verified": "2026-12-15"
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "buaa-excellence",
+        "category": "scholarship",
+        "name": "BUAA Excellence freshman scholarship",
+        "amount": "Full tuition, a living allowance and housing",
+        "eligibility": "New international bachelor’s students",
+        "basis": "merit",
+        "deadline": null,
+        "application": "Choose the scholarship in the online admission application.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://is.buaa.edu.cn/lxsq/bks1.htm",
+        "verified": "2026-12-15"
+      },
+      {
+        "id": "buaa-partner",
+        "category": "scholarship",
+        "name": "Partner scholarships",
+        "amount": "100%, 80%, 50% or 20% of tuition",
+        "eligibility": "Applicants through BUAA partner organisations",
+        "basis": "partnership",
+        "deadline": "Not stated on the page read",
+        "application": "Through the partner organisation.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://is.buaa.edu.cn/lxsq/bks1.htm",
+        "verified": "2026-12-15",
+        "deadlineScope": "as-stated"
+      },
+      {
+        "id": "buaa-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Applicants to Chinese-taught programmes only",
+        "basis": "external",
+        "deadline": "Set by the sending authority in each country (usually between November and April)",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://is.buaa.edu.cn/lxsq/bks1.htm",
+        "verified": "2026-12-15",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": "Chinese Government Scholarship Type A (Chinese-taught only); BUAA Excellence freshman scholarship (full tuition, living allowance and housing; deadline 30 April 2027); partner scholarships of 100, 80, 50 or 20%; Beijing Government Scholarship (Beijing campus)."
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -4482,14 +6613,14 @@ window.UNIPATH.universities.push(
       },
       "english": {
         "requirement": "unknown",
-        "note": "English-taught programmes: IELTS 6.0 or TOEFL 90, or an English-medium secondary-school certificate.",
+        "note": "This is the Chinese-taught route: it asks for HSK, not IELTS or TOEFL.",
         "waiver": null,
         "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
         "entryRequirements": "Secondary-school graduate aged 18–22 in principle.",
-        "note": "CSCA is compulsory for this route; SAT/ACT are not part of it."
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants."
       },
       "localLanguage": [
         {
@@ -4515,6 +6646,63 @@ window.UNIPATH.universities.push(
           "verified": "2026-12-15"
         }
       ]
+    },
+    {
+      "id": "beihang-university-english-taught",
+      "label": "English-taught bachelor’s programmes — autumn 2027",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [],
+      "applicability": {
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "The list of English-taught programmes was not confirmed.",
+        "waiver": "A certificate of an English-medium secondary school is accepted instead.",
+        "alternatives": null,
+        "ielts": {
+          "accepted": true,
+          "variant": "IELTS; variant not stated in this source",
+          "min": 6,
+          "sections": {},
+          "role": "admission"
+        },
+        "toefl": {
+          "accepted": true,
+          "scales": [
+            {
+              "period": "legacy",
+              "min": 90,
+              "sections": {}
+            }
+          ]
+        }
+      },
+      "academic": {
+        "satPolicy": "not-applicable",
+        "entryRequirements": "Secondary-school graduate aged 18–22 in principle.",
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants."
+      },
+      "localLanguage": [],
+      "documents": [],
+      "sources": [
+        {
+          "label": "2027 bachelor admissions guide for international students",
+          "url": "https://is.buaa.edu.cn/lxsq/bks1.htm",
+          "verified": "2026-12-15"
+        }
+      ],
+      "note": null
     }
   ]
 },
@@ -4552,7 +6740,7 @@ window.UNIPATH.universities.push(
     "admissions": "https://sie.tju.edu.cn/lxtd/bk/202609/t20260930_324728.html",
     "internationalAdmissions": "https://sie.tju.edu.cn/",
     "applicationPortal": "https://tju.at0086.cn/student",
-    "scholarships": null,
+    "scholarships": "https://sie.tju.edu.cn/jxj/qsjxj/202410/t20241015_323979.html",
     "financialAid": null,
     "programs": "https://sie.tju.edu.cn/lxtd/bk/202609/t20260930_324728.html",
     "cost": "https://sie.tju.edu.cn/lxtd/bk/202609/t20260930_324728.html"
@@ -4586,7 +6774,7 @@ window.UNIPATH.universities.push(
         }
       },
       {
-        "name": "Scholarship application deadline",
+        "name": "Qiushi Scholarship — application deadline",
         "kind": "scholarship",
         "entryTerm": "Autumn",
         "entryYear": "2027",
@@ -4606,7 +6794,59 @@ window.UNIPATH.universities.push(
           "source": "https://sie.tju.edu.cn/lxtd/bk/202609/t20260930_324728.html",
           "verified": "2026-12-15",
           "quote": "请申请奖学金的同学 在 2027年4 月 1 日 前提交申请"
-        }
+        },
+        "awardId": "tju-qiushi",
+        "awardCategory": "scholarship"
+      },
+      {
+        "name": "Tianjin University Scholarship — application deadline",
+        "kind": "scholarship",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-04-01",
+        "date": "1 April 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "Applicants for a university or government scholarship",
+        "conditions": null,
+        "source": "https://sie.tju.edu.cn/lxtd/bk/202609/t20260930_324728.html",
+        "verified": "2026-12-25",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://sie.tju.edu.cn/lxtd/bk/202609/t20260930_324728.html",
+          "verified": "2026-12-25",
+          "quote": "请申请奖学金的同学 在 2027年4 月 1 日 前提交申请"
+        },
+        "awardId": "tju-uni",
+        "awardCategory": "scholarship"
+      },
+      {
+        "name": "Chemical Engineering scholarship — application deadline",
+        "kind": "scholarship",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-04-01",
+        "date": "1 April 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "Applicants for a university or government scholarship",
+        "conditions": null,
+        "source": "https://sie.tju.edu.cn/lxtd/bk/202609/t20260930_324728.html",
+        "verified": "2026-12-25",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://sie.tju.edu.cn/lxtd/bk/202609/t20260930_324728.html",
+          "verified": "2026-12-25",
+          "quote": "请申请奖学金的同学 在 2027年4 月 1 日 前提交申请"
+        },
+        "awardId": "tju-chem",
+        "awardCategory": "scholarship"
       }
     ],
     "applicationFee": {
@@ -4635,26 +6875,29 @@ window.UNIPATH.universities.push(
     "ielts": {
       "min": 6,
       "recommended": null,
-      "note": "English-taught programmes: IELTS 6.0 or TOEFL 80."
+      "note": "English-taught programmes: IELTS 6.0 or TOEFL 80. Chinese-taught programmes ask for HSK.",
+      "cardLabel": "Min 6.0 — English-taught programmes"
     },
     "toefl": {
       "min": 80,
       "recommended": null,
-      "note": "English-taught programmes: IELTS 6.0 or TOEFL 80."
+      "note": "English-taught programmes: IELTS 6.0 or TOEFL 80. Chinese-taught programmes ask for HSK."
     },
     "duolingo": null,
     "waiver": null,
-    "note": "English-taught programmes: IELTS 6.0 or TOEFL 80."
+    "note": "English-taught programmes: IELTS 6.0 or TOEFL 80. Chinese-taught programmes ask for HSK."
   },
   "academics": {
     "gpa": null,
     "sat": {
       "policy": "not-applicable",
-      "note": "The CSCA is required; transcripts may be complemented by SAT, ACT, A-Level, AP or IB results."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required; transcripts may be complemented by SAT, ACT, A-Level, AP or IB results.",
+      "label": "CSCA test required — SAT/ACT not needed",
+      "cardLabel": "CSCA test required — SAT/ACT not needed"
     },
     "act": {
       "policy": "not-applicable",
-      "note": "The CSCA is required; transcripts may be complemented by SAT, ACT, A-Level, AP or IB results."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required; transcripts may be complemented by SAT, ACT, A-Level, AP or IB results."
     },
     "otherTests": null,
     "internationalQualifications": "Secondary-school graduate aged 18–25; applicants under 18 need a guardian resident in Tianjin."
@@ -4689,29 +6932,119 @@ window.UNIPATH.universities.push(
   },
   "scholarships": {
     "fullRide": {
-      "available": null,
-      "internationalEligible": null,
-      "basis": null,
+      "available": true,
+      "internationalEligible": true,
+      "basis": "merit",
       "covers": {
-        "tuition": null,
-        "housing": null,
-        "meals": null,
+        "tuition": true,
+        "housing": true,
+        "meals": false,
         "insurance": null,
-        "books": null
+        "books": null,
+        "stipend": true
       },
       "renewable": null,
+      "renewalConditions": null,
       "competitiveness": null,
-      "howToApply": null,
-      "note": null
+      "howToApply": "Attach the scholarship form to the online bachelor’s application.",
+      "note": "CN¥20,000 equals the 2027 tuition of standard majors. Architecture and software engineering cost CN¥26,000, and the joint overseas-style colleges more, so part of the tuition remains there.",
+      "tiers": null,
+      "testRequirement": "The CSCA result required for admission. No other test is named for this award on the page read.",
+      "id": "tju-qiushi",
+      "category": "scholarship",
+      "entryTerm": "Autumn",
+      "entryYear": "2027",
+      "deadline": null,
+      "source": "https://sie.tju.edu.cn/jxj/qsjxj/202410/t20241015_323979.html",
+      "detailsSource": "https://sie.tju.edu.cn/jxj/qsjxj/202410/t20241015_323979.html",
+      "detailsVerified": "2026-12-25",
+      "verified": "2026-12-25",
+      "quote": "学费补助：20,000元人民币/学年、生活费补助：2,500元人民币/月、免校内住宿费",
+      "quoteSource": "https://sie.tju.edu.cn/jxj/qsjxj/202410/t20241015_323979.html"
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "tju-qiushi",
+        "category": "scholarship",
+        "name": "Qiushi Scholarship",
+        "amount": "CN¥20,000 a year for tuition, CN¥2,500 a month for living and a free dormitory",
+        "eligibility": "New international bachelor’s students",
+        "basis": "merit",
+        "deadline": null,
+        "application": "Attach the scholarship form to the online bachelor’s application.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://sie.tju.edu.cn/jxj/qsjxj/202410/t20241015_323979.html",
+        "verified": "2026-12-25"
+      },
+      {
+        "id": "tju-uni",
+        "category": "scholarship",
+        "name": "Tianjin University Scholarship",
+        "amount": "CN¥20,000 for tuition plus CN¥1,400 a month for 10 months, or CN¥20,000, 10,000 or 6,000 for tuition — one year",
+        "eligibility": "New international bachelor’s students",
+        "basis": "merit",
+        "deadline": null,
+        "application": "Attach the scholarship form to the online bachelor’s application.",
+        "renewable": false,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://sie.tju.edu.cn/jxj/zxjxj/202410/t20241015_323981.html",
+        "verified": "2026-12-25"
+      },
+      {
+        "id": "tju-chem",
+        "category": "scholarship",
+        "name": "Chemical Engineering scholarship",
+        "amount": "CN¥20,000 a year for tuition, with or without CN¥1,400 a month for 10 months a year, for four years",
+        "eligibility": "New students of Chemical Engineering and Technology",
+        "basis": "merit",
+        "deadline": null,
+        "application": "Attach the scholarship form to the online bachelor’s application.",
+        "renewable": true,
+        "note": "Kept after a yearly review by the school.",
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://sie.tju.edu.cn/jxj/zxjxj/202410/t20241015_323983.html",
+        "verified": "2026-12-25"
+      },
+      {
+        "id": "tju-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Applicants to Chinese-taught programmes only",
+        "basis": "external",
+        "deadline": "Set by the sending authority in each country (usually between November and April)",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://sie.tju.edu.cn/lxtd/bk/202609/t20260930_324728.html",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": "Chinese Government Scholarship Type A (Chinese-taught only) and several university scholarships applied for with an uploaded form."
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -4724,6 +7057,21 @@ window.UNIPATH.universities.push(
       "label": "2027 bachelor admissions guide for international students",
       "url": "https://sie.tju.edu.cn/lxtd/bk/202609/t20260930_324728.html",
       "verified": "2026-12-15"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://sie.tju.edu.cn/jxj/qsjxj/202410/t20241015_323979.html",
+      "verified": "2026-12-25"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://sie.tju.edu.cn/jxj/zxjxj/202410/t20241015_323981.html",
+      "verified": "2026-12-25"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://sie.tju.edu.cn/jxj/zxjxj/202410/t20241015_323983.html",
+      "verified": "2026-12-25"
     }
   ],
   "verification": {
@@ -4735,7 +7083,7 @@ window.UNIPATH.universities.push(
       "The full list of English-taught majors."
     ]
   },
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -4765,14 +7113,14 @@ window.UNIPATH.universities.push(
       },
       "english": {
         "requirement": "unknown",
-        "note": "English-taught programmes: IELTS 6.0 or TOEFL 80.",
+        "note": "This is the Chinese-taught route: it asks for HSK, not IELTS or TOEFL.",
         "waiver": null,
         "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
         "entryRequirements": "Secondary-school graduate aged 18–25; applicants under 18 need a guardian resident in Tianjin.",
-        "note": "The CSCA is required; transcripts may be complemented by SAT, ACT, A-Level, AP or IB results."
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required; transcripts may be complemented by SAT, ACT, A-Level, AP or IB results."
       },
       "localLanguage": [
         {
@@ -4796,6 +7144,65 @@ window.UNIPATH.universities.push(
           "verified": "2026-12-15"
         }
       ]
+    },
+    {
+      "id": "tianjin-university-english-taught",
+      "label": "English-taught bachelor’s programmes (13 majors) — autumn 2027",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "engineering"
+      ],
+      "applicability": {
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "Includes chemical engineering, environmental engineering and pharmacy.",
+        "waiver": "Applicants from countries the university recognises as English-speaking may be exempt.",
+        "alternatives": null,
+        "ielts": {
+          "accepted": true,
+          "variant": "IELTS; variant not stated in this source",
+          "min": 6,
+          "sections": {},
+          "role": "admission"
+        },
+        "toefl": {
+          "accepted": true,
+          "scales": [
+            {
+              "period": "legacy",
+              "min": 80,
+              "sections": {}
+            }
+          ]
+        }
+      },
+      "academic": {
+        "satPolicy": "optional",
+        "entryRequirements": "Secondary-school graduate aged 18–25; applicants under 18 need a guardian resident in Tianjin.",
+        "note": "The CSCA is required. SAT, ACT, A-Level, AP or IB results may be added to the school marks."
+      },
+      "localLanguage": [],
+      "documents": [],
+      "sources": [
+        {
+          "label": "2027 bachelor admissions guide for international students",
+          "url": "https://sie.tju.edu.cn/lxtd/bk/202609/t20260930_324728.html",
+          "verified": "2026-12-25"
+        }
+      ],
+      "note": null
     }
   ]
 },
@@ -4818,23 +7225,31 @@ window.UNIPATH.universities.push(
     "initials": "BIT"
   },
   "description": "Four-year bachelor’s degrees for international students, autumn 2027, taught in Chinese or English, in Beijing (Zhongguancun, Liangxiang) and Zhuhai, including the BIT–Bauman Moscow State Technical University double degree in Zhuhai.",
-  "englishTaught": false,
+  "englishTaught": true,
   "languageOfInstruction": "Chinese and English",
   "programs": [
     "engineering",
-    "arts"
+    "arts",
+    "computer-science",
+    "economics",
+    "business"
   ],
-  "englishTaughtPrograms": [],
+  "englishTaughtPrograms": [
+    "engineering",
+    "computer-science",
+    "economics",
+    "business"
+  ],
   "programNote": "Four-year bachelor’s degrees for international students, autumn 2027, taught in Chinese or English, in Beijing (Zhongguancun, Liangxiang) and Zhuhai, including the BIT–Bauman Moscow State Technical University double degree in Zhuhai.",
   "links": {
     "website": "https://www.bit.edu.cn/",
     "admissions": "https://isc.bit.edu.cn/eventsnotices/969805853df048bfa3c500f1eccbfa4f.htm",
     "internationalAdmissions": "https://isc.bit.edu.cn/",
     "applicationPortal": "https://apply.isc.bit.edu.cn/",
-    "scholarships": null,
+    "scholarships": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
     "financialAid": null,
-    "programs": "https://isc.bit.edu.cn/docs/2026-11/013d3159013a4ba28b2398ee055cd2e0.pdf",
-    "cost": "https://isc.bit.edu.cn/docs/2026-11/013d3159013a4ba28b2398ee055cd2e0.pdf"
+    "programs": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
+    "cost": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf"
   },
   "admissions": {
     "platforms": [
@@ -4852,20 +7267,20 @@ window.UNIPATH.universities.push(
         "binding": null,
         "appliesTo": "International first-year bachelor applicants",
         "conditions": null,
-        "source": "https://isc.bit.edu.cn/docs/2026-11/013d3159013a4ba28b2398ee055cd2e0.pdf",
+        "source": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
         "verified": "2026-12-15",
         "note": null,
         "cycleEvidence": {
           "basis": "explicit-date",
           "entryTerm": "Autumn",
           "entryYear": "2027",
-          "source": "https://isc.bit.edu.cn/docs/2026-11/013d3159013a4ba28b2398ee055cd2e0.pdf",
+          "source": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
           "verified": "2026-12-15",
-          "quote": "Application Deadline: June 1, 2027"
+          "quote": "截止日期：2027年6月1日"
         }
       },
       {
-        "name": "BIT International Student Scholarship — application deadline",
+        "name": "“Study at BIT” Scholarship — application deadline",
         "kind": "scholarship",
         "entryTerm": "Autumn",
         "entryYear": "2027",
@@ -4875,17 +7290,69 @@ window.UNIPATH.universities.push(
         "binding": null,
         "appliesTo": "Applicants for a university or government scholarship",
         "conditions": null,
-        "source": "https://isc.bit.edu.cn/docs/2026-11/013d3159013a4ba28b2398ee055cd2e0.pdf",
+        "source": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
         "verified": "2026-12-15",
         "note": null,
         "cycleEvidence": {
           "basis": "explicit-date",
           "entryTerm": "Autumn",
           "entryYear": "2027",
-          "source": "https://isc.bit.edu.cn/docs/2026-11/013d3159013a4ba28b2398ee055cd2e0.pdf",
+          "source": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
           "verified": "2026-12-15",
           "quote": "申请截止日期：2027年5月1日"
-        }
+        },
+        "awardId": "bit-study",
+        "awardCategory": "scholarship"
+      },
+      {
+        "name": "Beijing Government Scholarship — application deadline",
+        "kind": "scholarship",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-05-01",
+        "date": "1 May 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "Applicants for a university or government scholarship",
+        "conditions": null,
+        "source": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
+        "verified": "2026-12-25",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
+          "verified": "2026-12-25",
+          "quote": "申请截止日期：2027年5月1日"
+        },
+        "awardId": "bit-beijing",
+        "awardCategory": "scholarship"
+      },
+      {
+        "name": "Guangdong Government scholarship — application deadline",
+        "kind": "scholarship",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-05-01",
+        "date": "1 May 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "Applicants for a university or government scholarship",
+        "conditions": null,
+        "source": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
+        "verified": "2026-12-25",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
+          "verified": "2026-12-25",
+          "quote": "申请截止日期：2027年5月1日"
+        },
+        "awardId": "bit-guangdong",
+        "awardCategory": "scholarship"
       }
     ],
     "applicationFee": {
@@ -4894,7 +7361,7 @@ window.UNIPATH.universities.push(
       "waiverAvailableToInternational": null,
       "waiver": null,
       "note": "Application fee in CNY, paid after the preliminary check.",
-      "source": "https://isc.bit.edu.cn/docs/2026-11/013d3159013a4ba28b2398ee055cd2e0.pdf",
+      "source": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
       "verified": "2026-12-15"
     },
     "documents": [
@@ -4915,26 +7382,29 @@ window.UNIPATH.universities.push(
     "ielts": {
       "min": 6,
       "recommended": null,
-      "note": "English-taught programmes: IELTS 6.0, TOEFL 85 or Duolingo 110."
+      "note": "English-taught programmes: IELTS 6.0, TOEFL 85 or Duolingo 110. Chinese-taught programmes ask for HSK 5.",
+      "cardLabel": "Min 6.0 — English-taught programmes"
     },
     "toefl": {
       "min": 85,
       "recommended": null,
-      "note": "English-taught programmes: IELTS 6.0, TOEFL 85 or Duolingo 110."
+      "note": "English-taught programmes: IELTS 6.0, TOEFL 85 or Duolingo 110. Chinese-taught programmes ask for HSK 5."
     },
     "duolingo": null,
     "waiver": null,
-    "note": "English-taught programmes: IELTS 6.0, TOEFL 85 or Duolingo 110."
+    "note": "English-taught programmes: IELTS 6.0, TOEFL 85 or Duolingo 110. Chinese-taught programmes ask for HSK 5."
   },
   "academics": {
     "gpa": null,
     "sat": {
       "policy": "not-applicable",
-      "note": "The CSCA is required (proof of registration is accepted; the official score is needed before pre-admission). Online interview or video review. Majors with fewer than 15 students do not run."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required (proof of registration is accepted; the official score is needed before pre-admission). Online interview or video review. Majors with fewer than 15 students do not run.",
+      "label": "CSCA test required — SAT/ACT not needed",
+      "cardLabel": "CSCA test required — SAT/ACT not needed"
     },
     "act": {
       "policy": "not-applicable",
-      "note": "The CSCA is required (proof of registration is accepted; the official score is needed before pre-admission). Online interview or video review. Majors with fewer than 15 students do not run."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required (proof of registration is accepted; the official score is needed before pre-admission). Online interview or video review. Majors with fewer than 15 students do not run."
     },
     "otherTests": null,
     "internationalQualifications": "Secondary-school graduate aged 18–25; applicants under 18 need a guardian with Beijing residency."
@@ -4969,34 +7439,122 @@ window.UNIPATH.universities.push(
     "billedSubtotal": null,
     "totalText": null,
     "note": "Housing, insurance and living costs are separate unless listed; no scholarship is deducted.",
-    "source": "https://isc.bit.edu.cn/docs/2026-11/013d3159013a4ba28b2398ee055cd2e0.pdf",
+    "source": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
     "verified": "2026-12-15"
   },
   "scholarships": {
     "fullRide": {
-      "available": null,
-      "internationalEligible": null,
-      "basis": null,
+      "available": true,
+      "internationalEligible": true,
+      "basis": "merit",
       "covers": {
-        "tuition": null,
-        "housing": null,
-        "meals": null,
-        "insurance": null,
-        "books": null
+        "tuition": true,
+        "housing": true,
+        "meals": false,
+        "insurance": true,
+        "books": null,
+        "stipend": true
       },
-      "renewable": null,
+      "renewable": true,
+      "renewalConditions": "Whole-degree awards are kept after a yearly review.",
       "competitiveness": null,
-      "howToApply": null,
-      "note": null
+      "howToApply": "Upload the scholarship form with the application.",
+      "note": "The guide does not state the monthly amount or the number of awards.",
+      "tiers": "Three levels for the whole degree and four levels for the first year.",
+      "testRequirement": "The CSCA result required for admission. No other test is named for this award on the page read.",
+      "id": "bit-study",
+      "category": "scholarship",
+      "entryTerm": "Autumn",
+      "entryYear": "2027",
+      "deadline": null,
+      "source": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
+      "detailsSource": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
+      "detailsVerified": "2026-12-25",
+      "verified": "2026-12-25"
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "bit-study",
+        "category": "scholarship",
+        "name": "“Study at BIT” Scholarship",
+        "amount": "Whole degree: first class — tuition, housing, living allowance and insurance; second class — two of these items; third class — one. First year only: from tuition with one more item down to 50% or 25% of tuition",
+        "eligibility": "International bachelor’s applicants",
+        "basis": "merit",
+        "deadline": null,
+        "application": "Upload the scholarship form with the application.",
+        "renewable": true,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
+        "verified": "2026-12-25"
+      },
+      {
+        "id": "bit-beijing",
+        "category": "scholarship",
+        "name": "Beijing Government Scholarship for International Students",
+        "amount": "Type A: tuition, housing, living allowance and insurance; Type B: three of these items; Type C: two",
+        "eligibility": "Applicants to the Beijing campus",
+        "basis": "merit",
+        "deadline": null,
+        "application": "Upload the scholarship form with the application.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
+        "verified": "2026-12-25"
+      },
+      {
+        "id": "bit-guangdong",
+        "category": "scholarship",
+        "name": "Guangdong Government scholarship",
+        "amount": "CN¥10,000",
+        "eligibility": "Applicants to the Zhuhai campus",
+        "basis": "merit",
+        "deadline": null,
+        "application": "Upload the scholarship form with the application.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
+        "verified": "2026-12-25"
+      },
+      {
+        "id": "bit-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Applicants to Chinese-taught programmes only",
+        "basis": "external",
+        "deadline": "Usually November – April, depending on the country",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": "Chinese Government Scholarship Type A (Chinese-taught only), Beijing Government Scholarship (Beijing campus, deadline 1 May 2027), Guangdong scholarship CN¥10,000 a year (Zhuhai) and the BIT International Student Scholarship (deadline 1 May 2027)."
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -5007,7 +7565,7 @@ window.UNIPATH.universities.push(
   "sources": [
     {
       "label": "2027 bachelor guide (PDF, pages 5–8)",
-      "url": "https://isc.bit.edu.cn/docs/2026-11/013d3159013a4ba28b2398ee055cd2e0.pdf",
+      "url": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
       "verified": "2026-12-15"
     },
     {
@@ -5022,10 +7580,10 @@ window.UNIPATH.universities.push(
       "Named programme, campus, teaching language and international entry route."
     ],
     "unconfirmed": [
-      "The list of majors and which are taught in English."
+      "The monthly living allowance and the number of scholarships."
     ]
   },
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -5055,14 +7613,14 @@ window.UNIPATH.universities.push(
       },
       "english": {
         "requirement": "unknown",
-        "note": "English-taught programmes: IELTS 6.0, TOEFL 85 or Duolingo 110.",
+        "note": "This is the Chinese-taught route: it asks for HSK, not IELTS or TOEFL.",
         "waiver": null,
         "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
         "entryRequirements": "Secondary-school graduate aged 18–25; applicants under 18 need a guardian with Beijing residency.",
-        "note": "The CSCA is required (proof of registration is accepted; the official score is needed before pre-admission). Online interview or video review. Majors with fewer than 15 students do not run."
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required (proof of registration is accepted; the official score is needed before pre-admission). Online interview or video review. Majors with fewer than 15 students do not run."
       },
       "localLanguage": [
         {
@@ -5083,7 +7641,7 @@ window.UNIPATH.universities.push(
       "sources": [
         {
           "label": "2027 bachelor guide (PDF, pages 5–8)",
-          "url": "https://isc.bit.edu.cn/docs/2026-11/013d3159013a4ba28b2398ee055cd2e0.pdf",
+          "url": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
           "verified": "2026-12-15"
         },
         {
@@ -5092,6 +7650,68 @@ window.UNIPATH.universities.push(
           "verified": "2026-12-15"
         }
       ]
+    },
+    {
+      "id": "beijing-institute-of-technology-english-taught",
+      "label": "English-taught bachelor’s programmes in Beijing and Zhuhai — autumn 2027",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "engineering",
+        "computer-science",
+        "economics",
+        "business"
+      ],
+      "applicability": {
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "Beijing: aerospace, mechatronics, mechanical engineering, electronics, automation, computer science, materials science, international economics and trade. Zhuhai: artificial intelligence, intelligent manufacturing, financial technology and accounting.",
+        "waiver": "Native speakers of English are exempt.",
+        "alternatives": "Duolingo English Test 110 is accepted instead.",
+        "ielts": {
+          "accepted": true,
+          "variant": "IELTS; variant not stated in this source",
+          "min": 6,
+          "sections": {},
+          "role": "admission"
+        },
+        "toefl": {
+          "accepted": true,
+          "scales": [
+            {
+              "period": "legacy",
+              "min": 85,
+              "sections": {}
+            }
+          ]
+        }
+      },
+      "academic": {
+        "satPolicy": "not-applicable",
+        "entryRequirements": "Secondary-school graduate aged 18–25; applicants under 18 need a guardian with Beijing residency.",
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. Mathematics and physics for engineering and computing, mathematics for economics and accounting. Proof of registration is accepted until the score arrives."
+      },
+      "localLanguage": [],
+      "documents": [],
+      "sources": [
+        {
+          "label": "2027 bachelor guide (PDF, pages 3–7)",
+          "url": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
+          "verified": "2026-12-25"
+        }
+      ],
+      "note": null
     }
   ]
 },
@@ -5135,7 +7755,7 @@ window.UNIPATH.universities.push(
     "admissions": "https://admissions.xmu.edu.cn/info/1061/4620.htm",
     "internationalAdmissions": "https://admissions.xmu.edu.cn/",
     "applicationPortal": "https://application.xmu.edu.cn/",
-    "scholarships": null,
+    "scholarships": "https://admissions.xmu.edu.cn/Scholarships/Xiamen_University_Scholarships.htm",
     "financialAid": null,
     "programs": "https://admissions.xmu.edu.cn/info/1061/4620.htm",
     "cost": "https://admissions.xmu.edu.cn/info/1061/4620.htm"
@@ -5189,10 +7809,12 @@ window.UNIPATH.universities.push(
           "source": "https://admissions.xmu.edu.cn/info/1061/4620.htm",
           "verified": "2026-12-15",
           "quote": "Feb. 20, 2027 Chinese Government Scholarships (Type B)"
-        }
+        },
+        "awardId": "xmu-csc-b",
+        "awardCategory": "scholarship"
       },
       {
-        "name": "Fujian Government and XMU New Student scholarships — application deadline",
+        "name": "Xiamen University Scholarship — application deadline",
         "kind": "scholarship",
         "entryTerm": "Autumn",
         "entryYear": "2027",
@@ -5212,7 +7834,34 @@ window.UNIPATH.universities.push(
           "source": "https://admissions.xmu.edu.cn/info/1061/4620.htm",
           "verified": "2026-12-15",
           "quote": "Apr. 30, 2027 Fujian Provincial Government Scholarship Xiamen University Scholarship for New Students"
-        }
+        },
+        "awardId": "xmu-uni",
+        "awardCategory": "scholarship"
+      },
+      {
+        "name": "Fujian Government Scholarship — application deadline",
+        "kind": "scholarship",
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "dateISO": "2027-04-30",
+        "date": "30 April 2027",
+        "status": "confirmed",
+        "binding": null,
+        "appliesTo": "Applicants for a university or government scholarship",
+        "conditions": null,
+        "source": "https://admissions.xmu.edu.cn/info/1061/4620.htm",
+        "verified": "2026-12-25",
+        "note": null,
+        "cycleEvidence": {
+          "basis": "explicit-date",
+          "entryTerm": "Autumn",
+          "entryYear": "2027",
+          "source": "https://admissions.xmu.edu.cn/info/1061/4620.htm",
+          "verified": "2026-12-25",
+          "quote": "Apr. 30, 2027 Fujian Provincial Government Scholarship"
+        },
+        "awardId": "xmu-fujian",
+        "awardCategory": "scholarship"
       }
     ],
     "applicationFee": {
@@ -5244,26 +7893,29 @@ window.UNIPATH.universities.push(
     "ielts": {
       "min": 6,
       "recommended": null,
-      "note": "English-medium programmes: TOEFL iBT 80 or IELTS 6.0, or an English-medium-instruction certificate."
+      "note": "English-medium programmes: IELTS Academic 6.0 or TOEFL iBT 80. Chinese-medium programmes ask for HSK.",
+      "cardLabel": "Min 6.0 — English-taught programmes"
     },
     "toefl": {
       "min": 80,
       "recommended": null,
-      "note": "English-medium programmes: TOEFL iBT 80 or IELTS 6.0, or an English-medium-instruction certificate."
+      "note": "English-medium programmes: IELTS Academic 6.0 or TOEFL iBT 80. Chinese-medium programmes ask for HSK."
     },
     "duolingo": null,
     "waiver": null,
-    "note": "English-medium programmes: TOEFL iBT 80 or IELTS 6.0, or an English-medium-instruction certificate."
+    "note": "English-medium programmes: IELTS Academic 6.0 or TOEFL iBT 80. Chinese-medium programmes ask for HSK."
   },
   "academics": {
     "gpa": null,
     "sat": {
       "policy": "not-applicable",
-      "note": "The CSCA is required: professional Chinese (humanities or STEM paper) and mathematics, plus physics or chemistry for STEM; the test language follows the teaching language."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required: professional Chinese (humanities or STEM paper) and mathematics, plus physics or chemistry for STEM; the test language follows the teaching language.",
+      "label": "CSCA test required — SAT/ACT not needed",
+      "cardLabel": "CSCA test required — SAT/ACT not needed"
     },
     "act": {
       "policy": "not-applicable",
-      "note": "The CSCA is required: professional Chinese (humanities or STEM paper) and mathematics, plus physics or chemistry for STEM; the test language follows the teaching language."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required: professional Chinese (humanities or STEM paper) and mathematics, plus physics or chemistry for STEM; the test language follows the teaching language."
     },
     "otherTests": null,
     "internationalQualifications": "Secondary-school graduate aged 18–30 on 1 September 2027 (younger applicants submit a guarantee statement)."
@@ -5308,29 +7960,119 @@ window.UNIPATH.universities.push(
   },
   "scholarships": {
     "fullRide": {
-      "available": null,
-      "internationalEligible": null,
-      "basis": null,
+      "available": true,
+      "internationalEligible": true,
+      "basis": "merit",
       "covers": {
-        "tuition": null,
+        "tuition": true,
         "housing": null,
-        "meals": null,
+        "meals": false,
         "insurance": null,
-        "books": null
+        "books": null,
+        "stipend": true
       },
-      "renewable": null,
-      "competitiveness": null,
-      "howToApply": null,
-      "note": null
+      "renewable": true,
+      "renewalConditions": "For four or five years, with a yearly review.",
+      "competitiveness": "Only 5 first-class places for bachelor’s students.",
+      "howToApply": "Choose the scholarship in the online admission application.",
+      "note": null,
+      "tiers": "First, second and third class.",
+      "testRequirement": "The CSCA result required for admission. No other test is named for this award on the page read.",
+      "id": "xmu-uni",
+      "category": "scholarship",
+      "entryTerm": "Autumn",
+      "entryYear": "2027",
+      "deadline": null,
+      "source": "https://admissions.xmu.edu.cn/Scholarships/Xiamen_University_Scholarships.htm",
+      "detailsSource": "https://admissions.xmu.edu.cn/Scholarships/Xiamen_University_Scholarships.htm",
+      "detailsVerified": "2026-12-25",
+      "verified": "2026-12-25",
+      "quote": "Tuition fee and living allowance (RMB 2,500/month)",
+      "quoteSource": "https://admissions.xmu.edu.cn/Scholarships/Xiamen_University_Scholarships.htm"
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "xmu-uni",
+        "category": "scholarship",
+        "name": "Xiamen University Scholarship for New Students",
+        "amount": "First class: tuition and CN¥2,500 a month (5 places); second class: tuition (20 places); third class: 50% of tuition (70 places)",
+        "eligibility": "New bachelor’s students under 25",
+        "basis": "merit",
+        "deadline": null,
+        "application": "Choose the scholarship in the online admission application.",
+        "renewable": true,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://admissions.xmu.edu.cn/Scholarships/Xiamen_University_Scholarships.htm",
+        "verified": "2026-12-25"
+      },
+      {
+        "id": "xmu-fujian",
+        "category": "scholarship",
+        "name": "Fujian Provincial Government Scholarship",
+        "amount": "CN¥30,000 for one year; about 15 places for new students of all levels",
+        "eligibility": "New bachelor’s students under 30",
+        "basis": "merit",
+        "deadline": null,
+        "application": "Choose the scholarship in the online admission application.",
+        "renewable": false,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://admissions.xmu.edu.cn/Scholarships/Fujian_Provincial_Govt__Scholarship.htm",
+        "verified": "2026-12-25"
+      },
+      {
+        "id": "xmu-csc-b",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship — University Programs (CSC, Type B)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Applicants XMU recommends to the China Scholarship Council",
+        "basis": "external",
+        "deadline": null,
+        "application": "Through XMU (agency number 10384).",
+        "renewable": null,
+        "note": "Check with XMU which degree levels are open; the guide does not limit it to one level.",
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://admissions.xmu.edu.cn/info/1061/4620.htm",
+        "verified": "2026-12-25"
+      },
+      {
+        "id": "xmu-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Non-Chinese citizens put forward by the sending authority of their country",
+        "basis": "external",
+        "deadline": "Set by the sending authority in each country (usually between November and April)",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": null,
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://admissions.xmu.edu.cn/info/1061/4620.htm",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": "Chinese Government Scholarship (bilateral, through the embassy; Type B by 20 February 2027), Fujian Provincial Government Scholarship (CN¥30,000 for one year) and XMU scholarships of first, second and third class (full or partial tuition)."
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -5343,6 +8085,21 @@ window.UNIPATH.universities.push(
       "label": "2027 admission guide for undergraduate programs",
       "url": "https://admissions.xmu.edu.cn/info/1061/4620.htm",
       "verified": "2026-12-15"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://admissions.xmu.edu.cn/Scholarships/Xiamen_University_Scholarships.htm",
+      "verified": "2026-12-25"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://admissions.xmu.edu.cn/Scholarships/Fujian_Provincial_Govt__Scholarship.htm",
+      "verified": "2026-12-25"
+    },
+    {
+      "label": "2027 English-medium programmes",
+      "url": "https://admissions.xmu.edu.cn/Programs/English_Medium_Bachelor_s.htm",
+      "verified": "2026-12-25"
     }
   ],
   "verification": {
@@ -5352,7 +8109,7 @@ window.UNIPATH.universities.push(
     ],
     "unconfirmed": []
   },
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -5387,14 +8144,14 @@ window.UNIPATH.universities.push(
       },
       "english": {
         "requirement": "unknown",
-        "note": "English-medium programmes: TOEFL iBT 80 or IELTS 6.0, or an English-medium-instruction certificate.",
+        "note": "This is the Chinese-taught route: it asks for HSK, not IELTS or TOEFL.",
         "waiver": null,
         "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
         "entryRequirements": "Secondary-school graduate aged 18–30 on 1 September 2027 (younger applicants submit a guarantee statement).",
-        "note": "The CSCA is required: professional Chinese (humanities or STEM paper) and mathematics, plus physics or chemistry for STEM; the test language follows the teaching language."
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. The CSCA is required: professional Chinese (humanities or STEM paper) and mathematics, plus physics or chemistry for STEM; the test language follows the teaching language."
       },
       "localLanguage": [
         {
@@ -5421,6 +8178,71 @@ window.UNIPATH.universities.push(
           "verified": "2026-12-15"
         }
       ]
+    },
+    {
+      "id": "xiamen-university-english-taught",
+      "label": "English-medium MBBS and design programmes — autumn 2027",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [
+        "medicine",
+        "arts"
+      ],
+      "applicability": {
+        "label": "Autumn 2027 intake — the university’s 2027 guide",
+        "entryYears": [
+          2027
+        ],
+        "intakes": [
+          "fall-2027"
+        ],
+        "status": "confirmed"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "Clinical Medicine (MBBS), Environmental Design, Visual Communication Design and Digital Media Art.",
+        "waiver": "Applicants from countries where English is official, or with an English-medium high-school certificate, are exempt.",
+        "alternatives": null,
+        "ielts": {
+          "accepted": true,
+          "variant": "IELTS Academic",
+          "min": 6,
+          "sections": {},
+          "role": "admission"
+        },
+        "toefl": {
+          "accepted": true,
+          "scales": [
+            {
+              "period": "legacy",
+              "min": 80,
+              "sections": {}
+            }
+          ]
+        }
+      },
+      "academic": {
+        "satPolicy": "not-applicable",
+        "entryRequirements": "Secondary-school graduate aged 18–30 on 1 September 2027 (younger applicants submit a guarantee statement).",
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. Applicants to English-taught programmes take it in English."
+      },
+      "localLanguage": [],
+      "documents": [],
+      "sources": [
+        {
+          "label": "2027 admission guide for undergraduate programs",
+          "url": "https://admissions.xmu.edu.cn/info/1061/4620.htm",
+          "verified": "2026-12-25"
+        },
+        {
+          "label": "2027 English-medium programmes",
+          "url": "https://admissions.xmu.edu.cn/Programs/English_Medium_Bachelor_s.htm",
+          "verified": "2026-12-25"
+        }
+      ],
+      "note": null
     }
   ]
 },
@@ -5443,7 +8265,7 @@ window.UNIPATH.universities.push(
     "initials": "S"
   },
   "description": "Bachelor’s degrees for international students in liberal arts, science and engineering, and medicine, taught in Chinese or English. Only the 2026 guide was available on 15 December 2026.",
-  "englishTaught": false,
+  "englishTaught": true,
   "languageOfInstruction": "Chinese and English",
   "programs": [
     "humanities",
@@ -5457,7 +8279,7 @@ window.UNIPATH.universities.push(
     "admissions": "https://global.scu.edu.cn/oso/article/index/1094",
     "internationalAdmissions": "https://global.scu.edu.cn/oso/",
     "applicationPortal": "https://global.scu.edu.cn/oso/article/index/1094",
-    "scholarships": null,
+    "scholarships": "https://global.scu.edu.cn/oso/article/index/1135",
     "financialAid": null,
     "programs": "https://global.scu.edu.cn/oso/article/index/1094",
     "cost": "https://global.scu.edu.cn/oso/article/index/1094"
@@ -5507,26 +8329,29 @@ window.UNIPATH.universities.push(
     "ielts": {
       "min": 6,
       "recommended": null,
-      "note": "English-taught majors: TOEFL 80 or IELTS 6.0 (waived for native speakers and after English-medium study)."
+      "note": "English-taught majors: IELTS 6.0 or TOEFL 80. Chinese-taught majors ask for HSK 5.",
+      "cardLabel": "Min 6.0 — English-taught programmes"
     },
     "toefl": {
       "min": 80,
       "recommended": null,
-      "note": "English-taught majors: TOEFL 80 or IELTS 6.0 (waived for native speakers and after English-medium study)."
+      "note": "English-taught majors: IELTS 6.0 or TOEFL 80. Chinese-taught majors ask for HSK 5."
     },
     "duolingo": null,
     "waiver": null,
-    "note": "English-taught majors: TOEFL 80 or IELTS 6.0 (waived for native speakers and after English-medium study)."
+    "note": "English-taught majors: IELTS 6.0 or TOEFL 80. Chinese-taught majors ask for HSK 5."
   },
   "academics": {
     "gpa": null,
     "sat": {
       "policy": "not-applicable",
-      "note": "A CSCA score report is required: Chinese and mathematics for Chinese-taught liberal arts; mathematics and physics (plus chemistry for medicine) for science, engineering and medical majors; Chinese is added for Chinese-taught majors."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. A CSCA score report is required: Chinese and mathematics for Chinese-taught liberal arts; mathematics and physics (plus chemistry for medicine) for science, engineering and medical majors; Chinese is added for Chinese-taught majors.",
+      "label": "CSCA test required — SAT/ACT not needed",
+      "cardLabel": "CSCA test required — SAT/ACT not needed"
     },
     "act": {
       "policy": "not-applicable",
-      "note": "A CSCA score report is required: Chinese and mathematics for Chinese-taught liberal arts; mathematics and physics (plus chemistry for medicine) for science, engineering and medical majors; Chinese is added for Chinese-taught majors."
+      "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. A CSCA score report is required: Chinese and mathematics for Chinese-taught liberal arts; mathematics and physics (plus chemistry for medicine) for science, engineering and medical majors; Chinese is added for Chinese-taught majors."
     },
     "otherTests": null,
     "internationalQualifications": "Secondary-school graduate, at least 18 and in principle under 25."
@@ -5559,16 +8384,40 @@ window.UNIPATH.universities.push(
       "renewable": null,
       "competitiveness": null,
       "howToApply": null,
-      "note": null
+      "status": "not-published",
+      "source": "https://global.scu.edu.cn/oso/article/index/1135",
+      "verified": "2026-12-25",
+      "note": "The pages read do not itemise an award that covers all tuition for every nationality. The scholarships they name, including the Chinese government one, are listed below."
     },
-    "merit": [],
+    "merit": [
+      {
+        "id": "scu-csc-a",
+        "category": "scholarship",
+        "name": "Chinese Government Scholarship (CSC, Type A)",
+        "amount": "Coverage is set by the China Scholarship Council; the page read here does not itemise it",
+        "eligibility": "Non-Chinese citizens put forward by the sending authority of their country",
+        "basis": "external",
+        "deadline": "Set by the sending authority in each country (usually between November and April)",
+        "application": "Through the Chinese embassy or another sending authority in your country, naming this university as the first choice.",
+        "renewable": null,
+        "note": "The university lists this scholarship; its page showed no details when it was read.",
+        "internationalEligible": true,
+        "firstYearEligible": true,
+        "entryTerm": "Autumn",
+        "entryYear": "2027",
+        "source": "https://global.scu.edu.cn/oso/article/index/1135",
+        "verified": "2026-12-25",
+        "deadlineScope": "as-stated",
+        "cardLabel": "Chinese Government Scholarship"
+      }
+    ],
     "needBased": {
       "availableToInternational": null,
       "meetsFullNeed": null,
       "needBlindInternational": null,
       "forms": [],
       "deadlines": null,
-      "note": null
+      "note": "No need-based aid for international bachelor’s students was found on the pages read. The awards above are given on merit or by a government."
     }
   },
   "photos": {
@@ -5586,6 +8435,11 @@ window.UNIPATH.universities.push(
       "label": "2026 admission guide",
       "url": "https://global.scu.edu.cn/oso/article/details/26d7342c-12a9-4441-8748-2b549c0be104?lang=en",
       "verified": "2026-12-15"
+    },
+    {
+      "label": "Scholarship page",
+      "url": "https://global.scu.edu.cn/oso/article/index/1135",
+      "verified": "2026-12-25"
     }
   ],
   "verification": {
@@ -5597,7 +8451,7 @@ window.UNIPATH.universities.push(
       "The 2027 guide and dates; tuition; application fee; the list of majors."
     ]
   },
-  "lastVerified": "2026-12-15",
+  "lastVerified": "2026-12-25",
   "programsStatus": "partial",
   "programsBasis": {
     "status": "partial",
@@ -5625,14 +8479,14 @@ window.UNIPATH.universities.push(
       },
       "english": {
         "requirement": "unknown",
-        "note": "English-taught majors: TOEFL 80 or IELTS 6.0 (waived for native speakers and after English-medium study).",
+        "note": "This is the Chinese-taught route: it asks for HSK, not IELTS or TOEFL.",
         "waiver": null,
         "ielts": null
       },
       "academic": {
         "satPolicy": "not-applicable",
         "entryRequirements": "Secondary-school graduate, at least 18 and in principle under 25.",
-        "note": "A CSCA score report is required: Chinese and mathematics for Chinese-taught liberal arts; mathematics and physics (plus chemistry for medicine) for science, engineering and medical majors; Chinese is added for Chinese-taught majors."
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants. A CSCA score report is required: Chinese and mathematics for Chinese-taught liberal arts; mathematics and physics (plus chemistry for medicine) for science, engineering and medical majors; Chinese is added for Chinese-taught majors."
       },
       "localLanguage": [
         {
@@ -5661,6 +8515,60 @@ window.UNIPATH.universities.push(
           "verified": "2026-12-15"
         }
       ]
+    },
+    {
+      "id": "sichuan-university-english-taught",
+      "label": "English-taught bachelor’s majors — current requirements page",
+      "language": "en",
+      "kind": "direct",
+      "level": "bachelor",
+      "applicant": "international-first-year",
+      "programmeIds": [],
+      "applicability": {
+        "label": "2026 guide — the 2027 rules are not published yet",
+        "entryYears": [
+          2026
+        ],
+        "status": "previous-cycle"
+      },
+      "english": {
+        "requirement": "required-unless-exempt",
+        "note": "The 2027 guide is not published yet.",
+        "waiver": "Native speakers and applicants whose last study was in English are exempt.",
+        "alternatives": null,
+        "ielts": {
+          "accepted": true,
+          "variant": "IELTS; variant not stated in this source",
+          "min": 6,
+          "sections": {},
+          "role": "admission"
+        },
+        "toefl": {
+          "accepted": true,
+          "scales": [
+            {
+              "period": "legacy",
+              "min": 80,
+              "sections": {}
+            }
+          ]
+        }
+      },
+      "academic": {
+        "satPolicy": "not-applicable",
+        "entryRequirements": "Secondary-school graduate, at least 18 and in principle under 25.",
+        "note": "No SAT or ACT is asked for: the test every applicant takes is the CSCA, China’s national entrance test for international bachelor applicants."
+      },
+      "localLanguage": [],
+      "documents": [],
+      "sources": [
+        {
+          "label": "Application requirements for undergraduates",
+          "url": "https://global.scu.edu.cn/oso/article/index/1094",
+          "verified": "2026-12-15"
+        }
+      ],
+      "note": null
     }
   ]
 }

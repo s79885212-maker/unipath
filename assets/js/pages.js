@@ -533,6 +533,7 @@
           (has(m.testRequirement) ? row('Test requirement', esc(m.testRequirement))
             : (/\b(SAT|ACT)\b/.test(String(m.eligibility || '')) ? row('Test requirement', '<span>A test score is part of the eligibility stated above.</span>') : '')) +
           (has(m.note) ? row('Note', esc(m.note)) : '') +
+          (has(m.source) ? row('Source', '<a href="' + esc(m.source) + '" target="_blank" rel="noopener">Official page ↗</a>' + (has(m.verified) ? ' · <span>Checked ' + esc(m.verified) + '</span>' : '')) : '') +
         '</dl></div></article>';
     }).join('') : '<p class="muted">No merit scholarships are listed for this university on the pages consulted.</p>';
     /* Awards that are not merit scholarships: each says what it rests on. */

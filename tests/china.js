@@ -26,4 +26,23 @@ module.exports = function ({ U, DB, M, ok, manifest }) {
   ok(recs.filter(u => u.admissionRequirements).every(u => u.admissionRequirements[0].language === 'zh' && !u.admissionRequirements[0].english.ielts),
     'Chinese-taught routes carry no English minimum of the English-taught programmes');
   ok(recs.filter(u => u.languageOfInstruction === 'Chinese').every(u => !u.englishTaught), 'Chinese-only universities are not marked as English-taught');
+
+  /* 25 December 2026: awards and English-taught routes are separate, sourced entries. */
+  const merit = u => u.scholarships.merit;
+  ok(recs.every(u => merit(u).length && merit(u).every(m => /^https?:/.test(m.source) && /^2026-12-\d\d$/.test(m.verified) && m.amount && m.eligibility && m.basis)),
+    'Every Chinese record lists its awards with amount, eligibility, source and check date');
+  const kind = id => U.awardKind(U.uniById(id));
+  ok(['fudan-university', 'peking-university', 'shanghai-jiao-tong-university', 'tongji-university', 'beijing-normal-university', 'harbin-institute-of-technology', 'tianjin-university'].every(id => kind(id) === 'tuition-stipend') &&
+    ['tsinghua-university', 'zhejiang-university', 'xian-jiaotong-university'].every(id => kind(id) === 'full-tuition') && recs.every(u => kind(u.id) !== 'full-ride'),
+    'Chinese awards are called tuition plus stipend or full tuition as the page itemises them, never a full ride without meals');
+  ok(['nanjing-university', 'renmin-university-of-china', 'wuhan-university', 'sichuan-university', 'huazhong-university-of-science-and-technology'].every(id => !U.uniById(id).scholarships.fullRide.available) && !kind('sun-yat-sen-university'),
+    'Where the page does not itemise coverage, or shows only 2026 terms, no largest award is claimed');
+  ok(recs.every(u => merit(u).filter(m => m.deadlineScope !== 'no-separate-application').every(m => m.deadline || u.admissions.deadlines.some(d => d.awardId === m.id))),
+    'Every award shows its deadline, a sentence about it, or automatic consideration');
+  ok(recs.every(u => !/see profile/i.test(U.satLabel(u) + U.ieltsLabel(u)) || !u.admissionRequirements), 'Chinese cards state the CSCA/SAT and IELTS rule instead of pointing to the profile');
+  const en = id => (U.uniById(id).admissionRequirements || []).find(r => r.language === 'en');
+  ok(en('fudan-university').english.ielts.min === 6.5 && en('shanghai-jiao-tong-university').english.ielts.min === 6 && en('tongji-university').english.ielts.min === 6.5 && en('huazhong-university-of-science-and-technology').english.ielts.min === 5.5 && en('tsinghua-university').english.ielts.min === null,
+    'English-taught routes carry the IELTS minimum of the university page; Tsinghua keeps none');
+  ok(['wuhan-university', 'huazhong-university-of-science-and-technology', 'sichuan-university'].every(id => merit(U.uniById(id)).some(m => m.basis === 'external' && m.cardLabel === 'Chinese Government Scholarship')),
+    'Universities with only the embassy-run award name it on the card instead of "Aid not checked"');
 };

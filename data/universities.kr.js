@@ -1193,27 +1193,22 @@ window.UNIPATH.universities.push(
   admissions: {
     platforms: ['POSTECH international undergraduate admissions portal'],
     deadlines: [
-      { name: '2027 Spring — International Admissions (non-Korean applicants)', kind: 'application-window', entryTerm: 'Spring', entryYear: '2027', dateISO: '2026-09-02', date: '25 August – 2 September 2026', binding: false, appliesTo: 'International undergraduate applicants', conditions: 'Preliminary admission announcement in mid-November 2026, university announcement in mid-December 2026, enrolment in December 2026; the academic year begins on 22 February 2027. POSTECH states that no interview is required on this track and that key dates may change.', status: 'confirmed', source: 'https://adm-iu.postech.ac.kr/user/comm/menu/3317587a17a23d4dacdb9ffc4762bf4a/content/index.do', verified: '2026-10-07', note: 'POSTECH’s overview lists this track for 2027 Spring entry; no application period for a later intake is published.' }
+      { name: '2027 Spring — International Admissions (non-Korean applicants)', kind: 'application-window', entryTerm: 'Spring', entryYear: '2027', dateISO: '2026-09-02', date: '25 August – 2 September 2026', binding: false, appliesTo: 'International undergraduate applicants', conditions: 'Preliminary admission announcement in mid-November 2026, university announcement in mid-December 2026, enrolment in December 2026; the academic year begins on 2 March 2027. POSTECH states that no interview is required on this track and that key dates may change.', status: 'confirmed', source: 'https://adm-iu.postech.ac.kr/user/comm/menu/3317587a17a23d4dacdb9ffc4762bf4a/content/index.do', verified: '2026-10-07', note: null },
+      {"name": "2027 Fall — International Admissions (non-Korean applicants)", "kind": "application-window", "entryTerm": "Fall", "entryYear": "2027", "date": "Late March – early April 2027", "binding": false, "appliesTo": "International undergraduate applicants", "conditions": "The guidelines come out in late January or early February 2027; the results follow in late June 2027. POSTECH states that key dates may change.", "status": "not-confirmed", "source": "https://adm-iu.postech.ac.kr/user/comm/menu/3317587a17a23d4dacdb9ffc4762bf4a/content/index.do", "verified": "2026-12-25", "note": "The exact days are not published yet."}
     ],
-    applicationFee: { amount: null, currency: 'KRW', waiverAvailableToInternational: null, waiver: null, note: 'Not confirmed during this check.' },
+    applicationFee: { amount: 60000, currency: 'KRW', waiverAvailableToInternational: false, waiver: null, note: "Non-refundable and cannot be waived (Spring 2027 guideline).", source: 'https://adm-iu.postech.ac.kr/comm/cmfile/download.do?encFileGrpSeq=cc2ba150020190627ad899352ae4d036&encFileSeq=82c441f65591f55a229cf6d79a4d6b8a', verified: '2026-12-25' },
     documents: ['School transcripts and graduation certificate', 'English proficiency evidence', 'Documents listed in the international admission guide'],
-    recommendations: null,
-    essay: null,
+    recommendations: "One letter, emailed directly by the recommender on the POSTECH form.",
+    essay: "A personal statement is required.",
     interview: 'POSTECH states that an interview is not required for the international admissions track.',
     notes: ['POSTECH participates in the Global Korea Scholarship through the embassy track only.']
   },
-  english: {
-    ielts: { min: null, recommended: null, note: 'Not confirmed during this check.' },
-    toefl: { min: null, recommended: null, scales: [], note: 'Not confirmed during this check.' },
-    duolingo: { min: null, recommended: null, note: 'Not confirmed during this check.' },
-    waiver: null,
-    note: 'Accepted English evidence is set in the international admission guide, which was not read during this check.'
-  },
+  english: {"ielts": {"min": null, "recommended": 6.5, "note": "IELTS Academic only. No minimum is set; 6.5 is the recommended score."}, "toefl": {"min": null, "recommended": 83, "scales": [{"period": "pre2026", "min": null, "recommended": 83}, {"period": "post2026", "min": null, "recommended": "4.0+"}], "note": "TOEFL iBT only, without the Home Edition or MyBest scores. No minimum is set; 83 (4.0+ on the new scale) is recommended."}, "duolingo": {"min": null, "recommended": null, "note": "Not accepted: only TOEFL iBT, IELTS Academic, TEPS and TOEIC are taken."}, "waiver": "Not required from graduates of a high school taught in English (with an official MOI letter) or citizens of Australia, Canada, Ireland, New Zealand, South Africa, the United Kingdom and the United States.", "note": "An English test is mandatory. TEPS 327 and TOEIC 800 are the other recommended scores. Results must be less than two years old. Read in the Spring 2027 guideline; the Fall 2027 one is due in early 2027.", "source": "https://adm-iu.postech.ac.kr/comm/cmfile/download.do?encFileGrpSeq=cc2ba150020190627ad899352ae4d036&encFileSeq=82c441f65591f55a229cf6d79a4d6b8a", "verified": "2026-12-25"},
   academics: {
     gpa: null,
-    sat: { policy: 'unknown', note: 'Korean universities admit international students by document screening under their own rules; the US test-optional classification does not apply. Whether SAT results are accepted or required was not confirmed here.' },
-    act: { policy: 'unknown', note: 'The US test-optional classification does not apply to this admission route.' },
-    otherTests: 'Not confirmed during this check.',
+    sat: {"policy": "optional", "note": "SAT, ACT, AP, IB or A-Level results are optional but recommended. Strong mathematics and science results are valued; superscores are not accepted.", "source": "https://adm-iu.postech.ac.kr/comm/cmfile/download.do?encFileGrpSeq=cc2ba150020190627ad899352ae4d036&encFileSeq=82c441f65591f55a229cf6d79a4d6b8a", "verified": "2026-12-25"},
+    act: {"policy": "optional", "note": "SAT, ACT, AP, IB or A-Level results are optional but recommended. Strong mathematics and science results are valued; superscores are not accepted.", "source": "https://adm-iu.postech.ac.kr/comm/cmfile/download.do?encFileGrpSeq=cc2ba150020190627ad899352ae4d036&encFileSeq=82c441f65591f55a229cf6d79a4d6b8a", "verified": "2026-12-25"},
+    otherTests: "AP, IB, A-Level, national exam results and olympiad certificates can be added.",
     internationalQualifications: 'Applicants normally need 12 years of school education completed outside Korea (or an equivalent qualification); Korean universities also set separate rules for applicants of overseas Korean descent.'
   },
   costs: {
@@ -1262,11 +1257,11 @@ window.UNIPATH.universities.push(
   scholarships: {
     fullRide: { guaranteed: true, available: true, internationalEligible: true, basis: 'admission', covers: { tuition: true, housing: false, meals: false, insurance: false, books: false, stipend: true }, renewable: true, competitiveness: 'Granted to every student admitted through International Admissions I', howToApply: 'No separate application \u2014 the award is made with admission.', note: 'POSTECH gives every admitted international student a full tuition waiver for the first semester and a monthly living allowance of ₩500,000 with no grade requirement. From the second semester the waiver continues, for up to eight semesters in all, only with a GPA of at least 3.0 out of 4.3 in the previous semester. Housing and meals are not listed as covered.' },
     merit: [
-      { name: 'Full tuition waiver', amount: 'Full tuition for up to 8 semesters', eligibility: 'All students admitted through International Admissions', deadline: null, application: 'Automatic with admission', renewable: true, note: 'The first semester is unconditional; continuing needs a GPA of at least 3.0 out of 4.3 in the previous semester.' },
-      { name: 'Living stipend', amount: '\u20a9500,000 a month, including vacation periods', eligibility: 'International admissions students', deadline: null, application: 'Automatic with admission', renewable: true, note: 'POSTECH states there is no GPA requirement for the stipend.' },
-      { name: 'Travel reimbursement', amount: 'One-way economy airfare to Korea plus domestic travel, up to \u20a92,500,000', eligibility: 'New international students', deadline: null, application: 'Automatic with admission', renewable: false, note: null },
-      { name: 'TOPIK bonus', amount: '\u20a9300,000, one-time', eligibility: 'Students who reach TOPIK level 4 or higher during a semester', deadline: null, application: null, renewable: false, note: null },
-      { name: 'Learning voucher', amount: '\u20a910,000,000 in total, \u20a92,500,000 a year', eligibility: 'Students enrolled from 2024 onwards, after three semesters', deadline: null, application: null, renewable: true, note: null }
+      { name: 'Full tuition waiver', amount: 'Full tuition for up to 8 semesters', eligibility: 'All students admitted through International Admissions', deadline: null, deadlineScope: 'no-separate-application', application: 'Automatic with admission', renewable: true, note: 'The first semester is unconditional; continuing needs a GPA of at least 3.0 out of 4.3 in the previous semester.', source: 'https://adm-iu.postech.ac.kr/user/comm/menu/e2afb97fa1b8f43c574be0dabef78f87/content/index.do', verified: '2026-12-25' },
+      { name: 'Living stipend', amount: '\u20a9500,000 a month, including vacation periods', eligibility: 'International admissions students', deadline: null, deadlineScope: 'no-separate-application', application: 'Automatic with admission', renewable: true, note: 'POSTECH states there is no GPA requirement for the stipend.', source: 'https://adm-iu.postech.ac.kr/user/comm/menu/e2afb97fa1b8f43c574be0dabef78f87/content/index.do', verified: '2026-12-25' },
+      { name: 'Travel reimbursement', amount: 'One-way economy airfare to Korea plus domestic travel, up to \u20a92,500,000', eligibility: 'New international students', deadline: null, deadlineScope: 'no-separate-application', application: 'Automatic with admission', renewable: false, note: null, source: 'https://adm-iu.postech.ac.kr/user/comm/menu/e2afb97fa1b8f43c574be0dabef78f87/content/index.do', verified: '2026-12-25' },
+      { name: 'TOPIK bonus', amount: '\u20a9300,000, one-time', eligibility: 'Students who reach TOPIK level 4 or higher during a semester', deadline: "After enrolment", deadlineScope: 'as-stated', application: null, renewable: false, note: null, source: 'https://adm-iu.postech.ac.kr/user/comm/menu/e2afb97fa1b8f43c574be0dabef78f87/content/index.do', verified: '2026-12-25' },
+      { name: 'Learning voucher', amount: "₩11,000,000 in total", eligibility: "Students admitted in 2026 or later, after three semesters", deadline: "After enrolment", deadlineScope: 'as-stated', application: null, renewable: true, note: null, source: 'https://adm-iu.postech.ac.kr/user/comm/menu/e2afb97fa1b8f43c574be0dabef78f87/content/index.do', verified: '2026-12-25' }
     ],
     needBased: { availableToInternational: null, meetsFullNeed: false, needBlindInternational: null, forms: [], deadlines: null, note: 'POSTECH awards the international package on admission rather than on financial need.' },
     source: 'https://adm-iu.postech.ac.kr/user/comm/menu/e2afb97fa1b8f43c574be0dabef78f87/content/index.do',
@@ -1274,6 +1269,7 @@ window.UNIPATH.universities.push(
   },
   photos: { main: null, gallery: [], city: null },
   sources: [
+    { label: "Admissions guideline, Spring 2027 (PDF, pages 13–28)", url: 'https://adm-iu.postech.ac.kr/comm/cmfile/download.do?encFileGrpSeq=cc2ba150020190627ad899352ae4d036&encFileSeq=82c441f65591f55a229cf6d79a4d6b8a' },
     {
       "label": "International undergraduate admissions guide",
       "url": "https://adm-iu.postech.ac.kr/user/admission/guide/international.do"
@@ -1296,7 +1292,7 @@ window.UNIPATH.universities.push(
     }
   ],
   verification: { level: 'partial', checked: ['new international undergraduate route','expected 2027 application window','interview rule','GKS embassy track participation','language of instruction share','scholarship package (waiver, stipend, travel, TOPIK bonus, voucher)'], unconfirmed: ['tuition figure before the waiver','English test scores','exact deadlines'] },
-  lastVerified: '2026-09-23'
+  lastVerified: '2026-12-25'
 },
 
 {

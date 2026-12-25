@@ -39,13 +39,13 @@
     if (typeof t.min === 'number') h += '<p><span>Published minimum</span>: <strong>' + esc(t.min) + '</strong></p>';
     if (t.noMinimum === true) h += text('Accepted; the university explicitly publishes no numerical minimum.');
     if (typeof t.recommended === 'number') h += '<p><span>Recommended score</span>: <strong>' + esc(t.recommended) + '</strong> · <span>Not an admission cutoff</span></p>';
-    if (t.sections) h += '<p><span>Section minima</span>: ' + sectionsHtml(t.sections) + '</p>';
+    if (t.sections && Object.keys(t.sections).length) h += '<p><span>Section minima</span>: ' + sectionsHtml(t.sections) + '</p>';
     if (t.role === 'esl-waiver' || t.role === 'ell-placement') h += '<p class="notice notice-info">' + esc('These scores concern language-course placement or exemption, not an unrestricted admission minimum.') + '</p>';
     if (t.scales) t.scales.forEach(function (s) {
       var period = s.period === 'pre2026' ? 'Test before 21 January 2026' : s.period === 'post2026' ? 'Test on or after 21 January 2026' : 'Legacy test scale; new-scale threshold not established';
       h += '<p><span>' + period + '</span>' + (typeof s.min === 'number' ? ' · <span>Published minimum</span>: ' + esc(s.min) : '') +
         (typeof s.recommended === 'number' ? ' · <span>Recommended score</span>: ' + esc(s.recommended) : '') +
-        (s.sections ? '<br><span>Section minima</span>: ' + sectionsHtml(s.sections) : '') + '</p>';
+        (s.sections && Object.keys(s.sections).length ? '<br><span>Section minima</span>: ' + sectionsHtml(s.sections) : '') + '</p>';
     });
     return h + text(t.note);
   }

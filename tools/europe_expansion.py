@@ -138,7 +138,7 @@ SHOWN = [T('English and Italian', 'Английский и итальянски�
 
 SHOWN_CN = []  # filled by china_expansion_cn.py
 here = os.path.dirname(os.path.abspath(__file__))
-for name in ('europe_expansion_it', 'europe_expansion_fr', 'europe_expansion_es', 'china_expansion_cn'):
+for name in ('europe_expansion_it', 'europe_expansion_fr', 'europe_expansion_es', 'china_expansion_cn', 'china_expansion_grants'):
     f = os.path.join(here, name + '.py')
     if os.path.exists(f):
         exec(open(f, encoding='utf-8').read())
