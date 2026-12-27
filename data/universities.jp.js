@@ -110,7 +110,7 @@ window.UNIPATH.universities.push(
       note: 'UTokyo Design Needs-Based Scholarship: a grant of ¥2,400,000 a year, an amount equivalent to the admission fee in the first year, and one-way travel to Japan for residents overseas, for a maximum of five years. The guidelines describe it as support equivalent to the admission fee, tuition fees and living expenses in Japan; it is paid as money, and housing and meals are not named as separately covered items. From the second year it depends on continuing financial need and satisfactory academic performance. It is open to all applicants regardless of route or nationality.'
     },
     merit: [
-      { name: 'UTokyo Design Merit-Based Scholarship', amount: '¥600,000 per year for up to five years', eligibility: 'College of Design students showing exceptional academic excellence, selected by the university on admission results', deadline: null, application: 'No application for the first year; recipients are notified on 20 February 2027', renewable: true, note: 'From the second year students submit an annual application and are selected on academic performance.' }
+      { name: 'UTokyo Design Merit-Based Scholarship', amount: '¥600,000 per year for up to five years', eligibility: 'College of Design students showing exceptional academic excellence, selected by the university on admission results', deadline: null, deadlineScope: 'no-separate-application', application: 'No application for the first year; recipients are notified on 20 February 2027', renewable: true, note: 'From the second year students submit an annual application and are selected on academic performance.' }
     ],
     needBased: {
       availableToInternational: true,
@@ -913,16 +913,16 @@ window.UNIPATH.universities.push(
   programNote: 'FGL taught three English-medium undergraduate courses: Advanced Molecular Chemistry (AMC), International Mechanical and Aerospace Engineering (IMAC-U) and Applied Marine Biology (AMB). These are being succeeded by Gateway College from 2027. Gateway College is interdisciplinary: applicants choose a Humanities & Social Sciences or a STEM admission track and declare a major from the third year. Tohoku has not yet published the list of majors, and notes that Humanities & Social Sciences students may need Japanese for research, so no field is listed as English-taught yet.',
   links: {
     website: 'https://www.tohoku.ac.jp/en/',
-    admissions: 'https://www.insc.tohoku.ac.jp/english/degree/undergraduate-english/',
-    internationalAdmissions: 'https://www.insc.tohoku.ac.jp/english/degree/undergraduate-english-future-global-leadership-program/',
-    applicationPortal: 'https://www.insc.tohoku.ac.jp/english/degree/undergraduate-english/',
-    scholarships: 'https://www.insc.tohoku.ac.jp/english/degree/undergraduate-english-future-global-leadership-program/',
-    financialAid: 'https://www.insc.tohoku.ac.jp/english/degree/undergraduate-english-future-global-leadership-program/',
-    programs: 'https://www.insc.tohoku.ac.jp/english/degree/undergraduate-english/',
-    cost: 'https://www.insc.tohoku.ac.jp/english/degree/undergraduate-english/'
+    admissions: 'https://admissions.tohoku.ac.jp/en/admissions/undergraduate/gateway_college/',
+    internationalAdmissions: 'https://admissions.tohoku.ac.jp/en/admissions/undergraduate/gateway_college/',
+    applicationPortal: 'https://admissions.tohoku.ac.jp/en/admissions/undergraduate/gateway_college/',
+    scholarships: 'https://www.insc.tohoku.ac.jp/english/scholarships-for-international-students-tohoku-university-international-excellence-scholarship/',
+    financialAid: 'https://www.insc.tohoku.ac.jp/english/scholarships-for-international-students-tohoku-university-international-excellence-scholarship/',
+    programs: 'https://admissions.tohoku.ac.jp/en/admissions/undergraduate/gateway_college/',
+    cost: 'https://admissions.tohoku.ac.jp/en/adcms/wp-content/uploads/2026/08/ApplicationGuideGWC2027Fall.pdf'
   },
   admissions: {
-    platforms: ['Tohoku University FGL application'],
+    platforms: ["Gateway College online application"],
     deadlines: [
       { name: 'Gateway College — Term II (October 2027 enrolment)', kind: 'application-window', entryTerm: 'October', entryYear: '2027', dateISO: '2027-01-14', date: '15 December 2026 – 14 January 2027', binding: false, appliesTo: 'International students (90 places); the whole selection is in English and online', conditions: 'First stage (document screening) 5 February 2027; second stage (written exam and interview) 21–22 February 2027; results 24 March 2027. Applicants may apply for spring or fall enrolment, not both. Term I (April 2027) is for students from the Japanese school curriculum and is examined mainly in Japanese.', status: 'confirmed', source: 'https://admissions.tohoku.ac.jp/en/admissions/undergraduate/gateway_college/', verified: '2026-09-30', note: 'Tohoku publishes a separate Application Guide for Gateway College 2027 Fall Enrollment.' },
       { name: 'Future Global Leadership (FGL) — closed to new applicants', kind: 'notice', entryTerm: 'October', entryYear: '2026', date: 'The last FGL undergraduate intake has ended', binding: false, appliesTo: 'International first-year applicants', conditions: 'Tohoku University states that admissions to the last intake of the FGL undergraduate programme have ended and that a new English-taught undergraduate programme, Gateway College, launches in 2027.', status: 'confirmed', source: 'https://www.insc.tohoku.ac.jp/english/degree/undergraduate-english/', verified: '2026-09-24', note: null }
@@ -962,20 +962,8 @@ window.UNIPATH.universities.push(
     note: 'Tohoku\'s national tuition and admission fee were not captured from an official page during verification. Tohoku provides rooms at University House Aobayama to all FGL students for the first two years; from the third year students move to private apartments.'
   },
   scholarships: {
-    fullRide: {
-      available: true,
-      internationalEligible: true,
-      basis: 'merit',
-      covers: { tuition: true, housing: false, meals: false, insurance: false, books: false, stipend: true },
-      renewable: true,
-      competitiveness: 'Highly competitive — awarded to selected applicants at admission.',
-      howToApply: 'Indicate that you wish to be considered for a scholarship at the time of application.',
-      note: 'The MEXT Scholarship route pays ¥119,000 per month for four years, waives entrance and tuition fees, and provides an economy-class air ticket between an international airport in your country of citizenship and Narita on enrolment and on graduation. Housing and meals are not separately covered — the monthly stipend is intended to fund living costs.'
-    },
-    merit: [
-      { name: 'MEXT (Japanese Government) Scholarship', amount: '¥119,000 per month for four years, entrance and tuition fees waived, plus round-trip economy airfare', eligibility: 'Selected international applicants', deadline: null, application: 'Applied for as part of the programme application', renewable: true, note: 'Air ticket is provided on enrolment (arrival) and graduation (departure).' },
-      { name: 'President Fellowship', amount: 'Equivalent to the examination, entrance and tuition fees for the first year, and tuition thereafter', eligibility: 'International students with outstanding academic records and character who indicated they wish to receive a scholarship at the time of application', deadline: 'Indicated at the time of application', application: 'Request consideration in the application', renewable: true, note: 'Maximum duration four years.' }
-    ],
+    fullRide: {"available": true, "internationalEligible": true, "basis": "merit", "covers": {"tuition": true, "housing": false, "meals": false, "insurance": false, "books": false, "stipend": false}, "renewable": null, "competitiveness": "Half or full tuition goes to about the top third of students.", "howToApply": "Tick “Wish to apply for the scholarship” in the Gateway College application.", "note": "Travel and living costs are not covered. It cannot be combined with another government or public scholarship.", "tiers": "Full or half tuition.", "source": "https://www.insc.tohoku.ac.jp/english/scholarships-for-international-students-tohoku-university-international-excellence-scholarship/", "verified": "2026-12-25", "detailsSource": "https://www.insc.tohoku.ac.jp/english/scholarships-for-international-students-tohoku-university-international-excellence-scholarship/", "detailsVerified": "2026-12-25"},
+    merit: [{"name": "Tohoku University International Excellence Scholarship", "amount": "Half or full tuition", "eligibility": "International students of Gateway College; no limit on nationality or age", "basis": "merit", "deadline": null, "deadlineScope": "no-separate-application", "application": "Tick “Wish to apply for the scholarship” in the Gateway College application.", "renewable": null, "note": null, "internationalEligible": true, "firstYearEligible": true, "source": "https://www.insc.tohoku.ac.jp/english/scholarships-for-international-students-tohoku-university-international-excellence-scholarship/", "verified": "2026-12-25"}],
     needBased: {
       availableToInternational: null,
       meetsFullNeed: false,
@@ -985,15 +973,17 @@ window.UNIPATH.universities.push(
       note: 'Tohoku\'s published awards for international undergraduates are merit-based.'
     }
   },
-  housingNote: 'All FGL students are given a room at University House Aobayama for the first two years; from the third year they live in private apartments.',
+  housingNote: null,
   photos: { main: null, gallery: [], city: null },
   sources: [
     { label: 'Undergraduate programmes taught in English', url: 'https://www.insc.tohoku.ac.jp/english/degree/undergraduate-english/' },
     { label: 'Future Global Leadership (FGL) programme', url: 'https://www.insc.tohoku.ac.jp/english/degree/undergraduate-english-future-global-leadership-program/' },
     { label: 'FGL FAQ (PDF)', url: 'https://www.insc.tohoku.ac.jp/english/wp-content/uploads/2025/05/FGL-FAQ_20260501.pdf' },
+    { label: 'Tohoku University International Excellence Scholarship', url: 'https://www.insc.tohoku.ac.jp/english/scholarships-for-international-students-tohoku-university-international-excellence-scholarship/' },
+    { label: 'Gateway College Application Guide, fall 2027 (PDF)', url: 'https://admissions.tohoku.ac.jp/en/adcms/wp-content/uploads/2026/08/ApplicationGuideGWC2027Fall.pdf' },
     { label: 'Gateway College — admissions', url: 'https://admissions.tohoku.ac.jp/en/admissions/undergraduate/gateway_college/' }
   ],
-  lastVerified: '2026-09-18'
+  lastVerified: '2026-12-25'
 },
 
 {
@@ -2484,23 +2474,10 @@ window.UNIPATH.universities.push(
     otherTests: 'Set out in the application guide.',
     internationalQualifications: 'Applicants normally need 12 years of school education completed outside Japan, or an equivalent qualification; Okayama also accepts 11 years plus a MEXT-designated preparatory course.'
   },
-  costs: {
-    breakdown: { tuition: 535800, billed: 817800, includes: 'annual tuition of ¥535,800 paid in two instalments of ¥267,900, plus a one-time admission fee of ¥282,000 payable shortly after the offer' },
-    academicYear: '2025–2026',
-    currency: 'JPY',
-    headline: '¥535,800 tuition per year',
-    items: [
-      { label: 'Tuition (per year, 2025 estimate)', amount: 535800 },
-      { label: 'Tuition instalment (twice a year)', amount: 267900 },
-      { label: 'Admission fee (one-time, 2025 estimate)', amount: 282000 }
-    ],
-    billedSubtotal: 817800,
-    totalText: '¥535,800 a year plus a one-time ¥282,000 admission fee',
-    note: 'Okayama labels these figures as 2025 estimates on its Discovery Program pages.'
-  },
+  costs: {"breakdown": {"tuition": 642960, "billed": 924960, "includes": "annual tuition of ¥642,960 after the reduction for international Discovery students, plus a one-time admission fee of ¥282,000"}, "academicYear": "2027 entry", "currency": "JPY", "headline": "¥642,960 tuition per year", "items": [{"label": "Tuition per year, after the reduction", "amount": 642960}, {"label": "Admission fee — one-time", "amount": 282000}], "billedSubtotal": 924960, "totalText": "¥642,960 a year plus a one-time ¥282,000 admission fee", "note": "The standard tuition for international students entering in 2027 is ¥1,339,500; the Discovery Scholarship brings it down to the level Japanese students pay.", "source": "https://discovery.okayama-u.ac.jp/en/prospective_students/tuition_and_fees/", "verified": "2026-12-25"},
   scholarships: {
-    fullRide: { available: true, internationalEligible: true, basis: 'merit', covers: { tuition: true, housing: false, meals: false, insurance: false, books: false, stipend: true }, renewable: true, competitiveness: 'MEXT places are limited and highly competitive.', howToApply: 'Through the MEXT scholarship route linked from the programme pages.', note: 'The MEXT scholarship covers the admission fee and tuition, pays ¥117,000 a month and includes flights at the start and end of the four-year programme. Housing and food come out of the stipend.' },
-    merit: [],
+    fullRide: { available: true, internationalEligible: true, basis: 'merit', covers: { tuition: true, housing: false, meals: false, insurance: false, books: false, stipend: true }, renewable: true, competitiveness: "MEXT places are limited and, in principle, go to applicants from ASEAN and African countries.", source: 'https://discovery.okayama-u.ac.jp/en/prospective_students/s/', verified: '2026-12-25', detailsSource: 'https://discovery.okayama-u.ac.jp/en/prospective_students/s/', detailsVerified: '2026-12-25', howToApply: 'Through the MEXT scholarship route linked from the programme pages.', note: 'The MEXT scholarship covers the admission fee and tuition, pays ¥117,000 a month and includes flights at the start and end of the four-year programme. Housing and food come out of the stipend.' },
+    merit: [{"name": "Discovery Scholarship", "amount": "Tuition reduced from ¥1,339,500 to ¥642,960 a year", "eligibility": "All international students of the Discovery Program", "basis": "automatic", "deadline": null, "deadlineScope": "no-separate-application", "application": null, "renewable": null, "note": "A full tuition waiver is given only to outstanding students.", "internationalEligible": true, "firstYearEligible": true, "source": "https://discovery.okayama-u.ac.jp/en/prospective_students/s/", "verified": "2026-12-25"}, {"name": "JASSO scholarship for new arrivals", "amount": "¥48,000 a month for the first six months after arrival", "eligibility": "Students living outside Japan when admitted", "basis": "merit", "deadline": null, "application": "Okayama University applies on behalf of its new students.", "renewable": null, "note": null, "internationalEligible": true, "source": "https://discovery.okayama-u.ac.jp/en/prospective_students/s/", "verified": "2026-12-25", "deadlineScope": "no-separate-application"}],
     needBased: { availableToInternational: null, meetsFullNeed: false, needBlindInternational: null, forms: [], deadlines: null, note: 'Not confirmed during this check.' }
   },
   photos: { main: null, gallery: [], city: null },
@@ -2510,8 +2487,8 @@ window.UNIPATH.universities.push(
     { label: 'Discovery Program - scholarships', url: 'https://discovery.okayama-u.ac.jp/en/prospective_students/s/' },
     { label: 'About — history and facts', url: 'https://www.okayama-u.ac.jp/eng/about_okayama_university/History.html' }
   ],
-  verification: { level: 'partial', checked: ['English-taught degree','tuition and admission fee','entry qualification routes','MEXT coverage','english (accepted tests and the no-minimum policy)'], unconfirmed: ['2027 application dates','application fee'] },
-  lastVerified: '2026-09-23'
+  verification: { level: 'partial', checked: ['English-taught degree','tuition and admission fee','entry qualification routes','MEXT coverage','english (accepted tests and the no-minimum policy)'], unconfirmed: [] },
+  lastVerified: '2026-12-25'
 },
 
 {

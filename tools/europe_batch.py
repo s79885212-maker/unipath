@@ -25,13 +25,16 @@ for path in sorted((ROOT/'research/europe').glob('country-*.json'))+sorted((ROOT
   r['admissions']['applicationFee']['currency']=cur
   if x.get('fee') is not None:r['admissions']['applicationFee'].update(x['fee'])
   r['english'].update(x['english']);r['academics'].update(x['academic']);r['costs']=x['costs'];r['scholarships']['needBased']['note']=x.get('fundingNote')
-  r['sources']=[{'label':v['label'],'url':v['url'],'verified':x.get('verified','2026-11-22')} for v in x['sources']]
+  if x.get('fullRide'):r['scholarships']['fullRide']=x['fullRide']
+  r['scholarships']['merit']=x.get('merit',[])
+  if x.get('englishTaughtAny'):r['englishTaught']=True  # an English-taught route exists; its fields are not confirmed
+  r['sources']=[{'label':v['label'],'url':v['url'],'verified':v.get('verified') or x.get('verified','2026-11-22')} for v in x['sources']]
   r['admissions']['recommendations']=x.get('recommendations');r['admissions']['essay']=x.get('essay');r['admissions']['interview']=x.get('interview')
   r['verification']['checked']=[L('Named programme, campus, teaching language and international entry route.','Указанная программа, кампус, язык обучения и маршрут иностранного абитуриента.')];r['verification']['unconfirmed']=x['gaps']
   route=x.get('route')
-  if route:r['admissionRequirements']=[route]
+  if route:r['admissionRequirements']=[route]+x.get('moreRoutes',[])
   if x.get('annualCost'):  # published yearly tuition range across the reviewed programmes
-   a=x['annualCost'];annual[r['id']]={'min':a['min'],'max':a['max'],'currency':cur,'basis':'tuition','year':r['costs'].get('academicYear'),'source':r['costs']['source'],'verified':x.get('verified')}
+   a=x['annualCost'];annual[r['id']]={'min':a['min'],'max':a['max'],'currency':cur,'basis':'tuition','year':r['costs'].get('academicYear'),'source':r['costs']['source'],'verified':a.get('verified') or x.get('verified')}
    if a.get('note'):annual[r['id']]['note']=a['note']
   elif r['costs'].get('status')=='confirmed' and str(r['costs'].get('academicYear','')).startswith('2027') and r['costs'].get('breakdown',{}).get('tuition') is not None:
    n=r['costs']['breakdown']['tuition'];annual[r['id']]={'min':n,'max':n,'currency':cur,'basis':'tuition','year':r['costs']['academicYear'],'source':r['costs']['source'],'verified':x.get('verified','2026-11-22')}

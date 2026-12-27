@@ -1193,27 +1193,22 @@ window.UNIPATH.universities.push(
   admissions: {
     platforms: ['POSTECH international undergraduate admissions portal'],
     deadlines: [
-      { name: '2027 Spring — International Admissions (non-Korean applicants)', kind: 'application-window', entryTerm: 'Spring', entryYear: '2027', dateISO: '2026-09-02', date: '25 August – 2 September 2026', binding: false, appliesTo: 'International undergraduate applicants', conditions: 'Preliminary admission announcement in mid-November 2026, university announcement in mid-December 2026, enrolment in December 2026; the academic year begins on 22 February 2027. POSTECH states that no interview is required on this track and that key dates may change.', status: 'confirmed', source: 'https://adm-iu.postech.ac.kr/user/comm/menu/3317587a17a23d4dacdb9ffc4762bf4a/content/index.do', verified: '2026-10-07', note: 'POSTECH’s overview lists this track for 2027 Spring entry; no application period for a later intake is published.' }
+      { name: '2027 Spring — International Admissions (non-Korean applicants)', kind: 'application-window', entryTerm: 'Spring', entryYear: '2027', dateISO: '2026-09-02', date: '25 August – 2 September 2026', binding: false, appliesTo: 'International undergraduate applicants', conditions: 'Preliminary admission announcement in mid-November 2026, university announcement in mid-December 2026, enrolment in December 2026; the academic year begins on 2 March 2027. POSTECH states that no interview is required on this track and that key dates may change.', status: 'confirmed', source: 'https://adm-iu.postech.ac.kr/user/comm/menu/3317587a17a23d4dacdb9ffc4762bf4a/content/index.do', verified: '2026-10-07', note: null },
+      {"name": "2027 Fall — International Admissions (non-Korean applicants)", "kind": "application-window", "entryTerm": "Fall", "entryYear": "2027", "date": "Late March – early April 2027", "binding": false, "appliesTo": "International undergraduate applicants", "conditions": "The guidelines come out in late January or early February 2027; the results follow in late June 2027. POSTECH states that key dates may change.", "status": "not-confirmed", "source": "https://adm-iu.postech.ac.kr/user/comm/menu/3317587a17a23d4dacdb9ffc4762bf4a/content/index.do", "verified": "2026-12-25", "note": "The exact days are not published yet."}
     ],
-    applicationFee: { amount: null, currency: 'KRW', waiverAvailableToInternational: null, waiver: null, note: 'Not confirmed during this check.' },
+    applicationFee: { amount: 60000, currency: 'KRW', waiverAvailableToInternational: false, waiver: null, note: "Non-refundable and cannot be waived (Spring 2027 guideline).", source: 'https://adm-iu.postech.ac.kr/comm/cmfile/download.do?encFileGrpSeq=cc2ba150020190627ad899352ae4d036&encFileSeq=82c441f65591f55a229cf6d79a4d6b8a', verified: '2026-12-25' },
     documents: ['School transcripts and graduation certificate', 'English proficiency evidence', 'Documents listed in the international admission guide'],
-    recommendations: null,
-    essay: null,
+    recommendations: "One letter, emailed directly by the recommender on the POSTECH form.",
+    essay: "A personal statement is required.",
     interview: 'POSTECH states that an interview is not required for the international admissions track.',
     notes: ['POSTECH participates in the Global Korea Scholarship through the embassy track only.']
   },
-  english: {
-    ielts: { min: null, recommended: null, note: 'Not confirmed during this check.' },
-    toefl: { min: null, recommended: null, scales: [], note: 'Not confirmed during this check.' },
-    duolingo: { min: null, recommended: null, note: 'Not confirmed during this check.' },
-    waiver: null,
-    note: 'Accepted English evidence is set in the international admission guide, which was not read during this check.'
-  },
+  english: {"ielts": {"min": null, "recommended": 6.5, "note": "IELTS Academic only. No minimum is set; 6.5 is the recommended score."}, "toefl": {"min": null, "recommended": 83, "scales": [{"period": "pre2026", "min": null, "recommended": 83}, {"period": "post2026", "min": null, "recommended": "4.0+"}], "note": "TOEFL iBT only, without the Home Edition or MyBest scores. No minimum is set; 83 (4.0+ on the new scale) is recommended."}, "duolingo": {"min": null, "recommended": null, "note": "Not accepted: only TOEFL iBT, IELTS Academic, TEPS and TOEIC are taken."}, "waiver": "Not required from graduates of a high school taught in English (with an official MOI letter) or citizens of Australia, Canada, Ireland, New Zealand, South Africa, the United Kingdom and the United States.", "note": "An English test is mandatory. TEPS 327 and TOEIC 800 are the other recommended scores. Results must be less than two years old. Read in the Spring 2027 guideline; the Fall 2027 one is due in early 2027.", "source": "https://adm-iu.postech.ac.kr/comm/cmfile/download.do?encFileGrpSeq=cc2ba150020190627ad899352ae4d036&encFileSeq=82c441f65591f55a229cf6d79a4d6b8a", "verified": "2026-12-25"},
   academics: {
     gpa: null,
-    sat: { policy: 'unknown', note: 'Korean universities admit international students by document screening under their own rules; the US test-optional classification does not apply. Whether SAT results are accepted or required was not confirmed here.' },
-    act: { policy: 'unknown', note: 'The US test-optional classification does not apply to this admission route.' },
-    otherTests: 'Not confirmed during this check.',
+    sat: {"policy": "optional", "note": "SAT, ACT, AP, IB or A-Level results are optional but recommended. Strong mathematics and science results are valued; superscores are not accepted.", "source": "https://adm-iu.postech.ac.kr/comm/cmfile/download.do?encFileGrpSeq=cc2ba150020190627ad899352ae4d036&encFileSeq=82c441f65591f55a229cf6d79a4d6b8a", "verified": "2026-12-25"},
+    act: {"policy": "optional", "note": "SAT, ACT, AP, IB or A-Level results are optional but recommended. Strong mathematics and science results are valued; superscores are not accepted.", "source": "https://adm-iu.postech.ac.kr/comm/cmfile/download.do?encFileGrpSeq=cc2ba150020190627ad899352ae4d036&encFileSeq=82c441f65591f55a229cf6d79a4d6b8a", "verified": "2026-12-25"},
+    otherTests: "AP, IB, A-Level, national exam results and olympiad certificates can be added.",
     internationalQualifications: 'Applicants normally need 12 years of school education completed outside Korea (or an equivalent qualification); Korean universities also set separate rules for applicants of overseas Korean descent.'
   },
   costs: {
@@ -1262,11 +1257,11 @@ window.UNIPATH.universities.push(
   scholarships: {
     fullRide: { guaranteed: true, available: true, internationalEligible: true, basis: 'admission', covers: { tuition: true, housing: false, meals: false, insurance: false, books: false, stipend: true }, renewable: true, competitiveness: 'Granted to every student admitted through International Admissions I', howToApply: 'No separate application \u2014 the award is made with admission.', note: 'POSTECH gives every admitted international student a full tuition waiver for the first semester and a monthly living allowance of ₩500,000 with no grade requirement. From the second semester the waiver continues, for up to eight semesters in all, only with a GPA of at least 3.0 out of 4.3 in the previous semester. Housing and meals are not listed as covered.' },
     merit: [
-      { name: 'Full tuition waiver', amount: 'Full tuition for up to 8 semesters', eligibility: 'All students admitted through International Admissions', deadline: null, application: 'Automatic with admission', renewable: true, note: 'The first semester is unconditional; continuing needs a GPA of at least 3.0 out of 4.3 in the previous semester.' },
-      { name: 'Living stipend', amount: '\u20a9500,000 a month, including vacation periods', eligibility: 'International admissions students', deadline: null, application: 'Automatic with admission', renewable: true, note: 'POSTECH states there is no GPA requirement for the stipend.' },
-      { name: 'Travel reimbursement', amount: 'One-way economy airfare to Korea plus domestic travel, up to \u20a92,500,000', eligibility: 'New international students', deadline: null, application: 'Automatic with admission', renewable: false, note: null },
-      { name: 'TOPIK bonus', amount: '\u20a9300,000, one-time', eligibility: 'Students who reach TOPIK level 4 or higher during a semester', deadline: null, application: null, renewable: false, note: null },
-      { name: 'Learning voucher', amount: '\u20a910,000,000 in total, \u20a92,500,000 a year', eligibility: 'Students enrolled from 2024 onwards, after three semesters', deadline: null, application: null, renewable: true, note: null }
+      { name: 'Full tuition waiver', amount: 'Full tuition for up to 8 semesters', eligibility: 'All students admitted through International Admissions', deadline: null, deadlineScope: 'no-separate-application', application: 'Automatic with admission', renewable: true, note: 'The first semester is unconditional; continuing needs a GPA of at least 3.0 out of 4.3 in the previous semester.', source: 'https://adm-iu.postech.ac.kr/user/comm/menu/e2afb97fa1b8f43c574be0dabef78f87/content/index.do', verified: '2026-12-25' },
+      { name: 'Living stipend', amount: '\u20a9500,000 a month, including vacation periods', eligibility: 'International admissions students', deadline: null, deadlineScope: 'no-separate-application', application: 'Automatic with admission', renewable: true, note: 'POSTECH states there is no GPA requirement for the stipend.', source: 'https://adm-iu.postech.ac.kr/user/comm/menu/e2afb97fa1b8f43c574be0dabef78f87/content/index.do', verified: '2026-12-25' },
+      { name: 'Travel reimbursement', amount: 'One-way economy airfare to Korea plus domestic travel, up to \u20a92,500,000', eligibility: 'New international students', deadline: null, deadlineScope: 'no-separate-application', application: 'Automatic with admission', renewable: false, note: null, source: 'https://adm-iu.postech.ac.kr/user/comm/menu/e2afb97fa1b8f43c574be0dabef78f87/content/index.do', verified: '2026-12-25' },
+      { name: 'TOPIK bonus', amount: '\u20a9300,000, one-time', eligibility: 'Students who reach TOPIK level 4 or higher during a semester', deadline: "After enrolment", deadlineScope: 'as-stated', application: null, renewable: false, note: null, source: 'https://adm-iu.postech.ac.kr/user/comm/menu/e2afb97fa1b8f43c574be0dabef78f87/content/index.do', verified: '2026-12-25' },
+      { name: 'Learning voucher', amount: "₩11,000,000 in total", eligibility: "Students admitted in 2026 or later, after three semesters", deadline: "After enrolment", deadlineScope: 'as-stated', application: null, renewable: true, note: null, source: 'https://adm-iu.postech.ac.kr/user/comm/menu/e2afb97fa1b8f43c574be0dabef78f87/content/index.do', verified: '2026-12-25' }
     ],
     needBased: { availableToInternational: null, meetsFullNeed: false, needBlindInternational: null, forms: [], deadlines: null, note: 'POSTECH awards the international package on admission rather than on financial need.' },
     source: 'https://adm-iu.postech.ac.kr/user/comm/menu/e2afb97fa1b8f43c574be0dabef78f87/content/index.do',
@@ -1274,6 +1269,7 @@ window.UNIPATH.universities.push(
   },
   photos: { main: null, gallery: [], city: null },
   sources: [
+    { label: "Admissions guideline, Spring 2027 (PDF, pages 13–28)", url: 'https://adm-iu.postech.ac.kr/comm/cmfile/download.do?encFileGrpSeq=cc2ba150020190627ad899352ae4d036&encFileSeq=82c441f65591f55a229cf6d79a4d6b8a' },
     {
       "label": "International undergraduate admissions guide",
       "url": "https://adm-iu.postech.ac.kr/user/admission/guide/international.do"
@@ -1296,7 +1292,7 @@ window.UNIPATH.universities.push(
     }
   ],
   verification: { level: 'partial', checked: ['new international undergraduate route','expected 2027 application window','interview rule','GKS embassy track participation','language of instruction share','scholarship package (waiver, stipend, travel, TOPIK bonus, voucher)'], unconfirmed: ['tuition figure before the waiver','English test scores','exact deadlines'] },
-  lastVerified: '2026-09-23'
+  lastVerified: '2026-12-25'
 },
 
 {
@@ -1308,7 +1304,7 @@ window.UNIPATH.universities.push(
   region: 'Ulsan',
   type: 'National research university (science and engineering)',
   brand: { c1: '#003f7d', c2: '#00203f', initials: 'UNI' },
-  description: 'A national science and engineering university in Ulsan that teaches in English and gives newly admitted international undergraduates a full tuition waiver in their first semester, with merit-based waivers afterwards.',
+  description: "A national science and engineering university in Ulsan that teaches in English. About 50 international places for fall 2027 come with a full tuition waiver in the first semester and waivers based on grades afterwards.",
   englishTaught: true,
   languageOfInstruction: 'English',
   programs: ['engineering','computer-science','biology','mathematics','business'],
@@ -1324,9 +1320,9 @@ window.UNIPATH.universities.push(
   admissions: {
     platforms: ['UNIST international undergraduate online application'],
     deadlines: [
-      { name: 'Fall 2027 undergraduate admission — online application', kind: 'application-window', entryTerm: 'Fall', entryYear: '2027', dateISO: '2027-01-22', date: '2 December 2026 – 22 January 2027', time: '16:00', timezone: 'KST', binding: false, appliesTo: 'International undergraduate applicants', conditions: 'Online application and documents from 09:00 on 2 December 2026 to 16:00 KST on 22 January 2027, through studyinkorea.go.kr. Evaluation 8 March – 9 April 2027, with interviews possible between 29 March and 9 April; results expected 7 May 2027; registration deposit 7–18 May 2027.', status: 'confirmed', source: 'https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do', verified: '2026-10-01', note: 'From UNIST’s Fall 2027 Undergraduate Admission Guidelines; UNIST notes the schedule may change.' }
+      { name: 'Fall 2027 undergraduate admission — online application', kind: 'application-window', entryTerm: 'Fall', entryYear: '2027', dateISO: '2027-01-22', date: '2 December 2026 – 22 January 2027', time: '16:00', timezone: 'KST', binding: false, appliesTo: 'International undergraduate applicants', conditions: 'Online application and documents from 09:00 on 2 December 2026 to 16:00 KST on 22 January 2027, through studyinkorea.go.kr. Evaluation 8 March – 9 April 2027, with interviews possible between 29 March and 9 April; results expected 7 May 2027; registration deposit 7–18 May 2027.', status: 'confirmed', source: 'https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do', verified: '2026-12-27', note: 'From UNIST’s Fall 2027 Undergraduate Admission Guidelines; UNIST notes the schedule may change.' }
     ],
-    applicationFee: { amount: null, currency: 'KRW', waiverAvailableToInternational: null, waiver: null, note: 'Not confirmed during this check.' },
+    applicationFee: { amount: 50000, currency: 'KRW', waiverAvailableToInternational: false, waiver: null, note: "₩50,000 for document screening; no extra fee for the interview. It is non-refundable and cannot be waived.", source: 'https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do?articleNo=306812&attachNo=591437&mode=download', verified: '2026-12-27' },
     documents: ['School transcripts and graduation certificate', 'English test report taken within two years of the online application deadline (unless exempt)', 'Documents listed in the admission guideline'],
     recommendations: null,
     essay: null,
@@ -1350,14 +1346,14 @@ window.UNIPATH.universities.push(
   costs: {
     "breakdown": {
       "tuition": 3316500,
-      "tuitionText": "₩3,316,500 per semester for engineering (₩2,795,500 for business), fully waived for new international students",
+      "tuitionText": "₩3,316,500 per semester for engineering (₩2,795,500 for business), fully waived in the first semester for students admitted with the scholarship",
       "period": "semester",
       "includes": "the published semester tuition before the waiver; accommodation, food and insurance are handled by the separate living scholarships",
       "published": true
     },
     "academicYear": "2026–2027",
     "currency": "KRW",
-    "headline": "₩3,316,500 per semester, waived for new international students",
+    "headline": "₩3,316,500 per semester, waived with the scholarship",
     "items": [
       {
         "label": "Tuition — engineering (per semester)",
@@ -1368,13 +1364,13 @@ window.UNIPATH.universities.push(
         "amount": 2795500
       },
       {
-        "label": "Tuition actually paid by a new international student",
+        "label": "First-semester tuition with the scholarship",
         "amount": 0
       }
     ],
     "billedSubtotal": null,
-    "totalText": "Published tuition is ₩3,316,500 a semester for engineering and ₩2,795,500 for business, and every freshman international student receives a full tuition scholarship",
-    "note": "All international freshmen receive a full tuition waiver in their first semester. For their second semester, the published freshman exception requires 12 credits and GPA 2.0 for full tuition support. After that, 12 credits and GPA 2.7 qualify for a full waiver, while GPA 2.0 qualifies for half. Living-scholarship tiers are assigned on admission and have their own renewal criteria. Meals mean two per day during the semester. Health-insurance payments of KRW 75,000/month are reimbursed against proof. Housing and personal costs remain separate.",
+    "totalText": "Published tuition is ₩3,316,500 a semester for engineering and ₩2,795,500 for business, and it is fully waived in the first semester for students admitted with the scholarship",
+    "note": "Freshmen admitted with the scholarship receive a full tuition waiver in their first semester. For their second semester, the published freshman exception requires 12 credits and GPA 2.0 for full tuition support. After that, 12 credits and GPA 2.7 qualify for a full waiver, while GPA 2.0 qualifies for half. Living-scholarship tiers are assigned on admission and have their own renewal criteria. Meals mean two per day during the semester. Health-insurance payments of KRW 75,000/month are reimbursed against proof. Housing and personal costs remain separate.",
     "source": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
     "verified": "2026-11-17"
   },
@@ -1391,9 +1387,9 @@ window.UNIPATH.universities.push(
         "books": false
       },
       "renewable": true,
-      "competitiveness": "Every freshman receives the full tuition scholarship; the living scholarship tier is set by UNIST on acceptance.",
-      "howToApply": "Applied automatically to admitted international students.",
-      "note": "All international freshmen receive a full tuition waiver in their first semester. For their second semester, the published freshman exception requires 12 credits and GPA 2.0 for full tuition support. After that, 12 credits and GPA 2.7 qualify for a full waiver, while GPA 2.0 qualifies for half. Living-scholarship tiers are assigned on admission and have their own renewal criteria. Meals mean two per day during the semester. Health-insurance payments of KRW 75,000/month are reimbursed against proof. Housing and personal costs remain separate.",
+      "competitiveness": "About 50 places for fall 2027. UNIST may also admit extra students on a non-scholarship track; the living scholarship tier is set by UNIST on acceptance.",
+      "howToApply": "No separate application; it does not apply to offers on the non-scholarship track.",
+      "note": "Freshmen admitted with the scholarship receive a full tuition waiver in their first semester. For their second semester, the published freshman exception requires 12 credits and GPA 2.0 for full tuition support. After that, 12 credits and GPA 2.7 qualify for a full waiver, while GPA 2.0 qualifies for half. Living-scholarship tiers are assigned on admission and have their own renewal criteria. Meals mean two per day during the semester. Health-insurance payments of KRW 75,000/month are reimbursed against proof. Housing and personal costs remain separate.",
       "source": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
       "verified": "2026-11-17"
     },
@@ -1401,11 +1397,11 @@ window.UNIPATH.universities.push(
       {
         "name": "International undergraduate tuition waiver",
         "amount": "Full tuition in semester one; conditional renewal from semester two",
-        "eligibility": "All international freshmen receive a full tuition waiver in their first semester. For their second semester, the published freshman exception requires 12 credits and GPA 2.0 for full tuition support. After that, 12 credits and GPA 2.7 qualify for a full waiver, while GPA 2.0 qualifies for half. Living-scholarship tiers are assigned on admission and have their own renewal criteria. Meals mean two per day during the semester. Health-insurance payments of KRW 75,000/month are reimbursed against proof. Housing and personal costs remain separate.",
+        "eligibility": "International freshmen admitted within the quota of about 50 places, not on the non-scholarship track",
         "deadline": null,
         "application": "Automatic",
         "renewable": true,
-        "note": "All international freshmen receive a full tuition waiver in their first semester. For their second semester, the published freshman exception requires 12 credits and GPA 2.0 for full tuition support. After that, 12 credits and GPA 2.7 qualify for a full waiver, while GPA 2.0 qualifies for half. Living-scholarship tiers are assigned on admission and have their own renewal criteria. Meals mean two per day during the semester. Health-insurance payments of KRW 75,000/month are reimbursed against proof. Housing and personal costs remain separate.",
+        "note": "Freshmen admitted with the scholarship receive a full tuition waiver in their first semester. For their second semester, the published freshman exception requires 12 credits and GPA 2.0 for full tuition support. After that, 12 credits and GPA 2.7 qualify for a full waiver, while GPA 2.0 qualifies for half. Living-scholarship tiers are assigned on admission and have their own renewal criteria. Meals mean two per day during the semester. Health-insurance payments of KRW 75,000/month are reimbursed against proof. Housing and personal costs remain separate.",
         "source": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
         "verified": "2026-11-17",
         "internationalEligible": true,
@@ -1496,8 +1492,8 @@ window.UNIPATH.universities.push(
   admissions: {
     platforms: ['Handong Global University online application'],
     deadlines: [
-      { name: 'Fall 2027 — application submission', kind: 'application-window', entryTerm: 'Fall', entryYear: '2027', dateISO: '2027-03-15', date: '1 February – 15 March 2027', time: '17:00', binding: false, appliesTo: 'International applicants', conditions: 'Applications close at 5 PM on 15 March 2027. First-step results on 10 April 2027 (3 PM); interview on 14 April 2027; final admission announcement on 30 April 2027 (3 PM); registration by 15 June 2027 (5 PM).', status: 'confirmed', source: 'https://www.handong.edu/eng/admission/undergraduate/application/overview/', verified: '2026-10-05', note: 'Handong publishes these dates as a chart on its application overview page; the time zone is not stated.' },
-      { name: 'Spring 2027 — application submission', kind: 'application-window', entryTerm: 'Spring', entryYear: '2027', dateISO: '2026-09-15', date: '1 August – 15 September 2026', time: '17:00', binding: false, appliesTo: 'International applicants', conditions: 'This round has closed. Final admission announcement on 30 October 2026; registration by 15 December 2026.', status: 'confirmed', source: 'https://www.handong.edu/eng/admission/undergraduate/application/overview/', verified: '2026-10-05', note: null }
+      { name: 'Fall 2027 — application submission', kind: 'application-window', entryTerm: 'Fall', entryYear: '2027', dateISO: '2027-03-15', date: '1 February – 15 March 2027', time: '17:00', binding: false, appliesTo: 'International applicants', conditions: 'Applications close at 5 PM on 15 March 2027. First-step results on 10 April 2027 (3 PM); interview on 14 April 2027; final admission announcement on 30 April 2027 (3 PM); registration by 15 June 2027 (5 PM).', status: 'confirmed', source: 'https://www.handong.edu/eng/admission/undergraduate/application/overview/', verified: '2026-12-27', note: 'Handong publishes these dates as a chart on its application overview page; the time zone is not stated.' },
+      { name: 'Spring 2027 — application submission', kind: 'application-window', entryTerm: 'Spring', entryYear: '2027', dateISO: '2026-09-15', date: '1 August – 15 September 2026', time: '17:00', binding: false, appliesTo: 'International applicants', conditions: 'This round has closed. Final admission announcement on 30 October 2026; registration by 15 December 2026.', status: 'confirmed', source: 'https://www.handong.edu/eng/admission/undergraduate/application/overview/', verified: '2026-12-27', note: null }
     ],
     applicationFee: { amount: null, currency: 'KRW', waiverAvailableToInternational: null, waiver: null, note: 'Not confirmed during this check.' },
     documents: ['School transcripts and graduation certificate', 'English proficiency evidence', 'Documents listed in the admission guideline'],
@@ -1573,11 +1569,11 @@ window.UNIPATH.universities.push(
         "books": false
       },
       "renewable": true,
-      "competitiveness": "Cornerstone is limited to 15 selected recipients, including freshmen and transfers.",
+      "competitiveness": "Cornerstone is limited to 15 selected recipients, including freshmen and transfers. It is not open to every country; top students from the other countries are considered for the Presidential Scholarship.",
       "howToApply": "Applied for with the admission application.",
       "note": "Cornerstone Type A covers admission, tuition, dormitory and meals during semesters, plus about KRW 200,000/month. Vacation housing and two meals a day apply only to the first two vacations of year one. Insurance remains the student’s expense. Renewal requires GPA at least 3.0, dormitory residence and TOPIK 2 from semester five; maximum eight semesters for freshmen.",
       "source": "https://www.handong.edu/eng/admission/undergraduate/scholarship/new/",
-      "verified": "2026-11-17"
+      "verified": "2026-12-27"
     },
     "merit": [
       {
@@ -1589,10 +1585,12 @@ window.UNIPATH.universities.push(
         "renewable": true,
         "note": "Cornerstone Type A covers admission, tuition, dormitory and meals during semesters, plus about KRW 200,000/month. Vacation housing and two meals a day apply only to the first two vacations of year one. Insurance remains the student’s expense. Renewal requires GPA at least 3.0, dormitory residence and TOPIK 2 from semester five; maximum eight semesters for freshmen.",
         "source": "https://www.handong.edu/eng/admission/undergraduate/scholarship/new/",
-        "verified": "2026-11-17",
+        "verified": "2026-12-27",
         "internationalEligible": true,
         "firstYearEligible": true
       },
+      {"name": "Presidential Scholarship", "amount": "100% of tuition and the dormitory fee for 4 years", "eligibility": "Top students from countries that are not eligible for the Cornerstone Scholarship; the student and the parents must not be Korean citizens", "deadline": null, "application": null, "renewable": true, "note": "Renewal requires a GPA of at least 3.0 each semester.", "source": "https://www.handong.edu/eng/admission/undergraduate/scholarship/new/", "verified": "2026-12-27", "internationalEligible": true, "firstYearEligible": true},
+      {"name": "Outstanding International Students", "amount": "50% of tuition and no admission fee", "eligibility": "Top 10% by the document screening and interview score", "deadline": null, "application": null, "renewable": true, "note": "Renewal requires a GPA of at least 3.0 each semester.", "source": "https://www.handong.edu/eng/admission/undergraduate/scholarship/new/", "verified": "2026-12-27", "internationalEligible": true, "firstYearEligible": true},
       {
         "name": "Scholarship for Academic Performance",
         "amount": "Continued tuition support based on GPA and English score",
@@ -1611,7 +1609,7 @@ window.UNIPATH.universities.push(
         "eligibility": "Valid IELTS 5.5 or TOEFL iBT 85; countries with English as a first language are excluded. This is a scholarship threshold, not a published bachelor admission minimum.",
         "note": "From semester two, different GPA and English rules apply, including IELTS 6.0. The first-semester waiver does not establish annual funding.",
         "source": "https://www.handong.edu/eng/admission/undergraduate/scholarship/new/",
-        "verified": "2026-11-17"
+        "verified": "2026-12-27"
       }
     ],
     "needBased": {
@@ -1630,7 +1628,7 @@ window.UNIPATH.universities.push(
     { label: 'Undergraduate admission overview', url: 'https://www.handong.edu/eng/admission/undergraduate/application/overview/' },
     { label: 'About — history and facts', url: 'https://handong.edu/site/handong-en/v1/about.jsp' }
   ],
-  verification: { level: 'partial', checked: ['English-taught programmes','Cornerstone Scholarship coverage and conditions','tuition per semester by area of study'], unconfirmed: ['English scores','2027 dates','application fee'] },
+  verification: { level: 'partial', checked: ['English-taught programmes','Cornerstone Scholarship coverage and conditions','tuition per semester by area of study'], unconfirmed: ['English scores', "which countries are eligible for Cornerstone",'application fee'] },
   lastVerified: '2026-10-05'
 },
 

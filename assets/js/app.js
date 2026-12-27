@@ -217,6 +217,7 @@
     'unknown': 'SAT/ACT policy not checked'
   };
   function satLabel(u) {
+    if (u.academics && u.academics.sat && has(u.academics.sat.cardLabel)) return u.academics.sat.cardLabel;
     if (u.admissionRequirements) return 'Route-specific SAT/ACT rules — see profile';
     var t = u.academics && u.academics.sat;
     if (t && has(t.label)) return t.label;
@@ -324,8 +325,9 @@
   function recInfo(t) { return REC_BASIS[recBasis(t)]; }
   /* Short IELTS label for cards/compare: minimum, else the published level with what it is. */
   function ieltsLabel(u) {
-    if (u.admissionRequirements) return 'Route-specific IELTS — see profile';
     var t = u.english && u.english.ielts;
+    if (t && has(t.cardLabel)) return t.cardLabel;
+    if (u.admissionRequirements) return 'Route-specific IELTS — see profile';
     if (!t) return null;
     if (t.status === 'conflict') return TEST_STATUS.conflict;
     if (testVaries(t)) return has(t.min) ? 'University minimum ' + (typeof t.min === 'number' ? t.min.toFixed(1) : t.min) + ', varies by programme' : variesLabel(t);
@@ -858,6 +860,7 @@
   }
   function awardDeadlineHtml(u, award) {
     if (award.deadlineScope === 'no-separate-application') return esc('Automatic consideration — no separate scholarship application');
+    if (award.deadlineScope === 'as-stated' && has(award.deadline)) return '<span>' + esc(award.deadline) + '</span>';
     var dates = awardDates(u, award);
     if (!dates.length) return '<span class="unknown">Award deadline link not verified — see the dated entries below and the official award page</span>' +
       (has(award.deadline) ? '<br><span class="small muted">' + esc(award.deadline) + '</span>' : '');
@@ -1459,6 +1462,8 @@
     if (meritList(u).length) {
       return '<span class="badge badge-accent">' + meritList(u).length + ' merit scholarship' + (meritList(u).length > 1 ? 's' : '') + '</span>';
     }
+    var outside = ((u.scholarships && u.scholarships.merit) || []).filter(function (m) { return has(m.cardLabel) && internationalFirstYearAward(m); })[0];
+    if (outside) return '<span class="badge badge-accent">' + esc(outside.cardLabel) + '</span>';
     return '<span class="badge">Aid not checked</span>';
   }
 

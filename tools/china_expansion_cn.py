@@ -216,7 +216,7 @@ cn('shanghai-jiao-tong-university', 'Shanghai Jiao Tong University', 'SJTU', T('
 
 # ---------------------------------------------------------------- Zhejiang University
 zj = 'https://iczu.zju.edu.cn/admissionsen/95565/list.htm'
-zj_cat = 'https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/50c3b8da-7f16-4719-893d-0d4478864f63.pdf'
+zj_cat = 'https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/3253b974-ae35-4349-b5ce-33327054e39c.pdf'
 cn('zhejiang-university', 'Zhejiang University', 'ZJU', T('Hangzhou', 'Ханчжоу'), T('Zhejiang', 'Чжэцзян'),
    T('Bachelor’s degrees for international students, autumn 2027: Chinese-taught majors across 13 disciplines (four to six years) on the Zijingang and other Hangzhou campuses; some majors are taught in English.',
      'Бакалавриат для иностранцев, осень 2027: специальности на китайском в 13 областях (от четырёх до шести лет) в кампусе Zijingang и других кампусах Ханчжоу; часть специальностей — на английском.'),
@@ -529,7 +529,7 @@ cn('tianjin-university', 'Tianjin University', 'TJU', T('Tianjin', 'Тяньцз
    gaps=[T('The full list of English-taught majors.', 'Полный список специальностей на английском.')])
 
 # ---------------------------------------------------------------- Beijing Institute of Technology
-bi = 'https://isc.bit.edu.cn/docs/2026-11/013d3159013a4ba28b2398ee055cd2e0.pdf'
+bi = 'https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf'
 bi_n = 'https://isc.bit.edu.cn/eventsnotices/969805853df048bfa3c500f1eccbfa4f.htm'
 cn('beijing-institute-of-technology', 'Beijing Institute of Technology', 'BIT', T('Beijing', 'Пекин'), T('Beijing', 'Пекин'),
    T('Four-year bachelor’s degrees for international students, autumn 2027, taught in Chinese or English, in Beijing (Zhongguancun, Liangxiang) and Zhuhai, including the BIT–Bauman Moscow State Technical University double degree in Zhuhai.', 'Четырёхлетний бакалавриат для иностранцев, осень 2027, на китайском или английском, в Пекине (Чжунгуаньцунь, Лянсян) и Чжухае, включая двойной диплом BIT — МГТУ им. Баумана в Чжухае.'),
@@ -547,7 +547,7 @@ cn('beijing-institute-of-technology', 'Beijing Institute of Technology', 'BIT', 
                NO_LIVING, T('CN¥23,000–57,000 a year, by programme', 'CN¥23 000–57 000 в год в зависимости от программы'),
                [(T('Chinese-taught', 'На китайском'), 23000), (T('English-taught', 'На английском'), 30000), (T('BIT–BMSTU double degree (Zhuhai)', 'Двойной диплом BIT — МГТУ им. Баумана (Чжухай)'), 57000)]),
    annual={'min': 23000, 'max': 57000},
-   deadlines=[CB(APP, 'regular', '2027-06-01', bi, 'Application Deadline: June 1, 2027'),
+   deadlines=[CB(APP, 'regular', '2027-06-01', bi, '截止日期：2027年6月1日'),
               CB(T('BIT International Student Scholarship — application deadline', 'BIT International Student Scholarship — срок подачи'), 'scholarship', '2027-05-01', bi, '申请截止日期：2027年5月1日', applies=SCH_APPL)],
    funding=T('Chinese Government Scholarship Type A (Chinese-taught only), Beijing Government Scholarship (Beijing campus, deadline 1 May 2027), Guangdong scholarship CN¥10,000 a year (Zhuhai) and the BIT International Student Scholarship (deadline 1 May 2027).', 'Стипендия правительства Китая Type A (только на китайском), стипендия правительства Пекина (пекинский кампус, до 1 мая 2027), стипендия Гуандуна CN¥10 000 в год (Чжухай) и BIT International Student Scholarship (до 1 мая 2027).'),
    sources=[(T('2027 bachelor guide (PDF, pages 5–8)', 'Руководство 2027 по бакалавриату (PDF, с. 5–8)'), bi), (T('Admissions notice, 14 October 2026', 'Объявление о приёме, 14 октября 2026'), bi_n)],

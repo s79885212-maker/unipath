@@ -248,7 +248,7 @@ window.UNIPATH.match = {
     'osaka-university':        { currency: 'JPY', basis: 'tuition', min: 535800, max: 535800, note: 'Standard national-university rate' },
     'hokkaido-university':     { currency: 'JPY', basis: 'tuition', min: 535800, max: 535800, note: 'Standard national-university rate' },
     'university-of-tsukuba':   { currency: 'JPY', basis: 'tuition', min: 535800, max: 535800 },
-    'okayama-university':      { currency: 'JPY', basis: 'tuition', min: 535800, max: 535800 },
+    'okayama-university':      { currency: 'JPY', basis: 'tuition', min: 642960, max: 642960 },
     'hitotsubashi-university': { currency: 'JPY', basis: 'tuition', min: 535800, max: 535800, note: 'Standard national-university rate' },
     'miyazaki-international-college': { currency: 'JPY', basis: 'tuition', min: 680000, max: 680000, note: 'Published 2022–23 figures, before international waivers' },
 
@@ -403,7 +403,7 @@ window.UNIPATH.match = {
     'waseda-university':       { currency: 'JPY', basis: 'tuition', min: 1200000, max: 1800000 },
     'sophia-university':       { currency: 'JPY', basis: 'tuition', min: 1442000, max: 1668650 },
     'ritsumeikan-apu':         { currency: 'JPY', basis: 'tuition', min: 1455000, max: 1655000, note: 'Before any tuition-reduction scholarship' },
-    'tohoku-university':       { currency: 'JPY', basis: 'tuition', min: 535800, max: 535800 },
+    'tohoku-university':       { currency: 'JPY', basis: 'tuition', min: 900000, max: 900000 },
     /* South Korea — tuition per year (two semesters) */
     'seoul-national-university': { currency: 'KRW', basis: 'tuition', min: 4900000, max: 6000000 },
     'kaist':                   { currency: 'KRW', basis: 'tuition', min: 0, max: 0, note: 'Tuition is covered for every admitted international student' },
@@ -565,31 +565,33 @@ Object.assign(window.UNIPATH.match.annualCost, {
   },
   "fudan-university": {
     "min": 23000,
-    "max": 42000,
+    "max": 140000,
     "currency": "CNY",
     "basis": "tuition",
     "year": "2027–2028",
     "source": "https://iso.fudan.edu.cn/_upload/article/files/5d/a1/df540f4e4a349f162e96aa8bf3e8/050090ab-7d76-45ab-bde6-91ac7906323c.pdf",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "note": "Chinese-taught CN¥23,000–42,000; English-taught CN¥75,000–140,000"
   },
   "shanghai-jiao-tong-university": {
     "min": 50000,
-    "max": 50000,
+    "max": 198000,
     "currency": "CNY",
     "basis": "tuition",
     "year": "2027–2028",
     "source": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/387",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "note": "Chinese-taught CN¥50,000; English-taught CN¥100,000–198,000"
   },
   "zhejiang-university": {
     "min": 19800,
-    "max": 29800,
+    "max": 200000,
     "currency": "CNY",
     "basis": "tuition",
     "year": "2027–2028",
-    "source": "https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/50c3b8da-7f16-4719-893d-0d4478864f63.pdf",
+    "source": "https://iczu.zju.edu.cn/_upload/article/files/0f/d6/b10d4dee4017b5f2898acb548c3a/3253b974-ae35-4349-b5ce-33327054e39c.pdf",
     "verified": "2026-12-15",
-    "note": "Chinese-taught majors only"
+    "note": "Chinese-taught CN¥19,800–29,800; English-taught CN¥42,800–200,000"
   },
   "nanjing-university": {
     "min": 21000,
@@ -620,13 +622,13 @@ Object.assign(window.UNIPATH.match.annualCost, {
   },
   "xian-jiaotong-university": {
     "min": 20000,
-    "max": 40000,
+    "max": 180000,
     "currency": "CNY",
     "basis": "tuition",
     "year": "2027–2028",
     "source": "https://sie.xjtu.edu.cn/info/1223/5671.htm",
     "verified": "2026-12-15",
-    "note": "Chinese-taught majors only"
+    "note": "Chinese-taught CN¥20,000–40,000; engineering in English CN¥180,000"
   },
   "harbin-institute-of-technology": {
     "min": 20000,
@@ -672,7 +674,7 @@ Object.assign(window.UNIPATH.match.annualCost, {
     "currency": "CNY",
     "basis": "tuition",
     "year": "2027–2028",
-    "source": "https://isc.bit.edu.cn/docs/2026-11/013d3159013a4ba28b2398ee055cd2e0.pdf",
+    "source": "https://isc.bit.edu.cn/docs/2026-12/ded3e059a11647918d2770a810faa0b7.pdf",
     "verified": "2026-12-15"
   },
   "xiamen-university": {

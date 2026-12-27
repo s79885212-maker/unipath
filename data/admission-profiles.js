@@ -1818,20 +1818,8 @@
     admissions: {
       applicationFee: { amount: 17000, currency: 'JPY', waiverAvailableToInternational: null, waiver: null, note: 'Tohoku\'s standard undergraduate application fee. Gateway College may set its own amount in the Application Guide 2027 — confirm there.' }
     },
-    costs: {
-      academicYear: 'Current (Tohoku University fees page)',
-      currency: 'JPY',
-      headline: '¥535,800 tuition per year',
-      items: [
-        { label: 'Admission fee — one-time', amount: 282000 },
-        { label: 'Tuition per year', amount: 535800 },
-        { label: 'University House Aobayama dormitory (per month)', amount: 36000, note: 'Rent, maintenance and rental items; utilities extra (FGL figure)' },
-        { label: 'Other living expenses (per month)', text: '¥70,000 – ¥80,000' }
-      ],
-      totalText: '¥535,800 per year plus a one-time ¥282,000 admission fee',
-      note: 'Standard national-university fees from Tohoku\'s undergraduate fees page. Tohoku says it is preparing tuition and admission-fee waivers and its own scholarships for Gateway College.'
-    },
-    sources: [{ label: 'Tohoku University — Fees & Expenses', url: 'https://www.tohoku.ac.jp/en/admissions/tutition_fees.html' }]
+    costs: {"academicYear": "2027 entry (planned amounts)", "currency": "JPY", "headline": "¥900,000 tuition per year (planned)", "breakdown": {"tuition": 900000, "billed": 1182000, "includes": "planned annual tuition of ¥900,000 for international students and a one-time admission fee of ¥282,000"}, "items": [{"label": "Admission fee — one-time", "amount": 282000}, {"label": "Tuition per year", "amount": 900000}], "billedSubtotal": 1182000, "totalText": "¥900,000 a year plus a one-time ¥282,000 admission fee", "note": "The Application Guide for fall 2027 gives ¥900,000 a year as the planned tuition for international students; Japanese students pay ¥535,800.", "source": "https://admissions.tohoku.ac.jp/en/adcms/wp-content/uploads/2026/08/ApplicationGuideGWC2027Fall.pdf", "verified": "2026-12-25"},
+    sources: [{ label: 'Gateway College Application Guide, fall 2027 (PDF)', url: 'https://admissions.tohoku.ac.jp/en/adcms/wp-content/uploads/2026/08/ApplicationGuideGWC2027Fall.pdf' }]
   });
 
   /* ---------- South Korea ---------- */

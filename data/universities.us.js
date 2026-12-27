@@ -1994,7 +1994,7 @@ window.UNIPATH.universities.push(
           name: "Berea College Tuition Promise Scholarship",
           amount: "Full tuition",
           eligibility: "All admitted students",
-          deadline: null,
+          deadline: null, deadlineScope: 'no-separate-application',
           application: "Automatic with admission",
           renewable: true,
           note: "Berea states this scholarship, combined with grants and scholarships, guarantees that a student will never pay tuition from personal income.",
