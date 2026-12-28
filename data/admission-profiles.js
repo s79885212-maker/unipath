@@ -1528,17 +1528,9 @@
   };
 
   P['kaist'] = {
-    english: {
-      ielts: { min: null, recommended: 6.5, note: 'KAIST\'s international admission guideline strongly recommends 6.5 or higher.' },
-      toefl: { min: null, recommended: 83, note: 'TOEFL iBT 83 or higher strongly recommended. TEPS (new) 326+ and TOEIC L&R 720+ are also listed.' },
-      duolingo: { min: null, recommended: null, note: 'Not listed in the admission guideline.' },
-      waiver: 'Exemptions exist for certain applicants — see the current admission guideline.',
-      note: 'These recommended scores come from KAIST\'s international undergraduate admission guideline (2023 edition), the latest one published online. The test must be taken within two years of the application deadline.'
-    },
-    sources: [{ label: 'KAIST international undergraduate admission (2023 admission guideline)', url: 'https://admission.kaist.ac.kr/intl-undergraduate' }],
     stats: {
       term: 'International undergraduate admission',
-      source: { label: 'KAIST international undergraduate admission', url: 'https://admission.kaist.ac.kr/intl-undergraduate' },
+      source: { label: 'KAIST 2027 international undergraduate guide', url: 'https://admission.kaist.ac.kr/wz/api/common/files/view/intl-undergraduate/pdf/Admissions_Guide_for_2027_admission.pdf' },
       official: { admitRate: null, note: 'KAIST publishes recommended English scores but no admitted-student averages.' },
       targets: {
         sat: 'If you submit one: Math 750+. Olympiad and research experience count heavily',
@@ -1852,12 +1844,6 @@
       note: 'From the tuition table in SNU\'s 2027 Spring admissions guide (2026 rates, subject to change). SNU collects tuition before each semester; its 2024 average was about ₩6.0m a year.'
     },
     sources: [{ label: 'SNU 2027 Spring Undergraduate Admissions Guide for International Students', url: 'https://en.snu.ac.kr/admission/overview/notice?md=v&bbsidx=170606' }]
-  });
-
-  patch('kaist', {
-    admissions: {
-      applicationFee: { amount: 80000, currency: 'KRW', waiverAvailableToInternational: false, waiver: 'The fee is not waivable (2023 admission guideline — the latest published online).', note: 'KRW 80,000 or US$80, non-refundable.' }
-    }
   });
 
   patch('yonsei-university', {

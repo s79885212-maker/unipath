@@ -172,9 +172,9 @@ window.UNIPATH.universities.push(
   description: "A science and technology university in Daejeon offering admitted international undergraduates tuition support, KRW 350,000 per month and medical insurance under its scholarship rules.",
   englishTaught: true,
   languageOfInstruction: 'English (most undergraduate courses are taught in English by policy)',
-  programs: ['engineering','computer-science','mathematics','biology','business','economics','social-sciences'],
+  programs: ['engineering','computer-science','mathematics','biology','business'],
   englishTaughtPrograms: ['engineering','computer-science','mathematics','biology','business'],
-  programNote: 'KAIST undergraduates enter without a declared major and choose their department after the first year. Its strengths are engineering, computer science, natural sciences and mathematics.',
+  programNote: "Everyone enters without a major and chooses a department in the second year, with no extra requirements. The 2027 guide lists natural and life sciences, engineering, computing, AI, and Business and Technology Management. There is no transfer admission: students from another university start as freshmen.",
   links: {
     website: 'https://www.kaist.ac.kr/en/',
     admissions: 'https://www.kaist.ac.kr/en/html/admission/0201.html',
@@ -183,7 +183,7 @@ window.UNIPATH.universities.push(
     scholarships: 'https://www.kaist.ac.kr/en/html/edu/03100502.html',
     financialAid: 'https://www.kaist.ac.kr/en/html/edu/03100501.html',
     programs: 'https://www.kaist.ac.kr/en/html/edu/03.html',
-    cost: 'https://admission.kaist.ac.kr/intl-undergraduate'
+    cost: 'https://admission.kaist.ac.kr/intl-undergraduate/support/coa'
   },
   admissions: {
     "platforms": [
@@ -204,14 +204,14 @@ window.UNIPATH.universities.push(
         "conditions": "Closes at 18:00 KST. Recommendation letters by 29 October; interviews, if needed, on 22 December 2026; decision on 7 January 2027 at 10:00 KST; reply before February.",
         "status": "confirmed",
         "source": "https://admission.kaist.ac.kr/intl-undergraduate/application/ApplicationGuide/ApplicationTimeline",
-        "verified": "2026-11-17",
+        "verified": "2026-12-28",
         "note": null,
         "cycleEvidence": {
           "basis": "page-context",
           "entryTerm": "Spring or Fall",
           "entryYear": "2027",
           "source": "https://admission.kaist.ac.kr/intl-undergraduate/application/ApplicationGuide/ApplicationTimeline",
-          "verified": "2026-11-17",
+          "verified": "2026-12-28",
           "quote": "Application Timeline for 2027 Admissions"
         }
       },
@@ -229,14 +229,14 @@ window.UNIPATH.universities.push(
         "conditions": "Fall track only. Application and documents by 14 January 2027, 18:00 KST. Recommendation letters by 21 January, 18:00 KST. The 25 March result is an admission announcement.",
         "status": "confirmed",
         "source": "https://admission.kaist.ac.kr/intl-undergraduate/application/ApplicationGuide/ApplicationTimeline",
-        "verified": "2026-11-17",
+        "verified": "2026-12-28",
         "note": null,
         "cycleEvidence": {
           "basis": "page-context",
           "entryTerm": "Fall",
           "entryYear": "2027",
           "source": "https://admission.kaist.ac.kr/intl-undergraduate/application/ApplicationGuide/ApplicationTimeline",
-          "verified": "2026-11-17",
+          "verified": "2026-12-28",
           "quote": "Application Timeline for 2027 Admissions"
         }
       },
@@ -251,7 +251,7 @@ window.UNIPATH.universities.push(
         "conditions": "KAIST admits to a spring or a fall track.",
         "status": "confirmed",
         "source": "https://admission.kaist.ac.kr/intl-undergraduate/application/ApplicationGuide/ApplicationTimeline",
-        "verified": "2026-09-24",
+        "verified": "2026-12-28",
         "note": null
       },
       {
@@ -265,59 +265,27 @@ window.UNIPATH.universities.push(
         "timezone": "KST",
         "status": "confirmed",
         "source": "https://admission.kaist.ac.kr/intl-undergraduate/application/ApplicationGuide/ApplicationTimeline",
-        "verified": "2026-11-17",
+        "verified": "2026-12-28",
         "cycleEvidence": {
           "basis": "page-context",
           "entryTerm": "Fall",
           "entryYear": "2027",
           "source": "https://admission.kaist.ac.kr/intl-undergraduate/application/ApplicationGuide/ApplicationTimeline",
-          "verified": "2026-11-17",
+          "verified": "2026-12-28",
           "quote": "Application Timeline for 2027 Admissions"
         }
       }
     ],
-    "applicationFee": {
-      "amount": 80000,
-      "currency": "KRW",
-      "waiverAvailableToInternational": false,
-      "waiver": "The fee is not waivable (2023 admission guideline — the latest published online).",
-      "note": "KRW 80,000 or US$80, non-refundable."
-    },
-    "documents": [
-      "Academic transcripts",
-      "English proficiency test taken within two years of the online application deadline"
-    ],
-    "recommendations": null,
-    "essay": null,
-    "interview": null,
-    "notes": [
-      "Your English proficiency test must be taken within two years prior to the online application deadline."
-    ]
+    "applicationFee": {"amount": 80, "currency": "USD", "waiverAvailableToInternational": false, "waiver": "One exception: nationals of the UN list of least developed countries who have lived there since birth and rank in the top 5% of their grade could ask for a waiver. For 2027 entry the requests closed on 3 September (Early) and 15 October 2026 (Regular).", "note": "Non-refundable. The amount in won is announced separately. After payment the track (Early or Regular) cannot be changed.", "source": "https://admission.kaist.ac.kr/wz/api/common/files/view/intl-undergraduate/pdf/Admissions_Guide_for_2027_admission.pdf", "verified": "2026-12-28"},
+    "documents": ["Application form with the essay answers", "Transcripts from every high school attended, covering the final two or three years", "Copy of the passport or national ID", "At least one official exam result: SAT, ACT, AP, IB, A-Level, or a national school-leaving or university entrance exam", "English test report (TOEFL iBT, IELTS, TOEIC or TEPS), unless exempt", "Optional: up to five honours or awards with proof, a school profile, a school report"],
+    "recommendations": "Optional since the 2027 cycle but highly recommended: up to two letters in English, sent online by the recommender.",
+    "essay": "Five questions inside the application form: a STEM question of your own and why you ask it, activities you devoted yourself to, thinking differently, cooperation and care for others, and your background.",
+    "interview": "Only if KAIST needs one: online, on 22 December 2026 for Early and 3 March 2027 for Regular. Selected applicants are told by email.",
+    "notes": ["KAIST does not disclose its evaluation process or scores.", "For the Regular track the English test must be taken on or after 4 February 2025.", "Admission cannot be deferred. After admission the guide asks for a bank statement of about US$3,200 for the visa documents."]
   },
-  english: {
-    ielts: { min: null, recommended: null, note: 'KAIST does not publish the undergraduate minimum on the pages consulted. For reference, its graduate programmes list IELTS 6.5.' },
-    toefl: { min: null, recommended: null, note: 'KAIST does not publish the undergraduate minimum on the pages consulted. For reference, its graduate programmes list TOEFL iBT 83.' },
-    duolingo: { min: null, recommended: null, note: 'Not confirmed on the pages consulted.' },
-    waiver: null,
-    note: 'Undergraduate English minimums are published in KAIST\'s annual international admission guideline PDF. The graduate figures above are given only as a rough reference and should not be treated as the undergraduate requirement.'
-  },
-  academics: {
-    gpa: null,
-    sat: { policy: null, note: 'Check the current international admission guideline PDF.' },
-    act: { policy: null, note: 'Check the current international admission guideline PDF.' },
-    otherTests: null,
-    internationalQualifications: null
-  },
-  costs: {
-    status: 'confirmed',
-    breakdown: { published: false },
-    academicYear: null,
-    currency: 'KRW',
-    headline: 'Tuition covered for admitted international students',
-    items: [],
-    totalText: null,
-    note: 'Because KAIST states it offers a full scholarship to every admitted international student, tuition is not the planning constraint here. Living costs in Daejeon are additional, partly offset by the monthly allowance.'
-  },
+  english: {"ielts": {"min": null, "recommended": 6.5, "note": "Recommended score; no minimum is set."}, "toefl": {"min": null, "recommended": 83, "scales": [{"period": "pre2026", "min": null, "recommended": 83}, {"period": "post2026", "min": null, "recommended": 4.5}], "note": "Recommended score; ITP and home or online versions are not accepted."}, "duolingo": {"min": null, "recommended": null, "note": "Not accepted."}, "waiver": "Exempt: citizens of the English-speaking countries listed in the guide, and applicants whose high school taught in English (with an official letter from the school).", "note": "An English test is required unless you are exempt. TOEIC 720 and TEPS 326 are the other recommended scores. Results must be less than two years old.", "source": "https://admission.kaist.ac.kr/wz/api/common/files/view/intl-undergraduate/pdf/Admissions_Guide_for_2027_admission.pdf", "verified": "2026-12-28"},
+  academics: {"gpa": {"min": null, "note": "No minimum grade is published in the 2027 guide."}, "sat": {"policy": "required-alternatives", "note": "At least one official result is required: SAT, ACT, AP, IB, A-Level or a national school-leaving or university entrance exam. Strong results in mathematics and science are encouraged; no minimum is published.", "source": "https://admission.kaist.ac.kr/wz/api/common/files/view/intl-undergraduate/pdf/Admissions_Guide_for_2027_admission.pdf", "verified": "2026-12-28"}, "act": {"policy": "required-alternatives", "note": "At least one official result is required: SAT, ACT, AP, IB, A-Level or a national school-leaving or university entrance exam. Strong results in mathematics and science are encouraged; no minimum is published.", "source": "https://admission.kaist.ac.kr/wz/api/common/files/view/intl-undergraduate/pdf/Admissions_Guide_for_2027_admission.pdf", "verified": "2026-12-28"}, "otherTests": "AP, IB, A-Level or a national exam can be used instead of the SAT or ACT. Results of a national exam need a one-page summary of the exam.", "internationalQualifications": "High school must be finished by 31 August 2027 for autumn entry. Applicants must hold foreign citizenship only, and neither parent may be a Korean citizen; applicants of Korean origin need all their schooling outside Korea."},
+  costs: {"status": "confirmed", "breakdown": {"published": true, "period": "year", "includes": "One year at the main campus: two semesters of tuition, a shared double room for eight months, food and health insurance for twelve months, and books."}, "academicYear": null, "currency": "KRW", "headline": "Tuition covered for admitted international students", "items": [{"label": "Tuition, two semesters (covered by the KAIST scholarship)", "amount": 6866000}, {"label": "National health insurance, 12 months (covered by the KAIST scholarship)", "amount": 916680}, {"label": "Housing, shared double room, eight months", "amount": 1328000}, {"label": "Food, three meals a day all year", "amount": 5475000}, {"label": "Books", "amount": 300000}], "totalText": "₩14,885,680 a year in essential costs before the scholarship", "note": "The scholarship covers tuition and health insurance and adds ₩350,000 a month. KAIST estimates that ₩3,359,000 a year is then left for the student to pay, including a phone. The page does not name the year, and its scholarship subtotal does not add up exactly, so treat this as a guide.", "source": "https://admission.kaist.ac.kr/intl-undergraduate/support/coa", "verified": "2026-12-28"},
   scholarships: {
     "fullRide": {
       "available": true,
@@ -337,7 +305,7 @@ window.UNIPATH.universities.push(
       "howToApply": "Select KAIST scholarship in the Statement of Financial Resources of the admission application. No separate process.",
       "note": "The undergraduate scholarship covers tuition for eight semesters, KRW 350,000 per month and medical insurance. After the freshman year, retain a GPA above 2.7/4.3. Housing and meals are paid from the allowance and are not separately promised.",
       "source": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
-      "verified": "2026-11-17"
+      "verified": "2026-12-28"
     },
     "merit": [
       {
@@ -349,7 +317,7 @@ window.UNIPATH.universities.push(
         "renewable": true,
         "note": "The undergraduate scholarship covers tuition for eight semesters, KRW 350,000 per month and medical insurance. After the freshman year, retain a GPA above 2.7/4.3. Housing and meals are paid from the allowance and are not separately promised.",
         "source": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
-        "verified": "2026-11-17"
+        "verified": "2026-12-28"
       },
       {
         "name": "Academic Promotion Scholarships",
@@ -385,15 +353,19 @@ window.UNIPATH.universities.push(
       "url": "https://www.kaist.ac.kr/en/html/edu/03100501.html"
     },
     {
-      "label": "KAIST international undergraduate admission (2023 admission guideline)",
-      "url": "https://admission.kaist.ac.kr/intl-undergraduate"
+      "label": "KAIST 2027 international undergraduate guide",
+      "url": "https://admission.kaist.ac.kr/wz/api/common/files/view/intl-undergraduate/pdf/Admissions_Guide_for_2027_admission.pdf"
+    },
+    {
+      "label": "KAIST cost of attendance",
+      "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/coa"
     },
     {
       "label": "KAIST undergraduate scholarship",
       "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist"
     }
   ],
-  lastVerified: '2026-09-16'
+  lastVerified: '2026-12-28'
 },
 
 {
@@ -1313,36 +1285,24 @@ window.UNIPATH.universities.push(
   links: {
     website: 'https://www.unist.ac.kr/',
     admissions: 'https://admu-intl.unist.ac.kr/admission/guidelines/',
-    applicationPortal: 'https://admu-intl.unist.ac.kr/',
+    applicationPortal: 'https://studyinkorea.go.kr/',
     scholarships: 'https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do',
     cost: 'https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do'
   },
   admissions: {
-    platforms: ['UNIST international undergraduate online application'],
+    platforms: ["Study in Korea portal (studyinkorea.go.kr), choosing UNIST"],
     deadlines: [
-      { name: 'Fall 2027 undergraduate admission — online application', kind: 'application-window', entryTerm: 'Fall', entryYear: '2027', dateISO: '2027-01-22', date: '2 December 2026 – 22 January 2027', time: '16:00', timezone: 'KST', binding: false, appliesTo: 'International undergraduate applicants', conditions: 'Online application and documents from 09:00 on 2 December 2026 to 16:00 KST on 22 January 2027, through studyinkorea.go.kr. Evaluation 8 March – 9 April 2027, with interviews possible between 29 March and 9 April; results expected 7 May 2027; registration deposit 7–18 May 2027.', status: 'confirmed', source: 'https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do', verified: '2026-12-27', note: 'From UNIST’s Fall 2027 Undergraduate Admission Guidelines; UNIST notes the schedule may change.' }
+      { name: 'Fall 2027 undergraduate admission — online application', kind: 'application-window', entryTerm: 'Fall', entryYear: '2027', dateISO: '2027-01-22', date: '2 December 2026 – 22 January 2027', time: '16:00', timezone: 'KST', binding: false, appliesTo: 'International undergraduate applicants', conditions: 'Online application and documents from 09:00 on 2 December 2026 to 16:00 KST on 22 January 2027, through studyinkorea.go.kr. Evaluation 8 March – 9 April 2027, with interviews possible between 29 March and 9 April; results expected 7 May 2027; registration deposit 7–18 May 2027.', status: 'confirmed', source: 'https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do', verified: '2026-12-28', cycleEvidence: {"basis": "page-context", "entryTerm": "Fall", "entryYear": "2027", "source": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do?articleNo=306812&attachNo=591437&mode=download", "verified": "2026-12-28", "quote": "Fall 2027 Undergraduate Admission Guidelines for International Applicants"}, note: 'From UNIST’s Fall 2027 Undergraduate Admission Guidelines; UNIST notes the schedule may change.' }
     ],
     applicationFee: { amount: 50000, currency: 'KRW', waiverAvailableToInternational: false, waiver: null, note: "₩50,000 for document screening; no extra fee for the interview. It is non-refundable and cannot be waived.", source: 'https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do?articleNo=306812&attachNo=591437&mode=download', verified: '2026-12-27' },
-    documents: ['School transcripts and graduation certificate', 'English test report taken within two years of the online application deadline (unless exempt)', 'Documents listed in the admission guideline'],
-    recommendations: null,
-    essay: null,
-    interview: null,
-    notes: ['From the second year a tuition waiver depends on results: 12 credits or more with a GPA of 2.7 or above gives a full waiver, and a GPA of 2.0 or above gives a half waiver.']
+    documents: ["Application form", "High school transcript for the last three years", "High school diploma or certificate of expected graduation", "English test report (TOEFL, IELTS, TEPS or TOEIC), unless exempt", "Passport or ID of the applicant and both parents, and proof of the family relationship", "Optional: up to five awards, exam results (IB, A-Level, SAT, ACT, national exams), TOPIK, a school profile"],
+    recommendations: "Not in the document list of the Fall 2027 guideline.",
+    essay: "A Personal Statement and Study Plan, written directly in the online application.",
+    interview: "Online, for applicants who pass the document screening, between 29 March and 9 April 2027. Documents and interview count 50% each; UNIST may skip the interview.",
+    notes: ["You choose Engineering or Business when you apply. Documents not in English need a notarised English translation.", 'From the second year a tuition waiver depends on results: 12 credits or more with a GPA of 2.7 or above gives a full waiver, and a GPA of 2.0 or above gives a half waiver.']
   },
-  english: {
-    ielts: { min: null, recommended: null, note: 'An English test report is required, taken within two years before the online application deadline. Applicants from the USA, Canada, the UK, Australia, New Zealand and Ireland are exempt. The minimum scores were not read during this check.' },
-    toefl: { min: null, recommended: null, scales: [], note: 'Accepted; the minimum was not read during this check.' },
-    duolingo: { min: null, recommended: null, note: 'Not confirmed during this check.' },
-    waiver: 'Applicants from the USA, Canada, the UK, Australia, New Zealand and Ireland do not submit an English test report.',
-    note: 'Test reports must be recent — within two years of the application deadline.'
-  },
-  academics: {
-    gpa: null,
-    sat: { policy: 'unknown', note: 'Admission is by document screening under the international route; the US test-optional classification does not apply.' },
-    act: { policy: 'unknown', note: 'The US test-optional classification does not apply to this admission route.' },
-    otherTests: 'Not confirmed during this check.',
-    internationalQualifications: 'Applicants normally need 12 years of school education completed outside Korea (or an equivalent qualification); Korean universities also set separate rules for applicants of overseas Korean descent.'
-  },
+  english: {"ielts": {"min": null, "recommended": null, "note": "Accepted. The Fall 2027 guideline publishes no minimum score."}, "toefl": {"min": null, "recommended": null, "scales": [], "note": "Accepted. The Fall 2027 guideline publishes no minimum score."}, "duolingo": {"min": null, "recommended": null, "note": "Not in the list of accepted tests: TOEFL, IELTS, TEPS and TOEIC."}, "waiver": "Applicants from the USA, Canada, the UK, Australia, New Zealand and Ireland do not submit an English test report.", "note": "Test reports must be recent — within two years of the application deadline.", "source": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do?articleNo=306812&attachNo=591437&mode=download", "verified": "2026-12-28"},
+  academics: {"gpa": {"min": null, "note": "No minimum grade is published in the Fall 2027 guideline."}, "sat": {"policy": "optional", "note": "Optional: SAT, ACT, IB and A-Level results can be added as supplementary documents.", "source": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do?articleNo=306812&attachNo=591437&mode=download", "verified": "2026-12-28"}, "act": {"policy": "optional", "note": "Optional: SAT, ACT, IB and A-Level results can be added as supplementary documents.", "source": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do?articleNo=306812&attachNo=591437&mode=download", "verified": "2026-12-28"}, "otherTests": "National exam results and TOPIK can also be added; none of them is required.", "internationalQualifications": "High school must be finished before the Fall 2027 semester starts. Foreign citizens apply if neither parent is a Korean citizen. GED, homeschooling and online schooling are not recognised."},
   costs: {
     "breakdown": {
       "tuition": 3316500,
@@ -1372,7 +1332,7 @@ window.UNIPATH.universities.push(
     "totalText": "Published tuition is ₩3,316,500 a semester for engineering and ₩2,795,500 for business, and it is fully waived in the first semester for students admitted with the scholarship",
     "note": "Freshmen admitted with the scholarship receive a full tuition waiver in their first semester. For their second semester, the published freshman exception requires 12 credits and GPA 2.0 for full tuition support. After that, 12 credits and GPA 2.7 qualify for a full waiver, while GPA 2.0 qualifies for half. Living-scholarship tiers are assigned on admission and have their own renewal criteria. Meals mean two per day during the semester. Health-insurance payments of KRW 75,000/month are reimbursed against proof. Housing and personal costs remain separate.",
     "source": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
-    "verified": "2026-11-17"
+    "verified": "2026-12-28"
   },
   scholarships: {
     "fullRide": {
@@ -1391,7 +1351,7 @@ window.UNIPATH.universities.push(
       "howToApply": "No separate application; it does not apply to offers on the non-scholarship track.",
       "note": "Freshmen admitted with the scholarship receive a full tuition waiver in their first semester. For their second semester, the published freshman exception requires 12 credits and GPA 2.0 for full tuition support. After that, 12 credits and GPA 2.7 qualify for a full waiver, while GPA 2.0 qualifies for half. Living-scholarship tiers are assigned on admission and have their own renewal criteria. Meals mean two per day during the semester. Health-insurance payments of KRW 75,000/month are reimbursed against proof. Housing and personal costs remain separate.",
       "source": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
-      "verified": "2026-11-17"
+      "verified": "2026-12-28"
     },
     "merit": [
       {
@@ -1403,7 +1363,7 @@ window.UNIPATH.universities.push(
         "renewable": true,
         "note": "Freshmen admitted with the scholarship receive a full tuition waiver in their first semester. For their second semester, the published freshman exception requires 12 credits and GPA 2.0 for full tuition support. After that, 12 credits and GPA 2.7 qualify for a full waiver, while GPA 2.0 qualifies for half. Living-scholarship tiers are assigned on admission and have their own renewal criteria. Meals mean two per day during the semester. Health-insurance payments of KRW 75,000/month are reimbursed against proof. Housing and personal costs remain separate.",
         "source": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
-        "verified": "2026-11-17",
+        "verified": "2026-12-28",
         "internationalEligible": true,
         "firstYearEligible": true
       },
@@ -1414,7 +1374,7 @@ window.UNIPATH.universities.push(
         "deadline": null,
         "application": "Automatic",
         "renewable": true,
-        "note": "Renewal needs at least 12 credits and a GPA between 2.0 and 2.7 depending on the tier."
+        "note": "Renewal needs 12 credits and a GPA of 2.7 or above in the previous term."
       },
       {
         "name": "Global Uni-Star Scholarship (Silver)",
@@ -1423,7 +1383,7 @@ window.UNIPATH.universities.push(
         "deadline": null,
         "application": "Automatic",
         "renewable": true,
-        "note": null
+        "note": "Renewal needs 12 credits and a GPA of 2.7 or above in the previous term."
       },
       {
         "name": "Global Dream Scholarship",
@@ -1432,7 +1392,7 @@ window.UNIPATH.universities.push(
         "deadline": null,
         "application": "Automatic",
         "renewable": true,
-        "note": null
+        "note": "Renewal needs 12 credits and a GPA of 2.0 or above in the previous term."
       },
       {
         "name": "Health insurance reimbursement",
@@ -1453,16 +1413,16 @@ window.UNIPATH.universities.push(
       "note": "UNIST awards these on admission and academic results rather than on financial need."
     },
     "source": "http://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
-    "verified": "2026-09-24"
+    "verified": "2026-12-28"
   },
   photos: { main: null, gallery: [], city: null },
   sources: [
     { label: 'Undergraduate admission guidelines for international applicants', url: 'https://admu-intl.unist.ac.kr/admission/guidelines/' },
     { label: 'Scholarships', url: 'https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do' },
-    { label: '2026 Fall undergraduate admission guideline (PDF)', url: 'https://admu-intl.unist.ac.kr/wp-content/uploads/2014/12/2026-Fall-undergraduate-admission-guideline-for-International-applicant-updated.pdf' }
+    { label: "Fall 2027 undergraduate admission guideline (PDF)", url: "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do?articleNo=306812&attachNo=591437&mode=download" }
   ],
-  verification: { level: 'partial', checked: ['English-taught degrees','first-semester tuition waiver','tuition per semester by field','living scholarship tiers and conditions','health insurance reimbursement'], unconfirmed: ['English minimum scores','2027 dates','application fee'] },
-  lastVerified: '2026-09-23'
+  verification: { level: 'partial', checked: ['English-taught degrees','first-semester tuition waiver','tuition per semester by field','living scholarship tiers and conditions','health insurance reimbursement','Fall 2027 dates','application fee','documents and interview','accepted English tests'], unconfirmed: ['housing cost'] },
+  lastVerified: '2026-12-28'
 },
 
 {
@@ -1475,12 +1435,12 @@ window.UNIPATH.universities.push(
   founded: 1995,
   type: 'Private Christian university',
   brand: { c1: '#00437a', c2: '#00223d', initials: 'HGU' },
-  description: 'A private Christian university in Pohang with ten undergraduate programmes taught fully in English, including Global Management, Information Technology and US & International Law, and a scholarship that covers tuition and dormitory fees.',
+  description: "A private Christian university in Pohang. Four majors are taught fully in English: Global Management, US & International Law, Information Technology and Global Convergence Studies. Selected students from developing countries can get tuition and the dormitory covered.",
   englishTaught: true,
-  languageOfInstruction: 'Korean and English; ten programmes are taught 100% in English',
+  languageOfInstruction: "Korean and English; four majors are taught 100% in English",
   programs: ['business','computer-science','law','social-sciences','engineering','humanities'],
-  englishTaughtPrograms: ['business','computer-science','law','humanities'],
-  programNote: 'Handong states that about 40% of major courses are taught in English and that ten selected programmes — including Global Management, Information Technology, US & International Law and Global Korean Studies — are taught entirely in English.',
+  englishTaughtPrograms: ['business','computer-science','law','social-sciences'],
+  programNote: "Students enter without a major and choose in the second year, usually a double major. The 2027 guide names four majors taught 100% in English — Global Management, US & International Law, Information Technology and Global Convergence Studies — and says 43.9% of major courses are in English.",
   links: {
     website: 'https://www.handong.edu/eng/',
     admissions: 'https://www.handong.edu/eng/admission/undergraduate/application/overview/',
@@ -1492,30 +1452,18 @@ window.UNIPATH.universities.push(
   admissions: {
     platforms: ['Handong Global University online application'],
     deadlines: [
-      { name: 'Fall 2027 — application submission', kind: 'application-window', entryTerm: 'Fall', entryYear: '2027', dateISO: '2027-03-15', date: '1 February – 15 March 2027', time: '17:00', binding: false, appliesTo: 'International applicants', conditions: 'Applications close at 5 PM on 15 March 2027. First-step results on 10 April 2027 (3 PM); interview on 14 April 2027; final admission announcement on 30 April 2027 (3 PM); registration by 15 June 2027 (5 PM).', status: 'confirmed', source: 'https://www.handong.edu/eng/admission/undergraduate/application/overview/', verified: '2026-12-27', note: 'Handong publishes these dates as a chart on its application overview page; the time zone is not stated.' },
-      { name: 'Spring 2027 — application submission', kind: 'application-window', entryTerm: 'Spring', entryYear: '2027', dateISO: '2026-09-15', date: '1 August – 15 September 2026', time: '17:00', binding: false, appliesTo: 'International applicants', conditions: 'This round has closed. Final admission announcement on 30 October 2026; registration by 15 December 2026.', status: 'confirmed', source: 'https://www.handong.edu/eng/admission/undergraduate/application/overview/', verified: '2026-12-27', note: null }
+      { name: 'Fall 2027 — application submission', kind: 'application-window', entryTerm: 'Fall', entryYear: '2027', dateISO: '2027-03-15', date: '1 February – 15 March 2027', time: '17:00', timezone: 'KST', binding: false, appliesTo: 'International applicants', conditions: 'Applications close at 5 PM on 15 March 2027. First-step results on 10 April 2027 (3 PM); interview on 14 April 2027; final admission announcement on 30 April 2027 (3 PM); registration by 15 June 2027 (5 PM).', status: 'confirmed', source: 'https://www.handong.edu/eng/admission/undergraduate/application/overview/', verified: '2026-12-28', cycleEvidence: {"basis": "page-context", "entryTerm": "Fall", "entryYear": "2027", "source": "https://www.handong.edu/ext/bbs/download.dcp?id=16397", "verified": "2026-12-28", "quote": "2nd Round (Fall 2027 entry)"}, note: "The same dates are in the 2027 admission guide; all times are Korean time." },
+      { name: 'Spring 2027 — application submission', kind: 'application-window', entryTerm: 'Spring', entryYear: '2027', dateISO: '2026-09-15', date: '1 August – 15 September 2026', time: '17:00', timezone: 'KST', binding: false, appliesTo: 'International applicants', conditions: 'This round has closed. Final admission announcement on 30 October 2026; registration by 15 December 2026.', status: 'confirmed', source: 'https://www.handong.edu/eng/admission/undergraduate/application/overview/', verified: '2026-12-28', cycleEvidence: {"basis": "page-context", "entryTerm": "Spring", "entryYear": "2027", "source": "https://www.handong.edu/ext/bbs/download.dcp?id=16397", "verified": "2026-12-28", "quote": "1st Round (Spring 2027 entry)"}, note: null }
     ],
-    applicationFee: { amount: null, currency: 'KRW', waiverAvailableToInternational: null, waiver: null, note: 'Not confirmed during this check.' },
-    documents: ['School transcripts and graduation certificate', 'English proficiency evidence', 'Documents listed in the admission guideline'],
-    recommendations: null,
-    essay: null,
-    interview: null,
-    notes: ['Scholarship eligibility is limited to applicants who hold a nationality other than Korean and graduated from a high school outside Korea.']
+    applicationFee: {"amount": 100000, "currency": "KRW", "waiverAvailableToInternational": null, "waiver": null, "note": "Paid by bank transfer; transfer charges are extra. There is no separate fee for the interview, and the fee is not returned once the application is complete.", "source": "https://www.handong.edu/ext/bbs/download.dcp?id=16397", "verified": "2026-12-28"},
+    documents: ["Online application form, letter of consent, honour pledge and financial statement", "High school transcript for all years, with the grading scale and GPA", "High school graduation certificate or certificate of expected graduation", "Passports of the applicant and both parents, and a birth or family relation certificate", "Bank certificate for US$13,000 or more (optional for Cornerstone applicants)", "Recommended: a language score; required for the Cornerstone Scholarship"],
+    recommendations: "One letter, optional: from the principal or a teacher, a missionary, or a pastor.",
+    essay: "A personal statement and a study plan are optional. The Cornerstone Scholarship has its own form with a personal statement.",
+    interview: "Required for applicants who pass the document screening, online or in person, on 14 April 2027 for autumn entry. It counts for 50% of the final score.",
+    notes: ["The applicant and both parents must hold a nationality other than Korean."]
   },
-  english: {
-    ielts: { min: null, recommended: null, note: 'Not confirmed during this check.' },
-    toefl: { min: null, recommended: null, scales: [], note: 'Not confirmed during this check.' },
-    duolingo: { min: null, recommended: null, note: 'Not confirmed during this check.' },
-    waiver: null,
-    note: 'The admission guideline lists the accepted English evidence; the scores were not read during this check.'
-  },
-  academics: {
-    gpa: null,
-    sat: { policy: 'unknown', note: 'Admission is by document screening under the international route; the US test-optional classification does not apply.' },
-    act: { policy: 'unknown', note: 'The US test-optional classification does not apply to this admission route.' },
-    otherTests: 'Not confirmed during this check.',
-    internationalQualifications: 'Applicants normally need 12 years of school education completed outside Korea (or an equivalent qualification); Korean universities also set separate rules for applicants of overseas Korean descent.'
-  },
+  english: {"ielts": {"min": null, "recommended": 5.5, "note": "Recommended, not required for admission."}, "toefl": {"min": null, "recommended": 85, "scales": [], "note": "TOEFL iBT; recommended, not required for admission."}, "duolingo": {"min": null, "recommended": null, "note": "Not mentioned in the 2027 guide."}, "waiver": "Without a score, language ability is checked at the interview.", "note": "TOPIK 4 or New TEPS 285 are the other recommended scores. Cornerstone Scholarship applicants must submit a language certificate.", "source": "https://www.handong.edu/ext/bbs/download.dcp?id=16397", "verified": "2026-12-28"},
+  academics: {"gpa": {"min": null, "note": "No minimum grade for admission is published in the 2027 guide."}, "sat": {"policy": "optional", "note": "Optional: SAT, IB, AP and A-Level results can be added as supporting documents.", "source": "https://www.handong.edu/ext/bbs/download.dcp?id=16397", "verified": "2026-12-28"}, "act": {"policy": "unknown", "note": "The 2027 guide does not name the ACT.", "source": "https://www.handong.edu/ext/bbs/download.dcp?id=16397", "verified": "2026-12-28"}, "otherTests": "Optional: SAT, IB, AP and A-Level results can be added as supporting documents.", "internationalQualifications": "High school must be finished before the semester starts. Homeschooling, online schooling, adult education and equivalency exams such as the GED are not recognised."},
   costs: {
     "breakdown": {
       "tuition": 4023000,
@@ -1524,7 +1472,7 @@ window.UNIPATH.universities.push(
       "includes": "tuition for one semester; housing, food and living costs in Pohang are extra",
       "published": true
     },
-    "academicYear": "2025–2026",
+    "academicYear": "2027",
     "currency": "KRW",
     "headline": "₩4,023,000 tuition in the first semester",
     "items": [
@@ -1547,14 +1495,18 @@ window.UNIPATH.universities.push(
       {
         "label": "Tuition — combined humanities and engineering track",
         "amount": 3618000
+      },
+      {
+        "label": "Dormitory, per semester (approximate)",
+        "amount": 880000
       }
     ],
     "billedSubtotal": null,
-    "totalText": "About ₩7,866,000 in the first year for a freshman, before any scholarship",
-    "note": "These are the Fall 2025 rates published by Handong, which states that tuition is decided every January and is subject to change. The Cornerstone Scholarship can cover tuition and the dormitory fee for four years.",
-    "source": "https://www.handong.edu/eng/admission/undergraduate/tuition/",
-    "verified": "2026-09-24",
-    "status": "previous-cycle"
+    "totalText": "₩7,866,000 tuition in the first year (two semesters added up by UniAtlas), before any scholarship",
+    "note": "Rates per semester from the 2027 admission guide, which says they may change; the subject rates apply from the second year. The guide puts a meal at ₩4,500–10,000 and the dormitory at ₩880,000 a semester, both approximate. Health insurance is paid by the student: ₩500,000 a semester on the costs page, also approximate.",
+    "source": "https://www.handong.edu/ext/bbs/download.dcp?id=16397",
+    "verified": "2026-12-28",
+    "status": "confirmed"
   },
   scholarships: {
     "fullRide": {
@@ -1564,41 +1516,45 @@ window.UNIPATH.universities.push(
       "covers": {
         "tuition": true,
         "housing": true,
-        "meals": true,
+        "meals": null,
         "insurance": false,
         "books": false
       },
       "renewable": true,
-      "competitiveness": "Cornerstone is limited to 15 selected recipients, including freshmen and transfers. It is not open to every country; top students from the other countries are considered for the Presidential Scholarship.",
-      "howToApply": "Applied for with the admission application.",
-      "note": "Cornerstone Type A covers admission, tuition, dormitory and meals during semesters, plus about KRW 200,000/month. Vacation housing and two meals a day apply only to the first two vacations of year one. Insurance remains the student’s expense. Renewal requires GPA at least 3.0, dormitory residence and TOPIK 2 from semester five; maximum eight semesters for freshmen.",
+      "competitiveness": "The scholarship page limits it to 15 recipients, transfers included. It is meant for nationals of developing countries on the KOICA list; the top student from other countries is considered for the Presidential Scholarship.",
+      "howToApply": "Scholarship form and a language certificate, together with the admission application.",
+      "note": "Covers full tuition and the dormitory for up to eight regular semesters, part of the meals and ₩200,000 a month. Dormitory and two meals a day are also given in the first two vacations of year one. Insurance is paid by the student. To keep it: GPA 3.0 of 4.5 each semester, living in the dormitory, TOPIK 2 by the fourth semester, and faith education and spiritual training set by the university.",
       "source": "https://www.handong.edu/eng/admission/undergraduate/scholarship/new/",
-      "verified": "2026-12-27"
+      "verified": "2026-12-28"
     },
     "merit": [
       {
         "name": "Cornerstone Scholarship",
-        "amount": "Selected Cornerstone Type A: tuition, dormitory, meals and semester allowance",
-        "eligibility": "International applicants holding a non-Korean nationality who graduated from a high school outside Korea",
+        "amount": "Full tuition and dormitory, part of the meals and ₩200,000 a month",
+        "eligibility": "The applicant and both parents hold the nationality of a developing country on the KOICA list; applicants from other countries may be considered after a separate review. Handong looks for strong grades and the qualities of a Christian leader. A language certificate and the scholarship form are required.",
         "deadline": null,
         "application": "With the admission application",
         "renewable": true,
-        "note": "Cornerstone Type A covers admission, tuition, dormitory and meals during semesters, plus about KRW 200,000/month. Vacation housing and two meals a day apply only to the first two vacations of year one. Insurance remains the student’s expense. Renewal requires GPA at least 3.0, dormitory residence and TOPIK 2 from semester five; maximum eight semesters for freshmen.",
+        "note": "Covers full tuition and the dormitory for up to eight regular semesters, part of the meals and ₩200,000 a month. Dormitory and two meals a day are also given in the first two vacations of year one. Insurance is paid by the student. To keep it: GPA 3.0 of 4.5 each semester, living in the dormitory, TOPIK 2 by the fourth semester, and faith education and spiritual training set by the university.",
         "source": "https://www.handong.edu/eng/admission/undergraduate/scholarship/new/",
-        "verified": "2026-12-27",
+        "verified": "2026-12-28",
         "internationalEligible": true,
         "firstYearEligible": true
       },
-      {"name": "Presidential Scholarship", "amount": "100% of tuition and the dormitory fee for 4 years", "eligibility": "Top students from countries that are not eligible for the Cornerstone Scholarship; the student and the parents must not be Korean citizens", "deadline": null, "application": null, "renewable": true, "note": "Renewal requires a GPA of at least 3.0 each semester.", "source": "https://www.handong.edu/eng/admission/undergraduate/scholarship/new/", "verified": "2026-12-27", "internationalEligible": true, "firstYearEligible": true},
-      {"name": "Outstanding International Students", "amount": "50% of tuition and no admission fee", "eligibility": "Top 10% by the document screening and interview score", "deadline": null, "application": null, "renewable": true, "note": "Renewal requires a GPA of at least 3.0 each semester.", "source": "https://www.handong.edu/eng/admission/undergraduate/scholarship/new/", "verified": "2026-12-27", "internationalEligible": true, "firstYearEligible": true},
+      {"name": "Presidential Scholarship", "amount": "100% of tuition and the dormitory fee for 4 years", "eligibility": "The top admitted applicant from countries that are not eligible for the Cornerstone Scholarship", "deadline": null, "application": null, "renewable": true, "note": "Renewal requires a GPA of at least 3.0 each semester.", "source": "https://www.handong.edu/eng/admission/undergraduate/scholarship/new/", "verified": "2026-12-28", "internationalEligible": true, "firstYearEligible": true},
+      {"name": "Outstanding International Students", "amount": "50% of tuition and no admission fee", "eligibility": "Top 10% of admitted students by the document screening and interview score", "deadline": null, "application": "Automatic", "renewable": true, "note": "Renewal requires a GPA of at least 3.0 each semester.", "source": "https://www.handong.edu/eng/admission/undergraduate/scholarship/new/", "verified": "2026-12-28", "internationalEligible": true, "firstYearEligible": true},
+      {"name": "Christian Leader Scholarship", "amount": "50% of tuition for up to two semesters", "eligibility": "Admitted students who aspire to become Christian leaders, including children of pastors and missionaries; up to six a semester", "deadline": null, "application": null, "renewable": false, "note": "Needs a GPA of 3.0 each semester and the university’s spiritual training. The scholarship page still says up to eight semesters; the 2027 guide says one year at most.", "source": "https://www.handong.edu/ext/bbs/download.dcp?id=16397", "verified": "2026-12-28", "internationalEligible": true, "firstYearEligible": true},
+      {"name": "Korean-score entrance scholarship", "amount": "50% of tuition with TOPIK 4, 100% with TOPIK 6, first semester only", "eligibility": "A TOPIK result valid on the application deadline; F-4 visa holders are excluded", "deadline": null, "application": null, "renewable": false, "note": null, "source": "https://www.handong.edu/ext/bbs/download.dcp?id=16397", "verified": "2026-12-28", "internationalEligible": true, "firstYearEligible": true},
       {
         "name": "Scholarship for Academic Performance",
-        "amount": "Continued tuition support based on GPA and English score",
-        "eligibility": "From the second semester onwards",
+        "amount": "50% of tuition with a GPA of 3.50–4.29, 100% with 4.30–4.50",
+        "eligibility": "From the second semester, with at least 15 credits and TOPIK 4, IELTS 6.0, TOEFL iBT 85 or New TEPS 430",
         "deadline": null,
         "application": null,
         "renewable": true,
-        "note": null
+        "note": null,
+        "source": "https://www.handong.edu/ext/bbs/download.dcp?id=16397",
+        "verified": "2026-12-28"
       },
       {
         "name": "English-score entrance scholarship",
@@ -1609,7 +1565,7 @@ window.UNIPATH.universities.push(
         "eligibility": "Valid IELTS 5.5 or TOEFL iBT 85; countries with English as a first language are excluded. This is a scholarship threshold, not a published bachelor admission minimum.",
         "note": "From semester two, different GPA and English rules apply, including IELTS 6.0. The first-semester waiver does not establish annual funding.",
         "source": "https://www.handong.edu/eng/admission/undergraduate/scholarship/new/",
-        "verified": "2026-12-27"
+        "verified": "2026-12-28"
       }
     ],
     "needBased": {
@@ -1625,11 +1581,12 @@ window.UNIPATH.universities.push(
   sources: [
     { label: 'Scholarships for new international students', url: 'https://www.handong.edu/eng/admission/undergraduate/scholarship/new/' },
     { label: 'English-taught programmes', url: 'https://www.handong.edu/eng/academics/undergraduate/english-programs/english/' },
+    { label: "Handong 2027 admission guide for international students (PDF)", url: 'https://www.handong.edu/ext/bbs/download.dcp?id=16397' },
     { label: 'Undergraduate admission overview', url: 'https://www.handong.edu/eng/admission/undergraduate/application/overview/' },
     { label: 'About — history and facts', url: 'https://handong.edu/site/handong-en/v1/about.jsp' }
   ],
-  verification: { level: 'partial', checked: ['English-taught programmes','Cornerstone Scholarship coverage and conditions','tuition per semester by area of study'], unconfirmed: ['English scores', "which countries are eligible for Cornerstone",'application fee'] },
-  lastVerified: '2026-10-05'
+  verification: { level: 'partial', checked: ['English-taught programmes','Cornerstone Scholarship coverage and conditions','tuition per semester by area of study','2027 dates','application fee','documents and interview','recommended language scores'], unconfirmed: ['the list of KOICA countries used for Cornerstone'] },
+  lastVerified: '2026-12-28'
 },
 
 {
@@ -2932,8 +2889,8 @@ window.UNIPATH.universities.push(
     deadlines: [
       { name: 'Spring 2027 — round 1 (online application)', kind: 'round-1', entryTerm: 'Spring', entryYear: '2027', dateISO: '2026-10-14', date: '1–14 October 2026', time: '18:00', timezone: 'KST', binding: false, appliesTo: 'International undergraduate applicants', conditions: null, status: 'confirmed', source: 'https://sea.jnu.ac.kr/bbs/oceaneng/173/853805/download.do', verified: '2026-10-07', note: 'From the university’s 2027 admission guidelines (dated September 2026). The guide lists document-submission dates separately and has typing errors in some weekdays; the online application dates are given as printed.' },
       { name: 'Spring 2027 — round 2 (online application)', kind: 'round-2', entryTerm: 'Spring', entryYear: '2027', dateISO: '2026-10-23', date: '15–23 October 2026', time: '18:00', timezone: 'KST', binding: false, appliesTo: 'International undergraduate applicants', conditions: null, status: 'confirmed', source: 'https://sea.jnu.ac.kr/bbs/oceaneng/173/853805/download.do', verified: '2026-10-07', note: 'From the university’s 2027 admission guidelines (dated September 2026). The guide lists document-submission dates separately and has typing errors in some weekdays; the online application dates are given as printed.' },
-      { name: 'Fall 2027 — round 1 (online application)', kind: 'round-1', entryTerm: 'Fall', entryYear: '2027', dateISO: '2027-04-16', date: '1–16 April 2027', time: '18:00', timezone: 'KST', binding: false, appliesTo: 'International undergraduate applicants', conditions: null, status: 'confirmed', source: 'https://sea.jnu.ac.kr/bbs/oceaneng/173/853805/download.do', verified: '2026-10-07', note: 'From the university’s 2027 admission guidelines (dated September 2026). The guide lists document-submission dates separately and has typing errors in some weekdays; the online application dates are given as printed.' },
-      { name: 'Fall 2027 — round 2 (online application)', kind: 'round-2', entryTerm: 'Fall', entryYear: '2027', dateISO: '2027-05-14', date: '26 April – 14 May 2027', time: '18:00', timezone: 'KST', binding: false, appliesTo: 'International undergraduate applicants', conditions: null, status: 'confirmed', source: 'https://sea.jnu.ac.kr/bbs/oceaneng/173/853805/download.do', verified: '2026-10-07', note: 'From the university’s 2027 admission guidelines (dated September 2026). The guide lists document-submission dates separately and has typing errors in some weekdays; the online application dates are given as printed.' }
+      { name: 'Fall 2027 — round 1 (online application)', kind: 'round-1', entryTerm: 'Fall', entryYear: '2027', dateISO: '2027-04-16', date: '1–16 April 2027', time: '18:00', timezone: 'KST', binding: false, appliesTo: 'International undergraduate applicants', conditions: null, status: 'confirmed', source: 'https://sea.jnu.ac.kr/bbs/oceaneng/173/853805/download.do', verified: '2026-12-28', cycleEvidence: {"basis": "explicit-date", "entryTerm": "Fall", "entryYear": "2027", "source": "https://sea.jnu.ac.kr/bbs/oceaneng/173/853805/download.do", "verified": "2026-12-28", "quote": "Round1 2027. Apr. 1.(Thu) ~ Apr. 16.(Fri) 18:00 Fall"}, note: 'From the university’s 2027 admission guidelines (dated September 2026). The guide lists document-submission dates separately and has typing errors in some weekdays; the online application dates are given as printed.' },
+      { name: 'Fall 2027 — round 2 (online application)', kind: 'round-2', entryTerm: 'Fall', entryYear: '2027', dateISO: '2027-05-14', date: '26 April – 14 May 2027', time: '18:00', timezone: 'KST', binding: false, appliesTo: 'International undergraduate applicants', conditions: null, status: 'confirmed', source: 'https://sea.jnu.ac.kr/bbs/oceaneng/173/853805/download.do', verified: '2026-12-28', cycleEvidence: {"basis": "explicit-date", "entryTerm": "Fall", "entryYear": "2027", "source": "https://sea.jnu.ac.kr/bbs/oceaneng/173/853805/download.do", "verified": "2026-12-28", "quote": "Round2 2027. Apr. 26.(Mon) ~ May. 14.(Fri) 18:00"}, note: 'From the university’s 2027 admission guidelines (dated September 2026). The guide lists document-submission dates separately and has typing errors in some weekdays; the online application dates are given as printed.' }
     ],
     applicationFee: { amount: 70000, currency: 'KRW', waiverAvailableToInternational: null, waiver: null, note: 'Stated in the 2027 admission guidelines. No cancellation or refund once the application is completed, except in the cases the guide lists.', source: 'https://sea.jnu.ac.kr/bbs/oceaneng/173/853805/download.do', verified: '2026-10-07', status: 'confirmed', cycle: '2027 admission guidelines' },
     documents: ['School transcripts and graduation certificate', 'English or Korean proficiency evidence', 'Documents listed in the admission guide'],
@@ -3188,7 +3145,7 @@ window.UNIPATH.universities.push(
         "conditions": "Non-Korean applicants are advised to apply by this date to leave time for the visa.",
         "status": "confirmed",
         "source": "https://www.sunykorea.ac.kr/adm/html/sub02/02030101.html",
-        "verified": "2026-10-04",
+        "verified": "2026-12-28", "cycleEvidence": {"basis": "page-context", "entryTerm": "Spring", "entryYear": "2027", "source": "https://www.sunykorea.ac.kr/adm/html/sub02/02030101.html", "verified": "2026-12-28", "quote": "Spring 2027 Application Timeline"},
         "note": null
       },
       {
@@ -3203,7 +3160,7 @@ window.UNIPATH.universities.push(
         "conditions": "Final period for spring entry.",
         "status": "confirmed",
         "source": "https://www.sunykorea.ac.kr/adm/html/sub02/02030101.html",
-        "verified": "2026-10-04",
+        "verified": "2026-12-28", "cycleEvidence": {"basis": "page-context", "entryTerm": "Spring", "entryYear": "2027", "source": "https://www.sunykorea.ac.kr/adm/html/sub02/02030101.html", "verified": "2026-12-28", "quote": "Spring 2027 Application Timeline"},
         "note": null
       },
       {
@@ -3218,7 +3175,7 @@ window.UNIPATH.universities.push(
         "conditions": "Applicants in this period have priority in scholarship consideration.",
         "status": "confirmed",
         "source": "https://www.sunykorea.ac.kr/adm/html/sub02/02030101.html",
-        "verified": "2026-10-04",
+        "verified": "2026-12-28", "cycleEvidence": {"basis": "page-context", "entryTerm": "Autumn", "entryYear": "2027", "source": "https://www.sunykorea.ac.kr/adm/html/sub02/02030101.html", "verified": "2026-12-28", "quote": "Fall 2027 Application Timeline"},
         "note": null
       },
       {
@@ -3233,7 +3190,7 @@ window.UNIPATH.universities.push(
         "conditions": "Non-Korean applicants are advised to apply by this date to leave time for the visa.",
         "status": "confirmed",
         "source": "https://www.sunykorea.ac.kr/adm/html/sub02/02030101.html",
-        "verified": "2026-10-04",
+        "verified": "2026-12-28", "cycleEvidence": {"basis": "page-context", "entryTerm": "Autumn", "entryYear": "2027", "source": "https://www.sunykorea.ac.kr/adm/html/sub02/02030101.html", "verified": "2026-12-28", "quote": "Fall 2027 Application Timeline"},
         "note": null
       },
       {
@@ -3248,7 +3205,7 @@ window.UNIPATH.universities.push(
         "conditions": "Final period for fall entry. Applications usually take 4–6 weeks to review.",
         "status": "confirmed",
         "source": "https://www.sunykorea.ac.kr/adm/html/sub02/02030101.html",
-        "verified": "2026-10-04",
+        "verified": "2026-12-28", "cycleEvidence": {"basis": "page-context", "entryTerm": "Autumn", "entryYear": "2027", "source": "https://www.sunykorea.ac.kr/adm/html/sub02/02030101.html", "verified": "2026-12-28", "quote": "Fall 2027 Application Timeline"},
         "note": null
       }
     ],
