@@ -55,7 +55,7 @@ window.UNIPATH.match = {
     'temple-university-japan': { currency: 'JPY', basis: 'total', min: 3500000, max: 3500000, note: 'University estimate including living costs for two semesters' },
     'yonsei-university':       { currency: 'KRW', basis: 'tuition', min: 16516000, max: 16516000 },
     'korea-university':        { currency: 'KRW', basis: 'tuition', min: 11600000, max: 15600000 },
-    'handong-global-university': { currency: 'KRW', basis: 'tuition', min: 6342000, max: 8136000, note: 'Two semesters at the Fall 2025 rates, by area of study' },
+    'handong-global-university': { currency: 'KRW', basis: 'tuition', min: 6342000, max: 8136000, note: "Two semesters by area of study from the second year (2027 guide); the first year is ₩7,866,000. Calculated by UniAtlas" },
     'suny-korea': { currency: 'USD', basis: 'tuition', min: 23550, max: 23550, note: 'Two semesters at the Fall 2026 rate of $11,775 for students from outside New York State; course fees and the dormitory are extra' },
     'college-of-wooster': {"currency": "USD", "basis": "billed", "period": "year", "min": 84462, "max": 84462, "academicYear": "2027–2028", "source": "https://wooster.edu/admissions/scholarship-aid", "verified": "2026-11-17"},
     'beloit-college': {"currency": "USD", "basis": "billed", "period": "year", "min": 80542, "max": 80542, "academicYear": "2027–2028", "source": "https://www.beloit.edu/offices/financial-aid/cost-of-attendance/", "verified": "2026-11-17"},
