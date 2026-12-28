@@ -297,7 +297,7 @@ window.UNIPATH.universities.push(
       renewable: true,
       competitiveness: 'No separate competition: every admitted student who applies for aid has their full demonstrated need met.',
       howToApply: 'Apply for aid at the same time as admission; Dartmouth’s no-loan policy means need is met with scholarship, grant and work.',
-      note: 'Dartmouth is need-blind for all applicants regardless of citizenship and meets 100% of demonstrated need with no loans. Families with income up to $65,000 and typical assets have no parent contribution; families up to $125,000 are guaranteed a full-tuition scholarship — both apply regardless of citizenship.'
+      note: "Dartmouth is need-blind for all applicants regardless of citizenship and meets 100% of demonstrated need with no required loans. With typical assets, families earning below $125,000 a year have no parent contribution, and families earning $125,000–$175,000 can expect scholarships that cover full tuition. The student still contributes from summer earnings, a campus job or savings. Read on 28 December 2026 at financialaid.dartmouth.edu."
     },
     merit: [],
     needBased: {
